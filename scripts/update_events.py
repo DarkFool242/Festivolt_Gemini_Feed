@@ -7,6 +7,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Literal
+from urllib.parse import urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -15,16 +16,34 @@ from google import genai
 from google.genai import types
 from pydantic import BaseModel, Field
 
-# Gör så att loggen syns direkt i realtid i GitHub Actions
+# Visar loggar direkt i realtid under Actions
 sys.stdout.reconfigure(line_buffering=True)
 
 DATA_FILE = Path("data/events.json")
-MODEL_ID = "gemini-4-hydrogen"
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; DarkSceneCalendar/1.0)"}
+MODEL_ID = "gemini-3.5-flash-lite"
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept-Language": "en-US,en;q=0.9,sv;q=0.8",
+}
+
+SKIP_FETCH_DOMAINS = (
+    "facebook.com",
+    "instagram.com",
+    "youtube.com",
+    "youtu.be",
+    "tiktok.com",
+    "spotify.com",
+    "twitter.com",
+    "x.com",
+    "reddit.com",
+)
 
 
 def build_missions(year_a: int, year_b: int) -> list[dict]:
-    years = f"{year_a} {year_b}"
+    next_y = year_b
     return [
         {
             "id": "nordics_uk",
@@ -35,8 +54,9 @@ def build_missions(year_a: int, year_b: int) -> list[dict]:
                 "Denmark, Finland, UK, and Ireland."
             ),
             "free_queries": [
-                f"synth goth EBM industrial concerts club nights Sweden Stockholm Gothenburg {years}",
-                f"goth darkwave EBM industrial concerts festivals UK London Manchester {years}",
+                f"synth goth concerts Sweden {next_y}",
+                f"goth darkwave EBM festival UK {next_y}",
+                f"Klubb DÖD OR Subkultfestivalen OR Bodyfest {next_y}",
             ],
         },
         {
@@ -48,8 +68,9 @@ def build_missions(year_a: int, year_b: int) -> list[dict]:
                 "Netherlands, and Belgium."
             ),
             "free_queries": [
-                f"goth EBM industrial darkwave concerts festivals Germany Berlin Leipzig {years}",
-                f"synthpop EBM darkwave concerts Netherlands Belgium Austria Switzerland {years}",
+                f"Wave-Gotik-Treffen Amphi Mera Luna {next_y}",
+                f"goth EBM industrial festival Germany {next_y}",
+                f"darkwave EBM concert Belgium Netherlands {next_y}",
             ],
         },
         {
@@ -61,8 +82,8 @@ def build_missions(year_a: int, year_b: int) -> list[dict]:
                 "Czechia, Greece, Portugal, and Eastern Europe."
             ),
             "free_queries": [
-                f"darkwave coldwave goth EBM concerts France Spain Italy {years}",
-                f"goth industrial EBM festival concert Poland Czechia Greece {years}",
+                f"goth darkwave festivals Europe {next_y}",
+                f"Castle Party OR Dark Malta OR Prague Gothic {next_y}",
             ],
         },
         {
@@ -73,8 +94,8 @@ def build_missions(year_a: int, year_b: int) -> list[dict]:
                 "concerts, club nights, and festivals in the USA, Canada, and Mexico."
             ),
             "free_queries": [
-                f"goth darkwave EBM industrial concerts tour USA Los Angeles New York Chicago {years}",
-                f"goth industrial darkwave concerts festival Canada Mexico {years}",
+                f"Cold Waves OR Dark Force Fest OR Mechanismus {next_y}",
+                f"goth darkwave industrial tour USA {next_y}",
             ],
         },
         {
@@ -86,8 +107,8 @@ def build_missions(year_a: int, year_b: int) -> list[dict]:
                 "Japan, South Korea, Australia, and New Zealand."
             ),
             "free_queries": [
-                f"goth darkwave EBM industrial concerts Brazil Argentina Chile {years}",
-                f"goth industrial synthpop darkwave concerts Japan Australia {years}",
+                f"goth darkwave EBM concert Brazil Argentina {next_y}",
+                f"darkwave industrial goth concert Japan Australia {next_y}",
             ],
         },
         {
@@ -100,8 +121,8 @@ def build_missions(year_a: int, year_b: int) -> list[dict]:
                 "Bodyfest, Dark Malta, Sinner's Day, Castle Party, Terminus)."
             ),
             "free_queries": [
-                f"Wave-Gotik-Treffen M'era Luna Amphi Festival dates tickets {years}",
-                f"Subkultfestivalen Bodyfest Infest Cold Waves Castle Party {years}",
+                f"best darkwave goth festivals {next_y} dates",
+                f"industrial EBM synthpop festivals {next_y} tickets",
             ],
         },
     ]
@@ -113,12 +134,12 @@ class EventItem(BaseModel):
     name: str = Field(description="Official name of the festival, concert, or club night")
     event_type: Literal["klubb", "spelning", "festival"]
     genres: list[str] = Field(description="Lowercase genre tags, e.g. ['ebm', 'industrial', 'goth']")
-    venue: str = Field(description="Name of the venue/club")
-    address: str = Field(description="Street address and postal/city details")
+    venue: str = Field(description="Name of the venue/club/festival ground")
+    address: str = Field(description="Street address if known, otherwise 'Venue, City, Country'")
     city: str
     country: str = Field(description="Country name consistently, e.g. Sweden, Germany, USA")
-    official_url: str = Field(description="Direct official website, event page, or Facebook/Instagram event URL")
-    ticket_url: str | None = Field(default=None, description="Direct ticket purchase URL if available, else null")
+    official_url: str = Field(description="Official website or verified event page URL")
+    ticket_url: str | None = Field(default=None, description="Ticket purchase URL if available, else null")
 
 
 class EventBatch(BaseModel):
@@ -127,6 +148,11 @@ class EventBatch(BaseModel):
 
 def is_valid_url_format(url: str | None) -> bool:
     return bool(url and re.match(r"^https?://[^\s/$.?#].[^\s]*$", url.strip(), re.IGNORECASE))
+
+
+def is_skip_fetch_url(url: str) -> bool:
+    host = urlparse(url).netloc.lower()
+    return any(d in host for d in SKIP_FETCH_DOMAINS)
 
 
 def check_url_alive(url: str | None, cache: dict[str, bool]) -> bool:
@@ -207,7 +233,7 @@ def fetch_mission_paid(client: genai.Client, mission: dict, today_str: str, hori
         "2. Strictly match synth, synthpop, goth, darkwave, coldwave, minimal wave, "
         "post-punk, EBM, industrial, or aggrotech.\n"
         "3. Use 'klubb' for DJ/club nights, 'spelning' for concerts/gigs, and 'festival' for festivals.\n"
-        "4. Include the exact street address where available, and real verified URLs (never invent URLs).\n"
+        "4. Include the exact street address if available (or 'Venue, City, Country'), and verified URLs.\n"
         "5. Return up to 15 high-confidence upcoming events."
     )
 
@@ -227,22 +253,36 @@ def fetch_mission_paid(client: genai.Client, mission: dict, today_str: str, hori
     return batch.events
 
 
+def search_single_backend(query: str, max_results: int = 6) -> list[dict]:
+    """Kör en sökmotor i taget så att en felande motor inte slår ut resten."""
+    for backend in ("bing", "brave", "startpage", "duckduckgo"):
+        try:
+            results = DDGS(timeout=10).text(query, max_results=max_results, backend=backend) or []
+            if results:
+                print(f"  [{backend}] '{query}' -> {len(results)} träffar")
+                return results
+        except Exception:
+            continue
+    print(f"  [alla motorer tomma] '{query}'")
+    return []
+
+
 def fetch_page_context(url: str) -> str:
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=(3, 5), allow_redirects=True)
+        resp = requests.get(url, headers=HEADERS, timeout=(4, 6), allow_redirects=True)
         if resp.status_code >= 400 or "text/html" not in resp.headers.get("content-type", ""):
             return ""
-        soup = BeautifulSoup(resp.text[:200_000], "html.parser")
+        soup = BeautifulSoup(resp.text[:250_000], "html.parser")
 
         json_ld_chunks = []
         for script in soup.find_all("script", type="application/ld+json"):
             content = (script.string or "").strip()
             if any(t in content for t in ("Event", "MusicEvent", "Festival", "startDate")):
-                json_ld_chunks.append(content[:1600])
+                json_ld_chunks.append(content[:1800])
 
-        for tag in soup(["script", "style", "noscript", "svg"]):
+        for tag in soup(["script", "style", "noscript", "svg", "nav", "footer"]):
             tag.decompose()
-        visible_text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:2000]
+        visible_text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:2200]
 
         parts = []
         if json_ld_chunks:
@@ -261,62 +301,71 @@ def fetch_mission_free(
     horizon_str: str,
     url_cache: dict[str, bool],
 ) -> list[EventItem]:
-    ddgs = DDGS()
     raw_hits = []
     seen_urls = set()
 
     for q in mission["free_queries"]:
-        try:
-            results = ddgs.text(q, max_results=5) or []
-            for r in results:
-                href = r.get("href") or r.get("url")
-                if href and href not in seen_urls and is_valid_url_format(href):
-                    seen_urls.add(href)
-                    raw_hits.append({
-                        "title": r.get("title", ""),
-                        "url": href,
-                        "snippet": r.get("body", ""),
-                    })
-        except Exception as exc:
-            print(f"  DDGS-sökvarning: {exc}")
-        time.sleep(1.0)
+        results = search_single_backend(q, max_results=6)
+        for r in results:
+            href = r.get("href") or r.get("url")
+            if href and href not in seen_urls and is_valid_url_format(href):
+                seen_urls.add(href)
+                raw_hits.append({
+                    "title": r.get("title", ""),
+                    "url": href,
+                    "snippet": r.get("body", ""),
+                })
+        time.sleep(1.5)
 
-    print(f"  DDGS gav {len(raw_hits)} träffar, läser topp 5 sidor...")
     if not raw_hits:
         return []
 
     enriched_docs = []
-    for hit in raw_hits[:5]:
-        page_info = fetch_page_context(hit["url"])
-        url_cache[hit["url"]] = bool(page_info)
-        enriched_docs.append(
-            f"URL: {hit['url']}\n"
-            f"TITLE: {hit['title']}\n"
-            f"SNIPPET: {hit['snippet']}\n"
-            f"{page_info}"
-        )
+    fetched_pages = 0
+    for hit in raw_hits:
+        page_info = ""
+        if fetched_pages < 6 and not is_skip_fetch_url(hit["url"]):
+            page_info = fetch_page_context(hit["url"])
+            if page_info:
+                url_cache[hit["url"]] = True
+                fetched_pages += 1
 
-    context_blob = "\n\n---\n\n".join(enriched_docs)[:22000]
+        if page_info or hit["snippet"]:
+            enriched_docs.append(
+                f"URL: {hit['url']}\n"
+                f"TITLE: {hit['title']}\n"
+                f"SNIPPET: {hit['snippet']}\n"
+                f"{page_info}"
+            )
+        if len(enriched_docs) >= 8:
+            break
+
+    print(f"  Läste {fetched_pages} webbsidor (totalt {len(enriched_docs)} underlag till AI)...")
+    if not enriched_docs:
+        return []
+
+    context_blob = "\n\n---\n\n".join(enriched_docs)[:15000]
 
     prompt = (
-        f"Today's date is {today_str}. Extract real upcoming events ({today_str} to {horizon_str}) "
-        f"for region '{mission['label']}' ONLY from the web search results below.\n"
+        f"Today's date is {today_str}. Extract confirmed upcoming events ({today_str} to {horizon_str}) "
+        f"for region '{mission['label']}' ONLY from the search results and page texts below.\n"
         "Rules:\n"
-        "1. Strictly match synth, synthpop, goth, darkwave, coldwave, minimal wave, "
-        "post-punk, EBM, industrial, or aggrotech.\n"
-        "2. Do NOT invent dates, addresses, or URLs. Use only facts grounded in the text below.\n"
+        "1. Match synth, synthpop, goth, darkwave, coldwave, minimal wave, post-punk, EBM, industrial, or aggrotech.\n"
+        "2. Do NOT invent dates or URLs. Use the page URL or explicit ticket/official URLs found in the text.\n"
         "3. Use 'klubb' for DJ/club nights, 'spelning' for concerts/gigs, and 'festival' for festivals.\n"
-        "4. Skip an event if its exact YYYY-MM-DD start date is missing or already passed.\n\n"
-        f"SEARCH RESULTS:\n{context_blob}"
+        "4. If an exact street address is not written in the text, set address to 'Venue, City, Country'.\n"
+        "5. Only include events with a clear future start date (YYYY-MM-DD).\n\n"
+        f"DATA:\n{context_blob}"
     )
 
     response = client.models.generate_content(
         model=MODEL_ID,
         contents=prompt,
-        config={
-            "response_mime_type": "application/json",
-            "response_schema": EventBatch,
-        },
+        config=types.GenerateContentConfig(
+            response_mime_type="application/json",
+            response_schema=EventBatch,
+            thinking_config=types.ThinkingConfig(thinking_level="low"),
+        ),
     )
 
     if getattr(response, "parsed", None):
@@ -329,7 +378,6 @@ def main():
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY saknas i environment variables!")
 
-    # Paid-klienten misslyckas direkt (attempts=1) om billing saknas istället för att vänta i flera minuter
     paid_client = genai.Client(
         api_key=api_key,
         http_options=types.HttpOptions(
@@ -340,7 +388,7 @@ def main():
     free_client = genai.Client(
         api_key=api_key,
         http_options=types.HttpOptions(
-            timeout=35_000,
+            timeout=90_000,
             retry_options=types.HttpRetryOptions(attempts=2, initial_delay=5.0, max_delay=15.0),
         ),
     )
@@ -433,7 +481,6 @@ def main():
             }
             added_or_updated += 1
 
-        # Paus för att respektera Free Tiers gräns (ca 5 anrop/minut)
         if not paid_search_allowed and i < len(missions_to_run) - 1:
             time.sleep(13)
 
