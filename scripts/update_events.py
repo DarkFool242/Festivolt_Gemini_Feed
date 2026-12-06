@@ -2,6 +2,7 @@ import hashlib
 import json
 import os
 import re
+import sys
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -11,7 +12,11 @@ import requests
 from bs4 import BeautifulSoup
 from ddgs import DDGS
 from google import genai
+from google.genai import types
 from pydantic import BaseModel, Field
+
+# Gör så att loggen syns direkt i realtid i GitHub Actions
+sys.stdout.reconfigure(line_buffering=True)
 
 DATA_FILE = Path("data/events.json")
 MODEL_ID = "gemini-4-hydrogen"
@@ -32,7 +37,6 @@ def build_missions(year_a: int, year_b: int) -> list[dict]:
             "free_queries": [
                 f"synth goth EBM industrial concerts club nights Sweden Stockholm Gothenburg {years}",
                 f"goth darkwave EBM industrial concerts festivals UK London Manchester {years}",
-                f"synthpop post-punk darkwave concert Norway Denmark Finland {years}",
             ],
         },
         {
@@ -98,7 +102,6 @@ def build_missions(year_a: int, year_b: int) -> list[dict]:
             "free_queries": [
                 f"Wave-Gotik-Treffen M'era Luna Amphi Festival dates tickets {years}",
                 f"Subkultfestivalen Bodyfest Infest Cold Waves Castle Party {years}",
-                f"Dark Malta Terminus Festival Mechanismus EBM goth festival {years}",
             ],
         },
     ]
@@ -126,16 +129,22 @@ def is_valid_url_format(url: str | None) -> bool:
     return bool(url and re.match(r"^https?://[^\s/$.?#].[^\s]*$", url.strip(), re.IGNORECASE))
 
 
-def check_url_alive(url: str | None) -> bool:
+def check_url_alive(url: str | None, cache: dict[str, bool]) -> bool:
     if not is_valid_url_format(url):
         return False
+    clean = url.strip()
+    if clean in cache:
+        return cache[clean]
     try:
-        resp = requests.head(url, headers=HEADERS, timeout=8, allow_redirects=True)
-        if resp.status_code < 400 or resp.status_code in (401, 403, 405, 429):
-            return True
-        resp = requests.get(url, headers=HEADERS, timeout=10, allow_redirects=True, stream=True)
-        return resp.status_code < 400 or resp.status_code in (401, 403, 405, 429)
+        resp = requests.head(clean, headers=HEADERS, timeout=(3, 4), allow_redirects=True)
+        ok = resp.status_code < 400 or resp.status_code in (401, 403, 405, 429)
+        if not ok:
+            resp = requests.get(clean, headers=HEADERS, timeout=(3, 5), allow_redirects=True, stream=True)
+            ok = resp.status_code < 400 or resp.status_code in (401, 403, 405, 429)
+        cache[clean] = ok
+        return ok
     except requests.RequestException:
+        cache[clean] = False
         return False
 
 
@@ -220,20 +229,20 @@ def fetch_mission_paid(client: genai.Client, mission: dict, today_str: str, hori
 
 def fetch_page_context(url: str) -> str:
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=8, allow_redirects=True)
+        resp = requests.get(url, headers=HEADERS, timeout=(3, 5), allow_redirects=True)
         if resp.status_code >= 400 or "text/html" not in resp.headers.get("content-type", ""):
             return ""
-        soup = BeautifulSoup(resp.text[:250_000], "html.parser")
+        soup = BeautifulSoup(resp.text[:200_000], "html.parser")
 
         json_ld_chunks = []
         for script in soup.find_all("script", type="application/ld+json"):
             content = (script.string or "").strip()
             if any(t in content for t in ("Event", "MusicEvent", "Festival", "startDate")):
-                json_ld_chunks.append(content[:1800])
+                json_ld_chunks.append(content[:1600])
 
         for tag in soup(["script", "style", "noscript", "svg"]):
             tag.decompose()
-        visible_text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:2200]
+        visible_text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:2000]
 
         parts = []
         if json_ld_chunks:
@@ -245,14 +254,20 @@ def fetch_page_context(url: str) -> str:
         return ""
 
 
-def fetch_mission_free(client: genai.Client, mission: dict, today_str: str, horizon_str: str) -> list[EventItem]:
+def fetch_mission_free(
+    client: genai.Client,
+    mission: dict,
+    today_str: str,
+    horizon_str: str,
+    url_cache: dict[str, bool],
+) -> list[EventItem]:
     ddgs = DDGS()
     raw_hits = []
     seen_urls = set()
 
     for q in mission["free_queries"]:
         try:
-            results = ddgs.text(q, max_results=6) or []
+            results = ddgs.text(q, max_results=5) or []
             for r in results:
                 href = r.get("href") or r.get("url")
                 if href and href not in seen_urls and is_valid_url_format(href):
@@ -263,18 +278,17 @@ def fetch_mission_free(client: genai.Client, mission: dict, today_str: str, hori
                         "snippet": r.get("body", ""),
                     })
         except Exception as exc:
-            print(f"  DDGS-sökvarning för '{q}': {exc}")
-        time.sleep(1.5)
+            print(f"  DDGS-sökvarning: {exc}")
+        time.sleep(1.0)
 
+    print(f"  DDGS gav {len(raw_hits)} träffar, läser topp 5 sidor...")
     if not raw_hits:
         return []
 
-    # Hämta innehåll från de 7 mest lovande sidorna för att få exakta datum/adresser/biljettlänkar
     enriched_docs = []
-    for hit in raw_hits[:10]:
-        if len(enriched_docs) >= 7:
-            break
+    for hit in raw_hits[:5]:
         page_info = fetch_page_context(hit["url"])
+        url_cache[hit["url"]] = bool(page_info)
         enriched_docs.append(
             f"URL: {hit['url']}\n"
             f"TITLE: {hit['title']}\n"
@@ -282,7 +296,7 @@ def fetch_mission_free(client: genai.Client, mission: dict, today_str: str, hori
             f"{page_info}"
         )
 
-    context_blob = "\n\n---\n\n".join(enriched_docs)[:26000]
+    context_blob = "\n\n---\n\n".join(enriched_docs)[:22000]
 
     prompt = (
         f"Today's date is {today_str}. Extract real upcoming events ({today_str} to {horizon_str}) "
@@ -315,7 +329,22 @@ def main():
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY saknas i environment variables!")
 
-    client = genai.Client(api_key=api_key)
+    # Paid-klienten misslyckas direkt (attempts=1) om billing saknas istället för att vänta i flera minuter
+    paid_client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(
+            timeout=25_000,
+            retry_options=types.HttpRetryOptions(attempts=1),
+        ),
+    )
+    free_client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(
+            timeout=35_000,
+            retry_options=types.HttpRetryOptions(attempts=2, initial_delay=5.0, max_delay=15.0),
+        ),
+    )
+
     now = datetime.now(timezone.utc)
     today_str = now.date().isoformat()
     horizon_str = (now.date() + timedelta(days=365)).isoformat()
@@ -331,36 +360,38 @@ def main():
         missions_to_run = [missions[idx1], missions[idx2]]
 
     events_by_id = load_existing()
+    url_cache: dict[str, bool] = {}
     added_or_updated = 0
     paid_search_allowed = True
 
+    print(f"[Start] Körläge: {scan_mode} ({len(missions_to_run)} regioner)")
     print("[Läge] Testar betald Google Search först...")
 
-    for mission in missions_to_run:
-        print(f"Söker: {mission['label']}...")
+    for i, mission in enumerate(missions_to_run):
+        print(f"\n[{i + 1}/{len(missions_to_run)}] Söker: {mission['label']}...")
         found_events: list[EventItem] = []
 
         if paid_search_allowed:
             try:
-                found_events = fetch_mission_paid(client, mission, today_str, horizon_str)
+                found_events = fetch_mission_paid(paid_client, mission, today_str, horizon_str)
                 print(f"  [Paid Google Search] Hittade {len(found_events)} förslag.")
             except Exception as exc:
                 if is_paid_search_blocked_error(exc):
                     paid_search_allowed = False
                     print(
-                        "  [Läge] Betald Google Search ej tillåten/aktiverad ännu "
-                        "(Free Tier). Växlar automatiskt till gratis webbsökning!"
+                        "  [Läge] Betald Google Search ej aktiverad (Free Tier). "
+                        "Växlar direkt till gratis webbsökning!"
                     )
                 else:
                     print(f"  Fel vid Paid Search ({mission['id']}): {exc}")
 
         if not paid_search_allowed:
             try:
-                found_events = fetch_mission_free(client, mission, today_str, horizon_str)
+                found_events = fetch_mission_free(free_client, mission, today_str, horizon_str, url_cache)
                 print(f"  [Gratis webbsök + Free Tier] Hittade {len(found_events)} förslag.")
             except Exception as exc:
                 print(f"  Fel vid gratissökning ({mission['id']}): {exc}")
-                time.sleep(4)
+                time.sleep(13)
                 continue
 
         for item in found_events:
@@ -374,12 +405,12 @@ def main():
             if last_day < today_str:
                 continue
 
-            if not check_url_alive(item.official_url):
-                print(f"  Hoppar över '{item.name}' (ogiltig officiell länk: {item.official_url})")
+            if not check_url_alive(item.official_url, url_cache):
+                print(f"  Hoppar över '{item.name}' (ogiltig länk: {item.official_url})")
                 continue
 
             ticket_url = item.ticket_url.strip() if item.ticket_url else None
-            if ticket_url and not check_url_alive(ticket_url):
+            if ticket_url and not check_url_alive(ticket_url, url_cache):
                 ticket_url = None
 
             ev_id = make_event_id(item.name, item.date, item.city)
@@ -402,7 +433,9 @@ def main():
             }
             added_or_updated += 1
 
-        time.sleep(4)
+        # Paus för att respektera Free Tiers gräns (ca 5 anrop/minut)
+        if not paid_search_allowed and i < len(missions_to_run) - 1:
+            time.sleep(13)
 
     sorted_events = sorted(events_by_id.values(), key=lambda e: (e["date"], e["country"], e["name"]))
     output = {
@@ -412,7 +445,7 @@ def main():
 
     DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
     DATA_FILE.write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Klart! Totalt {len(sorted_events)} kommande event sparade ({added_or_updated} bearbetade).")
+    print(f"\nKlart! Totalt {len(sorted_events)} kommande event sparade ({added_or_updated} bearbetade).")
 
 
 if __name__ == "__main__":
