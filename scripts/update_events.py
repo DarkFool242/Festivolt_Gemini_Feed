@@ -8,69 +8,100 @@ from pathlib import Path
 from typing import Literal
 
 import requests
+from bs4 import BeautifulSoup
+from ddgs import DDGS
 from google import genai
 from pydantic import BaseModel, Field
 
 DATA_FILE = Path("data/events.json")
 MODEL_ID = "gemini-4-hydrogen"
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; DarkSceneCalendar/1.0)"}
 
-# Sökuppdrag för att täcka hela världen + stora festivaler
-GLOBAL_MISSIONS = [
-    {
-        "id": "nordics_uk",
-        "label": "Norden & Storbritannien/Irland",
-        "query": (
-            "Search for upcoming synth, synthpop, goth, post-punk, darkwave, EBM, "
-            "and industrial concerts, club nights, and festivals in Sweden, Norway, "
-            "Denmark, Finland, UK, and Ireland."
-        ),
-    },
-    {
-        "id": "dach_benelux",
-        "label": "Tyskland, Österrike, Schweiz & Benelux",
-        "query": (
-            "Search for upcoming synth, goth, darkwave, EBM, industrial, and aggrotech "
-            "concerts, club nights, and festivals in Germany, Austria, Switzerland, "
-            "Netherlands, and Belgium."
-        ),
-    },
-    {
-        "id": "rest_of_europe",
-        "label": "Övriga Europa",
-        "query": (
-            "Search for upcoming goth, darkwave, EBM, industrial, synthpop, and coldwave "
-            "concerts, club nights, and festivals in France, Spain, Italy, Poland, "
-            "Czechia, Greece, Portugal, and Eastern Europe."
-        ),
-    },
-    {
-        "id": "north_america",
-        "label": "Nordamerika",
-        "query": (
-            "Search for upcoming goth, darkwave, EBM, industrial, synthpop, and post-punk "
-            "concerts, club nights, and festivals in the USA, Canada, and Mexico."
-        ),
-    },
-    {
-        "id": "latam_apac",
-        "label": "Sydamerika, Asien & Oceanien",
-        "query": (
-            "Search for upcoming goth, darkwave, EBM, industrial, and synthpop "
-            "concerts, club nights, and festivals in Brazil, Argentina, Chile, "
-            "Japan, South Korea, Australia, and New Zealand."
-        ),
-    },
-    {
-        "id": "major_festivals",
-        "label": "Stora globala festivaler",
-        "query": (
-            "Search for upcoming dates and ticket/official links for major international "
-            "goth, synth, EBM, and industrial festivals worldwide (such as Wave-Gotik-Treffen, "
-            "M'era Luna, Amphi Festival, Infest, Cold Waves, Mechanismus, Subkultfestivalen, "
-            "Bodyfest, Dark Malta, Sinner's Day, Castle Party, Terminus)."
-        ),
-    },
-]
+
+def build_missions(year_a: int, year_b: int) -> list[dict]:
+    years = f"{year_a} {year_b}"
+    return [
+        {
+            "id": "nordics_uk",
+            "label": "Norden & Storbritannien/Irland",
+            "paid_query": (
+                "Search for upcoming synth, synthpop, goth, post-punk, darkwave, EBM, "
+                "and industrial concerts, club nights, and festivals in Sweden, Norway, "
+                "Denmark, Finland, UK, and Ireland."
+            ),
+            "free_queries": [
+                f"synth goth EBM industrial concerts club nights Sweden Stockholm Gothenburg {years}",
+                f"goth darkwave EBM industrial concerts festivals UK London Manchester {years}",
+                f"synthpop post-punk darkwave concert Norway Denmark Finland {years}",
+            ],
+        },
+        {
+            "id": "dach_benelux",
+            "label": "Tyskland, Österrike, Schweiz & Benelux",
+            "paid_query": (
+                "Search for upcoming synth, goth, darkwave, EBM, industrial, and aggrotech "
+                "concerts, club nights, and festivals in Germany, Austria, Switzerland, "
+                "Netherlands, and Belgium."
+            ),
+            "free_queries": [
+                f"goth EBM industrial darkwave concerts festivals Germany Berlin Leipzig {years}",
+                f"synthpop EBM darkwave concerts Netherlands Belgium Austria Switzerland {years}",
+            ],
+        },
+        {
+            "id": "rest_of_europe",
+            "label": "Övriga Europa",
+            "paid_query": (
+                "Search for upcoming goth, darkwave, EBM, industrial, synthpop, and coldwave "
+                "concerts, club nights, and festivals in France, Spain, Italy, Poland, "
+                "Czechia, Greece, Portugal, and Eastern Europe."
+            ),
+            "free_queries": [
+                f"darkwave coldwave goth EBM concerts France Spain Italy {years}",
+                f"goth industrial EBM festival concert Poland Czechia Greece {years}",
+            ],
+        },
+        {
+            "id": "north_america",
+            "label": "Nordamerika",
+            "paid_query": (
+                "Search for upcoming goth, darkwave, EBM, industrial, synthpop, and post-punk "
+                "concerts, club nights, and festivals in the USA, Canada, and Mexico."
+            ),
+            "free_queries": [
+                f"goth darkwave EBM industrial concerts tour USA Los Angeles New York Chicago {years}",
+                f"goth industrial darkwave concerts festival Canada Mexico {years}",
+            ],
+        },
+        {
+            "id": "latam_apac",
+            "label": "Sydamerika, Asien & Oceanien",
+            "paid_query": (
+                "Search for upcoming goth, darkwave, EBM, industrial, and synthpop "
+                "concerts, club nights, and festivals in Brazil, Argentina, Chile, "
+                "Japan, South Korea, Australia, and New Zealand."
+            ),
+            "free_queries": [
+                f"goth darkwave EBM industrial concerts Brazil Argentina Chile {years}",
+                f"goth industrial synthpop darkwave concerts Japan Australia {years}",
+            ],
+        },
+        {
+            "id": "major_festivals",
+            "label": "Stora globala festivaler",
+            "paid_query": (
+                "Search for upcoming dates and ticket/official links for major international "
+                "goth, synth, EBM, and industrial festivals worldwide (such as Wave-Gotik-Treffen, "
+                "M'era Luna, Amphi Festival, Infest, Cold Waves, Mechanismus, Subkultfestivalen, "
+                "Bodyfest, Dark Malta, Sinner's Day, Castle Party, Terminus)."
+            ),
+            "free_queries": [
+                f"Wave-Gotik-Treffen M'era Luna Amphi Festival dates tickets {years}",
+                f"Subkultfestivalen Bodyfest Infest Cold Waves Castle Party {years}",
+                f"Dark Malta Terminus Festival Mechanismus EBM goth festival {years}",
+            ],
+        },
+    ]
 
 
 class EventItem(BaseModel):
@@ -82,7 +113,7 @@ class EventItem(BaseModel):
     venue: str = Field(description="Name of the venue/club")
     address: str = Field(description="Street address and postal/city details")
     city: str
-    country: str = Field(description="Country name in English or Swedish consistently, e.g. Sweden, Germany, USA")
+    country: str = Field(description="Country name consistently, e.g. Sweden, Germany, USA")
     official_url: str = Field(description="Direct official website, event page, or Facebook/Instagram event URL")
     ticket_url: str | None = Field(default=None, description="Direct ticket purchase URL if available, else null")
 
@@ -98,14 +129,11 @@ def is_valid_url_format(url: str | None) -> bool:
 def check_url_alive(url: str | None) -> bool:
     if not is_valid_url_format(url):
         return False
-    headers = {"User-Agent": "Mozilla/5.0 (compatible; DarkSceneCalendar/1.0)"}
     try:
-        resp = requests.head(url, headers=headers, timeout=8, allow_redirects=True)
-        # 401/403/405/429 betyder oftast att sidan finns men blockerar robotar
+        resp = requests.head(url, headers=HEADERS, timeout=8, allow_redirects=True)
         if resp.status_code < 400 or resp.status_code in (401, 403, 405, 429):
             return True
-        # Vissa servrar nekar HEAD men tillåter GET
-        resp = requests.get(url, headers=headers, timeout=10, allow_redirects=True, stream=True)
+        resp = requests.get(url, headers=HEADERS, timeout=10, allow_redirects=True, stream=True)
         return resp.status_code < 400 or resp.status_code in (401, 403, 405, 429)
     except requests.RequestException:
         return False
@@ -128,6 +156,22 @@ def get_response_text(interaction) -> str:
     raise ValueError("Tomt svar från Gemini API")
 
 
+def is_paid_search_blocked_error(exc: Exception) -> bool:
+    msg = str(exc).lower()
+    keywords = (
+        "resource_exhausted",
+        "429",
+        "quota",
+        "billing",
+        "paid",
+        "permission_denied",
+        "403",
+        "not enabled",
+        "grounding",
+    )
+    return any(k in msg for k in keywords)
+
+
 def load_existing() -> dict[str, dict]:
     if not DATA_FILE.exists():
         return {}
@@ -145,9 +189,9 @@ def load_existing() -> dict[str, dict]:
         return {}
 
 
-def fetch_mission(client: genai.Client, mission: dict, today_str: str, horizon_str: str) -> list[EventItem]:
+def fetch_mission_paid(client: genai.Client, mission: dict, today_str: str, horizon_str: str) -> list[EventItem]:
     prompt = (
-        f"Today's date is {today_str}. {mission['query']}\n"
+        f"Today's date is {today_str}. {mission['paid_query']}\n"
         f"Time window: between {today_str} and {horizon_str}.\n"
         "Rules:\n"
         "1. Only include real, confirmed upcoming events found via web search.\n"
@@ -174,6 +218,98 @@ def fetch_mission(client: genai.Client, mission: dict, today_str: str, horizon_s
     return batch.events
 
 
+def fetch_page_context(url: str) -> str:
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=8, allow_redirects=True)
+        if resp.status_code >= 400 or "text/html" not in resp.headers.get("content-type", ""):
+            return ""
+        soup = BeautifulSoup(resp.text[:250_000], "html.parser")
+
+        json_ld_chunks = []
+        for script in soup.find_all("script", type="application/ld+json"):
+            content = (script.string or "").strip()
+            if any(t in content for t in ("Event", "MusicEvent", "Festival", "startDate")):
+                json_ld_chunks.append(content[:1800])
+
+        for tag in soup(["script", "style", "noscript", "svg"]):
+            tag.decompose()
+        visible_text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:2200]
+
+        parts = []
+        if json_ld_chunks:
+            parts.append("JSON-LD: " + " | ".join(json_ld_chunks[:2]))
+        if visible_text:
+            parts.append("TEXT: " + visible_text)
+        return "\n".join(parts)
+    except Exception:
+        return ""
+
+
+def fetch_mission_free(client: genai.Client, mission: dict, today_str: str, horizon_str: str) -> list[EventItem]:
+    ddgs = DDGS()
+    raw_hits = []
+    seen_urls = set()
+
+    for q in mission["free_queries"]:
+        try:
+            results = ddgs.text(q, max_results=6) or []
+            for r in results:
+                href = r.get("href") or r.get("url")
+                if href and href not in seen_urls and is_valid_url_format(href):
+                    seen_urls.add(href)
+                    raw_hits.append({
+                        "title": r.get("title", ""),
+                        "url": href,
+                        "snippet": r.get("body", ""),
+                    })
+        except Exception as exc:
+            print(f"  DDGS-sökvarning för '{q}': {exc}")
+        time.sleep(1.5)
+
+    if not raw_hits:
+        return []
+
+    # Hämta innehåll från de 7 mest lovande sidorna för att få exakta datum/adresser/biljettlänkar
+    enriched_docs = []
+    for hit in raw_hits[:10]:
+        if len(enriched_docs) >= 7:
+            break
+        page_info = fetch_page_context(hit["url"])
+        enriched_docs.append(
+            f"URL: {hit['url']}\n"
+            f"TITLE: {hit['title']}\n"
+            f"SNIPPET: {hit['snippet']}\n"
+            f"{page_info}"
+        )
+
+    context_blob = "\n\n---\n\n".join(enriched_docs)[:26000]
+
+    prompt = (
+        f"Today's date is {today_str}. Extract real upcoming events ({today_str} to {horizon_str}) "
+        f"for region '{mission['label']}' ONLY from the web search results below.\n"
+        "Rules:\n"
+        "1. Strictly match synth, synthpop, goth, darkwave, coldwave, minimal wave, "
+        "post-punk, EBM, industrial, or aggrotech.\n"
+        "2. Do NOT invent dates, addresses, or URLs. Use only facts grounded in the text below.\n"
+        "3. Use 'klubb' for DJ/club nights, 'spelning' for concerts/gigs, and 'festival' for festivals.\n"
+        "4. Skip an event if its exact YYYY-MM-DD start date is missing or already passed.\n\n"
+        f"SEARCH RESULTS:\n{context_blob}"
+    )
+
+    response = client.models.generate_content(
+        model=MODEL_ID,
+        contents=prompt,
+        config={
+            "response_mime_type": "application/json",
+            "response_schema": EventBatch,
+        },
+    )
+
+    if getattr(response, "parsed", None):
+        return response.parsed.events
+    return EventBatch.model_validate_json(response.text).events
+
+
 def main():
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
@@ -183,33 +319,58 @@ def main():
     now = datetime.now(timezone.utc)
     today_str = now.date().isoformat()
     horizon_str = (now.date() + timedelta(days=365)).isoformat()
+    missions = build_missions(now.year, now.year + 1)
 
     scan_mode = os.environ.get("SCAN_MODE", "daily").strip().lower()
     if scan_mode == "full_world":
-        missions_to_run = GLOBAL_MISSIONS
+        missions_to_run = missions
     else:
-        # Kör 2 roterande uppdrag per dygn för att spara sökningar & hålla listan fräsch
         day_index = now.timetuple().tm_yday
-        idx1 = day_index % len(GLOBAL_MISSIONS)
-        idx2 = (day_index + 3) % len(GLOBAL_MISSIONS)
-        missions_to_run = [GLOBAL_MISSIONS[idx1], GLOBAL_MISSIONS[idx2]]
+        idx1 = day_index % len(missions)
+        idx2 = (day_index + 3) % len(missions)
+        missions_to_run = [missions[idx1], missions[idx2]]
 
     events_by_id = load_existing()
     added_or_updated = 0
+    paid_search_allowed = True
+
+    print("[Läge] Testar betald Google Search först...")
 
     for mission in missions_to_run:
         print(f"Söker: {mission['label']}...")
-        try:
-            found_events = fetch_mission(client, mission, today_str, horizon_str)
-            print(f"  Hittade {len(found_events)} förslag.")
-        except Exception as exc:
-            print(f"  Fel vid sökning ({mission['id']}): {exc}")
-            continue
+        found_events: list[EventItem] = []
+
+        if paid_search_allowed:
+            try:
+                found_events = fetch_mission_paid(client, mission, today_str, horizon_str)
+                print(f"  [Paid Google Search] Hittade {len(found_events)} förslag.")
+            except Exception as exc:
+                if is_paid_search_blocked_error(exc):
+                    paid_search_allowed = False
+                    print(
+                        "  [Läge] Betald Google Search ej tillåten/aktiverad ännu "
+                        "(Free Tier). Växlar automatiskt till gratis webbsökning!"
+                    )
+                else:
+                    print(f"  Fel vid Paid Search ({mission['id']}): {exc}")
+
+        if not paid_search_allowed:
+            try:
+                found_events = fetch_mission_free(client, mission, today_str, horizon_str)
+                print(f"  [Gratis webbsök + Free Tier] Hittade {len(found_events)} förslag.")
+            except Exception as exc:
+                print(f"  Fel vid gratissökning ({mission['id']}): {exc}")
+                time.sleep(4)
+                continue
 
         for item in found_events:
             if not re.match(r"^\d{4}-\d{2}-\d{2}$", item.date):
                 continue
-            last_day = item.end_date if (item.end_date and re.match(r"^\d{4}-\d{2}-\d{2}$", item.end_date)) else item.date
+            last_day = (
+                item.end_date
+                if (item.end_date and re.match(r"^\d{4}-\d{2}-\d{2}$", item.end_date))
+                else item.date
+            )
             if last_day < today_str:
                 continue
 
@@ -241,7 +402,7 @@ def main():
             }
             added_or_updated += 1
 
-        time.sleep(2)
+        time.sleep(4)
 
     sorted_events = sorted(events_by_id.values(), key=lambda e: (e["date"], e["country"], e["name"]))
     output = {
