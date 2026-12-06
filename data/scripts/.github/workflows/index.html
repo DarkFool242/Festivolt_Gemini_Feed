@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DARK CIRCUIT — Synth, Goth, EBM & Industrial</title>
+  <style>
+    :root {
+      --bg: #0a0a0d;
+      --surface: #131319;
+      --surface-hover: #1a1a23;
+      --border: #262635;
+      --text: #e8e8ef;
+      --muted: #9898ad;
+      --accent: #e11d48;
+      --accent-soft: rgba(225, 29, 72, 0.14);
+      --cyan: #22d3ee;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #17121e 0%, var(--bg) 45%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 2rem 1rem 4rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-size: clamp(1.7rem, 4vw, 2.5rem);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 800;
+    }
+
+    h1 span { color: var(--accent); }
+
+    .subtitle {
+      color: var(--muted);
+      margin-top: 0.35rem;
+      font-size: 0.98rem;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 0.85rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .filters {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (max-width: 820px) {
+      .filters { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 500px) {
+      .filters { grid-template-columns: 1fr; }
+    }
+
+    input, select {
+      width: 100%;
+      padding: 0.7rem 0.85rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    input:focus, select:focus {
+      border-color: var(--accent);
+    }
+
+    .event-list {
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.15rem 1.25rem;
+      display: grid;
+      grid-template-columns: 120px 1fr auto;
+      gap: 1.2rem;
+      align-items: center;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .card:hover {
+      background: var(--surface-hover);
+      border-color: #3a3a50;
+    }
+
+    @media (max-width: 760px) {
+      .card {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+      }
+    }
+
+    .date-box {
+      border-left: 3px solid var(--accent);
+      padding-left: 0.75rem;
+    }
+
+    .date-main {
+      font-weight: 700;
+      font-size: 1.05rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .date-end {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .type-badge {
+      display: inline-block;
+      margin-top: 0.35rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background: var(--accent-soft);
+      color: #fda4af;
+    }
+
+    .event-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .event-location {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .event-location strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .genres {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .genre-tag {
+      font-size: 0.75rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      background: #1d1d29;
+      border: 1px solid var(--border);
+      color: var(--cyan);
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      min-width: 145px;
+    }
+
+    @media (max-width: 760px) {
+      .actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+    }
+
+    .btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 0.5rem 0.85rem;
+      border-radius: 6px;
+      transition: opacity 0.15s ease;
+    }
+
+    .btn:hover { opacity: 0.88; }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>DARK <span>CIRCUIT</span></h1>
+      <p class="subtitle">Global databas för klubbar, spelningar &amp; festivaler inom synth, goth, EBM &amp; industri</p>
+      <div class="meta-bar">
+        <span id="count-info">Laddar event...</span>
+        <span id="updated-info"></span>
+      </div>
+    </header>
+
+    <section class="filters">
+      <input id="search" type="search" placeholder="Sök namn, stad, lokal, adress eller genre..." />
+      <select id="filter-type">
+        <option value="">Alla typer</option>
+        <option value="klubb">Klubb</option>
+        <option value="spelning">Spelning</option>
+        <option value="festival">Festival</option>
+      </select>
+      <select id="filter-country">
+        <option value="">Alla länder</option>
+      </select>
+      <select id="filter-genre">
+        <option value="">Alla genrer</option>
+      </select>
+    </section>
+
+    <main id="event-list" class="event-list"></main>
+  </div>
+
+  <script>
+    let allEvents = [];
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function safeUrl(url) {
+      if (!url) return null;
+      try {
+        const parsed = new URL(url);
+        return (parsed.protocol === "http:" || parsed.protocol === "https:") ? parsed.href : null;
+      } catch {
+        return null;
+      }
+    }
+
+    function populateFilters(events) {
+      const countries = [...new Set(events.map(e => e.country).filter(Boolean))].sort();
+      const genres = [...new Set(events.flatMap(e => e.genres || []).filter(Boolean))].sort();
+
+      const countrySelect = document.getElementById("filter-country");
+      countries.forEach(c => {
+        const opt = document.createElement("option");
+        opt.value = c;
+        opt.textContent = c;
+        countrySelect.appendChild(opt);
+      });
+
+      const genreSelect = document.getElementById("filter-genre");
+      genres.forEach(g => {
+        const opt = document.createElement("option");
+        opt.value = g;
+        opt.textContent = g;
+        genreSelect.appendChild(opt);
+      });
+    }
+
+    function render() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const typeFilter = document.getElementById("filter-type").value;
+      const countryFilter = document.getElementById("filter-country").value;
+      const genreFilter = document.getElementById("filter-genre").value;
+
+      const filtered = allEvents.filter(ev => {
+        if (typeFilter && ev.event_type !== typeFilter) return false;
+        if (countryFilter && ev.country !== countryFilter) return false;
+        if (genreFilter && !(ev.genres || []).includes(genreFilter)) return false;
+        if (q) {
+          const haystack = [
+            ev.name, ev.venue, ev.address, ev.city, ev.country, ...(ev.genres || [])
+          ].join(" ").toLowerCase();
+          if (!haystack.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("count-info").textContent =
+        `Visar ${filtered.length} av ${allEvents.length} kommande event`;
+
+      const listEl = document.getElementById("event-list");
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<div class="empty-state">
+          Inga matchande event hittades ännu. Kör workflowen under <strong>Actions</strong> på GitHub för att fylla databasen!
+        </div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(ev => {
+        const official = safeUrl(ev.official_url);
+        const ticket = safeUrl(ev.ticket_url);
+        const genresHtml = (ev.genres || [])
+          .map(g => `<span class="genre-tag">${escapeHtml(g)}</span>`)
+          .join("");
+
+        return `
+          <article class="card">
+            <div class="date-box">
+              <div class="date-main">${escapeHtml(ev.date)}</div>
+              ${ev.end_date ? `<div class="date-end">t.o.m. ${escapeHtml(ev.end_date)}</div>` : ""}
+              <span class="type-badge">${escapeHtml(ev.event_type)}</span>
+            </div>
+            <div>
+              <div class="event-title">${escapeHtml(ev.name)}</div>
+              <div class="event-location">
+                <strong>${escapeHtml(ev.venue)}</strong> — ${escapeHtml(ev.address)}
+                (${escapeHtml(ev.city)}, ${escapeHtml(ev.country)})
+              </div>
+              <div class="genres">${genresHtml}</div>
+            </div>
+            <div class="actions">
+              ${ticket ? `<a class="btn btn-primary" href="${escapeHtml(ticket)}" target="_blank" rel="noopener noreferrer">Biljetter</a>` : ""}
+              ${official ? `<a class="btn btn-secondary" href="${escapeHtml(official)}" target="_blank" rel="noopener noreferrer">Officiell länk</a>` : ""}
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function init() {
+      try {
+        const res = await fetch(`./data/events.json?t=${Date.now()}`, { cache: "no-store" });
+        const data = await res.json();
+        const today = new Date().toISOString().slice(0, 10);
+
+        allEvents = (data.events || []).filter(ev => (ev.end_date || ev.date) >= today);
+
+        if (data.updated_at) {
+          const dt = new Date(data.updated_at);
+          document.getElementById("updated-info").textContent =
+            `• Senast uppdaterad: ${dt.toLocaleString("sv-SE")}`;
+        }
+
+        populateFilters(allEvents);
+        render();
+      } catch (err) {
+        document.getElementById("event-list").innerHTML =
+          `<div class="empty-state">Kunde inte ladda data/events.json (${escapeHtml(err.message)}).</div>`;
+      }
+    }
+
+    ["search", "filter-type", "filter-country", "filter-genre"].forEach(id => {
+      document.getElementById(id).addEventListener("input", render);
+      document.getElementById(id).addEventListener("change", render);
+    });
+
+    init();
+  </script>
+</body>
+</html>
