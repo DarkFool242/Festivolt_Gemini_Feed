@@ -8,6 +8,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Literal
+from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
@@ -36,16 +37,22 @@ MB_HEADERS = {
 DEFAULT_SOURCES = [
     "single|https://klubbdod.se/events/",
     "single|https://blackplanet.se/",
-    "single|https://www.monument031.com/events/",
+    "single|https://monument031.com/",
+    "single|https://slakthusen.se/hus-7/",
+    "single|https://slakthusen.se/slaktkyrkan/",
+    "single|https://www.planbmalmo.com/",
     "single|https://debaser.se/kalender",
     "single|https://pustervik.se/kalender/",
+    "https://synth.nu/",
     "https://subkultfestivalen.se/",
-    "https://bodyfest.se/",
     "single|https://www.urbanspree.com/program/concerts/",
     "single|https://www.magasin4.be/",
-    "single|https://amodelofcontrol.com/events/",
     "single|https://www.peek-a-boo-magazine.be/events",
     "single|https://dark-festivals.de/kalender/",
+    "single|https://www.livegigs.de/events/wave-gothic",
+    "single|https://www.spontis.de/veranstaltungen/dunkeltanz/",
+    "single|https://www.andersartig.de/gothic-festival-kalender",
+    "https://amodelofcontrol.com/events/",
     "https://infestuk.com/",
     "https://www.wave-gotik-treffen.de/english/",
     "https://amphi-festival.de/en/",
@@ -54,7 +61,6 @@ DEFAULT_SOURCES = [
     "https://www.coldwaves.net/",
     "https://post-punk.com/feed/",
     "https://www.side-line.com/feed/",
-    "https://www.regenmag.com/feed/",
     "https://www.synthpopfanatic.com/feed/",
 ]
 
@@ -167,8 +173,8 @@ class EventItem(BaseModel):
     address: str = Field(description="Street address if known, otherwise 'Venue, City, Country'")
     city: str
     country: str = Field(description="Country name consistently, e.g. Sweden, Germany, UK, USA")
-    official_url: str = Field(description="Official website or verified event page URL")
-    ticket_url: str | None = Field(default=None, description="Ticket purchase URL if available, else null")
+    official_url: str = Field(description="Official website or verified event page URL copied verbatim from data")
+    ticket_url: str | None = Field(default=None, description="Ticket purchase URL if explicitly in data, else null")
 
 
 class EventBatch(BaseModel):
@@ -186,10 +192,10 @@ def check_url_alive(url: str | None, cache: dict[str, bool]) -> bool:
     if clean in cache:
         return cache[clean]
     try:
-        resp = requests.head(clean, headers=HEADERS, timeout=(3, 4), allow_redirects=True)
+        resp = requests.head(clean, headers=HEADERS, timeout=(4, 5), allow_redirects=True)
         ok = resp.status_code < 400 or resp.status_code in (401, 403, 405, 429)
         if not ok:
-            resp = requests.get(clean, headers=HEADERS, timeout=(3, 5), allow_redirects=True, stream=True)
+            resp = requests.get(clean, headers=HEADERS, timeout=(4, 6), allow_redirects=True, stream=True)
             ok = resp.status_code < 400 or resp.status_code in (401, 403, 405, 429)
         cache[clean] = ok
         return ok
@@ -511,33 +517,33 @@ def fetch_ical_source(url: str, today_str: str, url_cache: dict[str, bool]) -> s
         return ""
 
 
-def fetch_html_source(url: str, url_cache: dict[str, bool], max_text_chars: int = 13000) -> str:
+def fetch_html_source(url: str, url_cache: dict[str, bool], max_text_chars: int = 20000) -> str:
     try:
         resp = requests.get(url, headers=HEADERS, timeout=(5, 12), allow_redirects=True)
         if resp.status_code >= 400:
             print(f"  [{url}] HTTP {resp.status_code}")
             return ""
         url_cache[url] = True
-        soup = BeautifulSoup(resp.text[:500_000], "html.parser")
+        soup = BeautifulSoup(resp.text[:600_000], "html.parser")
 
         json_ld_chunks = []
         for script in soup.find_all("script", type="application/ld+json"):
             content = (script.string or "").strip()
             if any(t in content for t in ("Event", "MusicEvent", "Festival", "startDate")):
-                json_ld_chunks.append(content[:3500])
+                json_ld_chunks.append(content[:4000])
 
         event_links = []
         seen_links = set()
         for a in soup.find_all("a", href=True):
-            href = a["href"].strip()
+            href = urljoin(url, a["href"].strip())
             txt = a.get_text(" ", strip=True)
-            if not txt or href in seen_links:
+            if not txt or href in seen_links or not is_valid_url_format(href):
                 continue
             low = (href + " " + txt).lower()
             if any(k in low for k in ("ticket", "biljett", "tickster", "billetto", "event", "festival", "2026", "2027")):
                 seen_links.add(href)
-                event_links.append(f"{txt[:50]} -> {href}")
-                if len(event_links) >= 25:
+                event_links.append(f"{txt[:55]} -> {href}")
+                if len(event_links) >= 40:
                     break
 
         for tag in soup(["script", "style", "noscript", "svg"]):
@@ -558,7 +564,7 @@ def fetch_html_source(url: str, url_cache: dict[str, bool], max_text_chars: int 
         return ""
 
 
-def fetch_rss_source(url: str, url_cache: dict[str, bool]) -> str:
+def fetch_rss_with_articles(url: str, url_cache: dict[str, bool]) -> str:
     try:
         resp = requests.get(url, headers=HEADERS, timeout=(5, 10), allow_redirects=True)
         if resp.status_code >= 400:
@@ -567,19 +573,28 @@ def fetch_rss_source(url: str, url_cache: dict[str, bool]) -> str:
         url_cache[url] = True
         root = ET.fromstring(resp.content)
         items = root.findall(".//item")[:20]
+
         lines = [f"RSS_SOURCE: {url}"]
+        article_links_to_fetch = []
         for item in items:
             title = (item.findtext("title") or "").strip()
             link = (item.findtext("link") or "").strip()
             raw_desc = item.findtext("description") or ""
             encoded = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or ""
             desc = BeautifulSoup(encoded or raw_desc, "html.parser").get_text(" ", strip=True)
-            if any(
-                kw in f"{title} {desc}".lower()
-                for kw in ("tour", "festival", "concert", "live", "dates", "tickets", "lineup", "2026", "2027")
-            ):
+            low = f"{title} {desc}".lower()
+            if any(kw in low for kw in ("tour", "festival", "dates", "lineup", "tickets", "concert", "2027")):
                 lines.append(f"- {title} ({link}): {desc[:900]}")
-        print(f"  [{url}] RSS OK ({len(lines) - 1} relevanta inlägg)")
+                if link and is_valid_url_format(link) and len(article_links_to_fetch) < 4:
+                    article_links_to_fetch.append((title, link))
+
+        # Hämta hela artiklarna för turnéer/festivaler så att faktiska datum & städer kommer med
+        for title, art_url in article_links_to_fetch:
+            art_text = fetch_html_source(art_url, url_cache, max_text_chars=3500)
+            if art_text:
+                lines.append(f"\nARTICLE ({title}):\n{art_text}")
+
+        print(f"  [{url}] RSS OK ({len(article_links_to_fetch)} artiklar djup-lästa)")
         return "\n".join(lines) if len(lines) > 1 else ""
     except Exception as exc:
         print(f"  [{url}] RSS-fel: {exc}")
@@ -639,11 +654,12 @@ def extract_events_with_gemini_free(
         "Rules:\n"
         "1. STRICT genre filter: ONLY keep synth, synthpop, goth, darkwave, coldwave, minimal wave, "
         "post-punk, EBM, industrial, or aggrotech. Skip unrelated metal/rock/pop/quiz/jazz/comedy shows.\n"
-        "2. Do NOT invent dates or URLs. Use the explicit event/ticket URL or SOURCE_URL from the data.\n"
+        "2. NEVER invent or guess a URL. Copy official_url verbatim from LINKS/JSON-LD/URL in the data, "
+        "or use the SOURCE_URL if no specific event URL is written.\n"
         "3. Use 'klubb' for DJ/club nights, 'spelning' for concerts/gigs, and 'festival' for festivals.\n"
         "4. If street address is missing, set address to 'Venue, City, Country'.\n"
-        "5. Only include events with a clear future start date (YYYY-MM-DD). Extract up to 35 events if present.\n\n"
-        f"DATA:\n{raw_text[:24000]}"
+        "5. Only include events with a clear future start date (YYYY-MM-DD). Extract up to 45 events if present.\n\n"
+        f"DATA:\n{raw_text[:28000]}"
     )
 
     for attempt in range(2):
@@ -674,6 +690,7 @@ def process_and_store(
     events_by_id: dict[str, dict],
     today_str: str,
     url_cache: dict[str, bool],
+    fallback_url: str | None = None,
 ) -> int:
     count = 0
     for item in found_events:
@@ -687,9 +704,13 @@ def process_and_store(
         if last_day < today_str:
             continue
 
-        if not check_url_alive(item.official_url, url_cache):
-            print(f"  Hoppar över '{item.name}' (ogiltig länk: {item.official_url})")
-            continue
+        official_url = item.official_url.strip()
+        if not check_url_alive(official_url, url_cache):
+            if fallback_url and check_url_alive(fallback_url, url_cache):
+                official_url = fallback_url
+            else:
+                print(f"  Hoppar över '{item.name}' (ogiltig länk: {item.official_url})")
+                continue
 
         ticket_url = item.ticket_url.strip() if item.ticket_url else None
         if ticket_url and not check_url_alive(ticket_url, url_cache):
@@ -706,7 +727,7 @@ def process_and_store(
             address=item.address,
             city=item.city,
             country=item.country,
-            official_url=item.official_url,
+            official_url=official_url,
             ticket_url=ticket_url,
         )
         count += 1
@@ -777,62 +798,57 @@ def main():
     if not paid_search_allowed:
         sources = load_sources_list()
         if scan_mode != "full_world" and len(sources) > 6:
-            # I daily-läget roterar vi ca 1/3 av källorna varje natt
             bucket = now.timetuple().tm_yday % 3
             sources = [s for idx, s in enumerate(sources) if idx % 3 == bucket]
 
-        free_inputs: list[tuple[str, str]] = []
+        free_inputs: list[tuple[str, str, str | None]] = []
         grouped_html_chunks: list[str] = []
-        grouped_rss_chunks: list[str] = []
 
         print(f"\nHämtar {len(sources)} källor från {SOURCES_FILE}...")
         for src in sources:
             kind, url = src["kind"], src["url"]
             if kind == "single_html":
-                txt = fetch_html_source(url, url_cache, max_text_chars=14000)
+                txt = fetch_html_source(url, url_cache, max_text_chars=22000)
                 if txt:
-                    free_inputs.append((url, txt))
+                    free_inputs.append((url, txt, url))
             elif kind == "ical":
                 txt = fetch_ical_source(url, today_str, url_cache)
                 if txt:
-                    free_inputs.append((f"iCal {url}", txt))
+                    free_inputs.append((f"iCal {url}", txt, url))
             elif kind == "rss":
-                txt = fetch_rss_source(url, url_cache)
+                txt = fetch_rss_with_articles(url, url_cache)
                 if txt:
-                    grouped_rss_chunks.append(txt)
+                    free_inputs.append((f"RSS {url}", txt, url))
             else:
-                txt = fetch_html_source(url, url_cache, max_text_chars=4500)
+                txt = fetch_html_source(url, url_cache, max_text_chars=5000)
                 if txt:
                     grouped_html_chunks.append(txt)
 
-        # Dela upp grupperade sidor i lagom stora batchar (~18 000 tecken)
-        for group_name, chunks in (
-            ("Festivaler & klubbsidor", grouped_html_chunks),
-            ("Globala RSS-nyheter", grouped_rss_chunks),
-        ):
-            buf = ""
-            part = 1
-            for ch in chunks:
-                if len(buf) + len(ch) > 18000 and buf:
-                    free_inputs.append((f"{group_name} (del {part})", buf))
-                    buf = ch
-                    part += 1
-                else:
-                    buf = f"{buf}\n\n---\n\n{ch}" if buf else ch
-            if buf:
-                free_inputs.append((f"{group_name} (del {part})", buf))
+        buf = ""
+        part = 1
+        for ch in grouped_html_chunks:
+            if len(buf) + len(ch) > 20000 and buf:
+                free_inputs.append((f"Festivaler & klubbsidor (del {part})", buf, None))
+                buf = ch
+                part += 1
+            else:
+                buf = f"{buf}\n\n---\n\n{ch}" if buf else ch
+        if buf:
+            free_inputs.append((f"Festivaler & klubbsidor (del {part})", buf, None))
 
         print("\nHämtar MusicBrainz...")
         mb_text = fetch_musicbrainz_context(today_str, horizon_str)
         if mb_text:
-            free_inputs.append(("MusicBrainz Global", mb_text))
+            free_inputs.append(("MusicBrainz Global", mb_text, None))
 
-        for idx, (label, raw_text) in enumerate(free_inputs):
+        for idx, (label, raw_text, fallback_url) in enumerate(free_inputs):
             print(f"\nAnalyserar '{label}' med Gemini Free Tier...")
             try:
                 found = extract_events_with_gemini_free(free_client, label, raw_text, today_str, horizon_str)
                 print(f"  Gemini plockade ut {len(found)} event.")
-                added_or_updated += process_and_store(found, events_by_id, today_str, url_cache)
+                added_or_updated += process_and_store(
+                    found, events_by_id, today_str, url_cache, fallback_url=fallback_url
+                )
             except Exception as exc:
                 print(f"  Fel vid analys av '{label}': {exc}")
 
