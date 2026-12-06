@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-06T16:03:44.766982+00:00",
+  "updated_at": "2026-12-06T16:19:52.913430+00:00",
   "events": [
+    {
+      "id": "22e4581e0f5ed085",
+      "date": "2026-12-09",
+      "end_date": null,
+      "name": "Wednesday 13 & The Birthday Massacre",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "MS Connexion",
+      "address": "MS Connexion, Mannheim, Germany",
+      "city": "Mannheim",
+      "country": "Germany",
+      "official_url": "https://www.msconnexion.com",
+      "ticket_url": null
+    },
+    {
+      "id": "418d7eea47435498",
+      "date": "2026-12-10",
+      "end_date": null,
+      "name": "Combichrist",
+      "event_type": "spelning",
+      "genres": [
+        "aggrotech",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "MS Connexion",
+      "address": "MS Connexion, Mannheim, Germany",
+      "city": "Mannheim",
+      "country": "Germany",
+      "official_url": "https://www.msconnexion.com",
+      "ticket_url": null
+    },
+    {
+      "id": "e274990fce83a34d",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "Heppners Tanzzwang",
+      "event_type": "spelning",
+      "genres": [
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Schlachthof",
+      "address": "Schlachthof, Wiesbaden, Germany",
+      "city": "Wiesbaden",
+      "country": "Germany",
+      "official_url": "https://www.schlachthof-wiesbaden.de",
+      "ticket_url": null
+    },
     {
       "id": "54c465002c945d15",
       "date": "2026-12-11",
@@ -17,6 +69,24 @@
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://musicbrainz.org/event/4d23636e-a98e-4e80-9795-478b13deafa3",
+      "ticket_url": null
+    },
+    {
+      "id": "e9be77310c5b42fa",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "Nightcrawling",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Schlachthof",
+      "address": "Schlachthof, Wiesbaden, Germany",
+      "city": "Wiesbaden",
+      "country": "Germany",
+      "official_url": "https://www.schlachthof-wiesbaden.de",
       "ticket_url": null
     },
     {
@@ -37,10 +107,223 @@
       "ticket_url": null
     },
     {
+      "id": "dae9e34873ce7c82",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "Dark Sunday",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "goth",
+        "industrial"
+      ],
+      "venue": "La Balle d'Argent",
+      "address": "La Balle d'Argent, Belgium, Belgium",
+      "city": "Belgium",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/dark-sunday-2026-12-13",
+      "ticket_url": null
+    },
+    {
+      "id": "060891294f860b30",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "The Juggernauts + Sister May",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "YAP",
+      "address": "YAP, Belgium, Belgium",
+      "city": "Belgium",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/the-juggernauts-sister-may",
+      "ticket_url": null
+    },
+    {
+      "id": "c0a218e20e1e5047",
+      "date": "2026-12-25",
+      "end_date": null,
+      "name": "Juldagsdeppen",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2026-juldagsdeppen-live-missiles-principe-valiente/",
+      "ticket_url": null
+    },
+    {
+      "id": "d90eb3702df61750",
+      "date": "2026-12-27",
+      "end_date": null,
+      "name": "In Between Days with The Multicoloured Shades, Twin Noir, UV PØP & Hinfort",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Mono - Delux",
+      "address": "Mono - Delux, Belgium, Belgium",
+      "city": "Belgium",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/in-between-days-with-the-multicoloured-shades-twin-noir-uv-pp-hinfort",
+      "ticket_url": null
+    },
+    {
+      "id": "ac264e738c0bff13",
+      "date": "2026-12-28",
+      "end_date": null,
+      "name": "In Between Days: Tribute night with Fad Gadget + Ideal",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Mono - Delux",
+      "address": "Mono - Delux, Belgium, Belgium",
+      "city": "Belgium",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/in-between-days-tribute-night-with-fad-gadget-by-collapsing-new-people-ideal-by-schone-frau-mit-geld",
+      "ticket_url": null
+    },
+    {
+      "id": "8404259913e108b2",
+      "date": "2026-12-30",
+      "end_date": null,
+      "name": "Unheilig",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Festhalle",
+      "address": "Festhalle, Frankfurt, Germany",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "official_url": "https://festhalle.messefrankfurt.com",
+      "ticket_url": null
+    },
+    {
+      "id": "7e0a5761e7d5081b",
+      "date": "2027-01-08",
+      "end_date": null,
+      "name": "Rummelsnuff",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Café Central",
+      "address": "Café Central, Weinheim, Germany",
+      "city": "Weinheim",
+      "country": "Germany",
+      "official_url": "https://www.cafecentral.de",
+      "ticket_url": null
+    },
+    {
+      "id": "4f6213bace2a9877",
+      "date": "2027-01-09",
+      "end_date": null,
+      "name": "Inclassable (II). Festival of new dark tendencies",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "goth",
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "Motown Concerts",
+      "address": "Motown Concerts, Belgium, Belgium",
+      "city": "Belgium",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/inclassable-ii-festival-of-new-dark-tendencies-2027-01-09",
+      "ticket_url": null
+    },
+    {
+      "id": "365ce42b9f3e86fe",
+      "date": "2027-01-09",
+      "end_date": null,
+      "name": "Tanzritual",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth"
+      ],
+      "venue": "Studio 30",
+      "address": "Studio 30, Saarbrücken, Germany",
+      "city": "Saarbrücken",
+      "country": "Germany",
+      "official_url": "https://www.studio-30.de",
+      "ticket_url": null
+    },
+    {
+      "id": "055a9799876b8946",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "Klubb Död Compilation Vol. 2 Releaseparty",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "goth",
+        "synth"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-klubb-dod-compilation-vol-2-releaseparty/",
+      "ticket_url": null
+    },
+    {
+      "id": "1b39fce65e698ddf",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Mixed Visions' 23rd Electro Industrial Top 100",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Den Aalmoezenier",
+      "address": "Den Aalmoezenier, Antwerp, Belgium",
+      "city": "Antwerp",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/mixed-visions-23rd-electro-industrial-top-100-2027-01-16",
+      "ticket_url": null
+    },
+    {
+      "id": "b5bce9c7b89dc188",
+      "date": "2027-01-21",
+      "end_date": null,
+      "name": "Staubkind",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Das Bett",
+      "address": "Das Bett, Frankfurt, Germany",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "official_url": "https://www.bett-frankfurt.de",
+      "ticket_url": null
+    },
+    {
       "id": "ef88d1adb595bef3",
       "date": "2027-01-21",
       "end_date": null,
-      "name": "The Dirt Reveal All - With One Dimensional Creatures & Factory Acts",
+      "name": "The Dirt Reveal All - With One Dimensional Creatures & Factory Acts @ The Peer Hat, MCR",
       "event_type": "spelning",
       "genres": [
         "post-punk",
@@ -54,10 +337,48 @@
       "ticket_url": null
     },
     {
+      "id": "af4f2550826d09e9",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "Porta Nigra Festival",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "goth",
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "De Klinker Aarschot",
+      "address": "De Klinker Aarschot, Aarschot, Belgium",
+      "city": "Aarschot",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/porta-nigra-festival",
+      "ticket_url": null
+    },
+    {
+      "id": "2224135d329369bd",
+      "date": "2027-01-29",
+      "end_date": "2027-01-30",
+      "name": "Berlin Darknights Festival",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Festsaal Kreuzberg",
+      "address": "Festsaal Kreuzberg, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.berlin-dark-nights.de",
+      "ticket_url": null
+    },
+    {
       "id": "9a8daaa533d22628",
       "date": "2027-01-29",
       "end_date": null,
-      "name": "SINKR, One Dimensional Creatures, Haints & The Unbelievers",
+      "name": "SINKR, One Dimensional Creatures, Haints & The Unbelievers @ The Spinning Top, Stockport",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -71,6 +392,23 @@
       "ticket_url": null
     },
     {
+      "id": "5afb22099ae7d2d1",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "Demonen, Sekret Teknik, Maskinpop, DJ The Fixx Bday Bash",
+      "event_type": "spelning",
+      "genres": [
+        "electronic",
+        "synthpop"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
+      "ticket_url": null
+    },
+    {
       "id": "592c0ec0e1d54865",
       "date": "2027-02-11",
       "end_date": null,
@@ -78,6 +416,7 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "goth",
         "post-punk"
       ],
       "venue": "Kulturhaus Insel",
@@ -86,6 +425,411 @@
       "country": "Germany",
       "official_url": "https://musicbrainz.org/event/abdd7510-aadb-4127-89a1-b0667a64e367",
       "ticket_url": null
+    },
+    {
+      "id": "eb62f538366e3c8a",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Rue Oberkampf",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "ebm",
+        "minimal wave"
+      ],
+      "venue": "Schlachthof",
+      "address": "Schlachthof, Wiesbaden, Germany",
+      "city": "Wiesbaden",
+      "country": "Germany",
+      "official_url": "https://www.schlachthof-wiesbaden.de",
+      "ticket_url": null
+    },
+    {
+      "id": "e02c5a68c75f889c",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Giftorm, Decibel, Blonde Deposit",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-giftorm-decibel-blonde-deposit/",
+      "ticket_url": null
+    },
+    {
+      "id": "d4cfc87e651dc351",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Then Comes Silence, Canis Lupus",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-then-comes-silence-canis-lupus/",
+      "ticket_url": null
+    },
+    {
+      "id": "85c8c52b31dc4a92",
+      "date": "2027-02-18",
+      "end_date": null,
+      "name": "Unheilig",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synthpop"
+      ],
+      "venue": "SAP Arena",
+      "address": "SAP Arena, Mannheim, Germany",
+      "city": "Mannheim",
+      "country": "Germany",
+      "official_url": "https://www.saparena.de",
+      "ticket_url": null
+    },
+    {
+      "id": "baaef15b8744b6d4",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Alienare",
+      "event_type": "spelning",
+      "genres": [
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Das Bett",
+      "address": "Das Bett, Frankfurt, Germany",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "official_url": "https://www.bett-club.de",
+      "ticket_url": null
+    },
+    {
+      "id": "360985b4d7003613",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Unheilig",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synthpop"
+      ],
+      "venue": "SWT Arena",
+      "address": "SWT Arena, Trier, Germany",
+      "city": "Trier",
+      "country": "Germany",
+      "official_url": "https://www.swtarena-trier.de",
+      "ticket_url": null
+    },
+    {
+      "id": "f7dcba60d84b88cb",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Whispers In The Shadow",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Das Rind",
+      "address": "Das Rind, Rüsselsheim, Germany",
+      "city": "Rüsselsheim",
+      "country": "Germany",
+      "official_url": "https://www.dasrind.de",
+      "ticket_url": null
+    },
+    {
+      "id": "a2ce6ba3c811807e",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "International EBM Day 2027",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "De Casino",
+      "address": "De Casino, Sint-Niklaas, Belgium",
+      "city": "Sint-Niklaas",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/international-ebm-day",
+      "ticket_url": null
+    },
+    {
+      "id": "04aa22f67e7dc5e0",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "White Birches",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-white-birches/",
+      "ticket_url": null
+    },
+    {
+      "id": "669b92f42f05db69",
+      "date": "2027-02-26",
+      "end_date": null,
+      "name": "Clock DVA, The Cassandra Complex, Rhys Fulber",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electronic",
+        "industrial"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-clock-dva-the-cassandra-complex-rhys-fulber/",
+      "ticket_url": null
+    },
+    {
+      "id": "f3b659ba356693f8",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Zeromancer",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "industrial",
+        "synthrock"
+      ],
+      "venue": "Das Bett",
+      "address": "Das Bett, Frankfurt, Germany",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "official_url": "https://www.bett-frankfurt.de",
+      "ticket_url": null
+    },
+    {
+      "id": "ff2571b2df761cac",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "L’Âme Immortelle",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "industrial"
+      ],
+      "venue": "MS Connexion",
+      "address": "MS Connexion, Mannheim, Germany",
+      "city": "Mannheim",
+      "country": "Germany",
+      "official_url": "https://www.msconnexion.com",
+      "ticket_url": null
+    },
+    {
+      "id": "71160c194f40d0d2",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "Super Schwarzes Mannheim",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth"
+      ],
+      "venue": "MS Connexion",
+      "address": "MS Connexion, Mannheim, Germany",
+      "city": "Mannheim",
+      "country": "Germany",
+      "official_url": "https://www.msconnexion.com",
+      "ticket_url": null
+    },
+    {
+      "id": "1180436b04250a9f",
+      "date": "2027-03-10",
+      "end_date": null,
+      "name": "The Chameleons - Stockholm",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
+      "ticket_url": null
+    },
+    {
+      "id": "d7eef6f62d9693c3",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "The Chameleons - Göteborg",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Göteborg, Sweden",
+      "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
+      "ticket_url": null
+    },
+    {
+      "id": "1f65aa38314fe84a",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "The Chameleons - Malmö",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Malmö, Sweden",
+      "city": "Malmö",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
+      "ticket_url": null
+    },
+    {
+      "id": "cad4ba7acd0c8147",
+      "date": "2027-03-20",
+      "end_date": null,
+      "name": "E-Tropolis Festival",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Turbinenhalle",
+      "address": "Turbinenhalle, Oberhausen, Germany",
+      "city": "Oberhausen",
+      "country": "Germany",
+      "official_url": "https://www.etropolis-festival.de",
+      "ticket_url": null
+    },
+    {
+      "id": "5193f5de3c00e081",
+      "date": "2027-03-20",
+      "end_date": null,
+      "name": "Synthslaggan 2027",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-synthslaggan-2027-live-karin-park-menticide-comfort-module-nox-moderna/",
+      "ticket_url": null
+    },
+    {
+      "id": "05618a21e0333618",
+      "date": "2027-03-21",
+      "end_date": null,
+      "name": "Girls Under Glass",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth"
+      ],
+      "venue": "Nachtleben",
+      "address": "Nachtleben, Frankfurt, Germany",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "official_url": "https://www.batschkapp.net",
+      "ticket_url": null
+    },
+    {
+      "id": "5d8b4442ec94890d",
+      "date": "2027-03-26",
+      "end_date": null,
+      "name": "Påskmörker 3",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "goth",
+        "industrial"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-paskmorker-3/",
+      "ticket_url": null
+    },
+    {
+      "id": "9a759341c837d334",
+      "date": "2027-04-01",
+      "end_date": null,
+      "name": "And One",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Das Bett",
+      "address": "Das Bett, Frankfurt, Germany",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "official_url": "https://www.bett-club.de",
+      "ticket_url": null
+    },
+    {
+      "id": "9c8a8555b3fc9c53",
+      "date": "2027-04-02",
+      "end_date": null,
+      "name": "And One",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Karlstorbahnhof",
+      "address": "Karlstorbahnhof, Heidelberg, Germany",
+      "city": "Heidelberg",
+      "country": "Germany",
+      "official_url": "https://www.karlstorbahnhof.de",
+      "ticket_url": null
+    },
+    {
+      "id": "8be93ca6e50494a8",
+      "date": "2027-04-16",
+      "end_date": "2027-04-18",
+      "name": "Dark Malta Festival",
+      "event_type": "festival",
+      "genres": [
+        "gothic",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Gianpula Main Room",
+      "address": "Gianpula Main Room, Zebbug, MT",
+      "city": "Zebbug",
+      "country": "Malta",
+      "official_url": "https://darkmaltafestival.com/",
+      "ticket_url": "https://www.deinetickets.de/shop/dmf/"
     },
     {
       "id": "b7e0902b818d3875",
@@ -106,6 +850,24 @@
       "ticket_url": "https://www.deinetickets.de/shop/dmf/"
     },
     {
+      "id": "bffc0a5db68403d2",
+      "date": "2027-04-23",
+      "end_date": null,
+      "name": "Black Doldrums, Aethereals",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-black-doldrums-aethereals/",
+      "ticket_url": null
+    },
+    {
       "id": "c7e24101a486fe47",
       "date": "2027-04-24",
       "end_date": null,
@@ -121,6 +883,25 @@
       "country": "Germany",
       "official_url": "https://musicbrainz.org/event/d4fd15c8-74c4-4e3a-bf67-d7406ed11ab0",
       "ticket_url": null
+    },
+    {
+      "id": "3322d0eb27cf73bb",
+      "date": "2027-07-01",
+      "end_date": "2027-07-03",
+      "name": "Subkultfestivalen 2026",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "industrial",
+        "punk",
+        "synth"
+      ],
+      "venue": "Folkets Park",
+      "address": "Folkets Park, Trollhättan, SE",
+      "city": "Trollhättan",
+      "country": "Sweden",
+      "official_url": "https://subkultfestivalen.se/",
+      "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
       "id": "96b959f5447d8cff",
@@ -148,10 +929,12 @@
       "name": "Amphi Festival 2027",
       "event_type": "festival",
       "genres": [
+        "aggrotech",
         "darkwave",
         "ebm",
         "goth",
         "industrial",
+        "post-punk",
         "synth",
         "synthpop"
       ],
@@ -161,6 +944,26 @@
       "country": "Germany",
       "official_url": "https://amphi-festival.de/en/",
       "ticket_url": "https://www.amphi-shop.de/en"
+    },
+    {
+      "id": "8095a738d33694d0",
+      "date": "2027-08-07",
+      "end_date": "2027-08-08",
+      "name": "M'era Luna Festival",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Flugplatz Hildesheim Drispenstedt",
+      "address": "Flugplatz Hildesheim Drispenstedt, Hildesheim, Germany",
+      "city": "Hildesheim",
+      "country": "Germany",
+      "official_url": "https://meraluna.de/",
+      "ticket_url": "https://www.ticket-onlineshop.com/ols/meraluna/de"
     },
     {
       "id": "27aa5a54fbf0c738",
@@ -183,6 +986,27 @@
       "ticket_url": "https://www.ticket-onlineshop.com/ols/meraluna/de"
     },
     {
+      "id": "c4d95b9681c8a68a",
+      "date": "2027-08-27",
+      "end_date": "2027-08-29",
+      "name": "Infest Festival",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "industrial",
+        "noise",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Manchester Academy, The University of Manchester Students' Union",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://infestuk.com/",
+      "ticket_url": "http://infestuk.com/tickets"
+    },
+    {
       "id": "ffc0537c71c92d44",
       "date": "2027-08-27",
       "end_date": "2027-08-29",
@@ -202,6 +1026,59 @@
       "country": "UK",
       "official_url": "https://infestuk.com/",
       "ticket_url": "http://infestuk.com/tickets"
+    },
+    {
+      "id": "1a2a6d378e5b5cb0",
+      "date": "2027-09-25",
+      "end_date": null,
+      "name": "B-Movie",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-b-movie/",
+      "ticket_url": null
+    },
+    {
+      "id": "5c39a1ce6f3294eb",
+      "date": "2027-09-25",
+      "end_date": null,
+      "name": "Svartfest II Goth & Synth Festival",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Sandra",
+      "address": "Sandra, Sweden, Sweden",
+      "city": "Sweden",
+      "country": "Sweden",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/svartfest-ii-goth-synth-festival-2027-09-25",
+      "ticket_url": null
+    },
+    {
+      "id": "6e5ca6a7215f9da4",
+      "date": "2027-10-22",
+      "end_date": null,
+      "name": "Suicide Commando, Miseria Ultima, Breach Unit",
+      "event_type": "spelning",
+      "genres": [
+        "aggrotech",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-suicide-commando-miseria-ultima-breach-unit/",
+      "ticket_url": null
     }
   ]
 }
