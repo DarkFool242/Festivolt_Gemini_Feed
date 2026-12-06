@@ -1,4 +1,207 @@
 {
-  "updated_at": "2026-12-06T15:43:23.649593+00:00",
-  "events": []
+  "updated_at": "2026-12-06T16:03:44.766982+00:00",
+  "events": [
+    {
+      "id": "54c465002c945d15",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "Korowa - A Night of Live and Dark Sounds",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Urban Spree",
+      "address": "Urban Spree, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://musicbrainz.org/event/4d23636e-a98e-4e80-9795-478b13deafa3",
+      "ticket_url": null
+    },
+    {
+      "id": "31872009adf18259",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "One Dimensional Creatures & Claudia at Northern Guitars Cafe Bar in Leeds",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Northern Guitars Cafe Bar",
+      "address": "Northern Guitars Cafe Bar, Leeds, UK",
+      "city": "Leeds",
+      "country": "UK",
+      "official_url": "https://musicbrainz.org/event/2b00fed5-aef1-4d39-a4fb-2075d7d00a3e",
+      "ticket_url": null
+    },
+    {
+      "id": "ef88d1adb595bef3",
+      "date": "2027-01-21",
+      "end_date": null,
+      "name": "The Dirt Reveal All - With One Dimensional Creatures & Factory Acts",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "The Peer Hat",
+      "address": "The Peer Hat, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://musicbrainz.org/event/5b3ad94e-f569-44f4-af86-30b475f8c507",
+      "ticket_url": null
+    },
+    {
+      "id": "9a8daaa533d22628",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "SINKR, One Dimensional Creatures, Haints & The Unbelievers",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "The Spinning Top",
+      "address": "The Spinning Top, Stockport, UK",
+      "city": "Stockport",
+      "country": "UK",
+      "official_url": "https://musicbrainz.org/event/4f22c113-f566-4729-9096-65c2edf87122",
+      "ticket_url": null
+    },
+    {
+      "id": "592c0ec0e1d54865",
+      "date": "2027-02-11",
+      "end_date": null,
+      "name": "Aurat at Kulturhaus Insel",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Kulturhaus Insel",
+      "address": "Kulturhaus Insel, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://musicbrainz.org/event/abdd7510-aadb-4127-89a1-b0667a64e367",
+      "ticket_url": null
+    },
+    {
+      "id": "b7e0902b818d3875",
+      "date": "2027-04-16",
+      "end_date": "2027-04-18",
+      "name": "Dark Malta Festival 2027",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Gianpula Main Room",
+      "address": "Zebbug, Malta",
+      "city": "Zebbug",
+      "country": "Malta",
+      "official_url": "https://darkmaltafestival.com/",
+      "ticket_url": "https://www.deinetickets.de/shop/dmf/"
+    },
+    {
+      "id": "c7e24101a486fe47",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "Ministry, Die Krupps at Columbiahalle, Berlin",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Columbiahalle",
+      "address": "Columbiahalle, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://musicbrainz.org/event/d4fd15c8-74c4-4e3a-bf67-d7406ed11ab0",
+      "ticket_url": null
+    },
+    {
+      "id": "96b959f5447d8cff",
+      "date": "2027-07-01",
+      "end_date": "2027-07-03",
+      "name": "Subkultfestivalen 2027",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "industrial",
+        "punk",
+        "synth"
+      ],
+      "venue": "Folkets Park",
+      "address": "Folkets Park, Trollhättan, Sverige",
+      "city": "Trollhättan",
+      "country": "Sweden",
+      "official_url": "https://subkultfestivalen.se/",
+      "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
+    },
+    {
+      "id": "1cf22f184dab1ec5",
+      "date": "2027-07-24",
+      "end_date": "2027-07-25",
+      "name": "Amphi Festival 2027",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Tanzbrunnen Cologne",
+      "address": "Tanzbrunnen Cologne, Cologne, Germany",
+      "city": "Cologne",
+      "country": "Germany",
+      "official_url": "https://amphi-festival.de/en/",
+      "ticket_url": "https://www.amphi-shop.de/en"
+    },
+    {
+      "id": "27aa5a54fbf0c738",
+      "date": "2027-08-07",
+      "end_date": "2027-08-08",
+      "name": "M'era Luna Festival 2027",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Flugplatz Hildesheim Drispenstedt",
+      "address": "Flugplatz Hildesheim Drispenstedt, Hildesheim, Germany",
+      "city": "Hildesheim",
+      "country": "Germany",
+      "official_url": "https://meraluna.de/",
+      "ticket_url": "https://www.ticket-onlineshop.com/ols/meraluna/de"
+    },
+    {
+      "id": "ffc0537c71c92d44",
+      "date": "2027-08-27",
+      "end_date": "2027-08-29",
+      "name": "Infest Festival 2027",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "industrial",
+        "noise",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Manchester Academy",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://infestuk.com/",
+      "ticket_url": "http://infestuk.com/tickets"
+    }
+  ]
 }
