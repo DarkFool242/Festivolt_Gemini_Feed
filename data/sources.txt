@@ -1,22 +1,28 @@
 # Egna källor för klubbar, spelställen, festivaler, RSS & .ics-kalendrar.
 # Lägg bara till nya länkar på en egen rad! (Rader med # ignoreras.)
-# Stora kalendersidor kan ha "single|" före länken så de läses helt en och en.
+# Stora kalendersidor har "single|" före länken så de läses helt en och en.
 
-# --- Sverige & Norden (klubbar & lokaler som kör mycket synth/goth/EBM) ---
+# --- Sverige & Norden ---
 single|https://klubbdod.se/events/
 single|https://blackplanet.se/
-single|https://www.monument031.com/events/
+single|https://monument031.com/
+single|https://slakthusen.se/hus-7/
+single|https://slakthusen.se/slaktkyrkan/
+single|https://www.planbmalmo.com/
 single|https://debaser.se/kalender
 single|https://pustervik.se/kalender/
+https://synth.nu/
 https://subkultfestivalen.se/
-https://bodyfest.se/
 
-# --- Europa & UK (underground-lokaler, klubbkalendrar & festivaler) ---
+# --- Europa & UK ---
 single|https://www.urbanspree.com/program/concerts/
 single|https://www.magasin4.be/
-single|https://amodelofcontrol.com/events/
 single|https://www.peek-a-boo-magazine.be/events
 single|https://dark-festivals.de/kalender/
+single|https://www.livegigs.de/events/wave-gothic
+single|https://www.spontis.de/veranstaltungen/dunkeltanz/
+single|https://www.andersartig.de/gothic-festival-kalender
+https://amodelofcontrol.com/events/
 https://infestuk.com/
 https://www.wave-gotik-treffen.de/english/
 https://amphi-festival.de/en/
@@ -29,5 +35,4 @@ https://www.coldwaves.net/
 # --- Globala turnéer & nyheter (RSS) ---
 https://post-punk.com/feed/
 https://www.side-line.com/feed/
-https://www.regenmag.com/feed/
 https://www.synthpopfanatic.com/feed/
