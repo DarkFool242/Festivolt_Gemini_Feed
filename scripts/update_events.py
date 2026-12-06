@@ -78,23 +78,23 @@ PAID_MISSIONS = [
     },
 ]
 
-# Direkta källor för gratisläget (blockerar inte GitHub Actions)
-FREE_SOURCE_BATCHES = [
+# Stora kalendrar analyseras en och en med full text så inget klipps bort
+SINGLE_CALENDAR_SOURCES = [
+    {"id": "klubbdod", "label": "Klubb DÖD (Sverige)", "url": "https://klubbdod.se/events/"},
+    {"id": "amodelofcontrol", "label": "A Model of Control (UK/Global)", "url": "https://amodelofcontrol.com/events/"},
+    {"id": "peekaboo", "label": "Peek-a-Boo Magazine (Benelux/EU)", "url": "https://www.peek-a-boo-magazine.be/events"},
+    {"id": "darkfestivals", "label": "Dark-Festivals.de (Tyskland)", "url": "https://dark-festivals.de/kalender/"},
+]
+
+# Mindre festivalhemsidor + RSS-flöden grupperas smart
+GROUPED_FREE_BATCHES = [
     {
-        "id": "nordic_uk_calendars",
-        "label": "Klubbar & festivaler (Norden & UK)",
+        "id": "festivals_eu_us",
+        "label": "Festivalhemsidor (Europa & USA)",
         "sources": [
-            {"type": "html", "url": "https://klubbdod.se/events/"},
             {"type": "html", "url": "https://subkultfestivalen.se/"},
             {"type": "html", "url": "https://bodyfest.se/"},
-            {"type": "html", "url": "https://amodelofcontrol.com/events/"},
             {"type": "html", "url": "https://infestuk.com/"},
-        ],
-    },
-    {
-        "id": "europe_us_festivals",
-        "label": "Internationella festivaler",
-        "sources": [
             {"type": "html", "url": "https://www.wave-gotik-treffen.de/english/"},
             {"type": "html", "url": "https://amphi-festival.de/en/"},
             {"type": "html", "url": "https://meraluna.de/"},
@@ -106,12 +106,66 @@ FREE_SOURCE_BATCHES = [
         "id": "global_scene_rss",
         "label": "Globala turnéer & nyheter (RSS)",
         "sources": [
+            {"type": "rss", "url": "https://post-punk.com/feed/"},
             {"type": "rss", "url": "https://www.side-line.com/feed/"},
             {"type": "rss", "url": "https://www.regenmag.com/feed/"},
             {"type": "rss", "url": "https://www.synthpopfanatic.com/feed/"},
         ],
     },
 ]
+
+# Sökord + tydliga turnerande band för Ticketmaster Discovery API
+TICKETMASTER_QUERIES: list[tuple[str, list[str], bool]] = [
+    # (sökterm, genre-taggar, strikt_genre_filter)
+    ("darkwave", ["darkwave"], False),
+    ("ebm", ["ebm"], False),
+    ("synthpop", ["synthpop"], False),
+    ("coldwave", ["coldwave"], False),
+    ("post-punk", ["post-punk"], False),
+    ("goth", ["goth"], True),
+    ("industrial", ["industrial"], True),
+    ("VNV Nation", ["ebm", "futurepop", "synthpop"], False),
+    ("She Past Away", ["darkwave", "post-punk"], False),
+    ("Lebanon Hanover", ["darkwave", "coldwave", "post-punk"], False),
+    ("Boy Harsher", ["darkwave", "ebm", "minimal wave"], False),
+    ("Molchat Doma", ["post-punk", "darkwave", "synthpop"], False),
+    ("Clan of Xymox", ["goth", "darkwave"], False),
+    ("Gary Numan", ["synth", "industrial"], False),
+    ("Combichrist", ["aggrotech", "industrial", "ebm"], False),
+    ("Hocico", ["aggrotech", "ebm", "industrial"], False),
+    ("KMFDM", ["industrial"], False),
+    ("Aesthetic Perfection", ["ebm", "industrial", "aggrotech"], False),
+    ("Twin Tribes", ["darkwave", "post-punk"], False),
+    ("Apoptygma Berzerk", ["futurepop", "synthpop", "ebm"], False),
+    ("Solar Fake", ["futurepop", "synthpop", "ebm"], False),
+    ("Project Pitchfork", ["darkwave", "ebm", "industrial"], False),
+    ("Nitzer Ebb", ["ebm", "industrial"], False),
+    ("Suicide Commando", ["aggrotech", "ebm", "industrial"], False),
+    ("Drab Majesty", ["darkwave", "post-punk"], False),
+    ("The Sisters of Mercy", ["goth", "post-punk"], False),
+    ("Die Krupps", ["ebm", "industrial"], False),
+    ("Cold Cave", ["darkwave", "synthpop"], False),
+    ("Ultra Sunn", ["ebm", "darkwave"], False),
+    ("Rue Oberkampf", ["ebm", "darkwave", "synth"], False),
+    ("Blutengel", ["goth", "darkwave", "synthpop"], False),
+    ("De/Vision", ["synthpop"], False),
+    ("Carpenter Brut", ["synthwave", "industrial"], False),
+    ("Perturbator", ["synthwave", "industrial"], False),
+    ("Peter Hook", ["post-punk"], False),
+    ("The Mission", ["goth", "post-punk"], False),
+    ("IAMX", ["darkwave", "synth", "industrial"], False),
+    ("Eisbrecher", ["industrial"], False),
+    ("Lord of the Lost", ["goth", "industrial"], False),
+    ("Diary of Dreams", ["darkwave", "goth"], False),
+    ("Deine Lakaien", ["darkwave", "goth"], False),
+    ("She Wants Revenge", ["post-punk", "darkwave"], False),
+    ("TRAITRS", ["post-punk", "darkwave"], False),
+]
+
+TM_EXCLUDED_SUBGENRES = {
+    "country", "hip-hop/rap", "rap", "r&b", "jazz", "classical",
+    "blues", "reggae", "folk", "latin", "bluegrass", "gospel",
+}
 
 
 class EventItem(BaseModel):
@@ -205,6 +259,44 @@ def load_existing() -> dict[str, dict]:
         return {}
 
 
+def upsert_event(
+    events_by_id: dict[str, dict],
+    *,
+    date: str,
+    end_date: str | None,
+    name: str,
+    event_type: str,
+    genres: list[str],
+    venue: str,
+    address: str,
+    city: str,
+    country: str,
+    official_url: str,
+    ticket_url: str | None,
+):
+    ev_id = make_event_id(name, date, city)
+    existing = events_by_id.get(ev_id, {})
+    merged_genres = sorted({
+        *(existing.get("genres") or []),
+        *(g.strip().lower() for g in genres if g and g.strip()),
+    }) or ["synth"]
+
+    events_by_id[ev_id] = {
+        "id": ev_id,
+        "date": date,
+        "end_date": end_date if (end_date and end_date != date) else existing.get("end_date"),
+        "name": name.strip(),
+        "event_type": event_type,
+        "genres": merged_genres,
+        "venue": venue.strip() or existing.get("venue", ""),
+        "address": address.strip() or existing.get("address", ""),
+        "city": city.strip() or existing.get("city", ""),
+        "country": country.strip() or existing.get("country", ""),
+        "official_url": official_url.strip(),
+        "ticket_url": ticket_url or existing.get("ticket_url"),
+    }
+
+
 def fetch_mission_paid(client: genai.Client, mission: dict, today_str: str, horizon_str: str) -> list[EventItem]:
     prompt = (
         f"Today's date is {today_str}. {mission['query']}\n"
@@ -215,7 +307,7 @@ def fetch_mission_paid(client: genai.Client, mission: dict, today_str: str, hori
         "post-punk, EBM, industrial, or aggrotech.\n"
         "3. Use 'klubb' for DJ/club nights, 'spelning' for concerts/gigs, and 'festival' for festivals.\n"
         "4. Include the exact street address if available (or 'Venue, City, Country'), and verified URLs.\n"
-        "5. Return up to 15 high-confidence upcoming events."
+        "5. Return up to 20 high-confidence upcoming events."
     )
 
     interaction = client.interactions.create(
@@ -234,40 +326,165 @@ def fetch_mission_paid(client: genai.Client, mission: dict, today_str: str, hori
     return batch.events
 
 
-def fetch_html_source(url: str, url_cache: dict[str, bool]) -> str:
+def fetch_ticketmaster_direct(
+    events_by_id: dict[str, dict], today_str: str, horizon_str: str
+) -> int:
+    tm_key = os.environ.get("TICKETMASTER_API_KEY", "").strip()
+    if not tm_key:
+        print("\n[Ticketmaster] Ingen TICKETMASTER_API_KEY hittad, hoppar över.")
+        return 0
+
+    print(f"\n[Ticketmaster] Söker globalt via {len(TICKETMASTER_QUERIES)} genrer & band...")
+    added = 0
+    seen_tm_ids = set()
+
+    for query, default_genres, strict_filter in TICKETMASTER_QUERIES:
+        try:
+            resp = requests.get(
+                "https://app.ticketmaster.com/discovery/v2/events.json",
+                params={
+                    "apikey": tm_key,
+                    "keyword": query,
+                    "classificationName": "music",
+                    "startDateTime": f"{today_str}T00:00:00Z",
+                    "endDateTime": f"{horizon_str}T23:59:59Z",
+                    "size": 50,
+                    "sort": "date,asc",
+                },
+                timeout=(5, 10),
+            )
+            if resp.status_code == 429:
+                time.sleep(2.0)
+                continue
+            if resp.status_code >= 400:
+                print(f"  [Ticketmaster] '{query}' HTTP {resp.status_code}")
+                continue
+
+            raw_events = (resp.json().get("_embedded") or {}).get("events", [])
+            for ev in raw_events:
+                tm_id = ev.get("id")
+                if not tm_id or tm_id in seen_tm_ids:
+                    continue
+                seen_tm_ids.add(tm_id)
+
+                name = (ev.get("name") or "").strip()
+                tm_url = (ev.get("url") or "").strip()
+                dates = ev.get("dates") or {}
+                start_date = ((dates.get("start") or {}).get("localDate") or "").strip()
+                end_date = ((dates.get("end") or {}).get("localDate") or "").strip() or None
+
+                if not name or not re.match(r"^\d{4}-\d{2}-\d{2}$", start_date):
+                    continue
+                if (end_date or start_date) < today_str:
+                    continue
+                if not is_valid_url_format(tm_url):
+                    continue
+
+                # Filtrera bort uppenbara felgenrer
+                classifications = ev.get("classifications") or []
+                tm_genres = set()
+                bad_genre = False
+                for c in classifications:
+                    g_name = ((c.get("genre") or {}).get("name") or "").strip()
+                    sg_name = ((c.get("subGenre") or {}).get("name") or "").strip()
+                    for g in (g_name, sg_name):
+                        gl = g.lower()
+                        if gl in TM_EXCLUDED_SUBGENRES:
+                            bad_genre = True
+                        elif gl and gl not in ("undefined", "other", "music"):
+                            tm_genres.add(gl)
+
+                if bad_genre:
+                    continue
+                if strict_filter:
+                    # För breda ord som "goth"/"industrial": kräv att ordet finns i namn/genre eller känd scen
+                    hay = f"{name} {' '.join(tm_genres)}".lower()
+                    if query.lower() not in hay and not any(
+                        s in hay for s in ("darkwave", "ebm", "synth", "post-punk", "gothic", "industrial")
+                    ):
+                        continue
+
+                venues = (ev.get("_embedded") or {}).get("venues") or []
+                v = venues[0] if venues else {}
+                venue_name = (v.get("name") or "").strip()
+                addr_line = ((v.get("address") or {}).get("line1") or "").strip()
+                city = ((v.get("city") or {}).get("name") or "").strip()
+                country = ((v.get("country") or {}).get("name") or "").strip()
+                if country == "United States Of America":
+                    country = "USA"
+                elif country == "Great Britain":
+                    country = "UK"
+
+                if not city or not country:
+                    continue
+
+                address = ", ".join(filter(None, [addr_line, city, country])) or venue_name
+                event_type = "festival" if "festival" in name.lower() else "spelning"
+                genres = sorted(set(default_genres))
+
+                upsert_event(
+                    events_by_id,
+                    date=start_date,
+                    end_date=end_date,
+                    name=name,
+                    event_type=event_type,
+                    genres=genres,
+                    venue=venue_name or city,
+                    address=address,
+                    city=city,
+                    country=country,
+                    official_url=tm_url,
+                    ticket_url=tm_url,
+                )
+                added += 1
+
+        except Exception as exc:
+            print(f"  [Ticketmaster] Fel för '{query}': {exc}")
+
+        time.sleep(0.28)
+
+    print(f"  [Ticketmaster] Klart! Sparade {added} verifierade globala spelningar.")
+    return added
+
+
+def fetch_html_source(url: str, url_cache: dict[str, bool], max_text_chars: int = 13000) -> str:
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=(5, 10), allow_redirects=True)
+        resp = requests.get(url, headers=HEADERS, timeout=(5, 12), allow_redirects=True)
         if resp.status_code >= 400:
             print(f"  [{url}] HTTP {resp.status_code}")
             return ""
         url_cache[url] = True
-        soup = BeautifulSoup(resp.text[:350_000], "html.parser")
+        soup = BeautifulSoup(resp.text[:500_000], "html.parser")
 
         json_ld_chunks = []
         for script in soup.find_all("script", type="application/ld+json"):
             content = (script.string or "").strip()
             if any(t in content for t in ("Event", "MusicEvent", "Festival", "startDate")):
-                json_ld_chunks.append(content[:2500])
+                json_ld_chunks.append(content[:3000])
 
-        # Spara utvalda biljett-/eventlänkar från sidan innan vi strippar taggar
-        ticket_hints = []
+        event_links = []
+        seen_links = set()
         for a in soup.find_all("a", href=True):
             href = a["href"].strip()
             txt = a.get_text(" ", strip=True)
-            if any(k in (href + " " + txt).lower() for k in ("ticket", "biljett", "tickster", "billetto", "eventim")):
-                ticket_hints.append(f"{txt[:40]} -> {href}")
-                if len(ticket_hints) >= 8:
+            if not txt or href in seen_links:
+                continue
+            low = (href + " " + txt).lower()
+            if any(k in low for k in ("ticket", "biljett", "tickster", "billetto", "event", "festival", "2026", "2027")):
+                seen_links.add(href)
+                event_links.append(f"{txt[:50]} -> {href}")
+                if len(event_links) >= 25:
                     break
 
         for tag in soup(["script", "style", "noscript", "svg"]):
             tag.decompose()
-        visible_text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:3500]
+        visible_text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:max_text_chars]
 
         parts = [f"SOURCE_URL: {url}"]
         if json_ld_chunks:
-            parts.append("JSON-LD: " + " | ".join(json_ld_chunks[:3]))
-        if ticket_hints:
-            parts.append("LINKS: " + " | ".join(ticket_hints))
+            parts.append("JSON-LD: " + " | ".join(json_ld_chunks[:4]))
+        if event_links:
+            parts.append("LINKS: " + " | ".join(event_links))
         if visible_text:
             parts.append("TEXT: " + visible_text)
         print(f"  [{url}] OK ({len(visible_text)} tecken)")
@@ -285,17 +502,20 @@ def fetch_rss_source(url: str, url_cache: dict[str, bool]) -> str:
             return ""
         url_cache[url] = True
         root = ET.fromstring(resp.content)
-        items = root.findall(".//item")[:15]
+        items = root.findall(".//item")[:20]
         lines = [f"RSS_SOURCE: {url}"]
         for item in items:
             title = (item.findtext("title") or "").strip()
             link = (item.findtext("link") or "").strip()
-            desc = BeautifulSoup(item.findtext("description") or "", "html.parser").get_text(" ", strip=True)
+            raw_desc = item.findtext("description") or ""
+            # Hämta även full content:encoded om det finns (innehåller ofta hela turnédatum!)
+            encoded = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or ""
+            desc = BeautifulSoup(encoded or raw_desc, "html.parser").get_text(" ", strip=True)
             if any(
                 kw in f"{title} {desc}".lower()
                 for kw in ("tour", "festival", "concert", "live", "dates", "tickets", "lineup", "2026", "2027")
             ):
-                lines.append(f"- {title} ({link}): {desc[:350]}")
+                lines.append(f"- {title} ({link}): {desc[:900]}")
         print(f"  [{url}] RSS OK ({len(lines) - 1} relevanta inlägg)")
         return "\n".join(lines) if len(lines) > 1 else ""
     except Exception as exc:
@@ -311,7 +531,7 @@ def fetch_musicbrainz_context(today_str: str, horizon_str: str) -> str:
     try:
         resp = requests.get(
             "https://musicbrainz.org/ws/2/event/",
-            params={"query": query, "limit": 35, "fmt": "json"},
+            params={"query": query, "limit": 80, "fmt": "json"},
             headers=MB_HEADERS,
             timeout=(5, 12),
         )
@@ -344,53 +564,6 @@ def fetch_musicbrainz_context(today_str: str, horizon_str: str) -> str:
         return ""
 
 
-def fetch_ticketmaster_context(today_str: str, horizon_str: str) -> str:
-    tm_key = os.environ.get("TICKETMASTER_API_KEY", "").strip()
-    if not tm_key:
-        return ""
-    all_lines = ["TICKETMASTER EVENTS:"]
-    seen = set()
-    for kw in ("ebm", "darkwave", "synthpop", "goth", "industrial", "post-punk"):
-        try:
-            resp = requests.get(
-                "https://app.ticketmaster.com/discovery/v2/events.json",
-                params={
-                    "apikey": tm_key,
-                    "keyword": kw,
-                    "classificationName": "music",
-                    "startDateTime": f"{today_str}T00:00:00Z",
-                    "endDateTime": f"{horizon_str}T23:59:59Z",
-                    "size": 15,
-                },
-                timeout=(5, 10),
-            )
-            if resp.status_code >= 400:
-                continue
-            for ev in (resp.json().get("_embedded") or {}).get("events", []):
-                eid = ev.get("id")
-                if not eid or eid in seen:
-                    continue
-                seen.add(eid)
-                name = ev.get("name", "")
-                date = ((ev.get("dates") or {}).get("start") or {}).get("localDate", "")
-                tm_url = ev.get("url", "")
-                venues = (ev.get("_embedded") or {}).get("venues", [])
-                v = venues[0] if venues else {}
-                v_name = v.get("name", "")
-                addr = (v.get("address") or {}).get("line1", "")
-                city = (v.get("city") or {}).get("name", "")
-                country = (v.get("country") or {}).get("name", "")
-                all_lines.append(
-                    f"- [{kw}] {name} | Date: {date} | Venue: {v_name} | "
-                    f"Address: {addr}, {city}, {country} | TicketURL: {tm_url}"
-                )
-            time.sleep(0.3)
-        except Exception:
-            continue
-    print(f"  [Ticketmaster] OK ({len(seen)} träffar)")
-    return "\n".join(all_lines) if len(all_lines) > 1 else ""
-
-
 def extract_events_with_gemini_free(
     client: genai.Client, label: str, raw_text: str, today_str: str, horizon_str: str
 ) -> list[EventItem]:
@@ -398,30 +571,38 @@ def extract_events_with_gemini_free(
         return []
 
     prompt = (
-        f"Today's date is {today_str}. Extract confirmed upcoming events ({today_str} to {horizon_str}) "
-        f"for batch '{label}' ONLY from the data below.\n"
+        f"Today's date is {today_str}. Extract ALL confirmed upcoming events ({today_str} to {horizon_str}) "
+        f"from '{label}' using ONLY the data below.\n"
         "Rules:\n"
         "1. Match synth, synthpop, goth, darkwave, coldwave, minimal wave, post-punk, EBM, industrial, or aggrotech.\n"
         "2. Do NOT invent dates or URLs. Use the explicit event/ticket URL or SOURCE_URL from the data.\n"
         "3. Use 'klubb' for DJ/club nights, 'spelning' for concerts/gigs, and 'festival' for festivals.\n"
         "4. If street address is missing, set address to 'Venue, City, Country'.\n"
-        "5. Only include events with a clear future start date (YYYY-MM-DD).\n\n"
-        f"DATA:\n{raw_text[:20000]}"
+        "5. Only include events with a clear future start date (YYYY-MM-DD). Extract up to 35 events if present.\n\n"
+        f"DATA:\n{raw_text[:24000]}"
     )
 
-    response = client.models.generate_content(
-        model=MODEL_ID,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema=EventBatch,
-            thinking_config=types.ThinkingConfig(thinking_level="low"),
-        ),
-    )
-
-    if getattr(response, "parsed", None):
-        return response.parsed.events
-    return EventBatch.model_validate_json(response.text).events
+    for attempt in range(2):
+        try:
+            response = client.models.generate_content(
+                model=MODEL_ID,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=EventBatch,
+                    thinking_config=types.ThinkingConfig(thinking_level="low"),
+                ),
+            )
+            if getattr(response, "parsed", None):
+                return response.parsed.events
+            return EventBatch.model_validate_json(response.text).events
+        except Exception as exc:
+            if "429" in str(exc) and attempt == 0:
+                print("  Rate limit (429), väntar 20s och försöker igen...")
+                time.sleep(20)
+                continue
+            raise
+    return []
 
 
 def process_and_store(
@@ -450,24 +631,20 @@ def process_and_store(
         if ticket_url and not check_url_alive(ticket_url, url_cache):
             ticket_url = None
 
-        ev_id = make_event_id(item.name, item.date, item.city)
-        clean_genres = sorted({g.strip().lower() for g in item.genres if g.strip()})
-
-        existing = events_by_id.get(ev_id, {})
-        events_by_id[ev_id] = {
-            "id": ev_id,
-            "date": item.date,
-            "end_date": item.end_date if item.end_date and item.end_date != item.date else None,
-            "name": item.name.strip(),
-            "event_type": item.event_type,
-            "genres": clean_genres or ["synth"],
-            "venue": item.venue.strip(),
-            "address": item.address.strip(),
-            "city": item.city.strip(),
-            "country": item.country.strip(),
-            "official_url": item.official_url.strip(),
-            "ticket_url": ticket_url or existing.get("ticket_url"),
-        }
+        upsert_event(
+            events_by_id,
+            date=item.date,
+            end_date=item.end_date,
+            name=item.name,
+            event_type=item.event_type,
+            genres=item.genres,
+            venue=item.venue,
+            address=item.address,
+            city=item.city,
+            country=item.country,
+            official_url=item.official_url,
+            ticket_url=ticket_url,
+        )
         count += 1
     return count
 
@@ -503,9 +680,12 @@ def main():
     paid_search_allowed = True
 
     print(f"[Start] Körläge: {scan_mode}")
-    print("[Läge] Testar betald Google Search först...")
 
-    # 1. Testa betald Google Search om Paid Tier är aktiverad
+    # 1. Kör alltid Ticketmaster direkt först om API-nyckel finns (gratis, snabbt, globalt)
+    added_or_updated += fetch_ticketmaster_direct(events_by_id, today_str, horizon_str)
+
+    # 2. Testa betald Google Search om Paid Tier är aktiverad
+    print("\n[Läge] Testar betald Google Search...")
     missions_paid = (
         PAID_MISSIONS
         if scan_mode == "full_world"
@@ -524,20 +704,31 @@ def main():
                 paid_search_allowed = False
                 print(
                     "  [Läge] Betald Google Search ej aktiverad (Free Tier). "
-                    "Hämtar istället direkt från klubbkalendrar, festivaler, RSS & MusicBrainz!"
+                    "Hämtar istället från klubbkalendrar, festivaler, RSS & MusicBrainz!"
                 )
             else:
                 print(f"  Fel vid Paid Search: {exc}")
 
-    # 2. Gratisläge: direkta källor + öppna event-API:er -> Gemini Free Tier sorterar & strukturerar
+    # 3. Gratisläge: stora kalendrar en i taget + festivaler/RSS/MusicBrainz
     if not paid_search_allowed:
-        batches = (
-            FREE_SOURCE_BATCHES
-            if scan_mode == "full_world"
-            else [FREE_SOURCE_BATCHES[now.timetuple().tm_yday % len(FREE_SOURCE_BATCHES)]]
-        )
         free_inputs: list[tuple[str, str]] = []
 
+        calendars = (
+            SINGLE_CALENDAR_SOURCES
+            if scan_mode == "full_world"
+            else [SINGLE_CALENDAR_SOURCES[now.timetuple().tm_yday % len(SINGLE_CALENDAR_SOURCES)]]
+        )
+        for cal in calendars:
+            print(f"\nHämtar kalender: {cal['label']}...")
+            txt = fetch_html_source(cal["url"], url_cache, max_text_chars=14000)
+            if txt:
+                free_inputs.append((cal["label"], txt))
+
+        batches = (
+            GROUPED_FREE_BATCHES
+            if scan_mode == "full_world"
+            else [GROUPED_FREE_BATCHES[now.timetuple().tm_yday % len(GROUPED_FREE_BATCHES)]]
+        )
         for batch in batches:
             print(f"\nHämtar källa: {batch['label']}...")
             chunks = []
@@ -545,21 +736,17 @@ def main():
                 txt = (
                     fetch_rss_source(src["url"], url_cache)
                     if src["type"] == "rss"
-                    else fetch_html_source(src["url"], url_cache)
+                    else fetch_html_source(src["url"], url_cache, max_text_chars=4000)
                 )
                 if txt:
                     chunks.append(txt)
             if chunks:
                 free_inputs.append((batch["label"], "\n\n---\n\n".join(chunks)))
 
-        print("\nHämtar öppna event-databaser...")
+        print("\nHämtar MusicBrainz...")
         mb_text = fetch_musicbrainz_context(today_str, horizon_str)
         if mb_text:
             free_inputs.append(("MusicBrainz Global", mb_text))
-
-        tm_text = fetch_ticketmaster_context(today_str, horizon_str)
-        if tm_text:
-            free_inputs.append(("Ticketmaster Global", tm_text))
 
         for idx, (label, raw_text) in enumerate(free_inputs):
             print(f"\nAnalyserar '{label}' med Gemini Free Tier...")
@@ -571,7 +758,7 @@ def main():
                 print(f"  Fel vid analys av '{label}': {exc}")
 
             if idx < len(free_inputs) - 1:
-                time.sleep(13)
+                time.sleep(6)
 
     sorted_events = sorted(events_by_id.values(), key=lambda e: (e["date"], e["country"], e["name"]))
     output = {
