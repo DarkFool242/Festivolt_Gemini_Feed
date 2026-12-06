@@ -18,7 +18,9 @@ from pydantic import BaseModel, Field
 sys.stdout.reconfigure(line_buffering=True)
 
 DATA_FILE = Path("data/events.json")
+SOURCES_FILE = Path("data/sources.txt")
 MODEL_ID = "gemini-3.5-flash-lite"
+
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -30,6 +32,31 @@ MB_HEADERS = {
     "User-Agent": "FestivoltCalendar/1.0 (https://github.com)",
     "Accept": "application/json",
 }
+
+DEFAULT_SOURCES = [
+    "single|https://klubbdod.se/events/",
+    "single|https://blackplanet.se/",
+    "single|https://www.monument031.com/events/",
+    "single|https://debaser.se/kalender",
+    "single|https://pustervik.se/kalender/",
+    "https://subkultfestivalen.se/",
+    "https://bodyfest.se/",
+    "single|https://www.urbanspree.com/program/concerts/",
+    "single|https://www.magasin4.be/",
+    "single|https://amodelofcontrol.com/events/",
+    "single|https://www.peek-a-boo-magazine.be/events",
+    "single|https://dark-festivals.de/kalender/",
+    "https://infestuk.com/",
+    "https://www.wave-gotik-treffen.de/english/",
+    "https://amphi-festival.de/en/",
+    "https://meraluna.de/",
+    "https://darkmaltafestival.com/",
+    "https://www.coldwaves.net/",
+    "https://post-punk.com/feed/",
+    "https://www.side-line.com/feed/",
+    "https://www.regenmag.com/feed/",
+    "https://www.synthpopfanatic.com/feed/",
+]
 
 PAID_MISSIONS = [
     {
@@ -78,45 +105,7 @@ PAID_MISSIONS = [
     },
 ]
 
-# Stora kalendrar analyseras en och en med full text så inget klipps bort
-SINGLE_CALENDAR_SOURCES = [
-    {"id": "klubbdod", "label": "Klubb DÖD (Sverige)", "url": "https://klubbdod.se/events/"},
-    {"id": "amodelofcontrol", "label": "A Model of Control (UK/Global)", "url": "https://amodelofcontrol.com/events/"},
-    {"id": "peekaboo", "label": "Peek-a-Boo Magazine (Benelux/EU)", "url": "https://www.peek-a-boo-magazine.be/events"},
-    {"id": "darkfestivals", "label": "Dark-Festivals.de (Tyskland)", "url": "https://dark-festivals.de/kalender/"},
-]
-
-# Mindre festivalhemsidor + RSS-flöden grupperas smart
-GROUPED_FREE_BATCHES = [
-    {
-        "id": "festivals_eu_us",
-        "label": "Festivalhemsidor (Europa & USA)",
-        "sources": [
-            {"type": "html", "url": "https://subkultfestivalen.se/"},
-            {"type": "html", "url": "https://bodyfest.se/"},
-            {"type": "html", "url": "https://infestuk.com/"},
-            {"type": "html", "url": "https://www.wave-gotik-treffen.de/english/"},
-            {"type": "html", "url": "https://amphi-festival.de/en/"},
-            {"type": "html", "url": "https://meraluna.de/"},
-            {"type": "html", "url": "https://darkmaltafestival.com/"},
-            {"type": "html", "url": "https://www.coldwaves.net/"},
-        ],
-    },
-    {
-        "id": "global_scene_rss",
-        "label": "Globala turnéer & nyheter (RSS)",
-        "sources": [
-            {"type": "rss", "url": "https://post-punk.com/feed/"},
-            {"type": "rss", "url": "https://www.side-line.com/feed/"},
-            {"type": "rss", "url": "https://www.regenmag.com/feed/"},
-            {"type": "rss", "url": "https://www.synthpopfanatic.com/feed/"},
-        ],
-    },
-]
-
-# Sökord + tydliga turnerande band för Ticketmaster Discovery API
 TICKETMASTER_QUERIES: list[tuple[str, list[str], bool]] = [
-    # (sökterm, genre-taggar, strikt_genre_filter)
     ("darkwave", ["darkwave"], False),
     ("ebm", ["ebm"], False),
     ("synthpop", ["synthpop"], False),
@@ -259,6 +248,43 @@ def load_existing() -> dict[str, dict]:
         return {}
 
 
+def load_sources_list() -> list[dict]:
+    if SOURCES_FILE.exists():
+        raw_lines = SOURCES_FILE.read_text(encoding="utf-8").splitlines()
+    else:
+        raw_lines = DEFAULT_SOURCES
+
+    parsed = []
+    for raw in raw_lines:
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        mode = "auto"
+        url = line
+        if "|" in line and line.split("|", 1)[0].strip().lower() in ("single", "rss", "ical", "html"):
+            mode, url = line.split("|", 1)
+            mode = mode.strip().lower()
+            url = url.strip()
+        if not is_valid_url_format(url):
+            continue
+
+        low = url.lower()
+        if mode == "auto":
+            if low.endswith(".ics") or "ical=1" in low or "format=ical" in low:
+                kind = "ical"
+            elif low.endswith(("/feed", "/feed/", ".rss", ".xml")) or "/rss" in low:
+                kind = "rss"
+            else:
+                kind = "html"
+        elif mode == "single":
+            kind = "single_html"
+        else:
+            kind = mode
+
+        parsed.append({"kind": kind, "url": url})
+    return parsed
+
+
 def upsert_event(
     events_by_id: dict[str, dict],
     *,
@@ -380,7 +406,6 @@ def fetch_ticketmaster_direct(
                 if not is_valid_url_format(tm_url):
                     continue
 
-                # Filtrera bort uppenbara felgenrer
                 classifications = ev.get("classifications") or []
                 tm_genres = set()
                 bad_genre = False
@@ -397,7 +422,6 @@ def fetch_ticketmaster_direct(
                 if bad_genre:
                     continue
                 if strict_filter:
-                    # För breda ord som "goth"/"industrial": kräv att ordet finns i namn/genre eller känd scen
                     hay = f"{name} {' '.join(tm_genres)}".lower()
                     if query.lower() not in hay and not any(
                         s in hay for s in ("darkwave", "ebm", "synth", "post-punk", "gothic", "industrial")
@@ -447,6 +471,46 @@ def fetch_ticketmaster_direct(
     return added
 
 
+def fetch_ical_source(url: str, today_str: str, url_cache: dict[str, bool]) -> str:
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=(5, 12), allow_redirects=True)
+        if resp.status_code >= 400:
+            print(f"  [{url}] iCal HTTP {resp.status_code}")
+            return ""
+        url_cache[url] = True
+        unfolded = re.sub(r"\r?\n[ \t]", "", resp.text)
+        blocks = re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", unfolded, flags=re.DOTALL)
+        lines = [f"ICAL_SOURCE: {url}"]
+        kept = 0
+        for block in blocks:
+            def get_field(key: str) -> str:
+                m = re.search(rf"^{key}(?:;[^:]*)?:(.*)$", block, flags=re.MULTILINE)
+                return m.group(1).strip() if m else ""
+
+            dt_raw = get_field("DTSTART")
+            m_date = re.match(r"(\d{4})(\d{2})(\d{2})", dt_raw)
+            if not m_date:
+                continue
+            date_iso = f"{m_date.group(1)}-{m_date.group(2)}-{m_date.group(3)}"
+            if date_iso < today_str:
+                continue
+
+            summary = get_field("SUMMARY").replace("\\,", ",")
+            location = get_field("LOCATION").replace("\\,", ",")
+            ev_url = get_field("URL") or url
+            desc = re.sub(r"\\n", " ", get_field("DESCRIPTION"))[:280]
+            lines.append(f"- {date_iso} | {summary} | Place: {location} | URL: {ev_url} | {desc}")
+            kept += 1
+            if kept >= 45:
+                break
+
+        print(f"  [{url}] iCal OK ({kept} kommande event)")
+        return "\n".join(lines) if kept else ""
+    except Exception as exc:
+        print(f"  [{url}] iCal-fel: {exc}")
+        return ""
+
+
 def fetch_html_source(url: str, url_cache: dict[str, bool], max_text_chars: int = 13000) -> str:
     try:
         resp = requests.get(url, headers=HEADERS, timeout=(5, 12), allow_redirects=True)
@@ -460,7 +524,7 @@ def fetch_html_source(url: str, url_cache: dict[str, bool], max_text_chars: int 
         for script in soup.find_all("script", type="application/ld+json"):
             content = (script.string or "").strip()
             if any(t in content for t in ("Event", "MusicEvent", "Festival", "startDate")):
-                json_ld_chunks.append(content[:3000])
+                json_ld_chunks.append(content[:3500])
 
         event_links = []
         seen_links = set()
@@ -482,7 +546,7 @@ def fetch_html_source(url: str, url_cache: dict[str, bool], max_text_chars: int 
 
         parts = [f"SOURCE_URL: {url}"]
         if json_ld_chunks:
-            parts.append("JSON-LD: " + " | ".join(json_ld_chunks[:4]))
+            parts.append("JSON-LD: " + " | ".join(json_ld_chunks[:5]))
         if event_links:
             parts.append("LINKS: " + " | ".join(event_links))
         if visible_text:
@@ -508,7 +572,6 @@ def fetch_rss_source(url: str, url_cache: dict[str, bool]) -> str:
             title = (item.findtext("title") or "").strip()
             link = (item.findtext("link") or "").strip()
             raw_desc = item.findtext("description") or ""
-            # Hämta även full content:encoded om det finns (innehåller ofta hela turnédatum!)
             encoded = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or ""
             desc = BeautifulSoup(encoded or raw_desc, "html.parser").get_text(" ", strip=True)
             if any(
@@ -574,7 +637,8 @@ def extract_events_with_gemini_free(
         f"Today's date is {today_str}. Extract ALL confirmed upcoming events ({today_str} to {horizon_str}) "
         f"from '{label}' using ONLY the data below.\n"
         "Rules:\n"
-        "1. Match synth, synthpop, goth, darkwave, coldwave, minimal wave, post-punk, EBM, industrial, or aggrotech.\n"
+        "1. STRICT genre filter: ONLY keep synth, synthpop, goth, darkwave, coldwave, minimal wave, "
+        "post-punk, EBM, industrial, or aggrotech. Skip unrelated metal/rock/pop/quiz/jazz/comedy shows.\n"
         "2. Do NOT invent dates or URLs. Use the explicit event/ticket URL or SOURCE_URL from the data.\n"
         "3. Use 'klubb' for DJ/club nights, 'spelning' for concerts/gigs, and 'festival' for festivals.\n"
         "4. If street address is missing, set address to 'Venue, City, Country'.\n"
@@ -681,7 +745,7 @@ def main():
 
     print(f"[Start] Körläge: {scan_mode}")
 
-    # 1. Kör alltid Ticketmaster direkt först om API-nyckel finns (gratis, snabbt, globalt)
+    # 1. Ticketmaster globalt (gratis, snabbt)
     added_or_updated += fetch_ticketmaster_direct(events_by_id, today_str, horizon_str)
 
     # 2. Testa betald Google Search om Paid Tier är aktiverad
@@ -704,44 +768,59 @@ def main():
                 paid_search_allowed = False
                 print(
                     "  [Läge] Betald Google Search ej aktiverad (Free Tier). "
-                    "Hämtar istället från klubbkalendrar, festivaler, RSS & MusicBrainz!"
+                    "Läser källor från data/sources.txt + MusicBrainz!"
                 )
             else:
                 print(f"  Fel vid Paid Search: {exc}")
 
-    # 3. Gratisläge: stora kalendrar en i taget + festivaler/RSS/MusicBrainz
+    # 3. Gratisläge: läs källor från data/sources.txt + MusicBrainz
     if not paid_search_allowed:
+        sources = load_sources_list()
+        if scan_mode != "full_world" and len(sources) > 6:
+            # I daily-läget roterar vi ca 1/3 av källorna varje natt
+            bucket = now.timetuple().tm_yday % 3
+            sources = [s for idx, s in enumerate(sources) if idx % 3 == bucket]
+
         free_inputs: list[tuple[str, str]] = []
+        grouped_html_chunks: list[str] = []
+        grouped_rss_chunks: list[str] = []
 
-        calendars = (
-            SINGLE_CALENDAR_SOURCES
-            if scan_mode == "full_world"
-            else [SINGLE_CALENDAR_SOURCES[now.timetuple().tm_yday % len(SINGLE_CALENDAR_SOURCES)]]
-        )
-        for cal in calendars:
-            print(f"\nHämtar kalender: {cal['label']}...")
-            txt = fetch_html_source(cal["url"], url_cache, max_text_chars=14000)
-            if txt:
-                free_inputs.append((cal["label"], txt))
-
-        batches = (
-            GROUPED_FREE_BATCHES
-            if scan_mode == "full_world"
-            else [GROUPED_FREE_BATCHES[now.timetuple().tm_yday % len(GROUPED_FREE_BATCHES)]]
-        )
-        for batch in batches:
-            print(f"\nHämtar källa: {batch['label']}...")
-            chunks = []
-            for src in batch["sources"]:
-                txt = (
-                    fetch_rss_source(src["url"], url_cache)
-                    if src["type"] == "rss"
-                    else fetch_html_source(src["url"], url_cache, max_text_chars=4000)
-                )
+        print(f"\nHämtar {len(sources)} källor från {SOURCES_FILE}...")
+        for src in sources:
+            kind, url = src["kind"], src["url"]
+            if kind == "single_html":
+                txt = fetch_html_source(url, url_cache, max_text_chars=14000)
                 if txt:
-                    chunks.append(txt)
-            if chunks:
-                free_inputs.append((batch["label"], "\n\n---\n\n".join(chunks)))
+                    free_inputs.append((url, txt))
+            elif kind == "ical":
+                txt = fetch_ical_source(url, today_str, url_cache)
+                if txt:
+                    free_inputs.append((f"iCal {url}", txt))
+            elif kind == "rss":
+                txt = fetch_rss_source(url, url_cache)
+                if txt:
+                    grouped_rss_chunks.append(txt)
+            else:
+                txt = fetch_html_source(url, url_cache, max_text_chars=4500)
+                if txt:
+                    grouped_html_chunks.append(txt)
+
+        # Dela upp grupperade sidor i lagom stora batchar (~18 000 tecken)
+        for group_name, chunks in (
+            ("Festivaler & klubbsidor", grouped_html_chunks),
+            ("Globala RSS-nyheter", grouped_rss_chunks),
+        ):
+            buf = ""
+            part = 1
+            for ch in chunks:
+                if len(buf) + len(ch) > 18000 and buf:
+                    free_inputs.append((f"{group_name} (del {part})", buf))
+                    buf = ch
+                    part += 1
+                else:
+                    buf = f"{buf}\n\n---\n\n{ch}" if buf else ch
+            if buf:
+                free_inputs.append((f"{group_name} (del {part})", buf))
 
         print("\nHämtar MusicBrainz...")
         mb_text = fetch_musicbrainz_context(today_str, horizon_str)
@@ -758,7 +837,7 @@ def main():
                 print(f"  Fel vid analys av '{label}': {exc}")
 
             if idx < len(free_inputs) - 1:
-                time.sleep(6)
+                time.sleep(5)
 
     sorted_events = sorted(events_by_id.values(), key=lambda e: (e["date"], e["country"], e["name"]))
     output = {
