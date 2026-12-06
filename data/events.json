@@ -1,6 +1,105 @@
 {
-  "updated_at": "2026-12-06T16:35:04.146409+00:00",
+  "updated_at": "2026-12-06T17:02:16.788296+00:00",
   "events": [
+    {
+      "id": "14e052010afa893a",
+      "date": "2026-12-06",
+      "end_date": null,
+      "name": "Polyphia - BE NOT AFRAID World Tour",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "Oberhausen",
+      "address": "Im Lipperfeld 25, Oberhausen, Germany",
+      "city": "Oberhausen",
+      "country": "Germany",
+      "official_url": "https://www.ticketmaster.de/event/polyphia-be-not-afraid-world-tour-tickets/1190057883?language=en-us",
+      "ticket_url": "https://www.ticketmaster.de/event/polyphia-be-not-afraid-world-tour-tickets/1190057883?language=en-us"
+    },
+    {
+      "id": "be6a6087c9888050",
+      "date": "2026-12-06",
+      "end_date": null,
+      "name": "Blackbriar",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "6:45 KK Ankara",
+      "address": "Tunus Cad. No:66 Kavaklıdere, Ankara, Turkey",
+      "city": "Ankara",
+      "country": "Turkey",
+      "official_url": "https://www.biletix.com/performance/5X026/001/TURKIYE/tr",
+      "ticket_url": "https://www.biletix.com/performance/5X026/001/TURKIYE/tr"
+    },
+    {
+      "id": "132f8c61b33ec76c",
+      "date": "2026-12-06",
+      "end_date": null,
+      "name": "Babe Haven, Spaced, Scarlet Demore, Echos, Summer Hoop",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Come and Take It Live",
+      "address": "2015 E Riverside Dr bldg 4, Austin, USA",
+      "city": "Austin",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/babe-haven-spaced-scarlet-demore-come-and-take-it-live-tickets/14192774",
+      "ticket_url": "https://www.ticketweb.com/event/babe-haven-spaced-scarlet-demore-come-and-take-it-live-tickets/14192774"
+    },
+    {
+      "id": "85f688681cc6d86a",
+      "date": "2026-12-06",
+      "end_date": null,
+      "name": "CHURCH OF HIVE",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Star Theater",
+      "address": "13 NW Sixth Avenue, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971603",
+      "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971603"
+    },
+    {
+      "id": "a6310f137d73c50e",
+      "date": "2026-12-07",
+      "end_date": null,
+      "name": "Parker McCollum & Gavin Adcock - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAebf_",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAebf_"
+    },
+    {
+      "id": "41e78cc30af5e8ca",
+      "date": "2026-12-08",
+      "end_date": null,
+      "name": "Polyphia: BE NOT AFRAID World Tour",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "TivoliVredenburg",
+      "address": "Vredenburgkade 11, Utrecht, Netherlands",
+      "city": "Utrecht",
+      "country": "Netherlands",
+      "official_url": "https://www.ticketmaster.nl/event/polyphia-be-not-afraid-world-tour-tickets/1292295868?language=en-us",
+      "ticket_url": "https://www.ticketmaster.nl/event/polyphia-be-not-afraid-world-tour-tickets/1292295868?language=en-us"
+    },
     {
       "id": "22e4581e0f5ed085",
       "date": "2026-12-09",
@@ -19,6 +118,22 @@
       "ticket_url": null
     },
     {
+      "id": "2ecc261a7462249d",
+      "date": "2026-12-09",
+      "end_date": null,
+      "name": "Goth Night hosted by Gotica Nouveau",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Vultures",
+      "address": "2100 E Platte Ave, Colorado Springs, USA",
+      "city": "Colorado Springs",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/goth-night-hosted-by-gotica-vultures-tickets/14885203",
+      "ticket_url": "https://www.ticketweb.com/event/goth-night-hosted-by-gotica-vultures-tickets/14885203"
+    },
+    {
       "id": "418d7eea47435498",
       "date": "2026-12-10",
       "end_date": null,
@@ -35,6 +150,22 @@
       "country": "Germany",
       "official_url": "https://www.msconnexion.com",
       "ticket_url": null
+    },
+    {
+      "id": "db5949b1f7a7e500",
+      "date": "2026-12-10",
+      "end_date": null,
+      "name": "Escape-ism with Benni and Banana Creems Sound Machine",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Gasa Gasa",
+      "address": "4920 Freret St, New Orleans, USA",
+      "city": "New Orleans",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/escape-ism-with-benni-and-gasa-gasa-tickets/15078913",
+      "ticket_url": "https://www.ticketweb.com/event/escape-ism-with-benni-and-gasa-gasa-tickets/15078913"
     },
     {
       "id": "e274990fce83a34d",
@@ -90,6 +221,137 @@
       "ticket_url": null
     },
     {
+      "id": "fa32483c5a8e661b",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "Polyphia - BE NOT AFRAID World Tour",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "O2 Academy Birmingham",
+      "address": "16-18 Horsefair, Birmingham, UK",
+      "city": "Birmingham",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-birmingham-11-12-2026/event/3E0064CCED5FD99E",
+      "ticket_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-birmingham-11-12-2026/event/3E0064CCED5FD99E"
+    },
+    {
+      "id": "6a74ed2e6618c0da",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "Frontal Boundary, Protokoll 19, Blood Rave, and DJ Dave in Tampa",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "New World Music Hall",
+      "address": "810 E Skagway Ave, Tampa, USA",
+      "city": "Tampa",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/frontal-boundary-protokoll-19-blood-new-world-music-hall-tickets/14379514",
+      "ticket_url": "https://www.ticketweb.com/event/frontal-boundary-protokoll-19-blood-new-world-music-hall-tickets/14379514"
+    },
+    {
+      "id": "2919233a892409ce",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "GOTH NIGHT: WINTER EDITION",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "B Side Lounge",
+      "address": "2785 Euclid Heights Blvd, Cleveland Heights, USA",
+      "city": "Cleveland Heights",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/goth-night-winter-edition-b-side-lounge-tickets/14420534",
+      "ticket_url": "https://www.ticketweb.com/event/goth-night-winter-edition-b-side-lounge-tickets/14420534"
+    },
+    {
+      "id": "acd80789539c9f8f",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "She Wants Revenge w/ Patriarchy",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "The Fox Theater-Pomona",
+      "address": "301 S. Garey Ave., Pomona, USA",
+      "city": "Pomona",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA781b",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA781b"
+    },
+    {
+      "id": "448adec5f642bae3",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Burton C Bell (Ex Fear Factory), Phear",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Rockpile Rock Bar",
+      "address": "5555A Dundas St. West, Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/burton-c-bell-ex-fear-rockpile-rock-bar-tickets/14355924",
+      "ticket_url": "https://www.ticketweb.ca/event/burton-c-bell-ex-fear-rockpile-rock-bar-tickets/14355924"
+    },
+    {
+      "id": "134de6dd6f8e8dd1",
+      "date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "name": "CLOSER: Goth x Industrial x Dark EDM Night at Hard Luck Toronto on Dec 12 2026",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Hard Luck Bar",
+      "address": "772a Dundas Street West, Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/closer-goth-x-industrial-x-hard-luck-bar-tickets/14428274",
+      "ticket_url": "https://www.ticketweb.ca/event/closer-goth-x-industrial-x-hard-luck-bar-tickets/14428274"
+    },
+    {
+      "id": "a91cd8d22cdcc233",
+      "date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "name": "Kallsup + Nära Döden 12/12",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Monument",
+      "address": "Monument, Gothenburg, Sweden",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "official_url": "https://www.monument031.com/event/kallsup-nara-doden-12-12/",
+      "ticket_url": null
+    },
+    {
+      "id": "0a6529889f6725e9",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "CLUB STIGMATA - Sat 12th December",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "56 Oswald Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/club-stigmata-sat-12th-december-tickets-HXF7G4?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/club-stigmata-sat-12th-december-tickets-HXF7G4?ref=ticketmaster"
+    },
+    {
       "id": "31872009adf18259",
       "date": "2026-12-12",
       "end_date": null,
@@ -105,6 +367,56 @@
       "country": "UK",
       "official_url": "https://musicbrainz.org/event/2b00fed5-aef1-4d39-a4fb-2075d7d00a3e",
       "ticket_url": null
+    },
+    {
+      "id": "7551ac04e656e9c8",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Polyphia - BE NOT AFRAID World Tour",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "Manchester Academy",
+      "address": "Oxford Road, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-manchester-12-12-2026/event/1F0064CBD598CACF",
+      "ticket_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-manchester-12-12-2026/event/1F0064CBD598CACF"
+    },
+    {
+      "id": "1c847f66d6c46d09",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "*SOLD OUT* Clock-Out Lounge Presents: Heathen Axe (John Dwyer of Osees) W/ Special Guest Idol Ko Si & DJ Erik Xeroid",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Clock-Out Lounge",
+      "address": "4864 Beacon Ave S, Seattle, USA",
+      "city": "Seattle",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/sold-out-clock-out-lounge-clock-out-lounge-tickets/14942453",
+      "ticket_url": "https://www.ticketweb.com/event/sold-out-clock-out-lounge-clock-out-lounge-tickets/14942453"
+    },
+    {
+      "id": "c45509ffbbd7d27a",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "LYNY (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PVbs",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PVbs"
     },
     {
       "id": "dae9e34873ce7c82",
@@ -126,6 +438,177 @@
       "ticket_url": null
     },
     {
+      "id": "bfdf0c802af72355",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "Dark Sunday",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synth"
+      ],
+      "venue": "La Balle d'Argent",
+      "address": "La Balle d'Argent, Brussels, Belgium",
+      "city": "Brussels",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/dark-sunday-2026-12-13",
+      "ticket_url": null
+    },
+    {
+      "id": "8e844b08cfd55cfb",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "Dark Sunday",
+      "event_type": "klubb",
+      "genres": [
+        "dark wave",
+        "ebm",
+        "post-punk",
+        "synthpop",
+        "wave"
+      ],
+      "venue": "Franzis",
+      "address": "Franziskanerstraße 4–6, 35578 Wetzlar, Germany",
+      "city": "Wetzlar",
+      "country": "Germany",
+      "official_url": "https://www.spontis.de/veranstaltungen/dunkeltanz/",
+      "ticket_url": null
+    },
+    {
+      "id": "38146364214260b5",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "CHURCH OF HIVE",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Star Theater",
+      "address": "13 NW Sixth Avenue, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971853",
+      "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971853"
+    },
+    {
+      "id": "e8847d6e3bf07899",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "The Bobby Lees, MUTTLEE, Doc Hammer",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Belly Up",
+      "address": "143 S. Cedros Ave, Solana Beach, USA",
+      "city": "Solana Beach",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/the-bobby-lees-muttlee-doc-belly-up-tickets/14907153",
+      "ticket_url": "https://www.ticketweb.com/event/the-bobby-lees-muttlee-doc-belly-up-tickets/14907153"
+    },
+    {
+      "id": "d9dfa02984aace50",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "Trivium w/ In Flames",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZdby",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZdby"
+    },
+    {
+      "id": "458cef6eaf69913e",
+      "date": "2026-12-15",
+      "end_date": null,
+      "name": "Polyphia - BE NOT AFRAID World Tour",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "O2 Academy Leeds",
+      "address": "55 Cookridge Street, Leeds, UK",
+      "city": "Leeds",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-leeds-15-12-2026/event/3E0064CAD7C191E9",
+      "ticket_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-leeds-15-12-2026/event/3E0064CAD7C191E9"
+    },
+    {
+      "id": "d1ade977ca80c18e",
+      "date": "2026-12-16",
+      "end_date": null,
+      "name": "Polyphia - BE NOT AFRAID World Tour",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "O2 Academy Brixton",
+      "address": "211 Stockwell Road, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-london-16-12-2026/event/3E0064CAE6F2A1E5",
+      "ticket_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-london-16-12-2026/event/3E0064CAE6F2A1E5"
+    },
+    {
+      "id": "02bd1ca2a3737d8e",
+      "date": "2026-12-16",
+      "end_date": null,
+      "name": "Goth Night hosted by Gotica Nouveau",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Vultures",
+      "address": "2100 E Platte Ave, Colorado Springs, USA",
+      "city": "Colorado Springs",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/goth-night-hosted-by-gotica-vultures-tickets/14885023",
+      "ticket_url": "https://www.ticketweb.com/event/goth-night-hosted-by-gotica-vultures-tickets/14885023"
+    },
+    {
+      "id": "777707341c959ad7",
+      "date": "2026-12-16",
+      "end_date": null,
+      "name": "Void. Terror. Silence: A Free Night of Goth & Industrial Music (Xmas Edition)",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Conduit",
+      "address": "6700 Aloma Avenue, Winter Park, USA",
+      "city": "Winter Park",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/void-terror-silence-a-free-conduit-tickets/15081983",
+      "ticket_url": "https://www.ticketweb.com/event/void-terror-silence-a-free-conduit-tickets/15081983"
+    },
+    {
+      "id": "cc43aada41a7e52c",
+      "date": "2026-12-17",
+      "end_date": null,
+      "name": "Maria Violenza (IT) + JESSICA93 (FR) + La Scroafa Emputecida (FR)",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "shoegaze",
+        "synth-punk"
+      ],
+      "venue": "Magasin 4",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, 1020 Brussels, Belgium",
+      "city": "Brussels",
+      "country": "Belgium",
+      "official_url": "https://www.magasin4.be/concerts/53337/2026-12-17/",
+      "ticket_url": null
+    },
+    {
       "id": "0a6f46b89199e9fb",
       "date": "2026-12-17",
       "end_date": null,
@@ -140,6 +623,104 @@
       "city": "Brussels",
       "country": "Belgium",
       "official_url": "https://www.magasin4.be/concerts/53337/2026-12-17/",
+      "ticket_url": null
+    },
+    {
+      "id": "9a17675abb26dad4",
+      "date": "2026-12-17",
+      "end_date": null,
+      "name": "Dexter and The Moonrocks (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pojw",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pojw"
+    },
+    {
+      "id": "34a25b976fc22ff8",
+      "date": "2026-12-17",
+      "end_date": null,
+      "name": "Young in France | Diamond Field | Turbo Goth",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Bowery Palace",
+      "address": "327 Bowery, New York, USA",
+      "city": "New York",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/young-in-france-diamond-bowery-palace-tickets/14401364",
+      "ticket_url": "https://www.ticketweb.com/event/young-in-france-diamond-bowery-palace-tickets/14401364"
+    },
+    {
+      "id": "bc0bf86049e154f5",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "MöRDERSTEIN x TYPE OF NEGATIVE",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Underworld",
+      "address": "174 Camden High ST, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/morderstein-x-type-of-negative-tickets-DV5LWQ?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/morderstein-x-type-of-negative-tickets-DV5LWQ?ref=ticketmaster"
+    },
+    {
+      "id": "ac8f293705df42b6",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "ONE NIGHT AT THE CHAMBER - PART DEUX",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "The Foundry",
+      "address": "4256 Pearl Road, Cleveland, USA",
+      "city": "Cleveland",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/one-night-at-the-chamber-the-foundry-tickets/14450954",
+      "ticket_url": "https://www.ticketweb.com/event/one-night-at-the-chamber-the-foundry-tickets/14450954"
+    },
+    {
+      "id": "ac0a5ec583c2e09e",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "The Warped Tour Band - Holiday Edition",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Mulcahy's",
+      "address": "3232 Railroad Avenue, Wantagh, USA",
+      "city": "Wantagh",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/the-warped-tour-band-mulcahys-tickets/14390024",
+      "ticket_url": "https://www.ticketweb.com/event/the-warped-tour-band-mulcahys-tickets/14390024"
+    },
+    {
+      "id": "c54cf8a2731edb7c",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "THE JUGGERNAUTS + SISTER MAY",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "YAP",
+      "address": "YAP, Antwerp, Belgium",
+      "city": "Antwerp",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/the-juggernauts-sister-may",
       "ticket_url": null
     },
     {
@@ -159,6 +740,119 @@
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/the-juggernauts-sister-may",
       "ticket_url": null
+    },
+    {
+      "id": "34d49b580f85bc19",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "We Were Sharks, midlife., Neon Ghosthouse, Purple Castle",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "The 27 Club",
+      "address": "27 York Street, Ottawa, Canada",
+      "city": "Ottawa",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/we-were-sharks-midlife-neon-the-27-club-tickets/14382584",
+      "ticket_url": "https://www.ticketweb.ca/event/we-were-sharks-midlife-neon-the-27-club-tickets/14382584"
+    },
+    {
+      "id": "e0da0b7a26033ed4",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "Ahee (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70w78",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70w78"
+    },
+    {
+      "id": "24996f5aeb842511",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "Disintegration: a Goth / Dark Wave Night",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Thunderbird Lounge",
+      "address": "710 W Montecito Ave, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/disintegration-a-goth-dark-thunderbird-lounge-tickets/14876443?REFERRAL_ID=tmfeed",
+      "ticket_url": "https://www.ticketweb.com/event/disintegration-a-goth-dark-thunderbird-lounge-tickets/14876443?REFERRAL_ID=tmfeed"
+    },
+    {
+      "id": "e55f7345596dae3f",
+      "date": "2026-12-20",
+      "end_date": null,
+      "name": "CHURCH OF HIVE",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Star Theater",
+      "address": "13 NW Sixth Avenue, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972193",
+      "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972193"
+    },
+    {
+      "id": "efefa7dc9deac3f4",
+      "date": "2026-12-20",
+      "end_date": null,
+      "name": "Winter Horrorland Circus: Circus Performances, Drag, and Clowns!",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Conduit",
+      "address": "6700 Aloma Avenue, Winter Park, USA",
+      "city": "Winter Park",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/winter-horrorland-circus-circus-performances-conduit-tickets/14327254",
+      "ticket_url": "https://www.ticketweb.com/event/winter-horrorland-circus-circus-performances-conduit-tickets/14327254"
+    },
+    {
+      "id": "f20dda98d3c4a54d",
+      "date": "2026-12-22",
+      "end_date": null,
+      "name": "Torpedo Wharf + Otoliths + Send for Help",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Brick and Mortar Music Hall",
+      "address": "1710 Mission Street, San Francisco, USA",
+      "city": "San Francisco",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/torpedo-wharf-otoliths-brick-and-mortar-music-hall-tickets/15067973",
+      "ticket_url": "https://www.ticketweb.com/event/torpedo-wharf-otoliths-brick-and-mortar-music-hall-tickets/15067973"
+    },
+    {
+      "id": "0e0b55b1e5403d99",
+      "date": "2026-12-23",
+      "end_date": null,
+      "name": "Goth Night hosted by Gotica Nouveau",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Vultures",
+      "address": "2100 E Platte Ave, Colorado Springs, USA",
+      "city": "Colorado Springs",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/goth-night-hosted-by-gotica-vultures-tickets/14885103",
+      "ticket_url": "https://www.ticketweb.com/event/goth-night-hosted-by-gotica-vultures-tickets/14885103"
     },
     {
       "id": "c0a218e20e1e5047",
@@ -181,7 +875,7 @@
       "id": "c3dcf4347274dac7",
       "date": "2026-12-25",
       "end_date": null,
-      "name": "Juldagsdeppen: Live Missiles, Principe Valiente",
+      "name": "Juldagsdeppen + Live Missiles + Principe Valiente",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -206,11 +900,28 @@
         "post-punk"
       ],
       "venue": "Debaser Nova",
-      "address": "Debaser Nova, Stockholm, Sweden",
+      "address": "Hornstulls Strand 4, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
-      "official_url": "https://debaser.se/kalender",
+      "official_url": "https://debaser.se/events/klubb-dod-juldagsdeppen-missiles-principe-valiente",
       "ticket_url": null
+    },
+    {
+      "id": "5b47f21c20bc58fe",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "WRECK THE HALLS 2026 w/ Fragment, Stacy Glow and Mission 7",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "The Liberty",
+      "address": "312 N Virginia Ave, Roswell, USA",
+      "city": "Roswell",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/wreck-the-halls-2026-w-the-liberty-tickets/15054333",
+      "ticket_url": "https://www.ticketweb.com/event/wreck-the-halls-2026-w-the-liberty-tickets/15054333"
     },
     {
       "id": "d90eb3702df61750",
@@ -222,6 +933,7 @@
         "darkwave",
         "goth",
         "post-punk",
+        "synth",
         "synthpop"
       ],
       "venue": "Mono - Delux",
@@ -232,10 +944,42 @@
       "ticket_url": null
     },
     {
+      "id": "2dc7792ea62700ff",
+      "date": "2026-12-27",
+      "end_date": null,
+      "name": "LIZZIE & THE BANSHEES (Siouxsie & The Banshees Tribute)",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "56 Oswald Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-R2VHC9?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-R2VHC9?ref=ticketmaster"
+    },
+    {
+      "id": "086c6b3fe780e7ec",
+      "date": "2026-12-27",
+      "end_date": null,
+      "name": "CHURCH OF HIVE",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Star Theater",
+      "address": "13 NW Sixth Avenue, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972273",
+      "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972273"
+    },
+    {
       "id": "ac264e738c0bff13",
       "date": "2026-12-28",
       "end_date": null,
-      "name": "In Between days: Tribute night with Fad Gadget + Ideal",
+      "name": "In Between days: Tribute night with Fad Gadget & Ideal",
       "event_type": "festival",
       "genres": [
         "goth",
@@ -268,6 +1012,89 @@
       "ticket_url": null
     },
     {
+      "id": "68b76541752be958",
+      "date": "2026-12-31",
+      "end_date": null,
+      "name": "NEW YEAR'S EVE 2027 WITH PLAYBOY MANBABY AND FRIENDS",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Crescent Ballroom",
+      "address": "308 North 2nd Ave, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/new-years-eve-2027-with-crescent-ballroom-tickets/15067653",
+      "ticket_url": "https://www.ticketweb.com/event/new-years-eve-2027-with-crescent-ballroom-tickets/15067653"
+    },
+    {
+      "id": "e7ae1b254b82bdeb",
+      "date": "2026-12-31",
+      "end_date": null,
+      "name": "Pretty Lights (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7txk",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7txk"
+    },
+    {
+      "id": "da30310a9efbe140",
+      "date": "2026-12-31",
+      "end_date": null,
+      "name": "Tropical Latin Goth Club NYE Pari",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Showdown Saloon",
+      "address": "1195 SE Powell Blvd, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/tropical-latin-goth-club-nye-showdown-saloon-tickets/14429074",
+      "ticket_url": "https://www.ticketweb.com/event/tropical-latin-goth-club-nye-showdown-saloon-tickets/14429074"
+    },
+    {
+      "id": "56c1056d53b9f68d",
+      "date": "2027-01-01",
+      "end_date": null,
+      "name": "Pretty Lights (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7YAb",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7YAb"
+    },
+    {
+      "id": "528968a6fdae42a0",
+      "date": "2027-01-02",
+      "end_date": null,
+      "name": "Pretty Lights (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7YAO",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7YAO"
+    },
+    {
       "id": "7e0a5761e7d5081b",
       "date": "2027-01-08",
       "end_date": null,
@@ -283,6 +1110,22 @@
       "country": "Germany",
       "official_url": "https://www.cafecentral.de",
       "ticket_url": null
+    },
+    {
+      "id": "8c89e023d31adbcf",
+      "date": "2027-01-08",
+      "end_date": null,
+      "name": "Slumlord Radio + The Holy Warheads + The Fukushima Daisies + Wolfbite",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Pyramid Scheme",
+      "address": "68 Commerce, Grand Rapids, USA",
+      "city": "Grand Rapids",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/slumlord-radio-the-holy-the-pyramid-scheme-tickets/14377024",
+      "ticket_url": "https://www.ticketweb.com/event/slumlord-radio-the-holy-the-pyramid-scheme-tickets/14377024"
     },
     {
       "id": "4f6213bace2a9877",
@@ -323,6 +1166,119 @@
       "ticket_url": null
     },
     {
+      "id": "62e4dba3a15aab79",
+      "date": "2027-01-09",
+      "end_date": null,
+      "name": "Chimer",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Blondies",
+      "address": "205A Lower Clapton Road, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/chimer-tickets-2G7CJD?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/chimer-tickets-2G7CJD?ref=ticketmaster"
+    },
+    {
+      "id": "b2b3e98498eb6367",
+      "date": "2027-01-09",
+      "end_date": null,
+      "name": "Goth Night",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "TSDMAAC",
+      "address": "15701 James Couzens Fwy., Detroit, USA",
+      "city": "Detroit",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/goth-night-tsdmaac-tickets/15059893",
+      "ticket_url": "https://www.ticketweb.com/event/goth-night-tsdmaac-tickets/15059893"
+    },
+    {
+      "id": "13df32d744578c11",
+      "date": "2027-01-09",
+      "end_date": null,
+      "name": "THE ENGLISH CHANNELS and SUB DIVISION",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Santos Bar",
+      "address": "1135 Decatur St, New Orleans, USA",
+      "city": "New Orleans",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/the-english-channels-and-sub-santos-bar-tickets/15091433",
+      "ticket_url": "https://www.ticketweb.com/event/the-english-channels-and-sub-santos-bar-tickets/15091433"
+    },
+    {
+      "id": "3509d12c062d0da9",
+      "date": "2027-01-09",
+      "end_date": null,
+      "name": "YDG w/ STVSH",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzbO",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzbO"
+    },
+    {
+      "id": "47aab00aac074b17",
+      "date": "2027-01-13",
+      "end_date": null,
+      "name": "EYOE Recommends - 13 January",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Shacklewell Arms",
+      "address": "71 Shacklewell Lane, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/eyoe-recommends-13-january-tickets-Z8BT6Y?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/eyoe-recommends-13-january-tickets-Z8BT6Y?ref=ticketmaster"
+    },
+    {
+      "id": "d8764d0d37cb3f60",
+      "date": "2027-01-13",
+      "end_date": null,
+      "name": "Leather Strip, Damascus Knives, and Layne Lyre in Tampa",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "New World Music Hall",
+      "address": "810 E Skagway Ave, Tampa, USA",
+      "city": "Tampa",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/leather-strip-damascus-knives-and-new-world-music-hall-tickets/14393684",
+      "ticket_url": "https://www.ticketweb.com/event/leather-strip-damascus-knives-and-new-world-music-hall-tickets/14393684"
+    },
+    {
+      "id": "e5c328f511817f8a",
+      "date": "2027-01-14",
+      "end_date": null,
+      "name": "Colour Revolt, Goth Dad",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Brewsky's",
+      "address": "3818 W 4th St, Hattiesburg, USA",
+      "city": "Hattiesburg",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/colour-revolt-goth-dad-brewskys-tickets/14341484",
+      "ticket_url": "https://www.ticketweb.com/event/colour-revolt-goth-dad-brewskys-tickets/14341484"
+    },
+    {
       "id": "055a9799876b8946",
       "date": "2027-01-15",
       "end_date": null,
@@ -341,10 +1297,59 @@
       "ticket_url": null
     },
     {
+      "id": "e07a0f9f11e2c21b",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "Laszewo (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7K3e",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7K3e"
+    },
+    {
+      "id": "f99a86664ffece9d",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "Leatherstrip (Denmark) at The Nick January 15th 2027",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "The Nick",
+      "address": "2514 10th Ave S, Birmingham, USA",
+      "city": "Birmingham",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/leatherstrip-denmark-at-the-nick-the-nick-tickets/14362954",
+      "ticket_url": "https://www.ticketweb.com/event/leatherstrip-denmark-at-the-nick-the-nick-tickets/14362954"
+    },
+    {
+      "id": "38374a6d3f668291",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "Modele, Vazum, The Night Fallen, and DJ LaBellaSandra in Tampa",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "New World Music Hall",
+      "address": "810 E Skagway Ave, Tampa, USA",
+      "city": "Tampa",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/modele-vazum-the-night-fallen-new-world-music-hall-tickets/14381754",
+      "ticket_url": "https://www.ticketweb.com/event/modele-vazum-the-night-fallen-new-world-music-hall-tickets/14381754"
+    },
+    {
       "id": "1b39fce65e698ddf",
       "date": "2027-01-16",
       "end_date": null,
-      "name": "Mixed Visions' 23rd Electro Industrial Top 100",
+      "name": "MIXED VISIONS' 23RD ELECTRO INDUSTRIAL TOP 100",
       "event_type": "klubb",
       "genres": [
         "ebm",
@@ -357,6 +1362,55 @@
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/mixed-visions-23rd-electro-industrial-top-100-2027-01-16",
       "ticket_url": null
+    },
+    {
+      "id": "9d4c7dd1259ef7fd",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Cosmic Triumph, Wikka, Turbo Goth",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Middle East - Upstairs",
+      "address": "472 Massachusetts Ave, Cambridge, USA",
+      "city": "Cambridge",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/cosmic-triumph-wikka-turbo-goth-middle-east-upstairs-tickets/14317864",
+      "ticket_url": "https://www.ticketweb.com/event/cosmic-triumph-wikka-turbo-goth-middle-east-upstairs-tickets/14317864"
+    },
+    {
+      "id": "21aec63ffe526880",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Disintegration: a Goth / Dark Wave Night",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Thunderbird Lounge",
+      "address": "710 W Montecito Ave, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/disintegration-a-goth-dark-thunderbird-lounge-tickets/14450344?REFERRAL_ID=tmfeed",
+      "ticket_url": "https://www.ticketweb.com/event/disintegration-a-goth-dark-thunderbird-lounge-tickets/14450344?REFERRAL_ID=tmfeed"
+    },
+    {
+      "id": "785ec51127354789",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Effin (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZAad",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZAad"
     },
     {
       "id": "b5bce9c7b89dc188",
@@ -393,6 +1447,220 @@
       "ticket_url": null
     },
     {
+      "id": "f969aa9013554056",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Crimewave: A Darkwave Party - Ages 21+",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave"
+      ],
+      "venue": "Slowdown",
+      "address": "729 N. 14th Street, Omaha, USA",
+      "city": "Omaha",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Kpd",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Kpd"
+    },
+    {
+      "id": "c6479317e0975d0e",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Omar Doom in Tampa",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "New World Music Hall",
+      "address": "810 E Skagway Ave, Tampa, USA",
+      "city": "Tampa",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/omar-doom-in-tampa-new-world-music-hall-tickets/15087253",
+      "ticket_url": "https://www.ticketweb.com/event/omar-doom-in-tampa-new-world-music-hall-tickets/15087253"
+    },
+    {
+      "id": "203c115ac2d7e9f1",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "WonkyWilla",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x714",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x714"
+    },
+    {
+      "id": "f516453e43f799fa",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "Franklin, Manmeat, Dead Shit Earth & Bang HC - Winterruption YEG 2027/ Clean Up Your Act showcase",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Dive Bar",
+      "address": "9692 Jasper Ave., Edmonton, Canada",
+      "city": "Edmonton",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/franklin-manmeat-dead-shit-earth-the-dive-bar-tickets/14373424",
+      "ticket_url": "https://www.ticketweb.ca/event/franklin-manmeat-dead-shit-earth-the-dive-bar-tickets/14373424"
+    },
+    {
+      "id": "c937491d3e3c83f9",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "TRAITRS w/ Some Days Are Darker & Uncanny Valley - Winterruption YEG 2027/ Purple City presents",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "The Starlite Room - Temple",
+      "address": "10030 – 102 Street, Edmonton, Canada",
+      "city": "Edmonton",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/traitrs-w-some-days-are-the-starlite-room-tickets/14373354",
+      "ticket_url": "https://www.ticketweb.ca/event/traitrs-w-some-days-are-the-starlite-room-tickets/14373354"
+    },
+    {
+      "id": "d5526cfca6c816ee",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "Greensky Bluegrass - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UJ7",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UJ7"
+    },
+    {
+      "id": "fd9c548854859183",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "Heavy Darkwave: a Night of Darkwave, Synth Pop, & Heavy Metal",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave"
+      ],
+      "venue": "Thunderbird Lounge",
+      "address": "710 W Montecito Ave, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/heavy-darkwave-a-night-of-thunderbird-lounge-tickets/15065893?REFERRAL_ID=tmfeed",
+      "ticket_url": "https://www.ticketweb.com/event/heavy-darkwave-a-night-of-thunderbird-lounge-tickets/15065893?REFERRAL_ID=tmfeed"
+    },
+    {
+      "id": "598e8c2c97219438",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "Omar Doom in Orlando",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Conduit",
+      "address": "6700 Aloma Avenue, Winter Park, USA",
+      "city": "Winter Park",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/omar-doom-in-orlando-conduit-tickets/15087263",
+      "ticket_url": "https://www.ticketweb.com/event/omar-doom-in-orlando-conduit-tickets/15087263"
+    },
+    {
+      "id": "8fd53927043c1034",
+      "date": "2027-01-25",
+      "end_date": null,
+      "name": "Endure",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "New Cross Inn",
+      "address": "323 New Cross Road, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/endure-tickets-41MNFR?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/endure-tickets-41MNFR?ref=ticketmaster"
+    },
+    {
+      "id": "02ccf2224e7f0461",
+      "date": "2027-01-27",
+      "end_date": null,
+      "name": "Carpenter Brut Australia Tour.27",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "The Princess Theatre",
+      "address": "8 Annerley Rd, Brisbane, Australia",
+      "city": "Brisbane",
+      "country": "Australia",
+      "official_url": "https://www.ticketmaster.com.au/carpenter-brut-australia-tour27-brisbane-27-01-2027/event/250064F4877D1333",
+      "ticket_url": "https://www.ticketmaster.com.au/carpenter-brut-australia-tour27-brisbane-27-01-2027/event/250064F4877D1333"
+    },
+    {
+      "id": "0a28defc5a6110b3",
+      "date": "2027-01-28",
+      "end_date": null,
+      "name": "CARPENTER BRUT AUSTRALIA-TOUR.27 with guests SIERRA VEINS",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "Liberty Hall",
+      "address": "Entertainment Quarter, Building 220, Moore Park, Australia",
+      "city": "Moore Park",
+      "country": "Australia",
+      "official_url": "https://www.moshtix.com.au/v2/event/carpenter-brut-australia-tour-27-with-guests-sierra-veins/198132",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/carpenter-brut-australia-tour-27-with-guests-sierra-veins/198132"
+    },
+    {
+      "id": "3cad9764fcb9a6e2",
+      "date": "2027-01-28",
+      "end_date": null,
+      "name": "Strangelove: The Depeche Mode Experience",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Skully's Music Diner",
+      "address": "1151 North High Street, Columbus, USA",
+      "city": "Columbus",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/strangelove-the-depeche-mode-experience-skullys-music-diner-tickets/14438434",
+      "ticket_url": "https://www.ticketweb.com/event/strangelove-the-depeche-mode-experience-skullys-music-diner-tickets/14438434"
+    },
+    {
+      "id": "dbc44592ac2f20c0",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "CARPENTER BRUT AUSTRALIA-TOUR.27",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "170 Russell",
+      "address": "170 Russell, Melbourne, Australia",
+      "city": "Melbourne",
+      "country": "Australia",
+      "official_url": "https://www.moshtix.com.au/v2/event/carpenter-brut-australia-tour-27/198151",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/carpenter-brut-australia-tour-27/198151"
+    },
+    {
       "id": "af4f2550826d09e9",
       "date": "2027-01-29",
       "end_date": null,
@@ -404,8 +1672,8 @@
         "industrial",
         "post-punk"
       ],
-      "venue": "De Klinker",
-      "address": "De Klinker, Aarschot, Belgium",
+      "venue": "De Klinker Aarschot",
+      "address": "De Klinker Aarschot, Aarschot, Belgium",
       "city": "Aarschot",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/porta-nigra-festival",
@@ -422,13 +1690,14 @@
         "ebm",
         "goth",
         "industrial",
-        "post-punk"
+        "post-punk",
+        "synthpop"
       ],
       "venue": "Festsaal Kreuzberg",
       "address": "Festsaal Kreuzberg, Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
-      "official_url": "https://www.berlin-dark-nights.de",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
     },
     {
@@ -449,6 +1718,57 @@
       "ticket_url": null
     },
     {
+      "id": "77a267d0bda24570",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "FLORIDA DUNGEON FEST III: Night 1",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Will's Pub",
+      "address": "1042 N Mills Ave, Orlando, USA",
+      "city": "Orlando",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/florida-dungeon-fest-iii-night-wills-pub-tickets/14363144",
+      "ticket_url": "https://www.ticketweb.com/event/florida-dungeon-fest-iii-night-wills-pub-tickets/14363144"
+    },
+    {
+      "id": "42d55b0eb3de842d",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "STS9 - Reverie Tour - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeaq3",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeaq3"
+    },
+    {
+      "id": "4d9ef01645c5832b",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "VNV Nation",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Dolans Warehouse",
+      "address": "3-4 Dock Road, Limerick City, Ireland",
+      "city": "Limerick City",
+      "country": "Ireland",
+      "official_url": "https://www.ticketmaster.ie/vnv-nation-limerick-city-30-01-2027/event/1800636A9D4FC64B",
+      "ticket_url": "https://www.ticketmaster.ie/vnv-nation-limerick-city-30-01-2027/event/1800636A9D4FC64B"
+    },
+    {
       "id": "36b911f2dda52b43",
       "date": "2027-01-30",
       "end_date": null,
@@ -465,10 +1785,144 @@
       "ticket_url": null
     },
     {
+      "id": "e713409254e844d2",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Clock-Out Lounge Presents: The Drowns w/  Vic Bondi & His Issues, The Chloroforms",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Clock-Out Lounge",
+      "address": "4864 Beacon Ave S, Seattle, USA",
+      "city": "Seattle",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/clock-out-lounge-presentsthe-drowns-clock-out-lounge-tickets/14441834",
+      "ticket_url": "https://www.ticketweb.com/event/clock-out-lounge-presentsthe-drowns-clock-out-lounge-tickets/14441834"
+    },
+    {
+      "id": "8859d7166e421838",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "FLORIDA DUNGEON FEST III: Night 2",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Will's Pub",
+      "address": "1042 N Mills Ave, Orlando, USA",
+      "city": "Orlando",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/florida-dungeon-fest-iii-night-wills-pub-tickets/14363184",
+      "ticket_url": "https://www.ticketweb.com/event/florida-dungeon-fest-iii-night-wills-pub-tickets/14363184"
+    },
+    {
+      "id": "e6b8557fd627a9cb",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Puzzle in Orlando",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Abbey",
+      "address": "100 South Eola Drive, Orlando, USA",
+      "city": "Orlando",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/puzzle-in-orlando-the-abbey-tickets/14381794",
+      "ticket_url": "https://www.ticketweb.com/event/puzzle-in-orlando-the-abbey-tickets/14381794"
+    },
+    {
+      "id": "6be8e37b1e632597",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "STS9 - Reverie Tour - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeaqK",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeaqK"
+    },
+    {
+      "id": "7aee50cbd4c19f4d",
+      "date": "2027-01-31",
+      "end_date": null,
+      "name": "SHE WANTS REVENGE",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Palladium",
+      "address": "ul. Złota 9, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://www.ticketmaster.pl/event/she-wants-revenge-tickets/1932724383?language=en-us",
+      "ticket_url": "https://www.ticketmaster.pl/event/she-wants-revenge-tickets/1932724383?language=en-us"
+    },
+    {
+      "id": "4cfb17b0044b2130",
+      "date": "2027-02-01",
+      "end_date": null,
+      "name": "She Wants Revenge - Europe 2027",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Berlin",
+      "address": "Revaler Straße 99, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.ticketmaster.de/event/she-wants-revenge-europe-2027-tickets/120078064?language=en-us",
+      "ticket_url": "https://www.ticketmaster.de/event/she-wants-revenge-europe-2027-tickets/120078064?language=en-us"
+    },
+    {
+      "id": "78f07f81bf1ed850",
+      "date": "2027-02-01",
+      "end_date": null,
+      "name": "VNV Nation",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Glasgow Garage",
+      "address": "490 Sauchiehall Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/vnv-nation-glasgow-01-02-2027/event/3600636695AE61AB",
+      "ticket_url": "https://www.ticketmaster.co.uk/vnv-nation-glasgow-01-02-2027/event/3600636695AE61AB"
+    },
+    {
+      "id": "a3ccd082abed0a84",
+      "date": "2027-02-03",
+      "end_date": null,
+      "name": "She Wants Revenge - Europe 2027",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Cologne",
+      "address": "Schanzenstraße 6-20, Cologne, Germany",
+      "city": "Cologne",
+      "country": "Germany",
+      "official_url": "https://www.ticketmaster.de/event/she-wants-revenge-europe-2027-tickets/1667171805?language=en-us",
+      "ticket_url": "https://www.ticketmaster.de/event/she-wants-revenge-europe-2027-tickets/1667171805?language=en-us"
+    },
+    {
       "id": "5afb22099ae7d2d1",
       "date": "2027-02-06",
       "end_date": null,
-      "name": "Demonen, Sekret Teknik, Maskinpop, DJ The Fixx Bday Bash",
+      "name": "Demonen + Sekret Teknik + Maskinpop + DJ The Fixx Bday Bash",
       "event_type": "spelning",
       "genres": [
         "electronic",
@@ -479,8 +1933,41 @@
       "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
-      "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
+      "official_url": "https://klubbdod.se/events/",
       "ticket_url": null
+    },
+    {
+      "id": "94247aca5893c789",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "The Hip Abduction (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70tu4",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70tu4"
+    },
+    {
+      "id": "c15420c00f5827db",
+      "date": "2027-02-07",
+      "end_date": null,
+      "name": "Dropkick Murphys - St. Patrick’s Day 2027 Tour w/ Spiritual Cramp & Home Front",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Sound",
+      "address": "2260 Jimmy Durante Boulevard, Del Mar, USA",
+      "city": "Del Mar",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/dropkick-murphys-st-the-sound-tickets/14339974",
+      "ticket_url": "https://www.ticketweb.com/event/dropkick-murphys-st-the-sound-tickets/14339974"
     },
     {
       "id": "592c0ec0e1d54865",
@@ -501,6 +1988,58 @@
       "ticket_url": null
     },
     {
+      "id": "a9b36ca226e77513",
+      "date": "2027-02-11",
+      "end_date": null,
+      "name": "The Legendary Pink Dots",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Monument",
+      "address": "Monument, Gothenburg, Sweden",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "official_url": "https://monument031.com/",
+      "ticket_url": null
+    },
+    {
+      "id": "71785f7e4f12d5f7",
+      "date": "2027-02-11",
+      "end_date": null,
+      "name": "Suicide Commando",
+      "event_type": "spelning",
+      "genres": [
+        "aggrotech",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "56 Oswald Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/suicide-commando-tickets-T9GCQ1?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/suicide-commando-tickets-T9GCQ1?ref=ticketmaster"
+    },
+    {
+      "id": "29c4400dff625ef8",
+      "date": "2027-02-11",
+      "end_date": null,
+      "name": "Haunt Me, Midi Memory, Stare Away",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Ritz",
+      "address": "400 S 1st St, San Jose, USA",
+      "city": "San Jose",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/haunt-me-midi-memory-stare-the-ritz-tickets/15074923",
+      "ticket_url": "https://www.ticketweb.com/event/haunt-me-midi-memory-stare-the-ritz-tickets/15074923"
+    },
+    {
       "id": "eb62f538366e3c8a",
       "date": "2027-02-12",
       "end_date": null,
@@ -508,28 +2047,48 @@
       "event_type": "spelning",
       "genres": [
         "coldwave",
+        "darkwave",
         "ebm",
-        "minimal wave"
+        "minimal wave",
+        "synth"
       ],
       "venue": "Schlachthof",
       "address": "Schlachthof, Wiesbaden, Germany",
       "city": "Wiesbaden",
       "country": "Germany",
-      "official_url": "https://www.schlachthof-wiesbaden.de",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
+    },
+    {
+      "id": "0a0601c82c262dd0",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "MATERAZI FUTURE CLUB | Mood Social Club",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "MOOD SOCIAL CLUB",
+      "address": "Via Fratelli Bandiera, 96, Rende, Italy",
+      "city": "Rende",
+      "country": "Italy",
+      "official_url": "https://www.ticketmaster.it/biglietti/materazi-future-club-rende-12-02-2027/event/g10dkfwxpq1c",
+      "ticket_url": "https://www.ticketmaster.it/biglietti/materazi-future-club-rende-12-02-2027/event/g10dkfwxpq1c"
     },
     {
       "id": "e02c5a68c75f889c",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Giftorm, Decibel, Blonde Deposit",
+      "name": "Giftorm + Decibel + Blonde Deposit",
       "event_type": "spelning",
       "genres": [
+        "ebm",
         "goth",
+        "industrial",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-giftorm-decibel-blonde-deposit/",
@@ -556,7 +2115,7 @@
       "id": "d4cfc87e651dc351",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Then Comes Silence, Canis Lupus",
+      "name": "Then Comes Silence + Canis Lupus",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -568,6 +2127,125 @@
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-then-comes-silence-canis-lupus/",
       "ticket_url": null
+    },
+    {
+      "id": "a6e08b3aa93f5b8a",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "She Wants Revenge",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "TV Studio SWG3",
+      "address": "100 Eastvale Place, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/she-wants-revenge-glasgow-12-02-2027/event/360065544890DF40",
+      "ticket_url": "https://www.ticketmaster.co.uk/she-wants-revenge-glasgow-12-02-2027/event/360065544890DF40"
+    },
+    {
+      "id": "b1dce035fe4aea70",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Suicide Commando",
+      "event_type": "spelning",
+      "genres": [
+        "aggrotech",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Corporation",
+      "address": "Trafalgar Court, Sheffield, UK",
+      "city": "Sheffield",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/suicide-commando-tickets-8CWFP3?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/suicide-commando-tickets-8CWFP3?ref=ticketmaster"
+    },
+    {
+      "id": "332398464ab57977",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "CRIMEWAVE: A POST-PUNK & DARKWAVE PARTY",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave"
+      ],
+      "venue": "The Pyramid Scheme",
+      "address": "68 Commerce, Grand Rapids, USA",
+      "city": "Grand Rapids",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/crimewave-a-post-punk-the-pyramid-scheme-tickets/14403384",
+      "ticket_url": "https://www.ticketweb.com/event/crimewave-a-post-punk-the-pyramid-scheme-tickets/14403384"
+    },
+    {
+      "id": "730632a9c6794f07",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "KREAM (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7IA-",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7IA-"
+    },
+    {
+      "id": "59a932e94f7a18fa",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "SoDown (16+ Event)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZyOw",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZyOw"
+    },
+    {
+      "id": "242d1c8c524fa8ae",
+      "date": "2027-02-14",
+      "end_date": null,
+      "name": "Suicide Commando",
+      "event_type": "spelning",
+      "genres": [
+        "aggrotech",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Exchange Bristol",
+      "address": "72-73 Old Market Street, Bristol, UK",
+      "city": "Bristol",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/suicide-commando-tickets-GQFP0B?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/suicide-commando-tickets-GQFP0B?ref=ticketmaster"
+    },
+    {
+      "id": "cf0b30ff3d1f678d",
+      "date": "2027-02-14",
+      "end_date": null,
+      "name": "Computer Kill & Future Nobodies",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Brick and Mortar Music Hall",
+      "address": "1710 Mission Street, San Francisco, USA",
+      "city": "San Francisco",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/computer-kill-future-nobodies-brick-and-mortar-music-hall-tickets/15087033",
+      "ticket_url": "https://www.ticketweb.com/event/computer-kill-future-nobodies-brick-and-mortar-music-hall-tickets/15087033"
     },
     {
       "id": "85c8c52b31dc4a92",
@@ -587,6 +2265,39 @@
       "ticket_url": null
     },
     {
+      "id": "d6bae414af9a24f0",
+      "date": "2027-02-18",
+      "end_date": null,
+      "name": "USA Nails",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Brudenell Social Club",
+      "address": "33 Queens Road, Leeds, UK",
+      "city": "Leeds",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/usa-nails-tickets-JD9GXP?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/usa-nails-tickets-JD9GXP?ref=ticketmaster"
+    },
+    {
+      "id": "496c6260d9617392",
+      "date": "2027-02-18",
+      "end_date": null,
+      "name": "Dylan Scott (16+ Event)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvSe_",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvSe_"
+    },
+    {
       "id": "baaef15b8744b6d4",
       "date": "2027-02-19",
       "end_date": null,
@@ -600,7 +2311,7 @@
       "address": "Das Bett, Frankfurt, Germany",
       "city": "Frankfurt",
       "country": "Germany",
-      "official_url": "https://www.bett-club.de",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
     },
     {
@@ -635,7 +2346,7 @@
       "address": "Das Rind, Rüsselsheim, Germany",
       "city": "Rüsselsheim",
       "country": "Germany",
-      "official_url": "https://www.dasrind.de",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
     },
     {
@@ -673,6 +2384,170 @@
       "ticket_url": null
     },
     {
+      "id": "159060ce5eae4a26",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "The Liquid Engineers - Gary Numan Tribute",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "The Cluny",
+      "address": "36 Lime Street, Newcastle Upon Tyne, UK",
+      "city": "Newcastle Upon Tyne",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/the-liquid-engineers-gary-numan-tribute-tickets-9PDW0N?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/the-liquid-engineers-gary-numan-tribute-tickets-9PDW0N?ref=ticketmaster"
+    },
+    {
+      "id": "f38454bab28221fe",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "Caspa (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeb7I",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeb7I"
+    },
+    {
+      "id": "eccff6fa693673d4",
+      "date": "2027-02-21",
+      "end_date": null,
+      "name": "DARKWAVE AT SUNDOWN FESTIVAL",
+      "event_type": "festival",
+      "genres": [
+        "darkwave"
+      ],
+      "venue": "Gaslamp Long Beach",
+      "address": "6251 East Pacific Coast Highway, Long Beach, USA",
+      "city": "Long Beach",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/darkwave-at-sundown-festival-gaslamp-long-beach-tickets/14449364",
+      "ticket_url": "https://www.ticketweb.com/event/darkwave-at-sundown-festival-gaslamp-long-beach-tickets/14449364"
+    },
+    {
+      "id": "01cfc8bac972e404",
+      "date": "2027-02-21",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Senate",
+      "address": "1022 Senate Street, Columbia, USA",
+      "city": "Columbia",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/peter-hook-the-light-columbia-south-carolina-02-21-2027/event/2D00651BBCA6D9DF",
+      "ticket_url": "https://www.ticketmaster.com/peter-hook-the-light-columbia-south-carolina-02-21-2027/event/2D00651BBCA6D9DF"
+    },
+    {
+      "id": "b75f29946032c5d9",
+      "date": "2027-02-23",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Ozark Music Hall",
+      "address": "3615 Steele Blvd, Fayetteville, USA",
+      "city": "Fayetteville",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvway",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvway"
+    },
+    {
+      "id": "9e16841fd74d1934",
+      "date": "2027-02-24",
+      "end_date": null,
+      "name": "Agonal Gasps x The March Violets in Orlando",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Conduit",
+      "address": "6700 Aloma Avenue, Winter Park, USA",
+      "city": "Winter Park",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/agonal-gasps-x-the-march-conduit-tickets/14379864",
+      "ticket_url": "https://www.ticketweb.com/event/agonal-gasps-x-the-march-conduit-tickets/14379864"
+    },
+    {
+      "id": "ce2ddd1237a04bb0",
+      "date": "2027-02-24",
+      "end_date": null,
+      "name": "Bethel Music - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7M-A",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7M-A"
+    },
+    {
+      "id": "b455722652f8e3e6",
+      "date": "2027-02-24",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Iron City",
+      "address": "513 22nd Street South, Birmingham, USA",
+      "city": "Birmingham",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/peter-hook-the-light-birmingham-alabama-02-24-2027/event/200065149C4F2538",
+      "ticket_url": "https://www.ticketmaster.com/peter-hook-the-light-birmingham-alabama-02-24-2027/event/200065149C4F2538"
+    },
+    {
+      "id": "7ba2870c668cf2d6",
+      "date": "2027-02-25",
+      "end_date": null,
+      "name": "Simple Minds",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "Spark Arena",
+      "address": "42 - 80 Mahuhu Crescent, Auckland, New Zealand",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "official_url": "https://www.ticketmaster.co.nz/simple-minds-auckland-25-02-2027/event/240064C5E1894B64",
+      "ticket_url": "https://www.ticketmaster.co.nz/simple-minds-auckland-25-02-2027/event/240064C5E1894B64"
+    },
+    {
+      "id": "d82dbaa53f718115",
+      "date": "2027-02-25",
+      "end_date": null,
+      "name": "Agonal Gasps x The March Viiolets in Tampa",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "New World Music Hall",
+      "address": "810 E Skagway Ave, Tampa, USA",
+      "city": "Tampa",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/agonal-gasps-x-the-march-new-world-music-hall-tickets/14379894",
+      "ticket_url": "https://www.ticketweb.com/event/agonal-gasps-x-the-march-new-world-music-hall-tickets/14379894"
+    },
+    {
       "id": "59eecded0c3b6493",
       "date": "2027-02-26",
       "end_date": null,
@@ -694,7 +2569,7 @@
       "id": "669b92f42f05db69",
       "date": "2027-02-26",
       "end_date": null,
-      "name": "Clock DVA, The Cassandra Complex, Rhys Fulber",
+      "name": "Clock DVA + The Cassandra Complex + Rhys Fulber",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -707,6 +2582,191 @@
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-clock-dva-the-cassandra-complex-rhys-fulber/",
+      "ticket_url": null
+    },
+    {
+      "id": "8314a8cfd6faf7de",
+      "date": "2027-02-26",
+      "end_date": null,
+      "name": "The Movement & Collie Buddz - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzqk",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzqk"
+    },
+    {
+      "id": "f5d20381abab52a0",
+      "date": "2027-02-26",
+      "end_date": null,
+      "name": "Violent Vickie, Night Office, Warhors3, DJ LaBellaSandra in Tampa",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "New World Music Hall",
+      "address": "810 E Skagway Ave, Tampa, USA",
+      "city": "Tampa",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/violent-vickie-night-office-warhors3-new-world-music-hall-tickets/15067853",
+      "ticket_url": "https://www.ticketweb.com/event/violent-vickie-night-office-warhors3-new-world-music-hall-tickets/15067853"
+    },
+    {
+      "id": "ea090fc28568f55a",
+      "date": "2027-02-27",
+      "end_date": "2027-02-28",
+      "name": "The Cassandra Complex, Clock DVA & Rhys Fulber",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Monument",
+      "address": "Monument, Gothenburg, Sweden",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "official_url": "https://www.monument031.com/event/the-cassandra-complex-clock-dva-rhys-fulber-27-2/",
+      "ticket_url": null
+    },
+    {
+      "id": "aa5890c66231b8ec",
+      "date": "2027-02-27",
+      "end_date": null,
+      "name": "HMLTD",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "The Abbey",
+      "address": "Guildhall Cl, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/hmltd-tickets-BWQD79?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/hmltd-tickets-BWQD79?ref=ticketmaster"
+    },
+    {
+      "id": "af339f529ce7551b",
+      "date": "2027-02-27",
+      "end_date": null,
+      "name": "Clay Street Unit (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAKeK",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAKeK"
+    },
+    {
+      "id": "a1983647ab87ca7b",
+      "date": "2027-02-27",
+      "end_date": null,
+      "name": "Heavy Darkwave: a Night of Darkwave, Synth Pop, & Heavy Metal",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave"
+      ],
+      "venue": "Thunderbird Lounge",
+      "address": "710 W Montecito Ave, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/heavy-darkwave-a-night-of-thunderbird-lounge-tickets/15065903?REFERRAL_ID=tmfeed",
+      "ticket_url": "https://www.ticketweb.com/event/heavy-darkwave-a-night-of-thunderbird-lounge-tickets/15065903?REFERRAL_ID=tmfeed"
+    },
+    {
+      "id": "6afa801592c400f6",
+      "date": "2027-02-27",
+      "end_date": null,
+      "name": "Skyline LA",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Ace * Mission Studios",
+      "address": "516 S Mission Rd, Los Angeles, USA",
+      "city": "Los Angeles",
+      "country": "USA",
+      "official_url": "https://on.fgtix.com/trk/nlBW",
+      "ticket_url": "https://on.fgtix.com/trk/nlBW"
+    },
+    {
+      "id": "59497a15293d6543",
+      "date": "2027-02-27",
+      "end_date": null,
+      "name": "Ventana / Deadly Apples",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "The Fox Den",
+      "address": "3814 Frankfort Ave, Louisville, USA",
+      "city": "Louisville",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/ventana-deadly-apples-the-fox-den-tickets/15010043",
+      "ticket_url": "https://www.ticketweb.com/event/ventana-deadly-apples-the-fox-den-tickets/15010043"
+    },
+    {
+      "id": "8b5f130ae79b5b6e",
+      "date": "2027-02-28",
+      "end_date": null,
+      "name": "Chelsea Cutler",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe_G4",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe_G4"
+    },
+    {
+      "id": "13f5d9c3582638ba",
+      "date": "2027-02-28",
+      "end_date": null,
+      "name": "Skyline LA",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Ace * Mission Studios",
+      "address": "516 S Mission Rd, Los Angeles, USA",
+      "city": "Los Angeles",
+      "country": "USA",
+      "official_url": "https://on.fgtix.com/trk/nlBW",
+      "ticket_url": "https://on.fgtix.com/trk/nlBW"
+    },
+    {
+      "id": "fc81f0573175f73c",
+      "date": "2027-03-01",
+      "end_date": null,
+      "name": "The Cassandra Complex",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Urban Spree",
+      "address": "Revaler Straße 99, 10245 Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.urbanspree.com/program/concerts/",
       "ticket_url": null
     },
     {
@@ -729,6 +2789,55 @@
       "ticket_url": null
     },
     {
+      "id": "ea89412828ba9bfd",
+      "date": "2027-03-03",
+      "end_date": null,
+      "name": "HAPPYDAZE",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Zerox",
+      "address": "48-52 Sandhill, Newcastle upon Tyne, UK",
+      "city": "Newcastle upon Tyne",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/happydaze-tickets-J1DXT3?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/happydaze-tickets-J1DXT3?ref=ticketmaster"
+    },
+    {
+      "id": "0bcba8c3b3ce9f27",
+      "date": "2027-03-04",
+      "end_date": null,
+      "name": "HMLTD",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Village Underground",
+      "address": "54 Holywell Lane, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/hmltd-tickets-TLYN19?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/hmltd-tickets-TLYN19?ref=ticketmaster"
+    },
+    {
+      "id": "b757ea3941ac1127",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Alienare",
+      "event_type": "spelning",
+      "genres": [
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Die Stadtmitte",
+      "address": "Die Stadtmitte, Karlsruhe, Germany",
+      "city": "Karlsruhe",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
       "id": "f3b659ba356693f8",
       "date": "2027-03-05",
       "end_date": null,
@@ -738,14 +2847,64 @@
         "goth",
         "industrial",
         "synth",
+        "synthpop",
         "synthrock"
       ],
       "venue": "Das Bett",
       "address": "Das Bett, Frankfurt, Germany",
       "city": "Frankfurt",
       "country": "Germany",
-      "official_url": "https://www.bett-frankfurt.de",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
+    },
+    {
+      "id": "03365353f2ff4518",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Peter Hook & The Light - EE + MERCH UPGRADE (No da acceso al evento)",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Pabellón del Palacio de los Deportes",
+      "address": "Av. Río Churubusco y Añil s/n Col. Granjas México, México, Mexico",
+      "city": "México",
+      "country": "Mexico",
+      "official_url": "https://www.ticketmaster.com.mx/peter-hook-the-light-ee-merch-mexico-05-03-2027/event/14006523D0DE5495",
+      "ticket_url": "https://www.ticketmaster.com.mx/peter-hook-the-light-ee-merch-mexico-05-03-2027/event/14006523D0DE5495"
+    },
+    {
+      "id": "ab4e1a54c4d3efa5",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Peter Hook and the Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Pabellón del Palacio de los Deportes",
+      "address": "Av. Río Churubusco y Añil s/n Col. Granjas México, México, Mexico",
+      "city": "México",
+      "country": "Mexico",
+      "official_url": "https://www.ticketmaster.com.mx/peter-hook-and-the-light-mexico-05-03-2027/event/14006514F9B332CA",
+      "ticket_url": "https://www.ticketmaster.com.mx/peter-hook-and-the-light-mexico-05-03-2027/event/14006514F9B332CA"
+    },
+    {
+      "id": "0a081704836910a7",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Zack Fox - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Mo3",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Mo3"
     },
     {
       "id": "ff2571b2df761cac",
@@ -762,7 +2921,7 @@
       "address": "MS Connexion, Mannheim, Germany",
       "city": "Mannheim",
       "country": "Germany",
-      "official_url": "https://www.msconnexion.com",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
     },
     {
@@ -781,7 +2940,91 @@
       "address": "MS Connexion, Mannheim, Germany",
       "city": "Mannheim",
       "country": "Germany",
-      "official_url": "https://www.msconnexion.com",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "09cd88ae2a47cc29",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "INSIDER TRADING plus SUPPORT",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Krakatoa",
+      "address": "2 Trinity Quay, Aberdeen, UK",
+      "city": "Aberdeen",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/insider-trading-plus-support-tickets-6YKH4P?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/insider-trading-plus-support-tickets-6YKH4P?ref=ticketmaster"
+    },
+    {
+      "id": "8eccb04ea95849e6",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "Blue October (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_-g",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_-g"
+    },
+    {
+      "id": "51374248beeb52f1",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "Bush Tetras, Gloorp, CS Cleaners",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Night Club 101",
+      "address": "101 Avenue A, New York, USA",
+      "city": "New York",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/bush-tetras-gloorp-cs-cleaners-night-club-101-tickets/15079613",
+      "ticket_url": "https://www.ticketweb.com/event/bush-tetras-gloorp-cs-cleaners-night-club-101-tickets/15079613"
+    },
+    {
+      "id": "5cd85b97268d2429",
+      "date": "2027-03-09",
+      "end_date": null,
+      "name": "VNV Nation - An Evening With",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Exit/In",
+      "address": "2208 Elliston Place, Nashville, USA",
+      "city": "Nashville",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/vnv-nation-an-exitin-tickets/14223024",
+      "ticket_url": "https://www.ticketweb.com/event/vnv-nation-an-exitin-tickets/14223024"
+    },
+    {
+      "id": "19caa36cab4b58bc",
+      "date": "2027-03-10",
+      "end_date": null,
+      "name": "The Chameleons",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Stockholm Venue",
+      "address": "Stockholm Venue, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
       "ticket_url": null
     },
     {
@@ -802,6 +3045,23 @@
       "ticket_url": null
     },
     {
+      "id": "ad1978a4e6dc103f",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "The Chameleons",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Göteborg Venue",
+      "address": "Göteborg Venue, Göteborg, Sweden",
+      "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
+      "ticket_url": null
+    },
+    {
       "id": "d7eef6f62d9693c3",
       "date": "2027-03-11",
       "end_date": null,
@@ -816,6 +3076,73 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
+      "ticket_url": null
+    },
+    {
+      "id": "46b55c61b59dce71",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "Carpenter Brut - The End Complete",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "Albert Hall",
+      "address": "Peter Street, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/carpenter-brut-the-end-complete-manchester-11-03-2027/event/1F006539B64C50D6",
+      "ticket_url": "https://www.ticketmaster.co.uk/carpenter-brut-the-end-complete-manchester-11-03-2027/event/1F006539B64C50D6"
+    },
+    {
+      "id": "83279f999ded5404",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "Diary Of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "56 Oswald Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/diary-of-dreams-tickets-T5WNM2?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/diary-of-dreams-tickets-T5WNM2?ref=ticketmaster"
+    },
+    {
+      "id": "0556b7643ad4db0d",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "The Saints of Sickness Tour - Ventana & Deadly Apples",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Ground Control",
+      "address": "1279 Queen St W, Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/the-saints-of-sickness-tour-ground-control-tickets/14992863",
+      "ticket_url": "https://www.ticketweb.ca/event/the-saints-of-sickness-tour-ground-control-tickets/14992863"
+    },
+    {
+      "id": "2b3af2bc1d8522e4",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "The Chameleons",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Malmö Venue",
+      "address": "Malmö Venue, Malmö, Sweden",
+      "city": "Malmö",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
       "ticket_url": null
     },
     {
@@ -836,6 +3163,197 @@
       "ticket_url": null
     },
     {
+      "id": "b4bc9cf64932b012",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "Diary Of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Corporation",
+      "address": "Trafalgar Court, Sheffield, UK",
+      "city": "Sheffield",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/diary-of-dreams-tickets-R90KYX?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/diary-of-dreams-tickets-R90KYX?ref=ticketmaster"
+    },
+    {
+      "id": "2066a11788ad7bb8",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "Happydaze",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Birmingham Flapper",
+      "address": "Kingston Row, Birmingham, UK",
+      "city": "Birmingham",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/happydaze-tickets-9PFS34?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/happydaze-tickets-9PFS34?ref=ticketmaster"
+    },
+    {
+      "id": "a7dbff804aa50cee",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "VNV Nation - An Evening With",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Culture Room",
+      "address": "3045 N Federal Hwy, Ft Lauderdale, USA",
+      "city": "Ft Lauderdale",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-ft-lauderdale-florida-03-12-2027/event/0D00634ED44B687E",
+      "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-ft-lauderdale-florida-03-12-2027/event/0D00634ED44B687E"
+    },
+    {
+      "id": "25c781bc71677425",
+      "date": "2027-03-13",
+      "end_date": null,
+      "name": "Diary Of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Nambucca",
+      "address": "596 Holloway Road, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/diary-of-dreams-tickets-MKRX2T?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/diary-of-dreams-tickets-MKRX2T?ref=ticketmaster"
+    },
+    {
+      "id": "b14107b6e4d08542",
+      "date": "2027-03-13",
+      "end_date": null,
+      "name": "Heyz (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZzat",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZzat"
+    },
+    {
+      "id": "0b991eb543fead03",
+      "date": "2027-03-13",
+      "end_date": null,
+      "name": "VNV Nation",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Orpheum Theatre - Tampa",
+      "address": "14802 N. Nebraska Avenue, Tampa, USA",
+      "city": "Tampa",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jv8S",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jv8S"
+    },
+    {
+      "id": "19a748c9bf95d26b",
+      "date": "2027-03-14",
+      "end_date": null,
+      "name": "VNV Nation",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Variety Playhouse",
+      "address": "1099 Euclid Ave Ne, Atlanta, USA",
+      "city": "Atlanta",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JvOo",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JvOo"
+    },
+    {
+      "id": "3c522ae96c116351",
+      "date": "2027-03-16",
+      "end_date": null,
+      "name": "Core. Presents: Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Saint Luke's",
+      "address": "17 Bain Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/core-presents-lebanon-hanover-tickets-TZF0LP?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/core-presents-lebanon-hanover-tickets-TZF0LP?ref=ticketmaster"
+    },
+    {
+      "id": "af2e26a7fdaa9497",
+      "date": "2027-03-16",
+      "end_date": null,
+      "name": "The Plot in You - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Ya9",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Ya9"
+    },
+    {
+      "id": "85a95dca56fcdce7",
+      "date": "2027-03-17",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Brudenell Social Club",
+      "address": "33 Queens Road, Leeds, UK",
+      "city": "Leeds",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/lebanon-hanover-tickets-HQW9XM?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/lebanon-hanover-tickets-HQW9XM?ref=ticketmaster"
+    },
+    {
+      "id": "d7b6a3e7fde4f9a2",
+      "date": "2027-03-17",
+      "end_date": null,
+      "name": "Michelle Branch: Everywhere And Back Again Tour - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvkbw",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvkbw"
+    },
+    {
       "id": "88d501ea2a52b7ff",
       "date": "2027-03-18",
       "end_date": null,
@@ -846,11 +3364,80 @@
         "synth"
       ],
       "venue": "Stora Klubben",
-      "address": "Järntorgsgatan 12–14, Göteborg",
+      "address": "Järntorgsgatan 12–14, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
       "ticket_url": null
+    },
+    {
+      "id": "f07d99a2f06096e4",
+      "date": "2027-03-18",
+      "end_date": null,
+      "name": "VIOLENT VICKIE, crimesididntcommit, alienobseverr",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Will's Pub",
+      "address": "1042 N Mills Ave, Orlando, USA",
+      "city": "Orlando",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/violent-vickie-crimesididntcommit-alienobseverr-wills-pub-tickets/14414464",
+      "ticket_url": "https://www.ticketweb.com/event/violent-vickie-crimesididntcommit-alienobseverr-wills-pub-tickets/14414464"
+    },
+    {
+      "id": "3a95f3988907a310",
+      "date": "2027-03-18",
+      "end_date": null,
+      "name": "VNV Nation",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Nile Theater",
+      "address": "105 West Main Street, Mesa, USA",
+      "city": "Mesa",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7qp8U",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7qp8U"
+    },
+    {
+      "id": "04b12c47b9d5296c",
+      "date": "2027-03-19",
+      "end_date": null,
+      "name": "Troyboi (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAfZY",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAfZY"
+    },
+    {
+      "id": "cb51a16f6b4feedb",
+      "date": "2027-03-19",
+      "end_date": null,
+      "name": "VNV Nation - An Evening With",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "House of Blues San Diego",
+      "address": "1055 5th Avenue, San Diego, USA",
+      "city": "San Diego",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-san-diego-california-03-19-2027/event/0A00634AB6C469D2",
+      "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-san-diego-california-03-19-2027/event/0A00634AB6C469D2"
     },
     {
       "id": "cad4ba7acd0c8147",
@@ -868,7 +3455,7 @@
       "address": "Turbinenhalle, Oberhausen, Germany",
       "city": "Oberhausen",
       "country": "Germany",
-      "official_url": "https://www.etropolis-festival.de",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
     },
     {
@@ -893,9 +3480,10 @@
       "id": "7c1661f5bc582f01",
       "date": "2027-03-20",
       "end_date": null,
-      "name": "Synthslaggan 2027: Karin Park, Menticide, Comfort Module, Nox Moderna",
+      "name": "Synthslaggan 2027 + Karin Park + Menticide + Comfort Module + Nox Moderna",
       "event_type": "festival",
       "genres": [
+        "ebm",
         "industrial",
         "synth",
         "synthpop"
@@ -908,6 +3496,40 @@
       "ticket_url": null
     },
     {
+      "id": "db0ecbcca864b827",
+      "date": "2027-03-20",
+      "end_date": null,
+      "name": "Disintegration: a Goth / Dark Wave Night",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Thunderbird Lounge",
+      "address": "710 W Montecito Ave, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/disintegration-a-goth-dark-thunderbird-lounge-tickets/15065963?REFERRAL_ID=tmfeed",
+      "ticket_url": "https://www.ticketweb.com/event/disintegration-a-goth-dark-thunderbird-lounge-tickets/15065963?REFERRAL_ID=tmfeed"
+    },
+    {
+      "id": "113b07a9605c84e7",
+      "date": "2027-03-20",
+      "end_date": null,
+      "name": "VNV Nation",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "The Belasco",
+      "address": "1050 South Hill Street, Los Angeles, USA",
+      "city": "Los Angeles",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/vnv-nation-los-angeles-california-03-20-2027/event/0900634AE6286D6D",
+      "ticket_url": "https://www.ticketmaster.com/vnv-nation-los-angeles-california-03-20-2027/event/0900634AE6286D6D"
+    },
+    {
       "id": "05618a21e0333618",
       "date": "2027-03-21",
       "end_date": null,
@@ -917,13 +3539,118 @@
         "darkwave",
         "ebm",
         "goth",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "Nachtleben",
       "address": "Nachtleben, Frankfurt, Germany",
       "city": "Frankfurt",
       "country": "Germany",
-      "official_url": "https://www.batschkapp.net",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "ccc1e5e94e4b5fbb",
+      "date": "2027-03-21",
+      "end_date": null,
+      "name": "VNV Nation - An Evening With",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "August Hall",
+      "address": "420 Mason St, San Francisco, USA",
+      "city": "San Francisco",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-san-francisco-california-03-21-2027/event/1C00634EC8F3AEF3",
+      "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-san-francisco-california-03-21-2027/event/1C00634EC8F3AEF3"
+    },
+    {
+      "id": "4c4ebe4cae8d6765",
+      "date": "2027-03-24",
+      "end_date": null,
+      "name": "ACTORS, Hallows, The Discussion",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Ritz",
+      "address": "400 S 1st St, San Jose, USA",
+      "city": "San Jose",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/actors-hallows-the-discussion-the-ritz-tickets/14403124",
+      "ticket_url": "https://www.ticketweb.com/event/actors-hallows-the-discussion-the-ritz-tickets/14403124"
+    },
+    {
+      "id": "547dd78f47f75f1b",
+      "date": "2027-03-24",
+      "end_date": null,
+      "name": "Chvrches - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAp_p",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAp_p"
+    },
+    {
+      "id": "b35928f8947b29b9",
+      "date": "2027-03-24",
+      "end_date": null,
+      "name": "VNV Nation - An Evening With",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Neptune Theatre",
+      "address": "1303 NE 45th Street, Seattle, USA",
+      "city": "Seattle",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-seattle-washington-03-24-2027/event/0F00634AD284799A",
+      "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-seattle-washington-03-24-2027/event/0F00634AD284799A"
+    },
+    {
+      "id": "bb600569a7a0ea06",
+      "date": "2027-03-25",
+      "end_date": null,
+      "name": "Noga Erez - 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8fb",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8fb"
+    },
+    {
+      "id": "ad0ff4be673e9f54",
+      "date": "2027-03-26",
+      "end_date": "2027-03-27",
+      "name": "My Secret Garden Synthfest 26/3",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Monument",
+      "address": "Monument, Gothenburg, Sweden",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "official_url": "https://www.monument031.com/event/my-secret-garden-synthfest-26-3/",
       "ticket_url": null
     },
     {
@@ -931,7 +3658,7 @@
       "date": "2027-03-26",
       "end_date": null,
       "name": "Påskmörker 3",
-      "event_type": "festival",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "goth",
@@ -944,6 +3671,77 @@
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-paskmorker-3/",
       "ticket_url": null
+    },
+    {
+      "id": "8c5c4b1b81787ce6",
+      "date": "2027-03-26",
+      "end_date": null,
+      "name": "VNV Nation",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "The Grand at The Complex - UT",
+      "address": "536 West 100 South, Salt Lake City, USA",
+      "city": "Salt Lake City",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PMZg",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PMZg"
+    },
+    {
+      "id": "53a09a65cd4d4457",
+      "date": "2027-03-27",
+      "end_date": "2027-03-28",
+      "name": "Dark East Festival",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "venue": "East Club",
+      "address": "East Club, Bischofswerda, Germany",
+      "city": "Bischofswerda",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "8dffa530d1b135a6",
+      "date": "2027-03-27",
+      "end_date": null,
+      "name": "Heavy Darkwave: a Night of Darkwave, Synth Pop, & Heavy Metal",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave"
+      ],
+      "venue": "Thunderbird Lounge",
+      "address": "710 W Montecito Ave, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/heavy-darkwave-a-night-of-thunderbird-lounge-tickets/15065913?REFERRAL_ID=tmfeed",
+      "ticket_url": "https://www.ticketweb.com/event/heavy-darkwave-a-night-of-thunderbird-lounge-tickets/15065913?REFERRAL_ID=tmfeed"
+    },
+    {
+      "id": "9a80339f0bc9e4bd",
+      "date": "2027-03-27",
+      "end_date": null,
+      "name": "VNV Nation",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Oriental Theatre-CO",
+      "address": "4335 W. 44th Ave., Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jv8M",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jv8M"
     },
     {
       "id": "c1d172a63d74e0f7",
@@ -963,6 +3761,59 @@
       "ticket_url": null
     },
     {
+      "id": "63034c9938a6e46c",
+      "date": "2027-03-29",
+      "end_date": null,
+      "name": "Dashboard Confessional - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk83",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk83"
+    },
+    {
+      "id": "cea7c82d009e0e08",
+      "date": "2027-03-29",
+      "end_date": null,
+      "name": "VNV Nation",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Slowdown",
+      "address": "729 N. 14th Street, Omaha, USA",
+      "city": "Omaha",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7q0ef",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7q0ef"
+    },
+    {
+      "id": "1b4ddd4d6f16aa9d",
+      "date": "2027-03-30",
+      "end_date": null,
+      "name": "VNV Nation - Ages 18+",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Amsterdam Bar & Hall",
+      "address": "6 W 6th St, St. Paul, USA",
+      "city": "St. Paul",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZvU",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZvU"
+    },
+    {
       "id": "9a759341c837d334",
       "date": "2027-04-01",
       "end_date": null,
@@ -977,8 +3828,26 @@
       "address": "Das Bett, Frankfurt, Germany",
       "city": "Frankfurt",
       "country": "Germany",
-      "official_url": "https://www.bett-club.de",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
+    },
+    {
+      "id": "eff90dd34588049c",
+      "date": "2027-04-01",
+      "end_date": null,
+      "name": "VNV Nation (18 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Metro",
+      "address": "3730 N. Clark St., Chicago, USA",
+      "city": "Chicago",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PUPM",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PUPM"
     },
     {
       "id": "9c8a8555b3fc9c53",
@@ -995,8 +3864,448 @@
       "address": "Karlstorbahnhof, Heidelberg, Germany",
       "city": "Heidelberg",
       "country": "Germany",
-      "official_url": "https://www.karlstorbahnhof.de",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
+    },
+    {
+      "id": "eeee519bfc9d31e9",
+      "date": "2027-04-02",
+      "end_date": null,
+      "name": "VNV Nation - An Evening With",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Saint Andrew's Hall",
+      "address": "431 E Congress St, Detroit, USA",
+      "city": "Detroit",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-detroit-michigan-04-02-2027/event/08006349A26A1BA2",
+      "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-detroit-michigan-04-02-2027/event/08006349A26A1BA2"
+    },
+    {
+      "id": "caff2642fd11b05a",
+      "date": "2027-04-03",
+      "end_date": null,
+      "name": "Tiffany Day (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAOFt",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAOFt"
+    },
+    {
+      "id": "a116bc7e0ffc3061",
+      "date": "2027-04-03",
+      "end_date": null,
+      "name": "VNV Nation - An Evening With",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "House of Blues Cleveland",
+      "address": "308 Euclid Avenue, Cleveland, USA",
+      "city": "Cleveland",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-cleveland-ohio-04-03-2027/event/0500634932B88EC7",
+      "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-cleveland-ohio-04-03-2027/event/0500634932B88EC7"
+    },
+    {
+      "id": "cec2c3e2472aedc4",
+      "date": "2027-04-04",
+      "end_date": null,
+      "name": "VNV Nation - An Evening With",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "The Danforth Music Hall",
+      "address": "147 Danforth Ave., Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "https://www.ticketmaster.ca/vnv-nation-an-evening-with-toronto-ontario-04-04-2027/event/1000634D26306DF2",
+      "ticket_url": "https://www.ticketmaster.ca/vnv-nation-an-evening-with-toronto-ontario-04-04-2027/event/1000634D26306DF2"
+    },
+    {
+      "id": "2ea473014740611f",
+      "date": "2027-04-05",
+      "end_date": null,
+      "name": "Iceage",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Independent",
+      "address": "628 Divisadero St, San Francisco, USA",
+      "city": "San Francisco",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/iceage-the-independent-tickets/15021433",
+      "ticket_url": "https://www.ticketweb.com/event/iceage-the-independent-tickets/15021433"
+    },
+    {
+      "id": "c6881d70023653b3",
+      "date": "2027-04-06",
+      "end_date": null,
+      "name": "VNV Nation",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Théâtre Beanfield",
+      "address": "2490 Rue Notre-Dame Ouest, Montreal, Canada",
+      "city": "Montreal",
+      "country": "Canada",
+      "official_url": "https://www.ticketmaster.ca/vnv-nation-montreal-quebec-04-06-2027/event/3100634ADE4D87A9",
+      "ticket_url": "https://www.ticketmaster.ca/vnv-nation-montreal-quebec-04-06-2027/event/3100634ADE4D87A9"
+    },
+    {
+      "id": "013cdb9155317401",
+      "date": "2027-04-06",
+      "end_date": null,
+      "name": "Ministry - Hate To Go, Goodbye Europe 2027",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "O2 Victoria Warehouse Manchester",
+      "address": "Trafford Wharf Road, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/ministry-hate-to-go-goodbye-europe-manchester-06-04-2027/event/3E0064F4AE5816FE",
+      "ticket_url": "https://www.ticketmaster.co.uk/ministry-hate-to-go-goodbye-europe-manchester-06-04-2027/event/3E0064F4AE5816FE"
+    },
+    {
+      "id": "cbab7b2714f28970",
+      "date": "2027-04-07",
+      "end_date": null,
+      "name": "Ministry | Hate To Go - Goodbye Europe 2027",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "3Olympia Theatre",
+      "address": "73 Dame Street, Dublin, Ireland",
+      "city": "Dublin",
+      "country": "Ireland",
+      "official_url": "https://www.ticketmaster.ie/ministry-hate-to-go-goodbye-europe-dublin-07-04-2027/event/180064EFA6E212C0",
+      "ticket_url": "https://www.ticketmaster.ie/ministry-hate-to-go-goodbye-europe-dublin-07-04-2027/event/180064EFA6E212C0"
+    },
+    {
+      "id": "2e55882bff437b8c",
+      "date": "2027-04-07",
+      "end_date": null,
+      "name": "An Evening With VNV Nation (18+)",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Paradise Rock Club presented by Citizens",
+      "address": "967 Commonwealth Avenue, Boston, USA",
+      "city": "Boston",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/an-evening-with-vnv-nation-18-boston-massachusetts-04-07-2027/event/0100634DED91D53E",
+      "ticket_url": "https://www.ticketmaster.com/an-evening-with-vnv-nation-18-boston-massachusetts-04-07-2027/event/0100634DED91D53E"
+    },
+    {
+      "id": "ece981e60fe6b7d8",
+      "date": "2027-04-08",
+      "end_date": null,
+      "name": "Iceage",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Thalia Hall",
+      "address": "1807 S Allport St, Chicago, USA",
+      "city": "Chicago",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/iceage-thalia-hall-tickets/15014423",
+      "ticket_url": "https://www.ticketweb.com/event/iceage-thalia-hall-tickets/15014423"
+    },
+    {
+      "id": "7150f301f65a9b45",
+      "date": "2027-04-09",
+      "end_date": null,
+      "name": "Nothing But Thieves (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70g46",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70g46"
+    },
+    {
+      "id": "2241bde069ab8db7",
+      "date": "2027-04-09",
+      "end_date": null,
+      "name": "VNV Nation - An Evening With",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Warsaw",
+      "address": "261 Driggs Ave, Brooklyn, USA",
+      "city": "Brooklyn",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-brooklyn-new-york-04-09-2027/event/0000634E930E3E33",
+      "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-brooklyn-new-york-04-09-2027/event/0000634E930E3E33"
+    },
+    {
+      "id": "67ead23813c1117d",
+      "date": "2027-04-10",
+      "end_date": null,
+      "name": "Iceage",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Lee's Palace",
+      "address": "529 Bloor Street West, Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/iceage-lees-palace-tickets/15019353",
+      "ticket_url": "https://www.ticketweb.ca/event/iceage-lees-palace-tickets/15019353"
+    },
+    {
+      "id": "774e1cf180553e48",
+      "date": "2027-04-10",
+      "end_date": null,
+      "name": "Ministry: Hate To Go - Goodbye Europe 2027",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Troxy",
+      "address": "490 Commercial Road, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/ministry-hate-to-go-goodbye-europe-london-10-04-2027/event/3E0064F5E48E203A",
+      "ticket_url": "https://www.ticketmaster.co.uk/ministry-hate-to-go-goodbye-europe-london-10-04-2027/event/3E0064F5E48E203A"
+    },
+    {
+      "id": "ac490d8d0477acfe",
+      "date": "2027-04-10",
+      "end_date": null,
+      "name": "Dark Spring Boston Festival",
+      "event_type": "festival",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Middle East - Upstairs",
+      "address": "472 Massachusetts Ave, Cambridge, USA",
+      "city": "Cambridge",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/dark-spring-boston-festival-middle-east-upstairs-tickets/14360454",
+      "ticket_url": "https://www.ticketweb.com/event/dark-spring-boston-festival-middle-east-upstairs-tickets/14360454"
+    },
+    {
+      "id": "32876965dfd45e92",
+      "date": "2027-04-10",
+      "end_date": null,
+      "name": "S.Y.N. (SVDDEN DEATH, YVM3, NIMDA) - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7zAO",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7zAO"
+    },
+    {
+      "id": "0c1609a94f63a856",
+      "date": "2027-04-10",
+      "end_date": null,
+      "name": "Strange Boutique, Cemetery Sex",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Nikki Lopez Philly",
+      "address": "304 South St, Philadelphia, USA",
+      "city": "Philadelphia",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/strange-boutique-cemetery-sex-nikki-lopez-philly-tickets/15089433",
+      "ticket_url": "https://www.ticketweb.com/event/strange-boutique-cemetery-sex-nikki-lopez-philly-tickets/15089433"
+    },
+    {
+      "id": "48b61c680e42712c",
+      "date": "2027-04-10",
+      "end_date": null,
+      "name": "VNV Nation - An Evening With",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Baltimore Soundstage",
+      "address": "124 Market Place, Baltimore, USA",
+      "city": "Baltimore",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-baltimore-maryland-04-10-2027/event/1500634AEE79A4F0",
+      "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-baltimore-maryland-04-10-2027/event/1500634AEE79A4F0"
+    },
+    {
+      "id": "deb3bdcca76f2e19",
+      "date": "2027-04-11",
+      "end_date": null,
+      "name": "Rescheduled - An Evening with VNV Nation",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "synthpop"
+      ],
+      "venue": "Mr Smalls Theatre",
+      "address": "400 Lincoln Ave, Millvale, USA",
+      "city": "Millvale",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/rescheduled-an-evening-mr-smalls-theatre-tickets/14609973",
+      "ticket_url": "https://www.ticketweb.com/event/rescheduled-an-evening-mr-smalls-theatre-tickets/14609973"
+    },
+    {
+      "id": "fe79e493648af498",
+      "date": "2027-04-12",
+      "end_date": null,
+      "name": "Aesthertic Perfection - Ages 21+",
+      "event_type": "spelning",
+      "genres": [
+        "aggrotech",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "El Corazon",
+      "address": "109 Eastlake Avenue East, Seattle, USA",
+      "city": "Seattle",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA79u6",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA79u6"
+    },
+    {
+      "id": "3726dab26e62034d",
+      "date": "2027-04-13",
+      "end_date": null,
+      "name": "Dave Formula & Noko",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Brudenell Social Club",
+      "address": "33 Queens Road, Leeds, UK",
+      "city": "Leeds",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/dave-formula-noko-tickets-K56R2V?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/dave-formula-noko-tickets-K56R2V?ref=ticketmaster"
+    },
+    {
+      "id": "37c126a7b8e39214",
+      "date": "2027-04-14",
+      "end_date": null,
+      "name": "Dave Formula & Noko",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Oran Mor",
+      "address": "Byres Road, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/dave-formula-noko-tickets-LK934B?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/dave-formula-noko-tickets-LK934B?ref=ticketmaster"
+    },
+    {
+      "id": "1545979f108c0977",
+      "date": "2027-04-14",
+      "end_date": null,
+      "name": "Slate",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The George Tavern",
+      "address": "373 Commercial Road, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/slate-tickets-3P5CQY?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/slate-tickets-3P5CQY?ref=ticketmaster"
+    },
+    {
+      "id": "3673d84840a70a9f",
+      "date": "2027-04-14",
+      "end_date": null,
+      "name": "Powerman 5000, Aesthetic Perfection, A Killer's Confession",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "The BrickWorks",
+      "address": "191 E 2nd Street, Chico, USA",
+      "city": "Chico",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-the-brickworks-tickets/15067533",
+      "ticket_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-the-brickworks-tickets/15067533"
+    },
+    {
+      "id": "5421364246879540",
+      "date": "2027-04-15",
+      "end_date": null,
+      "name": "Powerman 5000, Aesthetic Perfection, A Killer's Confession",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Cargo Concert Hall",
+      "address": "255 North Virginia Street, Reno, USA",
+      "city": "Reno",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-cargo-concert-hall-tickets/15067643",
+      "ticket_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-cargo-concert-hall-tickets/15067643"
+    },
+    {
+      "id": "3e50e5c0455622d9",
+      "date": "2027-04-15",
+      "end_date": "2027-04-17",
+      "name": "Priest, Julien-K, Aeternum",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/julien-k-priest-aeternum-whisky-a-go-go-tickets/15056893",
+      "ticket_url": "https://www.ticketweb.com/event/julien-k-priest-aeternum-whisky-a-go-go-tickets/15056893"
     },
     {
       "id": "f0fde1e0696a842f",
@@ -1023,13 +4332,15 @@
       "name": "Dark Malta Festival",
       "event_type": "festival",
       "genres": [
+        "ebm",
         "goth",
         "gothic",
         "industrial",
-        "metal"
+        "metal",
+        "synthpop"
       ],
       "venue": "Gianpula Main Room",
-      "address": "Gianpula Main Room, Zebbug, Malta",
+      "address": "L/O Zebbug, Malta",
       "city": "Zebbug",
       "country": "Malta",
       "official_url": "https://darkmaltafestival.com/",
@@ -1054,10 +4365,196 @@
       "ticket_url": "https://www.deinetickets.de/shop/dmf/"
     },
     {
+      "id": "cc41eaa8a4f95bc6",
+      "date": "2027-04-16",
+      "end_date": null,
+      "name": "The Mission - 40th Anniversary Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "The Limelight 1",
+      "address": "17, Ormeau Avenue, Belfast, UK",
+      "city": "Belfast",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.ie/the-mission-40th-anniversary-tour-belfast-16-04-2027/event/3800656592AA184E",
+      "ticket_url": "https://www.ticketmaster.ie/the-mission-40th-anniversary-tour-belfast-16-04-2027/event/3800656592AA184E"
+    },
+    {
+      "id": "85c11b62bd74d6ae",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "The Mission",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "The Academy",
+      "address": "57 Middle Abbey Street, Dublin, Ireland",
+      "city": "Dublin",
+      "country": "Ireland",
+      "official_url": "https://www.ticketmaster.ie/the-mission-dublin-17-04-2027/event/18006563DE2E5EB0",
+      "ticket_url": "https://www.ticketmaster.ie/the-mission-dublin-17-04-2027/event/18006563DE2E5EB0"
+    },
+    {
+      "id": "bd5cc103cbb9fb02",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "Charley Crockett (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA--I",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA--I"
+    },
+    {
+      "id": "4564573ea3bb73c2",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "Powerman 5000 w/ Aesthetic Perfection",
+      "event_type": "spelning",
+      "genres": [
+        "aggrotech",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Goldfield Trading Post - Roseville",
+      "address": "238 vernon, St., Roseville, USA",
+      "city": "Roseville",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAepfo",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAepfo"
+    },
+    {
+      "id": "4ac690c8727f344c",
+      "date": "2027-04-18",
+      "end_date": null,
+      "name": "The Mission",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "O2 Academy Liverpool",
+      "address": "11-13 Hotham Street, Liverpool, UK",
+      "city": "Liverpool",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/the-mission-liverpool-18-04-2027/event/3E0065649DB23F22",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-mission-liverpool-18-04-2027/event/3E0065649DB23F22"
+    },
+    {
+      "id": "99922c265845b0ed",
+      "date": "2027-04-20",
+      "end_date": null,
+      "name": "The Mission",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Galvanizers SWG3",
+      "address": "100 Eastvale Place, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/the-mission-glasgow-20-04-2027/event/3600656396564599",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-mission-glasgow-20-04-2027/event/3600656396564599"
+    },
+    {
+      "id": "bb2c8ba248c09554",
+      "date": "2027-04-21",
+      "end_date": null,
+      "name": "MINISTRY, DIE KRUPPS",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Forum Karlín",
+      "address": "Pernerova 51, Praha 8, Czech Republic",
+      "city": "Praha 8",
+      "country": "Czech Republic",
+      "official_url": "https://www.ticketmaster.cz/event/ministry-die-krupps-tickets/1298738554?language=en-us",
+      "ticket_url": "https://www.ticketmaster.cz/event/ministry-die-krupps-tickets/1298738554?language=en-us"
+    },
+    {
+      "id": "913be54210ded4a5",
+      "date": "2027-04-21",
+      "end_date": null,
+      "name": "The Mission",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "O2 Academy Leeds",
+      "address": "55 Cookridge Street, Leeds, UK",
+      "city": "Leeds",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/the-mission-leeds-21-04-2027/event/3E006565B32F4A56",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-mission-leeds-21-04-2027/event/3E006565B32F4A56"
+    },
+    {
+      "id": "6788ca35addc2b4e",
+      "date": "2027-04-22",
+      "end_date": null,
+      "name": "LIZZIE & THE BANSHEES (Siouxsie & The Banshees Tribute)",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Fulford Arms",
+      "address": "121 Fulford Road, York, UK",
+      "city": "York",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-8GVPBL?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-8GVPBL?ref=ticketmaster"
+    },
+    {
+      "id": "b77d72baa8d28d08",
+      "date": "2027-04-22",
+      "end_date": null,
+      "name": "Slate",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "McChuills",
+      "address": "40 High Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/slate-tickets-3JCL1T?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/slate-tickets-3JCL1T?ref=ticketmaster"
+    },
+    {
+      "id": "60c66910ba28d930",
+      "date": "2027-04-22",
+      "end_date": null,
+      "name": "HUM - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7sja",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7sja"
+    },
+    {
       "id": "bffc0a5db68403d2",
       "date": "2027-04-23",
       "end_date": null,
-      "name": "Black Doldrums, Aethereals",
+      "name": "Black Doldrums + Aethereals",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -1070,6 +4567,72 @@
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-black-doldrums-aethereals/",
       "ticket_url": null
+    },
+    {
+      "id": "2be918efbda46b7b",
+      "date": "2027-04-23",
+      "end_date": null,
+      "name": "LIZZIE & THE BANSHEES (Siouxsie & The Banshees Tribute)",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Brighton Prince Albert",
+      "address": "48 Trafalgar Street, Brighton, UK",
+      "city": "Brighton",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-FGBP5Y?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-FGBP5Y?ref=ticketmaster"
+    },
+    {
+      "id": "27628c580dd64172",
+      "date": "2027-04-23",
+      "end_date": null,
+      "name": "The Mission",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Rock City",
+      "address": "8 Talbot St., Nottingham, UK",
+      "city": "Nottingham",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/the-mission-nottingham-23-04-2027/event/1F006565CDF56A20",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-mission-nottingham-23-04-2027/event/1F006565CDF56A20"
+    },
+    {
+      "id": "33f68167ce48699f",
+      "date": "2027-04-23",
+      "end_date": null,
+      "name": "Priest + Julien-K + Aeternum",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "The Pyramid Scheme",
+      "address": "68 Commerce, Grand Rapids, USA",
+      "city": "Grand Rapids",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/priest-julien-k-the-pyramid-scheme-tickets/14439844",
+      "ticket_url": "https://www.ticketweb.com/event/priest-julien-k-the-pyramid-scheme-tickets/14439844"
+    },
+    {
+      "id": "f34d4cade26aff68",
+      "date": "2027-04-23",
+      "end_date": null,
+      "name": "The Interrupters",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAevZU",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAevZU"
     },
     {
       "id": "c7e24101a486fe47",
@@ -1089,6 +4652,967 @@
       "ticket_url": null
     },
     {
+      "id": "1251a9d1cc70f481",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "SK8PRK",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Treffpunkt Neu-Isenburg",
+      "address": "Bahnhofstrasse 50, Neu-Isenburg, Germany",
+      "city": "Neu-Isenburg",
+      "country": "Germany",
+      "official_url": "https://www.universe.com/events/sk8prk-tickets-VKPCTD?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/sk8prk-tickets-VKPCTD?ref=ticketmaster"
+    },
+    {
+      "id": "17df4d79dacac58d",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "Slate",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "YES Basement",
+      "address": "38 Charles Street, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/slate-tickets-29WJ8N?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/slate-tickets-29WJ8N?ref=ticketmaster"
+    },
+    {
+      "id": "c8ce1d64be610372",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "Gurriers",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Independent",
+      "address": "628 Divisadero St, San Francisco, USA",
+      "city": "San Francisco",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/gurriers-the-independent-tickets/14409704",
+      "ticket_url": "https://www.ticketweb.com/event/gurriers-the-independent-tickets/14409704"
+    },
+    {
+      "id": "14d93583a3613c75",
+      "date": "2027-04-26",
+      "end_date": null,
+      "name": "Ministry - Hate To Go – Goodbye Europe 2027",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "København S",
+      "address": "Øresundsvej 6, København S, Denmark",
+      "city": "København S",
+      "country": "Denmark",
+      "official_url": "https://www.ticketmaster.dk/event/ministry-hate-to-go--goodbye-europe-2027-tickets/1196569191?language=en-us",
+      "ticket_url": "https://www.ticketmaster.dk/event/ministry-hate-to-go--goodbye-europe-2027-tickets/1196569191?language=en-us"
+    },
+    {
+      "id": "24bdabdb3809d256",
+      "date": "2027-04-26",
+      "end_date": null,
+      "name": "GURRIERS",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Chop Suey",
+      "address": "1325 E Madison St., Seattle, USA",
+      "city": "Seattle",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/gurriers-chop-suey-tickets/14402374",
+      "ticket_url": "https://www.ticketweb.com/event/gurriers-chop-suey-tickets/14402374"
+    },
+    {
+      "id": "aa1bbc86a47df521",
+      "date": "2027-04-28",
+      "end_date": null,
+      "name": "Powerman 5000, Aesthetic Perfection, Caster Valor",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "The Foundry",
+      "address": "4256 Pearl Road, Cleveland, USA",
+      "city": "Cleveland",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-caster-the-foundry-tickets/15092903",
+      "ticket_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-caster-the-foundry-tickets/15092903"
+    },
+    {
+      "id": "28db7c9d22beb2a2",
+      "date": "2027-04-30",
+      "end_date": null,
+      "name": "ACTORS",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Foufounes Electriques",
+      "address": "87 rue Sainte-Catherine Est, Montreal, Canada",
+      "city": "Montreal",
+      "country": "Canada",
+      "official_url": "https://www.universe.com/events/actors-tickets-90FQT1?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/actors-tickets-90FQT1?ref=ticketmaster"
+    },
+    {
+      "id": "572ffa4df58a528e",
+      "date": "2027-04-30",
+      "end_date": "2027-05-01",
+      "name": "Denn Die Todten Reiten Schnell",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Reithalle",
+      "address": "Reithalle, Dresden, Germany",
+      "city": "Dresden",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "34d411038af97cd3",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Hexentanz Festival",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "folk-rock",
+        "goth"
+      ],
+      "venue": "Burg Lichtenberg",
+      "address": "Burg Lichtenberg, Thallichtenberg, Germany",
+      "city": "Thallichtenberg",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "c4e6eb3d05b713b9",
+      "date": "2027-04-30",
+      "end_date": null,
+      "name": "Powerman 5000",
+      "event_type": "spelning",
+      "genres": [
+        "aggrotech",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Reverb",
+      "address": "1402 N. 9th St, Reading, USA",
+      "city": "Reading",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/powerman-5000-reading-pennsylvania-04-30-2027/event/0200652A336E7083",
+      "ticket_url": "https://www.ticketmaster.com/powerman-5000-reading-pennsylvania-04-30-2027/event/0200652A336E7083"
+    },
+    {
+      "id": "ba68d4f0a692af6b",
+      "date": "2027-05-01",
+      "end_date": "2027-05-02",
+      "name": "Blackpool: Indie By the Sea - Weekend",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Blackpool Winter Gardens",
+      "address": "Church Street, Blackpool, UK",
+      "city": "Blackpool",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/blackpool-indie-by-the-sea-weekend-blackpool-01-05-2027/event/1F00650CE6976EB0",
+      "ticket_url": "https://www.ticketmaster.co.uk/blackpool-indie-by-the-sea-weekend-blackpool-01-05-2027/event/1F00650CE6976EB0"
+    },
+    {
+      "id": "5304d2846dccf9a7",
+      "date": "2027-05-02",
+      "end_date": null,
+      "name": "Priest, Julien-K, Aeternum",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "The Foundry",
+      "address": "4256 Pearl Road, Cleveland, USA",
+      "city": "Cleveland",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/priest-julien-k-aeternum-the-foundry-tickets/15073423",
+      "ticket_url": "https://www.ticketweb.com/event/priest-julien-k-aeternum-the-foundry-tickets/15073423"
+    },
+    {
+      "id": "99be462c603990bf",
+      "date": "2027-05-06",
+      "end_date": "2027-05-08",
+      "name": "Out Of Line Weekender",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Astra Kulturhaus",
+      "address": "Astra Kulturhaus, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "c9f72362da4830a9",
+      "date": "2027-05-06",
+      "end_date": null,
+      "name": "Simple Minds",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "The O2",
+      "address": "Peninsula Square, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/simple-minds-london-06-05-2027/event/3500652292F75B9E",
+      "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-london-06-05-2027/event/3500652292F75B9E"
+    },
+    {
+      "id": "778dfdb1cfddc2ab",
+      "date": "2027-05-06",
+      "end_date": null,
+      "name": "Welcome to Rockville",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Daytona International Speedway",
+      "address": "1801 W International Blvd, Daytona Beach, USA",
+      "city": "Daytona Beach",
+      "country": "USA",
+      "official_url": "https://on.fgtix.com/trk/4zUoc",
+      "ticket_url": "https://on.fgtix.com/trk/4zUoc"
+    },
+    {
+      "id": "d7c08656327ec181",
+      "date": "2027-05-08",
+      "end_date": null,
+      "name": "Rroyce",
+      "event_type": "spelning",
+      "genres": [
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Das Bett",
+      "address": "Das Bett, Frankfurt, Germany",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "241cef5bfd8fbdeb",
+      "date": "2027-05-08",
+      "end_date": null,
+      "name": "LIZZIE & THE BANSHEES (Siouxsie & The Banshees Tribute)",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "La Belle Angèle",
+      "address": "Hastie's Close, Edinburgh, UK",
+      "city": "Edinburgh",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-2SDJHR?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-2SDJHR?ref=ticketmaster"
+    },
+    {
+      "id": "62b3dac66b423cd1",
+      "date": "2027-05-08",
+      "end_date": null,
+      "name": "Simple Minds",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "Utilita Arena Birmingham",
+      "address": "King Edwards Road, Birmingham, UK",
+      "city": "Birmingham",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/simple-minds-birmingham-08-05-2027/event/2300652293155BA2",
+      "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-birmingham-08-05-2027/event/2300652293155BA2"
+    },
+    {
+      "id": "95f14c6a973f2c26",
+      "date": "2027-05-08",
+      "end_date": null,
+      "name": "Welcome to Rockville",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "Daytona International Speedway",
+      "address": "1801 W International Blvd, Daytona Beach, USA",
+      "city": "Daytona Beach",
+      "country": "USA",
+      "official_url": "https://on.fgtix.com/trk/4zUoc",
+      "ticket_url": "https://on.fgtix.com/trk/4zUoc"
+    },
+    {
+      "id": "db3c8a35211f29ff",
+      "date": "2027-05-10",
+      "end_date": null,
+      "name": "Simple Minds",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "Motorpoint Arena Nottingham",
+      "address": "At the National Ice Centre, Bolero Square, Nottingham, UK",
+      "city": "Nottingham",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/simple-minds-nottingham-10-05-2027/event/3500652293295C0A",
+      "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-nottingham-10-05-2027/event/3500652293295C0A"
+    },
+    {
+      "id": "67b3ddef62467e71",
+      "date": "2027-05-11",
+      "end_date": null,
+      "name": "Simple Minds",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "Leeds First Direct Bank Arena",
+      "address": "Clay Pit Lane, Leeds, UK",
+      "city": "Leeds",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/simple-minds-leeds-11-05-2027/event/1F00652293431A17",
+      "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-leeds-11-05-2027/event/1F00652293431A17"
+    },
+    {
+      "id": "f726aa5d5e8ae28c",
+      "date": "2027-05-13",
+      "end_date": null,
+      "name": "Simple Minds",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "Utilita Arena Newcastle",
+      "address": "Arena Way, Newcastle Upon Tyne, UK",
+      "city": "Newcastle Upon Tyne",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/simple-minds-newcastle-upon-tyne-13-05-2027/event/1F00652293541A38",
+      "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-newcastle-upon-tyne-13-05-2027/event/1F00652293541A38"
+    },
+    {
+      "id": "1442e35bc8748653",
+      "date": "2027-05-13",
+      "end_date": null,
+      "name": "The Chameleons, Rosegarden Funeral Party",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Pappy & Harriet's",
+      "address": "53688 Pioneertown Road, Pioneertown, USA",
+      "city": "Pioneertown",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/the-chameleons-rosegarden-funeral-party-pappy-harriets-tickets/14428194",
+      "ticket_url": "https://www.ticketweb.com/event/the-chameleons-rosegarden-funeral-party-pappy-harriets-tickets/14428194"
+    },
+    {
+      "id": "f74894ecefa5c116",
+      "date": "2027-05-14",
+      "end_date": "2027-05-17",
+      "name": "Wave Gotik Treffen",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "diverse",
+      "address": "diverse, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "7327139c084ba8ba",
+      "date": "2027-05-14",
+      "end_date": null,
+      "name": "Simple Minds",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "OVO Hydro",
+      "address": "Exhibition Way, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/simple-minds-glasgow-14-05-2027/event/36006522E48BBBD0",
+      "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-glasgow-14-05-2027/event/36006522E48BBBD0"
+    },
+    {
+      "id": "8a46b3997addad8f",
+      "date": "2027-05-14",
+      "end_date": null,
+      "name": "Venue Premium - Simple Minds",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "OVO Hydro",
+      "address": "Exhibition Way, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/venue-premium-simple-minds-glasgow-14-05-2027/event/36006527FE5B9FF5",
+      "ticket_url": "https://www.ticketmaster.co.uk/venue-premium-simple-minds-glasgow-14-05-2027/event/36006527FE5B9FF5"
+    },
+    {
+      "id": "af8fd00cbf512bf9",
+      "date": "2027-05-14",
+      "end_date": null,
+      "name": "Interpol - North America Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "BMO Stadium",
+      "address": "3939 S. Figueroa St, Los Angeles, USA",
+      "city": "Los Angeles",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/interpol-north-america-tour-2027-los-angeles-california-05-14-2027/event/0A00656DD13BEDB6",
+      "ticket_url": "https://www.ticketmaster.com/interpol-north-america-tour-2027-los-angeles-california-05-14-2027/event/0A00656DD13BEDB6"
+    },
+    {
+      "id": "7b339860e77df840",
+      "date": "2027-05-15",
+      "end_date": null,
+      "name": "Simple Minds",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "OVO Hydro",
+      "address": "Exhibition Way, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/simple-minds-glasgow-15-05-2027/event/36006528DCC6B22E",
+      "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-glasgow-15-05-2027/event/36006528DCC6B22E"
+    },
+    {
+      "id": "e62346169cae22c8",
+      "date": "2027-05-15",
+      "end_date": null,
+      "name": "Venue Premium - Simple Minds",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "OVO Hydro",
+      "address": "Exhibition Way, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/venue-premium-simple-minds-glasgow-15-05-2027/event/36006528E0EBB6EE",
+      "ticket_url": "https://www.ticketmaster.co.uk/venue-premium-simple-minds-glasgow-15-05-2027/event/36006528E0EBB6EE"
+    },
+    {
+      "id": "1f1ecc81039360ae",
+      "date": "2027-05-15",
+      "end_date": null,
+      "name": "Sonic Temple Art + Music Festival",
+      "event_type": "festival",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "Historic Crew Stadium",
+      "address": "One Black & Gold Boulevard, Columbus, USA",
+      "city": "Columbus",
+      "country": "USA",
+      "official_url": "https://on.fgtix.com/trk/cAUoc",
+      "ticket_url": "https://on.fgtix.com/trk/cAUoc"
+    },
+    {
+      "id": "fe3e0668d4cc84b5",
+      "date": "2027-05-17",
+      "end_date": null,
+      "name": "Simple Minds",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "3Arena",
+      "address": "East Link Bridge, Dublin, Ireland",
+      "city": "Dublin",
+      "country": "Ireland",
+      "official_url": "https://www.ticketmaster.ie/simple-minds-dublin-17-05-2027/event/180065199F046D8E",
+      "ticket_url": "https://www.ticketmaster.ie/simple-minds-dublin-17-05-2027/event/180065199F046D8E"
+    },
+    {
+      "id": "5b14e5773d451acf",
+      "date": "2027-05-18",
+      "end_date": null,
+      "name": "Powerman 5000, A Killer's Confession, Aesthetic Perfection",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "The Liberty",
+      "address": "312 N Virginia Ave, Roswell, USA",
+      "city": "Roswell",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/powerman-5000-a-killers-confession-the-liberty-tickets/14324954",
+      "ticket_url": "https://www.ticketweb.com/event/powerman-5000-a-killers-confession-the-liberty-tickets/14324954"
+    },
+    {
+      "id": "04da074a95addc40",
+      "date": "2027-05-19",
+      "end_date": null,
+      "name": "Powerman 5000",
+      "event_type": "spelning",
+      "genres": [
+        "aggrotech",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Marquee Theatre",
+      "address": "730 N. Mill Ave, Tempe, USA",
+      "city": "Tempe",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/powerman-5000-tempe-arizona-05-19-2027/event/1900652FBAAC7FC9",
+      "ticket_url": "https://www.ticketmaster.com/powerman-5000-tempe-arizona-05-19-2027/event/1900652FBAAC7FC9"
+    },
+    {
+      "id": "d8850ee72ca497ed",
+      "date": "2027-05-20",
+      "end_date": null,
+      "name": "Powerman 5000",
+      "event_type": "spelning",
+      "genres": [
+        "aggrotech",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "The Observatory",
+      "address": "3503 S. Harbor Blvd., Santa Ana, USA",
+      "city": "Santa Ana",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/powerman-5000-santa-ana-california-05-20-2027/event/0900652C4128B170",
+      "ticket_url": "https://www.ticketmaster.com/powerman-5000-santa-ana-california-05-20-2027/event/0900652C4128B170"
+    },
+    {
+      "id": "f35504c52bd013d7",
+      "date": "2027-05-22",
+      "end_date": null,
+      "name": "Knives",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Sound Garage",
+      "address": "165 Geary Ave, Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/knives-the-sound-garage-tickets/14443314",
+      "ticket_url": "https://www.ticketweb.ca/event/knives-the-sound-garage-tickets/14443314"
+    },
+    {
+      "id": "38ee0ae7eec6aaf4",
+      "date": "2027-05-22",
+      "end_date": null,
+      "name": "Peter Hook & the Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Edinburgh Corn Exchange",
+      "address": "11 Newmarket Road, Edinburgh, UK",
+      "city": "Edinburgh",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/peter-hook-the-light-edinburgh-22-05-2027/event/3E006522E0BA6927",
+      "ticket_url": "https://www.ticketmaster.co.uk/peter-hook-the-light-edinburgh-22-05-2027/event/3E006522E0BA6927"
+    },
+    {
+      "id": "1c1b66562dddd60e",
+      "date": "2027-05-22",
+      "end_date": null,
+      "name": "The Liquid Engineers - The Complete Gary Numan Experience",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "Queens Hall",
+      "address": "75-77 Queen's Road, Nuneaton, UK",
+      "city": "Nuneaton",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/the-liquid-engineers-the-complete-gary-numan-experience-tickets-QPGXJY?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/the-liquid-engineers-the-complete-gary-numan-experience-tickets-QPGXJY?ref=ticketmaster"
+    },
+    {
+      "id": "1a3e8b515de38abd",
+      "date": "2027-05-22",
+      "end_date": "2027-05-23",
+      "name": "Powerman 5000, Aesthetic Perfection, A Killer's Confession (featuring former members of Mushroomhead), Keller, DadCorps, Stone Whiskey",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-whisky-a-go-go-tickets/14314324",
+      "ticket_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-whisky-a-go-go-tickets/14314324"
+    },
+    {
+      "id": "08f4f41908883e67",
+      "date": "2027-05-26",
+      "end_date": null,
+      "name": "Stigmata Presents   THEN COMES SILENCE  plus Special Guests  ASTARI NITE",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Cluny",
+      "address": "36 Lime Street, Newcastle Upon Tyne, UK",
+      "city": "Newcastle Upon Tyne",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/stigmata-presents-then-comes-silence-plus-special-guests-astari-nite-tickets-RJ69T3?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/stigmata-presents-then-comes-silence-plus-special-guests-astari-nite-tickets-RJ69T3?ref=ticketmaster"
+    },
+    {
+      "id": "4b4674cdb907f63f",
+      "date": "2027-05-27",
+      "end_date": null,
+      "name": "Then Comes Silence",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "56 Oswald Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/then-comes-silence-tickets-7X6KD5?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/then-comes-silence-tickets-7X6KD5?ref=ticketmaster"
+    },
+    {
+      "id": "5f45e78bd5c951f1",
+      "date": "2027-05-28",
+      "end_date": null,
+      "name": "Devision Redux",
+      "event_type": "spelning",
+      "genres": [
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Das Bett",
+      "address": "Das Bett, Frankfurt, Germany",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "4d7062a651154592",
+      "date": "2027-05-28",
+      "end_date": null,
+      "name": "Then Comes Silence",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Manchester Club Academy",
+      "address": "Manchester University Union, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/then-comes-silence-tickets-R879Y4?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/then-comes-silence-tickets-R879Y4?ref=ticketmaster"
+    },
+    {
+      "id": "b994f1ffa873b079",
+      "date": "2027-05-29",
+      "end_date": null,
+      "name": "CLUB STIGMATA - 29th May 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "The Garage",
+      "address": "20-22 Highbury Corner, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/club-stigmata-29th-may-2027-tickets-28ZQDS?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/club-stigmata-29th-may-2027-tickets-28ZQDS?ref=ticketmaster"
+    },
+    {
+      "id": "2f45d3c08f476f77",
+      "date": "2027-05-30",
+      "end_date": null,
+      "name": "Then Comes Silence",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Zed Alley",
+      "address": "Host Street, Bristol, UK",
+      "city": "Bristol",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/then-comes-silence-tickets-Y3PM0T?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/then-comes-silence-tickets-Y3PM0T?ref=ticketmaster"
+    },
+    {
+      "id": "ff71587c712cd17d",
+      "date": "2027-06-01",
+      "end_date": null,
+      "name": "She Past Away - Mizantrop Tour 2027 - Ages 18+",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Royale Boston",
+      "address": "279 Tremont Street, Boston, USA",
+      "city": "Boston",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA737v",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA737v"
+    },
+    {
+      "id": "45cf7a006588273c",
+      "date": "2027-06-02",
+      "end_date": null,
+      "name": "She Past Away - Mizantrop Tour 2027 - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Brooklyn Steel",
+      "address": "319 Frost St, Brooklyn, USA",
+      "city": "Brooklyn",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA73vM",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA73vM"
+    },
+    {
+      "id": "fef2bd4642983254",
+      "date": "2027-06-09",
+      "end_date": "2027-06-13",
+      "name": "Download 2027 - 5/3 Night Mini Moshers",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "Donington Park",
+      "address": "Castle Donington, Derby, UK",
+      "city": "Derby",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/download-2027-53-night-mini-moshers-derby-09-06-2027/event/360064BCE40EB65E",
+      "ticket_url": "https://www.ticketmaster.co.uk/download-2027-53-night-mini-moshers-derby-09-06-2027/event/360064BCE40EB65E"
+    },
+    {
+      "id": "a41068d3cb6c1cb8",
+      "date": "2027-06-09",
+      "end_date": null,
+      "name": "She Past Away - Mizantrop Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "The Showbox",
+      "address": "1426 1st Ave., Seattle, USA",
+      "city": "Seattle",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7bxf",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7bxf"
+    },
+    {
+      "id": "6d629f60b1db3b07",
+      "date": "2027-06-11",
+      "end_date": "2027-06-13",
+      "name": "Download 2027 - Weekend Arena",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synthwave"
+      ],
+      "venue": "Donington Park",
+      "address": "Castle Donington, Derby, UK",
+      "city": "Derby",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/download-2027-weekend-arena-derby-11-06-2027/event/360064BCA25E6857",
+      "ticket_url": "https://www.ticketmaster.co.uk/download-2027-weekend-arena-derby-11-06-2027/event/360064BCA25E6857"
+    },
+    {
+      "id": "1d95c46b38f8c452",
+      "date": "2027-06-11",
+      "end_date": null,
+      "name": "She Past Away",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "The Regency Ballroom",
+      "address": "1290 Sutter Street, San Francisco, USA",
+      "city": "San Francisco",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA73ed",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA73ed"
+    },
+    {
+      "id": "f627b36d613af198",
+      "date": "2027-06-12",
+      "end_date": null,
+      "name": "Rroyce",
+      "event_type": "spelning",
+      "genres": [
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Die Stadtmitte",
+      "address": "Die Stadtmitte, Karlsruhe, Germany",
+      "city": "Karlsruhe",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "a601576dd2178c59",
+      "date": "2027-06-12",
+      "end_date": null,
+      "name": "She Past Away - Mizantrop Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "The Wiltern",
+      "address": "3790 Wilshire Blvd., Los Angeles, USA",
+      "city": "Los Angeles",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/she-past-away-mizantrop-tour-2027-los-angeles-california-06-12-2027/event/0900654DBD3FADC1",
+      "ticket_url": "https://www.ticketmaster.com/she-past-away-mizantrop-tour-2027-los-angeles-california-06-12-2027/event/0900654DBD3FADC1"
+    },
+    {
+      "id": "a16cbab9e63fa932",
+      "date": "2027-06-17",
+      "end_date": null,
+      "name": "Graspop Metal Meeting 2027 | Thursday",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Festivalpark Stenehei",
+      "address": "Kastelsedijk, Dessel, Belgium",
+      "city": "Dessel",
+      "country": "Belgium",
+      "official_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-thursday-tickets/976708885",
+      "ticket_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-thursday-tickets/976708885"
+    },
+    {
+      "id": "a492e527cc367878",
+      "date": "2027-06-17",
+      "end_date": null,
+      "name": "Graspop Metal Meeting 2027 | VIP Thursday",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Festivalpark Stenehei",
+      "address": "Kastelsedijk, Dessel, Belgium",
+      "city": "Dessel",
+      "country": "Belgium",
+      "official_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-vip-thursday-tickets/3117344",
+      "ticket_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-vip-thursday-tickets/3117344"
+    },
+    {
+      "id": "97bb2296d8bf7b26",
+      "date": "2027-06-17",
+      "end_date": null,
+      "name": "AVATAR: Across The Underworld",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Bourbon Theatre",
+      "address": "1415 O Street, Lincoln, USA",
+      "city": "Lincoln",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/avatar-across-the-underworld-bourbon-theatre-tickets/14444894",
+      "ticket_url": "https://www.ticketweb.com/event/avatar-across-the-underworld-bourbon-theatre-tickets/14444894"
+    },
+    {
+      "id": "5599b75d5fdac6bf",
+      "date": "2027-06-20",
+      "end_date": null,
+      "name": "Graspop Metal Meeting 2027 | COMBI 17 > 20 JUNE",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Festivalpark Stenehei",
+      "address": "Kastelsedijk, Dessel, Belgium",
+      "city": "Dessel",
+      "country": "Belgium",
+      "official_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-combi-17--20-june-tickets/388909469",
+      "ticket_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-combi-17--20-june-tickets/388909469"
+    },
+    {
+      "id": "58f4c779a39efea1",
+      "date": "2027-06-20",
+      "end_date": null,
+      "name": "Graspop Metal Meeting 2027 | VIP COMBI 17 > 20 JUNE",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Festivalpark Stenehei",
+      "address": "Kastelsedijk, Dessel, Belgium",
+      "city": "Dessel",
+      "country": "Belgium",
+      "official_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-vip-combi-17--20-june-tickets/1911832391",
+      "ticket_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-vip-combi-17--20-june-tickets/1911832391"
+    },
+    {
       "id": "3322d0eb27cf73bb",
       "date": "2027-07-01",
       "end_date": "2027-07-03",
@@ -1101,11 +5625,11 @@
         "synth"
       ],
       "venue": "Folkets Park",
-      "address": "Folkets Park, Trollhättan, SE",
+      "address": "Folkets Park, Trollhättan, Sverige",
       "city": "Trollhättan",
-      "country": "Sweden",
+      "country": "Sverige",
       "official_url": "https://subkultfestivalen.se/",
-      "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
+      "ticket_url": "https://subkultfestivalen.se/tickets"
     },
     {
       "id": "96b959f5447d8cff",
@@ -1150,6 +5674,26 @@
       "ticket_url": "https://www.amphi-shop.de/en"
     },
     {
+      "id": "b8acba7daaf91278",
+      "date": "2027-08-07",
+      "end_date": "2027-08-08",
+      "name": "M'era Luna 2027",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synthpop"
+      ],
+      "venue": "Flugplatz Hildesheim Drispenstedt",
+      "address": "Flugplatz Hildesheim Drispenstedt, Hildesheim, Germany",
+      "city": "Hildesheim",
+      "country": "Germany",
+      "official_url": "https://meraluna.de/",
+      "ticket_url": null
+    },
+    {
       "id": "8095a738d33694d0",
       "date": "2027-08-07",
       "end_date": "2027-08-08",
@@ -1189,6 +5733,42 @@
       "country": "Germany",
       "official_url": "https://meraluna.de/",
       "ticket_url": "https://www.ticket-onlineshop.com/ols/meraluna/de"
+    },
+    {
+      "id": "5665befe4447624f",
+      "date": "2027-08-07",
+      "end_date": null,
+      "name": "Type Of Negative + Pantera A.D.",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Southampton 1865",
+      "address": "Brunswick Square, Southampton, UK",
+      "city": "Southampton",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/type-of-negative-pantera-a-d-tickets-1JY352?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/type-of-negative-pantera-a-d-tickets-1JY352?ref=ticketmaster"
+    },
+    {
+      "id": "dcd5301ca3b9d1e6",
+      "date": "2027-08-27",
+      "end_date": "2027-08-29",
+      "name": "Infest 2027",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "industrial",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Manchester Academy",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://infestuk.com/",
+      "ticket_url": "http://infestuk.com/tickets"
     },
     {
       "id": "c4d95b9681c8a68a",
@@ -1231,6 +5811,40 @@
       "country": "UK",
       "official_url": "https://infestuk.com/",
       "ticket_url": "http://infestuk.com/tickets"
+    },
+    {
+      "id": "70df49468be9f149",
+      "date": "2027-09-17",
+      "end_date": null,
+      "name": "The Sisters of Mercy",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Roundhouse",
+      "address": "Chalk Farm Road, Camden, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/the-sisters-of-mercy-london-17-09-2027/event/1F00655ED9FE9142",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-sisters-of-mercy-london-17-09-2027/event/1F00655ED9FE9142"
+    },
+    {
+      "id": "b46106a856acccc6",
+      "date": "2027-09-18",
+      "end_date": null,
+      "name": "The Sisters of Mercy",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Roundhouse",
+      "address": "Chalk Farm Road, Camden, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/the-sisters-of-mercy-london-18-09-2027/event/1F00655EE84D9E77",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-sisters-of-mercy-london-18-09-2027/event/1F00655EE84D9E77"
     },
     {
       "id": "1a2a6d378e5b5cb0",
@@ -1280,17 +5894,83 @@
         "rock"
       ],
       "venue": "Stora Klubben",
-      "address": "Järntorgsgatan 12–14, Göteborg",
+      "address": "Järntorgsgatan 12–14, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
       "ticket_url": null
     },
     {
+      "id": "af09c6625d85eec8",
+      "date": "2027-09-30",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Melkweg",
+      "address": "Lijnbaansgracht 234 A, Amsterdam, Netherlands",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "official_url": "https://www.ticketmaster.nl/event/lebanon-hanover-tickets/2064869705?language=en-us",
+      "ticket_url": "https://www.ticketmaster.nl/event/lebanon-hanover-tickets/2064869705?language=en-us"
+    },
+    {
+      "id": "5989dd5762c2ba95",
+      "date": "2027-10-08",
+      "end_date": null,
+      "name": "Blackbriar",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "SoldOut Performance Hall",
+      "address": "Mavişehir MaviBahçe AVM, A Blok, Kat:3, No:304, İzmir, Turkey",
+      "city": "İzmir",
+      "country": "Turkey",
+      "official_url": "https://www.biletix.com/performance/5X024/001/TURKIYE/tr",
+      "ticket_url": "https://www.biletix.com/performance/5X024/001/TURKIYE/tr"
+    },
+    {
+      "id": "4546b13cf6f3363b",
+      "date": "2027-10-09",
+      "end_date": null,
+      "name": "Blackbriar",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "IF Performance Hall Beşiktaş",
+      "address": "Cihannüma Mah. Has Fırın Cad. Akmaz Çeşme Sok. No:26 Beşiktaş (BKM Karşı Sokağı), İstanbul, Turkey",
+      "city": "İstanbul",
+      "country": "Turkey",
+      "official_url": "https://www.biletix.com/performance/5X023/001/TURKIYE/tr",
+      "ticket_url": "https://www.biletix.com/performance/5X023/001/TURKIYE/tr"
+    },
+    {
+      "id": "094a3c55e0bdfd8b",
+      "date": "2027-10-17",
+      "end_date": null,
+      "name": "Till Lindemann | Premium Seats",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "AFAS Live Loge",
+      "address": "Arena Boulevard 590, Amsterdam, Netherlands",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "official_url": "https://www.ticketmaster.nl/event/till-lindemann-%7C-premium-seats-tickets/583473767?language=en-us",
+      "ticket_url": "https://www.ticketmaster.nl/event/till-lindemann-%7C-premium-seats-tickets/583473767?language=en-us"
+    },
+    {
       "id": "6e5ca6a7215f9da4",
       "date": "2027-10-22",
       "end_date": null,
-      "name": "Suicide Commando, Miseria Ultima, Breach Unit",
+      "name": "Suicide Commando + Miseria Ultima + Breach Unit",
       "event_type": "spelning",
       "genres": [
         "aggrotech",
@@ -1303,6 +5983,118 @@
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-suicide-commando-miseria-ultima-breach-unit/",
       "ticket_url": null
+    },
+    {
+      "id": "4cb52bea4fc6e039",
+      "date": "2027-11-11",
+      "end_date": null,
+      "name": "Peter Hook and the Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "3Olympia Theatre",
+      "address": "73 Dame Street, Dublin, Ireland",
+      "city": "Dublin",
+      "country": "Ireland",
+      "official_url": "https://www.ticketmaster.ie/peter-hook-and-the-light-dublin-11-11-2027/event/1800652EE1E25671",
+      "ticket_url": "https://www.ticketmaster.ie/peter-hook-and-the-light-dublin-11-11-2027/event/1800652EE1E25671"
+    },
+    {
+      "id": "8cf25ca1acaff400",
+      "date": "2027-11-12",
+      "end_date": null,
+      "name": "Peter Hook and the Light - Unknown Pleasures & Closer Tour",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Limelight 1",
+      "address": "17, Ormeau Avenue, Belfast, UK",
+      "city": "Belfast",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.ie/peter-hook-and-the-light-unknown-belfast-12-11-2027/event/3800652AEAF2273E",
+      "ticket_url": "https://www.ticketmaster.ie/peter-hook-and-the-light-unknown-belfast-12-11-2027/event/3800652AEAF2273E"
+    },
+    {
+      "id": "6ddcb4b76310019a",
+      "date": "2027-11-19",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "KK's Steel Mill",
+      "address": "Frederick Street, Wolverhampton, UK",
+      "city": "Wolverhampton",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/peter-hook-the-light-tickets-SV9TXL?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/peter-hook-the-light-tickets-SV9TXL?ref=ticketmaster"
+    },
+    {
+      "id": "8c26b5260ce129da",
+      "date": "2027-11-23",
+      "end_date": null,
+      "name": "TILL LINDEMANN WORLD TOUR 2027 Istanbul",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Ülker Spor ve Etkinlik Salonu",
+      "address": "Barbaros Mah. Dereboyu Cad., İstanbul, Turkey",
+      "city": "İstanbul",
+      "country": "Turkey",
+      "official_url": "https://www.biletix.com/performance/5MTK1/001/TURKIYE/tr",
+      "ticket_url": "https://www.biletix.com/performance/5MTK1/001/TURKIYE/tr"
+    },
+    {
+      "id": "e167d6d3ea743e9e",
+      "date": "2027-11-25",
+      "end_date": null,
+      "name": "JS Promotions PETER HOOK & THE LIGHT",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Northumbria Students Union",
+      "address": "2 Sandyford Road, Newcastle, UK",
+      "city": "Newcastle",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/js-promotions-peter-hook-the-light-tickets-ZPV2L0?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/js-promotions-peter-hook-the-light-tickets-ZPV2L0?ref=ticketmaster"
+    },
+    {
+      "id": "a5bfc7bca833424c",
+      "date": "2027-12-02",
+      "end_date": null,
+      "name": "Peter Hook & the Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Rock City",
+      "address": "8 Talbot St., Nottingham, UK",
+      "city": "Nottingham",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/peter-hook-the-light-nottingham-02-12-2027/event/1F00652A2ACD965B",
+      "ticket_url": "https://www.ticketmaster.co.uk/peter-hook-the-light-nottingham-02-12-2027/event/1F00652A2ACD965B"
+    },
+    {
+      "id": "be362c3074b8bfa6",
+      "date": "2027-12-03",
+      "end_date": null,
+      "name": "Peter Hook and the Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Roundhouse",
+      "address": "Chalk Farm Road, Camden, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/peter-hook-and-the-light-london-03-12-2027/event/1F00653C8F1A185A",
+      "ticket_url": "https://www.ticketmaster.co.uk/peter-hook-and-the-light-london-03-12-2027/event/1F00653C8F1A185A"
     }
   ]
 }
