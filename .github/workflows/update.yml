@@ -35,6 +35,7 @@ jobs:
       - name: Run AI event search
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
           SCAN_MODE: ${{ github.event.inputs.scan_mode || 'daily' }}
         run: python scripts/update_events.py
 
