@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T16:19:52.913430+00:00",
+  "updated_at": "2026-12-06T16:35:04.146409+00:00",
   "events": [
     {
       "id": "22e4581e0f5ed085",
@@ -114,14 +114,32 @@
       "event_type": "klubb",
       "genres": [
         "darkwave",
+        "ebm",
         "goth",
         "industrial"
       ],
       "venue": "La Balle d'Argent",
-      "address": "La Balle d'Argent, Belgium, Belgium",
+      "address": "La Balle d'Argent, Belgium",
       "city": "Belgium",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/dark-sunday-2026-12-13",
+      "ticket_url": null
+    },
+    {
+      "id": "0a6f46b89199e9fb",
+      "date": "2026-12-17",
+      "end_date": null,
+      "name": "Maria Violenza + JESSICA93 + La Scroafa Emputecida",
+      "event_type": "spelning",
+      "genres": [
+        "shoegaze",
+        "synth-punk"
+      ],
+      "venue": "Magasin 4",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, 1020 Brussels, Belgium",
+      "city": "Brussels",
+      "country": "Belgium",
+      "official_url": "https://www.magasin4.be/concerts/53337/2026-12-17/",
       "ticket_url": null
     },
     {
@@ -132,10 +150,11 @@
       "event_type": "spelning",
       "genres": [
         "ebm",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "YAP",
-      "address": "YAP, Belgium, Belgium",
+      "address": "YAP, Belgium",
       "city": "Belgium",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/the-juggernauts-sister-may",
@@ -159,10 +178,45 @@
       "ticket_url": null
     },
     {
+      "id": "c3dcf4347274dac7",
+      "date": "2026-12-25",
+      "end_date": null,
+      "name": "Juldagsdeppen: Live Missiles, Principe Valiente",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2026-juldagsdeppen-live-missiles-principe-valiente/",
+      "ticket_url": null
+    },
+    {
+      "id": "33a728c9d615bf6b",
+      "date": "2026-12-25",
+      "end_date": null,
+      "name": "Klubb Död: Juldagsdeppen: Missiles + Principe Valiente",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Debaser Nova",
+      "address": "Debaser Nova, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://debaser.se/kalender",
+      "ticket_url": null
+    },
+    {
       "id": "d90eb3702df61750",
       "date": "2026-12-27",
       "end_date": null,
-      "name": "In Between Days with The Multicoloured Shades, Twin Noir, UV PØP & Hinfort",
+      "name": "In Between days with The Multicoloured Shades, Twin Noir, UV PØP & Hinfort",
       "event_type": "festival",
       "genres": [
         "darkwave",
@@ -171,7 +225,7 @@
         "synthpop"
       ],
       "venue": "Mono - Delux",
-      "address": "Mono - Delux, Belgium, Belgium",
+      "address": "Mono - Delux, Belgium",
       "city": "Belgium",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/in-between-days-with-the-multicoloured-shades-twin-noir-uv-pp-hinfort",
@@ -181,7 +235,7 @@
       "id": "ac264e738c0bff13",
       "date": "2026-12-28",
       "end_date": null,
-      "name": "In Between Days: Tribute night with Fad Gadget + Ideal",
+      "name": "In Between days: Tribute night with Fad Gadget + Ideal",
       "event_type": "festival",
       "genres": [
         "goth",
@@ -190,7 +244,7 @@
         "synthpop"
       ],
       "venue": "Mono - Delux",
-      "address": "Mono - Delux, Belgium, Belgium",
+      "address": "Mono - Delux, Belgium",
       "city": "Belgium",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/in-between-days-tribute-night-with-fad-gadget-by-collapsing-new-people-ideal-by-schone-frau-mit-geld",
@@ -237,13 +291,14 @@
       "name": "Inclassable (II). Festival of new dark tendencies",
       "event_type": "festival",
       "genres": [
+        "coldwave",
         "darkwave",
         "goth",
         "industrial",
         "post-punk"
       ],
       "venue": "Motown Concerts",
-      "address": "Motown Concerts, Belgium, Belgium",
+      "address": "Motown Concerts, Belgium",
       "city": "Belgium",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/inclassable-ii-festival-of-new-dark-tendencies-2027-01-09",
@@ -278,8 +333,8 @@
         "goth",
         "synth"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-klubb-dod-compilation-vol-2-releaseparty/",
@@ -293,7 +348,8 @@
       "event_type": "klubb",
       "genres": [
         "ebm",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "Den Aalmoezenier",
       "address": "Den Aalmoezenier, Antwerp, Belgium",
@@ -348,8 +404,8 @@
         "industrial",
         "post-punk"
       ],
-      "venue": "De Klinker Aarschot",
-      "address": "De Klinker Aarschot, Aarschot, Belgium",
+      "venue": "De Klinker",
+      "address": "De Klinker, Aarschot, Belgium",
       "city": "Aarschot",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/porta-nigra-festival",
@@ -365,6 +421,7 @@
         "darkwave",
         "ebm",
         "goth",
+        "industrial",
         "post-punk"
       ],
       "venue": "Festsaal Kreuzberg",
@@ -392,6 +449,22 @@
       "ticket_url": null
     },
     {
+      "id": "36b911f2dda52b43",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Svart Ridå",
+      "event_type": "spelning",
+      "genres": [
+        "indie rock"
+      ],
+      "venue": "Stora Klubben",
+      "address": "Järntorgsgatan 12–14, Göteborg",
+      "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "https://pustervik.se/kalender/",
+      "ticket_url": null
+    },
+    {
       "id": "5afb22099ae7d2d1",
       "date": "2027-02-06",
       "end_date": null,
@@ -399,10 +472,11 @@
       "event_type": "spelning",
       "genres": [
         "electronic",
+        "synth",
         "synthpop"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
@@ -462,6 +536,23 @@
       "ticket_url": null
     },
     {
+      "id": "90abab425d40b668",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Giftörm, Decibel, Blonde Deposit",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-giftorm-decibel-blonde-deposit/",
+      "ticket_url": null
+    },
+    {
       "id": "d4cfc87e651dc351",
       "date": "2027-02-12",
       "end_date": null,
@@ -471,8 +562,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-then-comes-silence-canis-lupus/",
@@ -574,11 +665,29 @@
         "darkwave",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-white-birches/",
+      "ticket_url": null
+    },
+    {
+      "id": "59eecded0c3b6493",
+      "date": "2027-02-26",
+      "end_date": null,
+      "name": "De Donkerste Beurs",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "goth",
+        "industrial"
+      ],
+      "venue": "La Brugeoise",
+      "address": "La Brugeoise, Bruges, Belgium",
+      "city": "Bruges",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/de-donkerste-beurs-2027-02-26",
       "ticket_url": null
     },
     {
@@ -590,13 +699,33 @@
       "genres": [
         "ebm",
         "electronic",
-        "industrial"
+        "industrial",
+        "synth"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-clock-dva-the-cassandra-complex-rhys-fulber/",
+      "ticket_url": null
+    },
+    {
+      "id": "4fc1fb34f3dae217",
+      "date": "2027-03-01",
+      "end_date": null,
+      "name": "The Cassandra Complex - Special Guests: Rhys Fulber and Daniel Myer",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial",
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Urban Spree",
+      "address": "Revaler Straße 99, 10245 Berlin",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.urbanspree.com/program/concerts/the-cassandra-complex-special-guests-rhys-fulber-and-daniel-myer.html",
       "ticket_url": null
     },
     {
@@ -608,6 +737,7 @@
       "genres": [
         "goth",
         "industrial",
+        "synth",
         "synthrock"
       ],
       "venue": "Das Bett",
@@ -644,7 +774,8 @@
       "genres": [
         "darkwave",
         "ebm",
-        "goth"
+        "goth",
+        "industrial"
       ],
       "venue": "MS Connexion",
       "address": "MS Connexion, Mannheim, Germany",
@@ -663,8 +794,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
@@ -680,8 +811,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Göteborg, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
@@ -697,11 +828,28 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Malmö, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Malmö, Sweden",
       "city": "Malmö",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
+      "ticket_url": null
+    },
+    {
+      "id": "88d501ea2a52b7ff",
+      "date": "2027-03-18",
+      "end_date": null,
+      "name": "Trentemøller",
+      "event_type": "spelning",
+      "genres": [
+        "dance",
+        "synth"
+      ],
+      "venue": "Stora Klubben",
+      "address": "Järntorgsgatan 12–14, Göteborg",
+      "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "https://pustervik.se/kalender/",
       "ticket_url": null
     },
     {
@@ -742,6 +890,24 @@
       "ticket_url": null
     },
     {
+      "id": "7c1661f5bc582f01",
+      "date": "2027-03-20",
+      "end_date": null,
+      "name": "Synthslaggan 2027: Karin Park, Menticide, Comfort Module, Nox Moderna",
+      "event_type": "festival",
+      "genres": [
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-synthslaggan-2027-live-karin-park-menticide-comfort-module-nox-moderna/",
+      "ticket_url": null
+    },
+    {
       "id": "05618a21e0333618",
       "date": "2027-03-21",
       "end_date": null,
@@ -750,7 +916,8 @@
       "genres": [
         "darkwave",
         "ebm",
-        "goth"
+        "goth",
+        "post-punk"
       ],
       "venue": "Nachtleben",
       "address": "Nachtleben, Frankfurt, Germany",
@@ -768,13 +935,31 @@
       "genres": [
         "darkwave",
         "goth",
-        "industrial"
+        "industrial",
+        "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-paskmorker-3/",
+      "ticket_url": null
+    },
+    {
+      "id": "c1d172a63d74e0f7",
+      "date": "2027-03-29",
+      "end_date": null,
+      "name": "KMFDM",
+      "event_type": "spelning",
+      "genres": [
+        "dance",
+        "synth"
+      ],
+      "venue": "Stora Klubben",
+      "address": "Järntorgsgatan 12–14, Göteborg",
+      "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "https://pustervik.se/kalender/",
       "ticket_url": null
     },
     {
@@ -814,18 +999,37 @@
       "ticket_url": null
     },
     {
+      "id": "f0fde1e0696a842f",
+      "date": "2027-04-16",
+      "end_date": null,
+      "name": "GIRLS UNDER GLASS + SUPPORT",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Urban Spree",
+      "address": "Revaler Straße 99, 10245 Berlin",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.urbanspree.com/program/concerts/girls-under-glass-support.html",
+      "ticket_url": null
+    },
+    {
       "id": "8be93ca6e50494a8",
       "date": "2027-04-16",
       "end_date": "2027-04-18",
       "name": "Dark Malta Festival",
       "event_type": "festival",
       "genres": [
+        "goth",
         "gothic",
         "industrial",
         "metal"
       ],
       "venue": "Gianpula Main Room",
-      "address": "Gianpula Main Room, Zebbug, MT",
+      "address": "Gianpula Main Room, Zebbug, Malta",
       "city": "Zebbug",
       "country": "Malta",
       "official_url": "https://darkmaltafestival.com/",
@@ -860,8 +1064,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-black-doldrums-aethereals/",
@@ -938,8 +1142,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Tanzbrunnen Cologne",
-      "address": "Tanzbrunnen Cologne, Cologne, Germany",
+      "venue": "Tanzbrunnen",
+      "address": "Tanzbrunnen, Cologne, Germany",
       "city": "Cologne",
       "country": "Germany",
       "official_url": "https://amphi-festival.de/en/",
@@ -956,7 +1160,8 @@
         "ebm",
         "goth",
         "industrial",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Flugplatz Hildesheim Drispenstedt",
       "address": "Flugplatz Hildesheim Drispenstedt, Hildesheim, Germany",
@@ -1034,11 +1239,12 @@
       "name": "B-Movie",
       "event_type": "spelning",
       "genres": [
+        "goth",
         "post-punk",
         "synthpop"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-b-movie/",
@@ -1051,15 +1257,33 @@
       "name": "Svartfest II Goth & Synth Festival",
       "event_type": "festival",
       "genres": [
+        "darkwave",
         "goth",
         "synth",
         "synthpop"
       ],
       "venue": "Sandra",
-      "address": "Sandra, Sweden, Sweden",
+      "address": "Sandra, Sweden",
       "city": "Sweden",
       "country": "Sweden",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/svartfest-ii-goth-synth-festival-2027-09-25",
+      "ticket_url": null
+    },
+    {
+      "id": "c5a2b6726562d2d0",
+      "date": "2027-09-28",
+      "end_date": null,
+      "name": "The Mission",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "rock"
+      ],
+      "venue": "Stora Klubben",
+      "address": "Järntorgsgatan 12–14, Göteborg",
+      "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "https://pustervik.se/kalender/",
       "ticket_url": null
     },
     {
@@ -1073,8 +1297,8 @@
         "ebm",
         "industrial"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-suicide-commando-miseria-ultima-breach-unit/",
