@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:43:27.164150+00:00",
+  "updated_at": "2026-12-07T16:57:23.721821+00:00",
   "events": [
     {
       "id": "0441732a0dcca8c4",
@@ -193,6 +193,24 @@
       "ticket_url": null
     },
     {
+      "id": "c27aef6bd99b7efd",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "Project Pitchfork - 35 Years In The Heart Of Darkness Tour with Oberer Totpunkt",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "M.A.U. Club",
+      "address": "M.A.U. Club, Rostock, Germany",
+      "city": "Rostock",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/oberer-totpunkt-glut-album/",
+      "ticket_url": null
+    },
+    {
       "id": "d78e9cf539c4e920",
       "date": "2026-12-11",
       "end_date": null,
@@ -328,6 +346,23 @@
       "ticket_url": "https://www.ticketweb.ca/event/closer-goth-x-industrial-x-hard-luck-bar-tickets/14428274"
     },
     {
+      "id": "2db754b66fe2f460",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "BATSAVE ☥12☥12",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Subzero Prague",
+      "address": "Subzero Prague, Prague, Czech Republic",
+      "city": "Prague",
+      "country": "Czech Republic",
+      "official_url": "https://allevents.in/prague/batsave-☥12☥12/200031054133947",
+      "ticket_url": null
+    },
+    {
       "id": "6c00cfc77eba2412",
       "date": "2026-12-12",
       "end_date": null,
@@ -360,6 +395,24 @@
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/joachim-witt-lux-aeterna-kirchentour-2026-2026-12-12",
       "ticket_url": "https://mvp.reservix.de/p/reservix/event/2545712"
+    },
+    {
+      "id": "f980c66b3e809760",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Project Pitchfork - 35 Years In The Heart Of Darkness Tour with Oberer Totpunkt",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Markthalle",
+      "address": "Markthalle, Hamburg, Germany",
+      "city": "Hamburg",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/oberer-totpunkt-glut-album/",
+      "ticket_url": null
     },
     {
       "id": "b2b08a6d9ca58bfe",
@@ -591,6 +644,24 @@
       "city": "Wetzlar",
       "country": "Germany",
       "official_url": "https://www.spontis.de/veranstaltungen/dunkeltanz/",
+      "ticket_url": null
+    },
+    {
+      "id": "1acf72d4ba9c1033",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "Project Pitchfork - 35 Years In The Heart Of Darkness Tour with Oberer Totpunkt",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "MusikZentrum",
+      "address": "MusikZentrum, Hannover, Germany",
+      "city": "Hannover",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/oberer-totpunkt-glut-album/",
       "ticket_url": null
     },
     {
@@ -830,6 +901,22 @@
       "ticket_url": "https://www.universe.com/events/morderstein-x-type-of-negative-tickets-DV5LWQ?ref=ticketmaster"
     },
     {
+      "id": "46c6797e4765956b",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "Das Bunker History of Industrial Part 3",
+      "event_type": "klubb",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Catch One",
+      "address": "4067 W Pico Blvd",
+      "city": "Los Angeles",
+      "country": "USA",
+      "official_url": "https://dasbunker.org/",
+      "ticket_url": "https://wl.eventim.us/event/das-bunker-history-of-industrial/708092?afflky=dasbunker"
+    },
+    {
       "id": "ac8f293705df42b6",
       "date": "2026-12-18",
       "end_date": null,
@@ -895,6 +982,23 @@
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/the-juggernauts-sister-may",
       "ticket_url": null
+    },
+    {
+      "id": "14999e3239efc84b",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "The Juggernauts + Sister May",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "synth"
+      ],
+      "venue": "BodyBeats",
+      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
+      "city": "Zwijndrecht",
+      "country": "Belgium",
+      "official_url": "http://www.bodybeats.be/",
+      "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
       "id": "34d49b580f85bc19",
@@ -1131,6 +1235,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/wreck-the-halls-2026-w-the-liberty-tickets/15054333",
       "ticket_url": "https://www.ticketweb.com/event/wreck-the-halls-2026-w-the-liberty-tickets/15054333"
+    },
+    {
+      "id": "7a0c96b25cac80ad",
+      "date": "2026-12-27",
+      "end_date": null,
+      "name": "In Between Days featuring Collapsing New People",
+      "event_type": "klubb",
+      "genres": [
+        "coldwave",
+        "ebm",
+        "synthpop"
+      ],
+      "venue": "BodyBeats",
+      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
+      "city": "Zwijndrecht",
+      "country": "Belgium",
+      "official_url": "http://www.bodybeats.be/",
+      "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
       "id": "d90eb3702df61750",
@@ -1666,6 +1788,7 @@
       "event_type": "klubb",
       "genres": [
         "ebm",
+        "electro-industrial",
         "industrial",
         "synth"
       ],
@@ -1834,6 +1957,7 @@
       "event_type": "spelning",
       "genres": [
         "dark wave",
+        "darkwave",
         "post-punk"
       ],
       "venue": "La Brasserie de la Source",
@@ -2035,10 +2159,11 @@
         "darkwave",
         "goth",
         "industrial",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
-      "venue": "De Klinker Aarschot",
-      "address": "De Klinker Aarschot, Aarschot, Belgium",
+      "venue": "De Klinker",
+      "address": "De Klinker, Aarschot, Belgium",
       "city": "Aarschot",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/porta-nigra-festival",
@@ -2769,6 +2894,23 @@
       "ticket_url": null
     },
     {
+      "id": "1471cfea86f6139b",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "International EBM day 2027",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "BodyBeats",
+      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
+      "city": "Zwijndrecht",
+      "country": "Belgium",
+      "official_url": "http://www.bodybeats.be/",
+      "ticket_url": "http://www.bodybeats.be/en/tickets/"
+    },
+    {
       "id": "04aa22f67e7dc5e0",
       "date": "2027-02-20",
       "end_date": null,
@@ -3213,6 +3355,23 @@
       "ticket_url": "https://www.universe.com/events/happydaze-tickets-J1DXT3?ref=ticketmaster"
     },
     {
+      "id": "e33bc91a580fbb9f",
+      "date": "2027-03-04",
+      "end_date": null,
+      "name": "Lebanon Hanover (DE) - Prague",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "MeetFactory",
+      "address": "MeetFactory, Prague, Czech Republic",
+      "city": "Prague",
+      "country": "Czech Republic",
+      "official_url": "https://allevents.in/prague/lebanon-hanover-de-prague/200031143001055",
+      "ticket_url": null
+    },
+    {
       "id": "0bcba8c3b3ce9f27",
       "date": "2027-03-04",
       "end_date": null,
@@ -3508,18 +3667,19 @@
       "id": "83279f999ded5404",
       "date": "2027-03-11",
       "end_date": null,
-      "name": "Diary Of Dreams",
+      "name": "Diary of Dreams",
       "event_type": "spelning",
       "genres": [
         "darkwave",
-        "goth"
+        "goth",
+        "synth"
       ],
       "venue": "Ivory Blacks",
-      "address": "56 Oswald Street, Glasgow, UK",
+      "address": "Ivory Blacks, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "http://www.diaryofdreams.de/",
-      "ticket_url": "https://www.universe.com/events/diary-of-dreams-tickets-T5WNM2?ref=ticketmaster"
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger/"
     },
     {
       "id": "0556b7643ad4db0d",
@@ -3575,18 +3735,19 @@
       "id": "b4bc9cf64932b012",
       "date": "2027-03-12",
       "end_date": null,
-      "name": "Diary Of Dreams",
+      "name": "Diary of Dreams",
       "event_type": "spelning",
       "genres": [
         "darkwave",
-        "goth"
+        "goth",
+        "synth"
       ],
       "venue": "Corporation",
-      "address": "Trafalgar Court, Sheffield, UK",
+      "address": "Corporation, Sheffield, UK",
       "city": "Sheffield",
       "country": "UK",
-      "official_url": "http://www.diaryofdreams.de/",
-      "ticket_url": "https://www.universe.com/events/diary-of-dreams-tickets-R90KYX?ref=ticketmaster"
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-2/"
     },
     {
       "id": "2066a11788ad7bb8",
@@ -3626,18 +3787,19 @@
       "id": "25c781bc71677425",
       "date": "2027-03-13",
       "end_date": null,
-      "name": "Diary Of Dreams",
+      "name": "Diary of Dreams",
       "event_type": "spelning",
       "genres": [
         "darkwave",
-        "goth"
+        "goth",
+        "synth"
       ],
       "venue": "Nambucca",
-      "address": "596 Holloway Road, London, UK",
+      "address": "Nambucca, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "http://www.diaryofdreams.de/",
-      "ticket_url": "https://www.universe.com/events/diary-of-dreams-tickets-MKRX2T?ref=ticketmaster"
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-3/"
     },
     {
       "id": "b14107b6e4d08542",
@@ -3789,8 +3951,8 @@
         "dance",
         "synth"
       ],
-      "venue": "Pustervik",
-      "address": "Järntorgsgatan 12–14, Göteborg, Sweden",
+      "venue": "Stora Klubben",
+      "address": "Järntorgsgatan 12–14, Göteborg",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
@@ -4559,6 +4721,23 @@
       "ticket_url": "https://www.ticketweb.ca/event/iceage-lees-palace-tickets/15019353"
     },
     {
+      "id": "2a8a5a346d2e8157",
+      "date": "2027-04-10",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "synth"
+      ],
+      "venue": "Foro Alicia",
+      "address": "Foro Alicia, Ciudad de México, Mexico",
+      "city": "Ciudad de México",
+      "country": "Mexico",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://arema.mx/e/21353"
+    },
+    {
       "id": "774e1cf180553e48",
       "date": "2027-04-10",
       "end_date": null,
@@ -4641,6 +4820,23 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-baltimore-maryland-04-10-2027/event/1500634AEE79A4F0"
+    },
+    {
+      "id": "c33aed62ef080fa2",
+      "date": "2027-04-11",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "synth"
+      ],
+      "venue": "Capital Live Concerts",
+      "address": "Capital Live Concerts, Bogotá, Colombia",
+      "city": "Bogotá",
+      "country": "Colombia",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": null
     },
     {
       "id": "deb3bdcca76f2e19",
@@ -4760,6 +4956,23 @@
       "ticket_url": null
     },
     {
+      "id": "448a550eaf1545c4",
+      "date": "2027-04-15",
+      "end_date": null,
+      "name": "PRIEST Tour",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "synthpop"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "Whisky A Go Go, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.side-line.com/priest-2027-tour-dates/",
+      "ticket_url": null
+    },
+    {
       "id": "5421364246879540",
       "date": "2027-04-15",
       "end_date": null,
@@ -4790,6 +5003,23 @@
       "country": "USA",
       "official_url": "http://www.julien-k.com/",
       "ticket_url": "https://www.ticketweb.com/event/julien-k-priest-aeternum-whisky-a-go-go-tickets/15056893"
+    },
+    {
+      "id": "24062713f0699fd0",
+      "date": "2027-04-16",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "synth"
+      ],
+      "venue": "Marquee Session Live",
+      "address": "Marquee Session Live, Buenos Aires, Argentina",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.passline.com/eventos/diary-of-dreams-en-argentina"
     },
     {
       "id": "11941486abd893b2",
@@ -4886,6 +5116,40 @@
       "ticket_url": "https://www.ticketmaster.ie/the-mission-40th-anniversary-tour-belfast-16-04-2027/event/3800656592AA184E"
     },
     {
+      "id": "1fbc8fa5f6dad6ad",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "synth"
+      ],
+      "venue": "Sala RBX",
+      "address": "Sala RBX, Santiago de Chile, Chile",
+      "city": "Santiago de Chile",
+      "country": "Chile",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.passline.com/eventos/diary-of-dreams-scl-chile"
+    },
+    {
+      "id": "04be4cc9ef2f38f5",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "Depeche Mode B-Sides special 20.",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "synthpop"
+      ],
+      "venue": "Futurum Music Bar",
+      "address": "Futurum Music Bar, Prague, Czech Republic",
+      "city": "Prague",
+      "country": "Czech Republic",
+      "official_url": "https://allevents.in/prague/depeche-mode-b-sides-special-20/200030903286401",
+      "ticket_url": null
+    },
+    {
       "id": "85c11b62bd74d6ae",
       "date": "2027-04-17",
       "end_date": null,
@@ -4936,6 +5200,23 @@
       "country": "USA",
       "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAepfo"
+    },
+    {
+      "id": "f73c521d2252324d",
+      "date": "2027-04-18",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "synth"
+      ],
+      "venue": "Madame Underground Club",
+      "address": "Madame Underground Club, São Paulo, Brazil",
+      "city": "São Paulo",
+      "country": "Brazil",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://shotgun.live/en/events/diaryofdreamsbrasil"
     },
     {
       "id": "4ac690c8727f344c",
@@ -5339,6 +5620,23 @@
       "ticket_url": null
     },
     {
+      "id": "537499fb2a127fb5",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "industrial"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd",
+      "city": "Parsippany",
+      "country": "US",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
+    },
+    {
       "id": "c4e6eb3d05b713b9",
       "date": "2027-04-30",
       "end_date": null,
@@ -5491,6 +5789,23 @@
       "country": "UK",
       "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-birmingham-08-05-2027/event/2300652293155BA2"
+    },
+    {
+      "id": "b7deb25b4bdff879",
+      "date": "2027-05-08",
+      "end_date": null,
+      "name": "PRIEST Tour",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "synthpop"
+      ],
+      "venue": "Grey Witch",
+      "address": "Grey Witch, Henderson, USA",
+      "city": "Henderson",
+      "country": "USA",
+      "official_url": "https://www.side-line.com/priest-2027-tour-dates/",
+      "ticket_url": null
     },
     {
       "id": "95f14c6a973f2c26",
@@ -5973,11 +6288,13 @@
       "event_type": "festival",
       "genres": [
         "darkwave",
+        "ebm",
         "goth",
+        "industrial",
         "synthpop"
       ],
-      "venue": "Wave-Gotik-Treffen Grounds",
-      "address": "Leipzig, Germany",
+      "venue": "Wave-Gotik-Treffen Festival Ground",
+      "address": "Wave-Gotik-Treffen Festival Ground, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://www.side-line.com/priest-2027-tour-dates/",
@@ -5995,7 +6312,7 @@
         "industrial"
       ],
       "venue": "Ritual Noize Fest Venue",
-      "address": "Denver, USA",
+      "address": "Ritual Noize Fest Venue, Denver, USA",
       "city": "Denver",
       "country": "USA",
       "official_url": "https://www.side-line.com/priest-2027-tour-dates/",
@@ -6202,9 +6519,9 @@
       "venue": "Folkets Park",
       "address": "Folkets Park, Trollhättan, Sverige",
       "city": "Trollhättan",
-      "country": "Sverige",
+      "country": "Sweden",
       "official_url": "https://subkultfestivalen.se/",
-      "ticket_url": "https://subkultfestivalen.se/tickets"
+      "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
       "id": "96b959f5447d8cff",
@@ -6401,7 +6718,7 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "The University of Manchester Students' Union, Oxford Road",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
@@ -6506,7 +6823,7 @@
         "rock"
       ],
       "venue": "Stora Klubben",
-      "address": "Järntorgsgatan 12–14, Göteborg, Sweden",
+      "address": "Järntorgsgatan 12–14, Göteborg",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
