@@ -1,5 +1,11 @@
 # Egna källor för klubbar, spelställen, festivaler, RSS & .ics-kalendrar.
-# Stora kalendersidor har "single|" före länken så de läses helt en och en.
+# Stora samlingskalendrar har "single|" före länken så de läses helt en och en.
+
+# --- Globala klubb- & scensamlingar (täcker många länder) ---
+single|https://nocturna.events/events
+single|https://loveofgothic.com/events/
+https://glitter.zone/
+https://amodelofcontrol.com/events/
 
 # --- Sverige & Norden (klubbar & lokaler) ---
 https://klubbdod.se/events/
@@ -22,6 +28,9 @@ https://subkultfestivalen.se/
 
 # --- Samlingssidor för klubbar i Europa (per land/region) ---
 single|https://www.gothcalendar.co.uk/
+https://vhspantyriot.com/
+single|https://www.gothboy.de/
+single|https://schwarzes-muenchen.de/
 single|https://schwarze-news.de/
 single|https://www.schwarzes-bayern.info/
 single|https://www.nachtaktiv.de/
@@ -29,14 +38,13 @@ single|https://www.gothic.at/
 single|https://www.twenty-four-hours.info/
 single|https://dark-festivals.de/kalender/
 single|https://www.spontis.de/veranstaltungen/dunkeltanz/
-https://amodelofcontrol.com/events/
 https://www.peek-a-boo-magazine.be/events
 https://www.festivalhopper.de/
 single|https://shotgun.live/en/cities/paris/dark-wave
 https://allevents.in/warsaw/post-punk
 https://allevents.in/prague/darkwave
 
-# --- Enskilda klubbar & scener i Europa & UK ---
+# --- Enskilda klubbar & festivaler i Europa & UK ---
 https://www.electrowerkz.co.uk/
 https://www.dunckerclub.de/
 https://www.urbanspree.com/program/concerts/
@@ -56,12 +64,15 @@ https://darkmaltafestival.com/
 
 # --- Nordamerika (samlingssidor & klubbar) ---
 single|https://www.socalgoth.com/
-http://www.deathguild.com/
 single|https://www.dnalounge.com/calendar/
+http://www.deathguild.com/
+https://thecoffinclubpdx.com/
+https://manrayclub.com/
 https://dasbunker.org/
 https://www.nocturnachicago.com/
 https://www.thecastleybor.com/
 https://groundcontroltoronto.com/
+https://whatthedance.com/
 https://verbodenfestival.com/
 https://www.mechanismus.net/
 https://darkforcefest.com/
@@ -72,6 +83,8 @@ https://tokyodarkcastle.org/events/
 https://www.minorarc.net/concerts/
 
 # --- Globala turnéer (Sydamerika, Mexiko, Grekland, Europa, UK) ---
+https://personagrataagency.com/events/
+https://www.lebanonhanover.com/
 https://thenosferatu.com/
 https://www.diaryofdreams.de/
 https://other-voices.com/feed/
