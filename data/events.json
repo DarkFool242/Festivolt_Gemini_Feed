@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:43:19.324722+00:00",
+  "updated_at": "2026-12-07T13:14:38.952690+00:00",
   "events": [
     {
       "id": "a6310f137d73c50e",
@@ -344,10 +344,11 @@
       "id": "31872009adf18259",
       "date": "2026-12-12",
       "end_date": null,
-      "name": "One Dimensional Creatures & Claudia at Northern Guitars Cafe Bar in Leeds",
+      "name": "One Dimensional Creatures & Claudia at Northern Guitars Cafe Bar",
       "event_type": "spelning",
       "genres": [
         "post-punk",
+        "synth",
         "synthpop"
       ],
       "venue": "Northern Guitars Cafe Bar",
@@ -417,7 +418,8 @@
         "darkwave",
         "ebm",
         "goth",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "La Balle d'Argent",
       "address": "La Balle d'Argent, Belgium, Belgium",
@@ -646,7 +648,7 @@
         "synth-punk"
       ],
       "venue": "Magasin 4",
-      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, 1020 Brussels, Belgium",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
       "city": "Brussels",
       "country": "Belgium",
       "official_url": "https://www.magasin4.be/concerts/53337/2026-12-17/",
@@ -1219,6 +1221,7 @@
       "event_type": "spelning",
       "genres": [
         "ebm",
+        "electronic",
         "industrial"
       ],
       "venue": "Café Central",
@@ -1290,7 +1293,8 @@
       "genres": [
         "darkwave",
         "ebm",
-        "goth"
+        "goth",
+        "wave"
       ],
       "venue": "Studio 30",
       "address": "Studio 30, Saarbrücken, Germany",
@@ -1493,6 +1497,23 @@
       "venue": "Den Aalmoezenier",
       "address": "Den Aalmoezenier, Antwerp, Belgium",
       "city": "Antwerp",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/mixed-visions-23rd-electro-industrial-top-100-2027-01-16",
+      "ticket_url": null
+    },
+    {
+      "id": "0c835617294d3d7b",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "MIXED VISIONS' 23RD ELECTRO INDUSTRIAL TOP 100",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Den Aalmoezenier",
+      "address": "Den Aalmoezenier, Belgium, Belgium",
+      "city": "Belgium",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/mixed-visions-23rd-electro-industrial-top-100-2027-01-16",
       "ticket_url": null
@@ -2166,14 +2187,16 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "experimental",
         "goth",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "Monument",
-      "address": "Monument, Gothenburg, Sweden",
+      "address": "Ringön, Gothenburg, Sweden",
       "city": "Gothenburg",
       "country": "Sweden",
-      "official_url": "https://monument031.com/",
+      "official_url": "https://www.monument031.com/event/the-legendary-pink-dots-11-2/",
       "ticket_url": null
     },
     {
@@ -3020,6 +3043,7 @@
       "name": "Zeromancer",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "goth",
         "industrial",
         "synth",
@@ -3556,7 +3580,7 @@
         "dance",
         "synth"
       ],
-      "venue": "Stora Klubben",
+      "venue": "Pustervik",
       "address": "Järntorgsgatan 12–14, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
@@ -5967,7 +5991,7 @@
         "synth"
       ],
       "venue": "Folkets Park",
-      "address": "Folkets Park, Trollhättan, Sverige",
+      "address": "Folkets Park, Trollhättan, Sweden",
       "city": "Trollhättan",
       "country": "Sweden",
       "official_url": "https://subkultfestivalen.se/",
