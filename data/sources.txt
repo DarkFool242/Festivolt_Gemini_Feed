@@ -6,9 +6,7 @@
 single|https://klubbdod.se/events/
 single|https://blackplanet.se/
 single|https://monument031.com/
-single|https://slakthusen.se/hus-7/
 single|https://slakthusen.se/slaktkyrkan/
-single|https://www.planbmalmo.com/
 single|https://debaser.se/kalender
 single|https://pustervik.se/kalender/
 https://synth.nu/
@@ -19,9 +17,7 @@ single|https://www.urbanspree.com/program/concerts/
 single|https://www.magasin4.be/
 single|https://www.peek-a-boo-magazine.be/events
 single|https://dark-festivals.de/kalender/
-single|https://www.livegigs.de/events/wave-gothic
 single|https://www.spontis.de/veranstaltungen/dunkeltanz/
-single|https://www.andersartig.de/gothic-festival-kalender
 https://amodelofcontrol.com/events/
 https://infestuk.com/
 https://www.wave-gotik-treffen.de/english/
