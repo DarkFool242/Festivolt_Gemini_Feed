@@ -3,32 +3,58 @@
 # Stora kalendersidor har "single|" före länken så de läses helt en och en.
 
 # --- Sverige & Norden ---
-single|https://klubbdod.se/events/
-single|https://blackplanet.se/
-single|https://monument031.com/
-single|https://slakthusen.se/slaktkyrkan/
+https://klubbdod.se/events/
+https://blackplanet.se/
+https://monument031.com/
+https://slakthusen.se/slaktkyrkan/
 single|https://debaser.se/kalender
 single|https://pustervik.se/kalender/
+https://babelmalmo.se/
+https://www.nalen.com/
+https://kollektivetlivet.se/
+https://kulturmejeriet.se/
+https://www.musikenshus.se/
 https://synth.nu/
 https://subkultfestivalen.se/
 
-# --- Europa & UK ---
-single|https://www.urbanspree.com/program/concerts/
-single|https://www.magasin4.be/
-single|https://www.peek-a-boo-magazine.be/events
-single|https://dark-festivals.de/kalender/
-single|https://www.spontis.de/veranstaltungen/dunkeltanz/
+# --- Europa & UK (klubbar & lokala kalendrar) ---
+https://www.electrowerkz.co.uk/
 https://amodelofcontrol.com/events/
 https://infestuk.com/
+single|https://www.twenty-four-hours.info/
+https://www.urbanspree.com/program/concerts/
+https://www.matrix-bochum.de/
+single|https://dark-festivals.de/kalender/
+single|https://www.spontis.de/veranstaltungen/dunkeltanz/
+https://baroeg.nl/
+https://www.magasin4.be/
+http://www.bodybeats.be/
+https://www.peek-a-boo-magazine.be/events
+https://www.festivalhopper.de/
 https://www.wave-gotik-treffen.de/english/
 https://amphi-festival.de/en/
 https://meraluna.de/
 https://darkmaltafestival.com/
+single|https://shotgun.live/en/cities/paris/dark-wave
+https://allevents.in/warsaw/post-punk
+https://allevents.in/prague/darkwave
 
 # --- Nordamerika ---
+http://www.deathguild.com/
+single|https://www.dnalounge.com/calendar/
+https://darkforcefest.com/
 https://www.coldwaves.net/
 
-# --- Globala turnéer & nyheter (RSS) ---
+# --- Asien (Japan) ---
+https://tokyodarkcastle.org/events/
+
+# --- Globala turnéer (Sydamerika, Mexiko, Grekland, Europa, UK) ---
+https://thenosferatu.com/
+https://www.diaryofdreams.de/
+https://other-voices.com/feed/
+https://www.whitelight-whiteheat.com/feed/
+https://www.idieyoudie.com/feed/
+https://www.electricityclub.co.uk/feed/
 https://post-punk.com/feed/
 https://www.side-line.com/feed/
 https://www.synthpopfanatic.com/feed/
