@@ -17,12 +17,14 @@ https://www.musikenshus.se/
 https://synth.nu/
 https://subkultfestivalen.se/
 
-# --- Europa & UK (klubbar & lokala kalendrar) ---
+# --- Europa & UK (småklubbar, lokaler & festivaler) ---
 https://www.electrowerkz.co.uk/
 https://amodelofcontrol.com/events/
 https://infestuk.com/
 single|https://www.twenty-four-hours.info/
+https://www.dunckerclub.de/
 https://www.urbanspree.com/program/concerts/
+https://markthalle-hamburg.de/
 https://www.matrix-bochum.de/
 single|https://dark-festivals.de/kalender/
 single|https://www.spontis.de/veranstaltungen/dunkeltanz/
@@ -34,6 +36,7 @@ https://www.festivalhopper.de/
 https://www.wave-gotik-treffen.de/english/
 https://amphi-festival.de/en/
 https://meraluna.de/
+https://castleparty.com/
 https://darkmaltafestival.com/
 single|https://shotgun.live/en/cities/paris/dark-wave
 https://allevents.in/warsaw/post-punk
@@ -42,11 +45,16 @@ https://allevents.in/prague/darkwave
 # --- Nordamerika ---
 http://www.deathguild.com/
 single|https://www.dnalounge.com/calendar/
+https://dasbunker.org/
+https://groundcontroltoronto.com/
+https://verbodenfestival.com/
+https://www.mechanismus.net/
 https://darkforcefest.com/
 https://www.coldwaves.net/
 
-# --- Asien (Japan) ---
+# --- Asien & Oceanien ---
 https://tokyodarkcastle.org/events/
+https://www.minorarc.net/concerts/
 
 # --- Globala turnéer (Sydamerika, Mexiko, Grekland, Europa, UK) ---
 https://thenosferatu.com/
