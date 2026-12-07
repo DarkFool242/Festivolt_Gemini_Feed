@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:17:30.985782+00:00",
+  "updated_at": "2026-12-07T11:43:19.324722+00:00",
   "events": [
     {
       "id": "a6310f137d73c50e",
@@ -15,7 +15,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAebf_",
+      "official_url": "https://www.parkermccollum.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAebf_"
     },
     {
@@ -32,7 +32,7 @@
       "address": "Vredenburgkade 11, Utrecht, Netherlands",
       "city": "Utrecht",
       "country": "Netherlands",
-      "official_url": "https://www.ticketmaster.nl/event/polyphia-be-not-afraid-world-tour-tickets/1292295868?language=en-us",
+      "official_url": "https://www.polyphia.com/",
       "ticket_url": "https://www.ticketmaster.nl/event/polyphia-be-not-afraid-world-tour-tickets/1292295868?language=en-us"
     },
     {
@@ -157,6 +157,24 @@
       "ticket_url": null
     },
     {
+      "id": "d78e9cf539c4e920",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "Project Pitchfork with Oberer Totpunkt",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electro",
+        "industrial"
+      ],
+      "venue": "M.A.U. Club",
+      "address": "M.A.U. Club, Rostock, Germany",
+      "city": "Rostock",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/oberer-totpunkt-glut-album/",
+      "ticket_url": null
+    },
+    {
       "id": "fa32483c5a8e661b",
       "date": "2026-12-11",
       "end_date": null,
@@ -170,7 +188,7 @@
       "address": "16-18 Horsefair, Birmingham, UK",
       "city": "Birmingham",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-birmingham-11-12-2026/event/3E0064CCED5FD99E",
+      "official_url": "https://www.polyphia.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-birmingham-11-12-2026/event/3E0064CCED5FD99E"
     },
     {
@@ -219,7 +237,7 @@
       "address": "301 S. Garey Ave., Pomona, USA",
       "city": "Pomona",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA781b",
+      "official_url": "http://www.shewantsrevenge.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA781b"
     },
     {
@@ -255,6 +273,24 @@
       "ticket_url": "https://www.ticketweb.ca/event/closer-goth-x-industrial-x-hard-luck-bar-tickets/14428274"
     },
     {
+      "id": "b2b08a6d9ca58bfe",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Project Pitchfork with Oberer Totpunkt",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electro",
+        "industrial"
+      ],
+      "venue": "Markthalle",
+      "address": "Markthalle, Hamburg, Germany",
+      "city": "Hamburg",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/oberer-totpunkt-glut-album/",
+      "ticket_url": null
+    },
+    {
       "id": "a91cd8d22cdcc233",
       "date": "2026-12-12",
       "end_date": "2026-12-13",
@@ -284,8 +320,25 @@
       "address": "56 Oswald Street, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/club-stigmata-sat-12th-december-tickets-HXF7G4?ref=ticketmaster",
+      "official_url": "https://www.instagram.com/djmarkwalker",
       "ticket_url": "https://www.universe.com/events/club-stigmata-sat-12th-december-tickets-HXF7G4?ref=ticketmaster"
+    },
+    {
+      "id": "bb76fdbd92cff01f",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "One Dimensional Creatures & Claudia",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Northern Guitars Cafe Bar",
+      "address": "Northern Guitars Cafe Bar, Leeds, UK",
+      "city": "Leeds",
+      "country": "UK",
+      "official_url": "https://musicbrainz.org/event/2b00fed5-aef1-4d39-a4fb-2075d7d00a3e",
+      "ticket_url": null
     },
     {
       "id": "31872009adf18259",
@@ -318,7 +371,7 @@
       "address": "Oxford Road, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-manchester-12-12-2026/event/1F0064CBD598CACF",
+      "official_url": "https://www.polyphia.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-manchester-12-12-2026/event/1F0064CBD598CACF"
     },
     {
@@ -432,6 +485,24 @@
       "ticket_url": null
     },
     {
+      "id": "cb9c3f17907c086f",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "Project Pitchfork with Oberer Totpunkt",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electro",
+        "industrial"
+      ],
+      "venue": "MusikZentrum",
+      "address": "MusikZentrum, Hannover, Germany",
+      "city": "Hannover",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/oberer-totpunkt-glut-album/",
+      "ticket_url": null
+    },
+    {
       "id": "38146364214260b5",
       "date": "2026-12-13",
       "end_date": null,
@@ -460,7 +531,7 @@
       "address": "143 S. Cedros Ave, Solana Beach, USA",
       "city": "Solana Beach",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/the-bobby-lees-muttlee-doc-belly-up-tickets/14907153",
+      "official_url": "https://www.thebobbylees.com/",
       "ticket_url": "https://www.ticketweb.com/event/the-bobby-lees-muttlee-doc-belly-up-tickets/14907153"
     },
     {
@@ -477,7 +548,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZdby",
+      "official_url": "http://www.trivium.org/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZdby"
     },
     {
@@ -494,7 +565,7 @@
       "address": "55 Cookridge Street, Leeds, UK",
       "city": "Leeds",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-leeds-15-12-2026/event/3E0064CAD7C191E9",
+      "official_url": "https://www.polyphia.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-leeds-15-12-2026/event/3E0064CAD7C191E9"
     },
     {
@@ -511,7 +582,7 @@
       "address": "211 Stockwell Road, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-london-16-12-2026/event/3E0064CAE6F2A1E5",
+      "official_url": "https://www.polyphia.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-london-16-12-2026/event/3E0064CAE6F2A1E5"
     },
     {
@@ -621,6 +692,7 @@
       "name": "Fliehende Stürme",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "goth",
         "post-punk"
       ],
@@ -644,7 +716,7 @@
       "address": "174 Camden High ST, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/morderstein-x-type-of-negative-tickets-DV5LWQ?ref=ticketmaster",
+      "official_url": "https://www.facebook.com/p/Type-Of-Negative-Type-O-Negative-Tribute-61558681672473/",
       "ticket_url": "https://www.universe.com/events/morderstein-x-type-of-negative-tickets-DV5LWQ?ref=ticketmaster"
     },
     {
@@ -892,7 +964,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2026-juldagsdeppen-live-missiles-principe-valiente/",
@@ -954,6 +1026,23 @@
       "ticket_url": null
     },
     {
+      "id": "684388bbbc0ddb61",
+      "date": "2026-12-27",
+      "end_date": null,
+      "name": "In Between days with The Multicoloured Shades, Twin Noir, UV PØP & Hinfort",
+      "event_type": "festival",
+      "genres": [
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Mono - Delux",
+      "address": "Mono - Delux, Kortrijk, Belgium",
+      "city": "Kortrijk",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/in-between-days-with-the-multicoloured-shades-twin-noir-uv-pp-hinfort",
+      "ticket_url": null
+    },
+    {
       "id": "2dc7792ea62700ff",
       "date": "2026-12-27",
       "end_date": null,
@@ -966,7 +1055,7 @@
       "address": "56 Oswald Street, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-R2VHC9?ref=ticketmaster",
+      "official_url": "https://www.facebook.com/LizzieAndTheBanshees/",
       "ticket_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-R2VHC9?ref=ticketmaster"
     },
     {
@@ -1001,6 +1090,23 @@
       "venue": "Mono - Delux",
       "address": "Mono - Delux, Belgium, Belgium",
       "city": "Belgium",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/in-between-days-tribute-night-with-fad-gadget-by-collapsing-new-people-ideal-by-schone-frau-mit-geld",
+      "ticket_url": null
+    },
+    {
+      "id": "d667c935fdbf66ab",
+      "date": "2026-12-28",
+      "end_date": null,
+      "name": "In Between days: Tribute night with Fad Gadget + Ideal",
+      "event_type": "festival",
+      "genres": [
+        "electronic",
+        "synth"
+      ],
+      "venue": "Mono - Delux",
+      "address": "Mono - Delux, Kortrijk, Belgium",
+      "city": "Kortrijk",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/in-between-days-tribute-night-with-fad-gadget-by-collapsing-new-people-ideal-by-schone-frau-mit-geld",
       "ticket_url": null
@@ -1052,7 +1158,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7txk",
+      "official_url": "http://prettylightsmusic.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7txk"
     },
     {
@@ -1085,7 +1191,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7YAb",
+      "official_url": "http://prettylightsmusic.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7YAb"
     },
     {
@@ -1102,7 +1208,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7YAO",
+      "official_url": "http://prettylightsmusic.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7YAO"
     },
     {
@@ -1119,7 +1225,7 @@
       "address": "Café Central, Weinheim, Germany",
       "city": "Weinheim",
       "country": "Germany",
-      "official_url": "https://www.cafecentral.de",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
     },
     {
@@ -1159,6 +1265,23 @@
       "ticket_url": null
     },
     {
+      "id": "77d7102e8bae8725",
+      "date": "2027-01-09",
+      "end_date": null,
+      "name": "Inclassable (II). Festival of new dark tendencies",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Motown Concerts",
+      "address": "Motown Concerts, Borgerhout, Belgium",
+      "city": "Borgerhout",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/inclassable-ii-festival-of-new-dark-tendencies-2027-01-09",
+      "ticket_url": null
+    },
+    {
       "id": "365ce42b9f3e86fe",
       "date": "2027-01-09",
       "end_date": null,
@@ -1173,7 +1296,7 @@
       "address": "Studio 30, Saarbrücken, Germany",
       "city": "Saarbrücken",
       "country": "Germany",
-      "official_url": "https://www.studio-30.de",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
     },
     {
@@ -1189,7 +1312,7 @@
       "address": "205A Lower Clapton Road, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/chimer-tickets-2G7CJD?ref=ticketmaster",
+      "official_url": "https://www.instagram.com/chimer_chimer_chimer",
       "ticket_url": "https://www.universe.com/events/chimer-tickets-2G7CJD?ref=ticketmaster"
     },
     {
@@ -1238,7 +1361,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzbO",
+      "official_url": "https://www.instagram.com/secret_stvsh/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzbO"
     },
     {
@@ -1301,7 +1424,7 @@
         "synth"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-klubb-dod-compilation-vol-2-releaseparty/",
@@ -1444,10 +1567,11 @@
       "id": "ef88d1adb595bef3",
       "date": "2027-01-21",
       "end_date": null,
-      "name": "The Dirt Reveal All - With One Dimensional Creatures & Factory Acts @ The Peer Hat, MCR",
+      "name": "The Dirt Reveal All - With One Dimensional Creatures & Factory Acts",
       "event_type": "spelning",
       "genres": [
         "post-punk",
+        "synth",
         "synthpop"
       ],
       "venue": "The Peer Hat",
@@ -1503,8 +1627,25 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x714",
+      "official_url": "https://www.wonkywillaofficial.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x714"
+    },
+    {
+      "id": "fbd191e3cacfc0e2",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "Partikul III Release Party",
+      "event_type": "spelning",
+      "genres": [
+        "dark wave",
+        "post-punk"
+      ],
+      "venue": "La Brasserie de la Source",
+      "address": "La Brasserie de la Source, Brussels, Belgium",
+      "city": "Brussels",
+      "country": "Belgium",
+      "official_url": "https://www.side-line.com/partikul-depression-single/",
+      "ticket_url": null
     },
     {
       "id": "f516453e43f799fa",
@@ -1553,7 +1694,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UJ7",
+      "official_url": "http://www.greenskybluegrass.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UJ7"
     },
     {
@@ -1601,7 +1742,7 @@
       "address": "323 New Cross Road, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/endure-tickets-41MNFR?ref=ticketmaster",
+      "official_url": "https://www.instagram.com/endure2003",
       "ticket_url": "https://www.universe.com/events/endure-tickets-41MNFR?ref=ticketmaster"
     },
     {
@@ -1618,7 +1759,7 @@
       "address": "8 Annerley Rd, Brisbane, Australia",
       "city": "Brisbane",
       "country": "Australia",
-      "official_url": "https://www.ticketmaster.com.au/carpenter-brut-australia-tour27-brisbane-27-01-2027/event/250064F4877D1333",
+      "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.com.au/carpenter-brut-australia-tour27-brisbane-27-01-2027/event/250064F4877D1333"
     },
     {
@@ -1635,7 +1776,7 @@
       "address": "Entertainment Quarter, Building 220, Moore Park, Australia",
       "city": "Moore Park",
       "country": "Australia",
-      "official_url": "https://www.moshtix.com.au/v2/event/carpenter-brut-australia-tour-27-with-guests-sierra-veins/198132",
+      "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.moshtix.com.au/v2/event/carpenter-brut-australia-tour-27-with-guests-sierra-veins/198132"
     },
     {
@@ -1651,7 +1792,7 @@
       "address": "1151 North High Street, Columbus, USA",
       "city": "Columbus",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/strangelove-the-depeche-mode-experience-skullys-music-diner-tickets/14438434",
+      "official_url": "https://www.depechetribute.com/",
       "ticket_url": "https://www.ticketweb.com/event/strangelove-the-depeche-mode-experience-skullys-music-diner-tickets/14438434"
     },
     {
@@ -1668,7 +1809,7 @@
       "address": "170 Russell, Melbourne, Australia",
       "city": "Melbourne",
       "country": "Australia",
-      "official_url": "https://www.moshtix.com.au/v2/event/carpenter-brut-australia-tour-27/198151",
+      "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.moshtix.com.au/v2/event/carpenter-brut-australia-tour-27/198151"
     },
     {
@@ -1715,11 +1856,12 @@
       "id": "9a8daaa533d22628",
       "date": "2027-01-29",
       "end_date": null,
-      "name": "SINKR, One Dimensional Creatures, Haints & The Unbelievers @ The Spinning Top, Stockport",
+      "name": "SINKR, One Dimensional Creatures, Haints & The Unbelievers",
       "event_type": "spelning",
       "genres": [
         "darkwave",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "The Spinning Top",
       "address": "The Spinning Top, Stockport, UK",
@@ -1758,7 +1900,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeaq3",
+      "official_url": "https://www.sts9.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeaq3"
     },
     {
@@ -1776,7 +1918,7 @@
       "address": "3-4 Dock Road, Limerick City, Ireland",
       "city": "Limerick City",
       "country": "Ireland",
-      "official_url": "https://www.ticketmaster.ie/vnv-nation-limerick-city-30-01-2027/event/1800636A9D4FC64B",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.ie/vnv-nation-limerick-city-30-01-2027/event/1800636A9D4FC64B"
     },
     {
@@ -1857,7 +1999,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeaqK",
+      "official_url": "https://www.sts9.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeaqK"
     },
     {
@@ -1874,7 +2016,7 @@
       "address": "ul. Złota 9, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "https://www.ticketmaster.pl/event/she-wants-revenge-tickets/1932724383?language=en-us",
+      "official_url": "http://www.shewantsrevenge.com/",
       "ticket_url": "https://www.ticketmaster.pl/event/she-wants-revenge-tickets/1932724383?language=en-us"
     },
     {
@@ -1891,7 +2033,7 @@
       "address": "Revaler Straße 99, Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
-      "official_url": "https://www.ticketmaster.de/event/she-wants-revenge-europe-2027-tickets/120078064?language=en-us",
+      "official_url": "http://www.shewantsrevenge.com/",
       "ticket_url": "https://www.ticketmaster.de/event/she-wants-revenge-europe-2027-tickets/120078064?language=en-us"
     },
     {
@@ -1909,7 +2051,7 @@
       "address": "490 Sauchiehall Street, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/vnv-nation-glasgow-01-02-2027/event/3600636695AE61AB",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/vnv-nation-glasgow-01-02-2027/event/3600636695AE61AB"
     },
     {
@@ -1926,8 +2068,25 @@
       "address": "Schanzenstraße 6-20, Cologne, Germany",
       "city": "Cologne",
       "country": "Germany",
-      "official_url": "https://www.ticketmaster.de/event/she-wants-revenge-europe-2027-tickets/1667171805?language=en-us",
+      "official_url": "http://www.shewantsrevenge.com/",
       "ticket_url": "https://www.ticketmaster.de/event/she-wants-revenge-europe-2027-tickets/1667171805?language=en-us"
+    },
+    {
+      "id": "ac5172b9edb5bc7a",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "Demonen, Sekret Teknik, Maskinpop",
+      "event_type": "spelning",
+      "genres": [
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Klubb Död",
+      "address": "Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
+      "ticket_url": null
     },
     {
       "id": "5afb22099ae7d2d1",
@@ -1961,7 +2120,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70tu4",
+      "official_url": "https://www.thehipabduction.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70tu4"
     },
     {
@@ -1989,7 +2148,8 @@
       "genres": [
         "darkwave",
         "goth",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "Kulturhaus Insel",
       "address": "Kulturhaus Insel, Berlin, Germany",
@@ -2099,7 +2259,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-giftorm-decibel-blonde-deposit/",
@@ -2133,7 +2293,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-then-comes-silence-canis-lupus/",
@@ -2153,7 +2313,7 @@
       "address": "100 Eastvale Place, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/she-wants-revenge-glasgow-12-02-2027/event/360065544890DF40",
+      "official_url": "http://www.shewantsrevenge.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/she-wants-revenge-glasgow-12-02-2027/event/360065544890DF40"
     },
     {
@@ -2221,7 +2381,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZyOw",
+      "official_url": "https://sodown.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZyOw"
     },
     {
@@ -2305,7 +2465,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvSe_",
+      "official_url": "https://dylanscottcountry.com",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvSe_"
     },
     {
@@ -2388,7 +2548,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-white-birches/",
@@ -2408,7 +2568,7 @@
       "address": "36 Lime Street, Newcastle Upon Tyne, UK",
       "city": "Newcastle Upon Tyne",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/the-liquid-engineers-gary-numan-tribute-tickets-9PDW0N?ref=ticketmaster",
+      "official_url": "https://www.facebook.com/tlengineers/",
       "ticket_url": "https://www.universe.com/events/the-liquid-engineers-gary-numan-tribute-tickets-9PDW0N?ref=ticketmaster"
     },
     {
@@ -2425,7 +2585,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeb7I",
+      "official_url": "http://www.caspaofficial.com",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeb7I"
     },
     {
@@ -2457,7 +2617,7 @@
       "address": "1022 Senate Street, Columbia, USA",
       "city": "Columbia",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/peter-hook-the-light-columbia-south-carolina-02-21-2027/event/2D00651BBCA6D9DF",
+      "official_url": "https://peterhookandthelight.live",
       "ticket_url": "https://www.ticketmaster.com/peter-hook-the-light-columbia-south-carolina-02-21-2027/event/2D00651BBCA6D9DF"
     },
     {
@@ -2473,7 +2633,7 @@
       "address": "3615 Steele Blvd, Fayetteville, USA",
       "city": "Fayetteville",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvway",
+      "official_url": "https://peterhookandthelight.live",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvway"
     },
     {
@@ -2506,7 +2666,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7M-A",
+      "official_url": "https://bethelmusic.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7M-A"
     },
     {
@@ -2522,7 +2682,7 @@
       "address": "513 22nd Street South, Birmingham, USA",
       "city": "Birmingham",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/peter-hook-the-light-birmingham-alabama-02-24-2027/event/200065149C4F2538",
+      "official_url": "https://peterhookandthelight.live",
       "ticket_url": "https://www.ticketmaster.com/peter-hook-the-light-birmingham-alabama-02-24-2027/event/200065149C4F2538"
     },
     {
@@ -2539,7 +2699,7 @@
       "address": "42 - 80 Mahuhu Crescent, Auckland, New Zealand",
       "city": "Auckland",
       "country": "New Zealand",
-      "official_url": "https://www.ticketmaster.co.nz/simple-minds-auckland-25-02-2027/event/240064C5E1894B64",
+      "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.nz/simple-minds-auckland-25-02-2027/event/240064C5E1894B64"
     },
     {
@@ -2589,7 +2749,7 @@
         "synth"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-clock-dva-the-cassandra-complex-rhys-fulber/",
@@ -2609,7 +2769,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzqk",
+      "official_url": "http://www.colliebuddz.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzqk"
     },
     {
@@ -2639,11 +2799,12 @@
         "ebm",
         "goth",
         "industrial",
+        "post-punk",
         "synth",
         "synthpop"
       ],
       "venue": "Monument",
-      "address": "Monument, Gothenburg, Sweden",
+      "address": "Ringön, Gothenburg, Sweden",
       "city": "Gothenburg",
       "country": "Sweden",
       "official_url": "https://www.monument031.com/event/the-cassandra-complex-clock-dva-rhys-fulber-27-2/",
@@ -2662,7 +2823,7 @@
       "address": "Guildhall Cl, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/hmltd-tickets-BWQD79?ref=ticketmaster",
+      "official_url": "https://www.hmltd.org/",
       "ticket_url": "https://www.universe.com/events/hmltd-tickets-BWQD79?ref=ticketmaster"
     },
     {
@@ -2679,7 +2840,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAKeK",
+      "official_url": "https://49winchester.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAKeK"
     },
     {
@@ -2745,7 +2906,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe_G4",
+      "official_url": "https://www.chelseacutler.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe_G4"
     },
     {
@@ -2816,7 +2977,7 @@
       "address": "48-52 Sandhill, Newcastle upon Tyne, UK",
       "city": "Newcastle upon Tyne",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/happydaze-tickets-J1DXT3?ref=ticketmaster",
+      "official_url": "http://www.instagram.com/happydazeuk/",
       "ticket_url": "https://www.universe.com/events/happydaze-tickets-J1DXT3?ref=ticketmaster"
     },
     {
@@ -2832,7 +2993,7 @@
       "address": "54 Holywell Lane, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/hmltd-tickets-TLYN19?ref=ticketmaster",
+      "official_url": "https://www.hmltd.org/",
       "ticket_url": "https://www.universe.com/events/hmltd-tickets-TLYN19?ref=ticketmaster"
     },
     {
@@ -2885,7 +3046,7 @@
       "address": "Av. Río Churubusco y Añil s/n Col. Granjas México, México, Mexico",
       "city": "México",
       "country": "Mexico",
-      "official_url": "https://www.ticketmaster.com.mx/peter-hook-the-light-ee-merch-mexico-05-03-2027/event/14006523D0DE5495",
+      "official_url": "https://peterhookandthelight.live",
       "ticket_url": "https://www.ticketmaster.com.mx/peter-hook-the-light-ee-merch-mexico-05-03-2027/event/14006523D0DE5495"
     },
     {
@@ -2901,7 +3062,7 @@
       "address": "Av. Río Churubusco y Añil s/n Col. Granjas México, México, Mexico",
       "city": "México",
       "country": "Mexico",
-      "official_url": "https://www.ticketmaster.com.mx/peter-hook-and-the-light-mexico-05-03-2027/event/14006514F9B332CA",
+      "official_url": "https://peterhookandthelight.live",
       "ticket_url": "https://www.ticketmaster.com.mx/peter-hook-and-the-light-mexico-05-03-2027/event/14006514F9B332CA"
     },
     {
@@ -2971,7 +3132,7 @@
       "address": "2 Trinity Quay, Aberdeen, UK",
       "city": "Aberdeen",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/insider-trading-plus-support-tickets-6YKH4P?ref=ticketmaster",
+      "official_url": "https://www.instagram.com/insidertradingband/",
       "ticket_url": "https://www.universe.com/events/insider-trading-plus-support-tickets-6YKH4P?ref=ticketmaster"
     },
     {
@@ -2988,7 +3149,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_-g",
+      "official_url": "https://www.blueoctober.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_-g"
     },
     {
@@ -3022,7 +3183,7 @@
       "address": "2208 Elliston Place, Nashville, USA",
       "city": "Nashville",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/vnv-nation-an-exitin-tickets/14223024",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketweb.com/event/vnv-nation-an-exitin-tickets/14223024"
     },
     {
@@ -3053,7 +3214,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
@@ -3087,7 +3248,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Göteborg, Sweden",
+      "address": "Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
@@ -3107,7 +3268,7 @@
       "address": "Peter Street, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/carpenter-brut-the-end-complete-manchester-11-03-2027/event/1F006539B64C50D6",
+      "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.co.uk/carpenter-brut-the-end-complete-manchester-11-03-2027/event/1F006539B64C50D6"
     },
     {
@@ -3124,7 +3285,7 @@
       "address": "56 Oswald Street, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/diary-of-dreams-tickets-T5WNM2?ref=ticketmaster",
+      "official_url": "http://www.diaryofdreams.de/",
       "ticket_url": "https://www.universe.com/events/diary-of-dreams-tickets-T5WNM2?ref=ticketmaster"
     },
     {
@@ -3171,7 +3332,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Malmö, Sweden",
+      "address": "Malmö, Sweden",
       "city": "Malmö",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
@@ -3191,7 +3352,7 @@
       "address": "Trafalgar Court, Sheffield, UK",
       "city": "Sheffield",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/diary-of-dreams-tickets-R90KYX?ref=ticketmaster",
+      "official_url": "http://www.diaryofdreams.de/",
       "ticket_url": "https://www.universe.com/events/diary-of-dreams-tickets-R90KYX?ref=ticketmaster"
     },
     {
@@ -3207,7 +3368,7 @@
       "address": "Kingston Row, Birmingham, UK",
       "city": "Birmingham",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/happydaze-tickets-9PFS34?ref=ticketmaster",
+      "official_url": "http://www.instagram.com/happydazeuk/",
       "ticket_url": "https://www.universe.com/events/happydaze-tickets-9PFS34?ref=ticketmaster"
     },
     {
@@ -3225,7 +3386,7 @@
       "address": "3045 N Federal Hwy, Ft Lauderdale, USA",
       "city": "Ft Lauderdale",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-ft-lauderdale-florida-03-12-2027/event/0D00634ED44B687E",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-ft-lauderdale-florida-03-12-2027/event/0D00634ED44B687E"
     },
     {
@@ -3242,7 +3403,7 @@
       "address": "596 Holloway Road, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/diary-of-dreams-tickets-MKRX2T?ref=ticketmaster",
+      "official_url": "http://www.diaryofdreams.de/",
       "ticket_url": "https://www.universe.com/events/diary-of-dreams-tickets-MKRX2T?ref=ticketmaster"
     },
     {
@@ -3277,7 +3438,7 @@
       "address": "14802 N. Nebraska Avenue, Tampa, USA",
       "city": "Tampa",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jv8S",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jv8S"
     },
     {
@@ -3295,7 +3456,7 @@
       "address": "1099 Euclid Ave Ne, Atlanta, USA",
       "city": "Atlanta",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JvOo",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JvOo"
     },
     {
@@ -3313,7 +3474,7 @@
       "address": "17 Bain Street, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/core-presents-lebanon-hanover-tickets-TZF0LP?ref=ticketmaster",
+      "official_url": "https://www.lebanonhanover.com/",
       "ticket_url": "https://www.universe.com/events/core-presents-lebanon-hanover-tickets-TZF0LP?ref=ticketmaster"
     },
     {
@@ -3330,7 +3491,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Ya9",
+      "official_url": "https://theplotinyou.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Ya9"
     },
     {
@@ -3348,7 +3509,7 @@
       "address": "33 Queens Road, Leeds, UK",
       "city": "Leeds",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/lebanon-hanover-tickets-HQW9XM?ref=ticketmaster",
+      "official_url": "https://www.lebanonhanover.com/",
       "ticket_url": "https://www.universe.com/events/lebanon-hanover-tickets-HQW9XM?ref=ticketmaster"
     },
     {
@@ -3365,8 +3526,25 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvkbw",
+      "official_url": "http://www.michellebranch.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvkbw"
+    },
+    {
+      "id": "7a8d83e725009e1d",
+      "date": "2027-03-18",
+      "end_date": null,
+      "name": "And One - Bägtuse Ruts Tour",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "synthpop"
+      ],
+      "venue": "Flensburg Venue",
+      "address": "Flensburg, Germany",
+      "city": "Flensburg",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/and-one-nordhausen-digital/",
+      "ticket_url": null
     },
     {
       "id": "88d501ea2a52b7ff",
@@ -3383,7 +3561,7 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
-      "ticket_url": null
+      "ticket_url": "https://secure.tickster.com/sv/lf2rkyxuxnfwr5y/products"
     },
     {
       "id": "f07d99a2f06096e4",
@@ -3416,7 +3594,7 @@
       "address": "105 West Main Street, Mesa, USA",
       "city": "Mesa",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7qp8U",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7qp8U"
     },
     {
@@ -3433,7 +3611,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAfZY",
+      "official_url": "https://www.facebook.com/troyboimusic",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAfZY"
     },
     {
@@ -3451,7 +3629,7 @@
       "address": "1055 5th Avenue, San Diego, USA",
       "city": "San Diego",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-san-diego-california-03-19-2027/event/0A00634AB6C469D2",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-san-diego-california-03-19-2027/event/0A00634AB6C469D2"
     },
     {
@@ -3504,7 +3682,7 @@
         "synthpop"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-synthslaggan-2027-live-karin-park-menticide-comfort-module-nox-moderna/",
@@ -3541,7 +3719,7 @@
       "address": "1050 South Hill Street, Los Angeles, USA",
       "city": "Los Angeles",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/vnv-nation-los-angeles-california-03-20-2027/event/0900634AE6286D6D",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-los-angeles-california-03-20-2027/event/0900634AE6286D6D"
     },
     {
@@ -3555,7 +3733,8 @@
         "ebm",
         "goth",
         "post-punk",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Nachtleben",
       "address": "Nachtleben, Frankfurt, Germany",
@@ -3579,7 +3758,7 @@
       "address": "420 Mason St, San Francisco, USA",
       "city": "San Francisco",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-san-francisco-california-03-21-2027/event/1C00634EC8F3AEF3",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-san-francisco-california-03-21-2027/event/1C00634EC8F3AEF3"
     },
     {
@@ -3595,7 +3774,7 @@
       "address": "400 S 1st St, San Jose, USA",
       "city": "San Jose",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/actors-hallows-the-discussion-the-ritz-tickets/14403124",
+      "official_url": "https://www.actorstheband.com/",
       "ticket_url": "https://www.ticketweb.com/event/actors-hallows-the-discussion-the-ritz-tickets/14403124"
     },
     {
@@ -3612,7 +3791,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAp_p",
+      "official_url": "http://chvrch.es/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAp_p"
     },
     {
@@ -3630,7 +3809,7 @@
       "address": "1303 NE 45th Street, Seattle, USA",
       "city": "Seattle",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-seattle-washington-03-24-2027/event/0F00634AD284799A",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-seattle-washington-03-24-2027/event/0F00634AD284799A"
     },
     {
@@ -3664,7 +3843,7 @@
         "synthpop"
       ],
       "venue": "Monument",
-      "address": "Monument, Gothenburg, Sweden",
+      "address": "Ringön, Gothenburg, Sweden",
       "city": "Gothenburg",
       "country": "Sweden",
       "official_url": "https://www.monument031.com/event/my-secret-garden-synthfest-26-3/",
@@ -3701,7 +3880,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-paskmorker-3/",
@@ -3722,7 +3901,7 @@
       "address": "536 West 100 South, Salt Lake City, USA",
       "city": "Salt Lake City",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PMZg",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PMZg"
     },
     {
@@ -3776,7 +3955,7 @@
       "address": "4335 W. 44th Ave., Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jv8M",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jv8M"
     },
     {
@@ -3810,7 +3989,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk83",
+      "official_url": "http://www.dashboardconfessional.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk83"
     },
     {
@@ -3828,7 +4007,7 @@
       "address": "729 N. 14th Street, Omaha, USA",
       "city": "Omaha",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7q0ef",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7q0ef"
     },
     {
@@ -3846,7 +4025,7 @@
       "address": "6 W 6th St, St. Paul, USA",
       "city": "St. Paul",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZvU",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZvU"
     },
     {
@@ -3882,7 +4061,7 @@
       "address": "3730 N. Clark St., Chicago, USA",
       "city": "Chicago",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PUPM",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PUPM"
     },
     {
@@ -3918,7 +4097,7 @@
       "address": "431 E Congress St, Detroit, USA",
       "city": "Detroit",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-detroit-michigan-04-02-2027/event/08006349A26A1BA2",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-detroit-michigan-04-02-2027/event/08006349A26A1BA2"
     },
     {
@@ -3935,7 +4114,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAOFt",
+      "official_url": "https://www.facebook.com/tiffanydaymusic/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAOFt"
     },
     {
@@ -3953,7 +4132,7 @@
       "address": "308 Euclid Avenue, Cleveland, USA",
       "city": "Cleveland",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-cleveland-ohio-04-03-2027/event/0500634932B88EC7",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-cleveland-ohio-04-03-2027/event/0500634932B88EC7"
     },
     {
@@ -3971,7 +4150,7 @@
       "address": "147 Danforth Ave., Toronto, Canada",
       "city": "Toronto",
       "country": "Canada",
-      "official_url": "https://www.ticketmaster.ca/vnv-nation-an-evening-with-toronto-ontario-04-04-2027/event/1000634D26306DF2",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.ca/vnv-nation-an-evening-with-toronto-ontario-04-04-2027/event/1000634D26306DF2"
     },
     {
@@ -3987,7 +4166,7 @@
       "address": "628 Divisadero St, San Francisco, USA",
       "city": "San Francisco",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/iceage-the-independent-tickets/15021433",
+      "official_url": "http://iceagecopenhagen.eu/",
       "ticket_url": "https://www.ticketweb.com/event/iceage-the-independent-tickets/15021433"
     },
     {
@@ -4005,7 +4184,7 @@
       "address": "2490 Rue Notre-Dame Ouest, Montreal, Canada",
       "city": "Montreal",
       "country": "Canada",
-      "official_url": "https://www.ticketmaster.ca/vnv-nation-montreal-quebec-04-06-2027/event/3100634ADE4D87A9",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.ca/vnv-nation-montreal-quebec-04-06-2027/event/3100634ADE4D87A9"
     },
     {
@@ -4022,7 +4201,7 @@
       "address": "Trafford Wharf Road, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/ministry-hate-to-go-goodbye-europe-manchester-06-04-2027/event/3E0064F4AE5816FE",
+      "official_url": "https://ministryband.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/ministry-hate-to-go-goodbye-europe-manchester-06-04-2027/event/3E0064F4AE5816FE"
     },
     {
@@ -4039,7 +4218,7 @@
       "address": "73 Dame Street, Dublin, Ireland",
       "city": "Dublin",
       "country": "Ireland",
-      "official_url": "https://www.ticketmaster.ie/ministry-hate-to-go-goodbye-europe-dublin-07-04-2027/event/180064EFA6E212C0",
+      "official_url": "https://ministryband.com/",
       "ticket_url": "https://www.ticketmaster.ie/ministry-hate-to-go-goodbye-europe-dublin-07-04-2027/event/180064EFA6E212C0"
     },
     {
@@ -4057,7 +4236,7 @@
       "address": "967 Commonwealth Avenue, Boston, USA",
       "city": "Boston",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/an-evening-with-vnv-nation-18-boston-massachusetts-04-07-2027/event/0100634DED91D53E",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/an-evening-with-vnv-nation-18-boston-massachusetts-04-07-2027/event/0100634DED91D53E"
     },
     {
@@ -4073,7 +4252,7 @@
       "address": "1807 S Allport St, Chicago, USA",
       "city": "Chicago",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/iceage-thalia-hall-tickets/15014423",
+      "official_url": "http://iceagecopenhagen.eu/",
       "ticket_url": "https://www.ticketweb.com/event/iceage-thalia-hall-tickets/15014423"
     },
     {
@@ -4090,7 +4269,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70g46",
+      "official_url": "https://www.nbthieves.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70g46"
     },
     {
@@ -4108,7 +4287,7 @@
       "address": "261 Driggs Ave, Brooklyn, USA",
       "city": "Brooklyn",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-brooklyn-new-york-04-09-2027/event/0000634E930E3E33",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-brooklyn-new-york-04-09-2027/event/0000634E930E3E33"
     },
     {
@@ -4124,7 +4303,7 @@
       "address": "529 Bloor Street West, Toronto, Canada",
       "city": "Toronto",
       "country": "Canada",
-      "official_url": "https://www.ticketweb.ca/event/iceage-lees-palace-tickets/15019353",
+      "official_url": "http://iceagecopenhagen.eu/",
       "ticket_url": "https://www.ticketweb.ca/event/iceage-lees-palace-tickets/15019353"
     },
     {
@@ -4141,7 +4320,7 @@
       "address": "490 Commercial Road, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/ministry-hate-to-go-goodbye-europe-london-10-04-2027/event/3E0064F5E48E203A",
+      "official_url": "https://ministryband.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/ministry-hate-to-go-goodbye-europe-london-10-04-2027/event/3E0064F5E48E203A"
     },
     {
@@ -4174,7 +4353,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7zAO",
+      "official_url": "https://svddendeath.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7zAO"
     },
     {
@@ -4208,7 +4387,7 @@
       "address": "124 Market Place, Baltimore, USA",
       "city": "Baltimore",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-baltimore-maryland-04-10-2027/event/1500634AEE79A4F0",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-baltimore-maryland-04-10-2027/event/1500634AEE79A4F0"
     },
     {
@@ -4226,7 +4405,7 @@
       "address": "400 Lincoln Ave, Millvale, USA",
       "city": "Millvale",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/rescheduled-an-evening-mr-smalls-theatre-tickets/14609973",
+      "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketweb.com/event/rescheduled-an-evening-mr-smalls-theatre-tickets/14609973"
     },
     {
@@ -4244,7 +4423,7 @@
       "address": "109 Eastlake Avenue East, Seattle, USA",
       "city": "Seattle",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA79u6",
+      "official_url": "http://www.aesthetic-perfection.net/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA79u6"
     },
     {
@@ -4260,7 +4439,7 @@
       "address": "33 Queens Road, Leeds, UK",
       "city": "Leeds",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/dave-formula-noko-tickets-K56R2V?ref=ticketmaster",
+      "official_url": "https://www.facebook.com/daveformula/",
       "ticket_url": "https://www.universe.com/events/dave-formula-noko-tickets-K56R2V?ref=ticketmaster"
     },
     {
@@ -4276,7 +4455,7 @@
       "address": "Byres Road, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/dave-formula-noko-tickets-LK934B?ref=ticketmaster",
+      "official_url": "https://www.facebook.com/daveformula/",
       "ticket_url": "https://www.universe.com/events/dave-formula-noko-tickets-LK934B?ref=ticketmaster"
     },
     {
@@ -4292,7 +4471,7 @@
       "address": "373 Commercial Road, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/slate-tickets-3P5CQY?ref=ticketmaster",
+      "official_url": "https://www.facebook.com/slatecaban",
       "ticket_url": "https://www.universe.com/events/slate-tickets-3P5CQY?ref=ticketmaster"
     },
     {
@@ -4308,8 +4487,25 @@
       "address": "191 E 2nd Street, Chico, USA",
       "city": "Chico",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-the-brickworks-tickets/15067533",
+      "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-the-brickworks-tickets/15067533"
+    },
+    {
+      "id": "c156e3d97e0dafb7",
+      "date": "2027-04-15",
+      "end_date": "2027-05-08",
+      "name": "PRIEST North American Tour",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "synthpop"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "Whisky A Go Go, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.side-line.com/priest-2027-tour-dates/",
+      "ticket_url": null
     },
     {
       "id": "5421364246879540",
@@ -4324,7 +4520,7 @@
       "address": "255 North Virginia Street, Reno, USA",
       "city": "Reno",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-cargo-concert-hall-tickets/15067643",
+      "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-cargo-concert-hall-tickets/15067643"
     },
     {
@@ -4340,7 +4536,7 @@
       "address": "8901 W Sunset Boulevard, West Hollywood, USA",
       "city": "West Hollywood",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/julien-k-priest-aeternum-whisky-a-go-go-tickets/15056893",
+      "official_url": "http://www.julien-k.com/",
       "ticket_url": "https://www.ticketweb.com/event/julien-k-priest-aeternum-whisky-a-go-go-tickets/15056893"
     },
     {
@@ -4370,6 +4566,8 @@
       "genres": [
         "darkwave",
         "goth",
+        "gothic rock",
+        "synth",
         "synthpop"
       ],
       "venue": "Urban Spree",
@@ -4394,7 +4592,7 @@
         "synthpop"
       ],
       "venue": "Gianpula Main Room",
-      "address": "L/O Zebbug, Malta",
+      "address": "Zebbug, Malta",
       "city": "Zebbug",
       "country": "Malta",
       "official_url": "https://darkmaltafestival.com/",
@@ -4432,7 +4630,7 @@
       "address": "17, Ormeau Avenue, Belfast, UK",
       "city": "Belfast",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.ie/the-mission-40th-anniversary-tour-belfast-16-04-2027/event/3800656592AA184E",
+      "official_url": "https://themissionukband.com",
       "ticket_url": "https://www.ticketmaster.ie/the-mission-40th-anniversary-tour-belfast-16-04-2027/event/3800656592AA184E"
     },
     {
@@ -4449,7 +4647,7 @@
       "address": "57 Middle Abbey Street, Dublin, Ireland",
       "city": "Dublin",
       "country": "Ireland",
-      "official_url": "https://www.ticketmaster.ie/the-mission-dublin-17-04-2027/event/18006563DE2E5EB0",
+      "official_url": "https://themissionukband.com",
       "ticket_url": "https://www.ticketmaster.ie/the-mission-dublin-17-04-2027/event/18006563DE2E5EB0"
     },
     {
@@ -4466,7 +4664,7 @@
       "address": "4242 Wynkoop St, Denver, USA",
       "city": "Denver",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA--I",
+      "official_url": "https://www.charleycrockett.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA--I"
     },
     {
@@ -4484,7 +4682,7 @@
       "address": "238 vernon, St., Roseville, USA",
       "city": "Roseville",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAepfo",
+      "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAepfo"
     },
     {
@@ -4501,7 +4699,7 @@
       "address": "11-13 Hotham Street, Liverpool, UK",
       "city": "Liverpool",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/the-mission-liverpool-18-04-2027/event/3E0065649DB23F22",
+      "official_url": "https://themissionukband.com",
       "ticket_url": "https://www.ticketmaster.co.uk/the-mission-liverpool-18-04-2027/event/3E0065649DB23F22"
     },
     {
@@ -4518,7 +4716,7 @@
       "address": "100 Eastvale Place, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/the-mission-glasgow-20-04-2027/event/3600656396564599",
+      "official_url": "https://themissionukband.com",
       "ticket_url": "https://www.ticketmaster.co.uk/the-mission-glasgow-20-04-2027/event/3600656396564599"
     },
     {
@@ -4535,7 +4733,7 @@
       "address": "Pernerova 51, Praha 8, Czech Republic",
       "city": "Praha 8",
       "country": "Czech Republic",
-      "official_url": "https://www.ticketmaster.cz/event/ministry-die-krupps-tickets/1298738554?language=en-us",
+      "official_url": "https://ministryband.com/",
       "ticket_url": "https://www.ticketmaster.cz/event/ministry-die-krupps-tickets/1298738554?language=en-us"
     },
     {
@@ -4552,7 +4750,7 @@
       "address": "55 Cookridge Street, Leeds, UK",
       "city": "Leeds",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/the-mission-leeds-21-04-2027/event/3E006565B32F4A56",
+      "official_url": "https://themissionukband.com",
       "ticket_url": "https://www.ticketmaster.co.uk/the-mission-leeds-21-04-2027/event/3E006565B32F4A56"
     },
     {
@@ -4568,7 +4766,7 @@
       "address": "121 Fulford Road, York, UK",
       "city": "York",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-8GVPBL?ref=ticketmaster",
+      "official_url": "https://www.facebook.com/LizzieAndTheBanshees/",
       "ticket_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-8GVPBL?ref=ticketmaster"
     },
     {
@@ -4584,7 +4782,7 @@
       "address": "40 High Street, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/slate-tickets-3JCL1T?ref=ticketmaster",
+      "official_url": "https://www.facebook.com/slatecaban",
       "ticket_url": "https://www.universe.com/events/slate-tickets-3JCL1T?ref=ticketmaster"
     },
     {
@@ -4616,7 +4814,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-black-doldrums-aethereals/",
@@ -4635,7 +4833,7 @@
       "address": "48 Trafalgar Street, Brighton, UK",
       "city": "Brighton",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-FGBP5Y?ref=ticketmaster",
+      "official_url": "https://www.facebook.com/LizzieAndTheBanshees/",
       "ticket_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-FGBP5Y?ref=ticketmaster"
     },
     {
@@ -4652,7 +4850,7 @@
       "address": "8 Talbot St., Nottingham, UK",
       "city": "Nottingham",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/the-mission-nottingham-23-04-2027/event/1F006565CDF56A20",
+      "official_url": "https://themissionukband.com",
       "ticket_url": "https://www.ticketmaster.co.uk/the-mission-nottingham-23-04-2027/event/1F006565CDF56A20"
     },
     {
@@ -4668,7 +4866,7 @@
       "address": "68 Commerce, Grand Rapids, USA",
       "city": "Grand Rapids",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/priest-julien-k-the-pyramid-scheme-tickets/14439844",
+      "official_url": "http://www.julien-k.com/",
       "ticket_url": "https://www.ticketweb.com/event/priest-julien-k-the-pyramid-scheme-tickets/14439844"
     },
     {
@@ -4751,7 +4949,7 @@
       "address": "38 Charles Street, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/slate-tickets-29WJ8N?ref=ticketmaster",
+      "official_url": "https://www.facebook.com/slatecaban",
       "ticket_url": "https://www.universe.com/events/slate-tickets-29WJ8N?ref=ticketmaster"
     },
     {
@@ -4784,7 +4982,7 @@
       "address": "Øresundsvej 6, København S, Denmark",
       "city": "København S",
       "country": "Denmark",
-      "official_url": "https://www.ticketmaster.dk/event/ministry-hate-to-go--goodbye-europe-2027-tickets/1196569191?language=en-us",
+      "official_url": "https://ministryband.com/",
       "ticket_url": "https://www.ticketmaster.dk/event/ministry-hate-to-go--goodbye-europe-2027-tickets/1196569191?language=en-us"
     },
     {
@@ -4816,7 +5014,7 @@
       "address": "4256 Pearl Road, Cleveland, USA",
       "city": "Cleveland",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-caster-the-foundry-tickets/15092903",
+      "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-caster-the-foundry-tickets/15092903"
     },
     {
@@ -4832,8 +5030,25 @@
       "address": "87 rue Sainte-Catherine Est, Montreal, Canada",
       "city": "Montreal",
       "country": "Canada",
-      "official_url": "https://www.universe.com/events/actors-tickets-90FQT1?ref=ticketmaster",
+      "official_url": "https://www.actorstheband.com/",
       "ticket_url": "https://www.universe.com/events/actors-tickets-90FQT1?ref=ticketmaster"
+    },
+    {
+      "id": "e75fda78695e0772",
+      "date": "2027-04-30",
+      "end_date": null,
+      "name": "And One - Bägtuse Ruts Tour",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "synthpop"
+      ],
+      "venue": "Nordhausen Venue",
+      "address": "Nordhausen, Germany",
+      "city": "Nordhausen",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/and-one-nordhausen-digital/",
+      "ticket_url": null
     },
     {
       "id": "572ffa4df58a528e",
@@ -4886,7 +5101,7 @@
       "address": "1402 N. 9th St, Reading, USA",
       "city": "Reading",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/powerman-5000-reading-pennsylvania-04-30-2027/event/0200652A336E7083",
+      "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketmaster.com/powerman-5000-reading-pennsylvania-04-30-2027/event/0200652A336E7083"
     },
     {
@@ -4902,7 +5117,7 @@
       "address": "Church Street, Blackpool, UK",
       "city": "Blackpool",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/blackpool-indie-by-the-sea-weekend-blackpool-01-05-2027/event/1F00650CE6976EB0",
+      "official_url": "http://oceancolourscene.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/blackpool-indie-by-the-sea-weekend-blackpool-01-05-2027/event/1F00650CE6976EB0"
     },
     {
@@ -4918,7 +5133,7 @@
       "address": "4256 Pearl Road, Cleveland, USA",
       "city": "Cleveland",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/priest-julien-k-aeternum-the-foundry-tickets/15073423",
+      "official_url": "http://www.julien-k.com/",
       "ticket_url": "https://www.ticketweb.com/event/priest-julien-k-aeternum-the-foundry-tickets/15073423"
     },
     {
@@ -4928,6 +5143,7 @@
       "name": "Out Of Line Weekender",
       "event_type": "festival",
       "genres": [
+        "darkwave",
         "ebm",
         "industrial",
         "synth",
@@ -4954,7 +5170,7 @@
       "address": "Peninsula Square, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/simple-minds-london-06-05-2027/event/3500652292F75B9E",
+      "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-london-06-05-2027/event/3500652292F75B9E"
     },
     {
@@ -4971,7 +5187,7 @@
       "address": "1801 W International Blvd, Daytona Beach, USA",
       "city": "Daytona Beach",
       "country": "USA",
-      "official_url": "https://on.fgtix.com/trk/4zUoc",
+      "official_url": "https://welcometorockville.com/",
       "ticket_url": "https://on.fgtix.com/trk/4zUoc"
     },
     {
@@ -5004,7 +5220,7 @@
       "address": "Hastie's Close, Edinburgh, UK",
       "city": "Edinburgh",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-2SDJHR?ref=ticketmaster",
+      "official_url": "https://www.facebook.com/LizzieAndTheBanshees/",
       "ticket_url": "https://www.universe.com/events/lizzie-the-banshees-siouxsie-the-banshees-tribute-tickets-2SDJHR?ref=ticketmaster"
     },
     {
@@ -5021,7 +5237,7 @@
       "address": "King Edwards Road, Birmingham, UK",
       "city": "Birmingham",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/simple-minds-birmingham-08-05-2027/event/2300652293155BA2",
+      "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-birmingham-08-05-2027/event/2300652293155BA2"
     },
     {
@@ -5038,7 +5254,7 @@
       "address": "1801 W International Blvd, Daytona Beach, USA",
       "city": "Daytona Beach",
       "country": "USA",
-      "official_url": "https://on.fgtix.com/trk/4zUoc",
+      "official_url": "https://welcometorockville.com/",
       "ticket_url": "https://on.fgtix.com/trk/4zUoc"
     },
     {
@@ -5055,7 +5271,7 @@
       "address": "At the National Ice Centre, Bolero Square, Nottingham, UK",
       "city": "Nottingham",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/simple-minds-nottingham-10-05-2027/event/3500652293295C0A",
+      "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-nottingham-10-05-2027/event/3500652293295C0A"
     },
     {
@@ -5072,7 +5288,7 @@
       "address": "Clay Pit Lane, Leeds, UK",
       "city": "Leeds",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/simple-minds-leeds-11-05-2027/event/1F00652293431A17",
+      "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-leeds-11-05-2027/event/1F00652293431A17"
     },
     {
@@ -5089,7 +5305,7 @@
       "address": "Arena Way, Newcastle Upon Tyne, UK",
       "city": "Newcastle Upon Tyne",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/simple-minds-newcastle-upon-tyne-13-05-2027/event/1F00652293541A38",
+      "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-newcastle-upon-tyne-13-05-2027/event/1F00652293541A38"
     },
     {
@@ -5143,7 +5359,7 @@
       "address": "Exhibition Way, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/simple-minds-glasgow-14-05-2027/event/36006522E48BBBD0",
+      "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-glasgow-14-05-2027/event/36006522E48BBBD0"
     },
     {
@@ -5160,7 +5376,7 @@
       "address": "Exhibition Way, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/venue-premium-simple-minds-glasgow-14-05-2027/event/36006527FE5B9FF5",
+      "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/venue-premium-simple-minds-glasgow-14-05-2027/event/36006527FE5B9FF5"
     },
     {
@@ -5178,7 +5394,7 @@
       "address": "3939 S. Figueroa St, Los Angeles, USA",
       "city": "Los Angeles",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/interpol-north-america-tour-2027-los-angeles-california-05-14-2027/event/0A00656DD13BEDB6",
+      "official_url": "http://interpolnyc.com/",
       "ticket_url": "https://www.ticketmaster.com/interpol-north-america-tour-2027-los-angeles-california-05-14-2027/event/0A00656DD13BEDB6"
     },
     {
@@ -5195,7 +5411,7 @@
       "address": "Exhibition Way, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/simple-minds-glasgow-15-05-2027/event/36006528DCC6B22E",
+      "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-glasgow-15-05-2027/event/36006528DCC6B22E"
     },
     {
@@ -5212,7 +5428,7 @@
       "address": "Exhibition Way, Glasgow, UK",
       "city": "Glasgow",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/venue-premium-simple-minds-glasgow-15-05-2027/event/36006528E0EBB6EE",
+      "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/venue-premium-simple-minds-glasgow-15-05-2027/event/36006528E0EBB6EE"
     },
     {
@@ -5229,7 +5445,7 @@
       "address": "One Black & Gold Boulevard, Columbus, USA",
       "city": "Columbus",
       "country": "USA",
-      "official_url": "https://on.fgtix.com/trk/cAUoc",
+      "official_url": "http://fallinginreverse.com/",
       "ticket_url": "https://on.fgtix.com/trk/cAUoc"
     },
     {
@@ -5246,7 +5462,7 @@
       "address": "East Link Bridge, Dublin, Ireland",
       "city": "Dublin",
       "country": "Ireland",
-      "official_url": "https://www.ticketmaster.ie/simple-minds-dublin-17-05-2027/event/180065199F046D8E",
+      "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.ie/simple-minds-dublin-17-05-2027/event/180065199F046D8E"
     },
     {
@@ -5262,7 +5478,7 @@
       "address": "312 N Virginia Ave, Roswell, USA",
       "city": "Roswell",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/powerman-5000-a-killers-confession-the-liberty-tickets/14324954",
+      "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketweb.com/event/powerman-5000-a-killers-confession-the-liberty-tickets/14324954"
     },
     {
@@ -5280,7 +5496,7 @@
       "address": "730 N. Mill Ave, Tempe, USA",
       "city": "Tempe",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/powerman-5000-tempe-arizona-05-19-2027/event/1900652FBAAC7FC9",
+      "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketmaster.com/powerman-5000-tempe-arizona-05-19-2027/event/1900652FBAAC7FC9"
     },
     {
@@ -5298,7 +5514,7 @@
       "address": "3503 S. Harbor Blvd., Santa Ana, USA",
       "city": "Santa Ana",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/powerman-5000-santa-ana-california-05-20-2027/event/0900652C4128B170",
+      "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketmaster.com/powerman-5000-santa-ana-california-05-20-2027/event/0900652C4128B170"
     },
     {
@@ -5330,7 +5546,7 @@
       "address": "11 Newmarket Road, Edinburgh, UK",
       "city": "Edinburgh",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/peter-hook-the-light-edinburgh-22-05-2027/event/3E006522E0BA6927",
+      "official_url": "https://peterhookandthelight.live",
       "ticket_url": "https://www.ticketmaster.co.uk/peter-hook-the-light-edinburgh-22-05-2027/event/3E006522E0BA6927"
     },
     {
@@ -5347,7 +5563,7 @@
       "address": "75-77 Queen's Road, Nuneaton, UK",
       "city": "Nuneaton",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/the-liquid-engineers-the-complete-gary-numan-experience-tickets-QPGXJY?ref=ticketmaster",
+      "official_url": "https://www.facebook.com/tlengineers/",
       "ticket_url": "https://www.universe.com/events/the-liquid-engineers-the-complete-gary-numan-experience-tickets-QPGXJY?ref=ticketmaster"
     },
     {
@@ -5363,7 +5579,7 @@
       "address": "8901 W Sunset Boulevard, West Hollywood, USA",
       "city": "West Hollywood",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-whisky-a-go-go-tickets/14314324",
+      "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-whisky-a-go-go-tickets/14314324"
     },
     {
@@ -5498,6 +5714,42 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA73vM"
     },
     {
+      "id": "c690a2359e949df6",
+      "date": "2027-06-05",
+      "end_date": null,
+      "name": "Wave-Gotik-Treffen",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Wave-Gotik-Treffen Grounds",
+      "address": "Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/priest-2027-tour-dates/",
+      "ticket_url": null
+    },
+    {
+      "id": "a553792b63aae2f9",
+      "date": "2027-06-06",
+      "end_date": null,
+      "name": "Ritual Noize Fest",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Ritual Noize Fest Venue",
+      "address": "Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.side-line.com/priest-2027-tour-dates/",
+      "ticket_url": null
+    },
+    {
       "id": "fef2bd4642983254",
       "date": "2027-06-09",
       "end_date": "2027-06-13",
@@ -5511,7 +5763,7 @@
       "address": "Castle Donington, Derby, UK",
       "city": "Derby",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/download-2027-53-night-mini-moshers-derby-09-06-2027/event/360064BCE40EB65E",
+      "official_url": "https://downloadfestival.co.uk/",
       "ticket_url": "https://www.ticketmaster.co.uk/download-2027-53-night-mini-moshers-derby-09-06-2027/event/360064BCE40EB65E"
     },
     {
@@ -5545,7 +5797,7 @@
       "address": "Castle Donington, Derby, UK",
       "city": "Derby",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/download-2027-weekend-arena-derby-11-06-2027/event/360064BCA25E6857",
+      "official_url": "https://downloadfestival.co.uk/",
       "ticket_url": "https://www.ticketmaster.co.uk/download-2027-weekend-arena-derby-11-06-2027/event/360064BCA25E6857"
     },
     {
@@ -5596,7 +5848,7 @@
       "address": "3790 Wilshire Blvd., Los Angeles, USA",
       "city": "Los Angeles",
       "country": "USA",
-      "official_url": "https://www.ticketmaster.com/she-past-away-mizantrop-tour-2027-los-angeles-california-06-12-2027/event/0900654DBD3FADC1",
+      "official_url": "https://shepastaway.org/",
       "ticket_url": "https://www.ticketmaster.com/she-past-away-mizantrop-tour-2027-los-angeles-california-06-12-2027/event/0900654DBD3FADC1"
     },
     {
@@ -5613,7 +5865,7 @@
       "address": "Kastelsedijk, Dessel, Belgium",
       "city": "Dessel",
       "country": "Belgium",
-      "official_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-thursday-tickets/976708885",
+      "official_url": "https://www.graspop.be/en/",
       "ticket_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-thursday-tickets/976708885"
     },
     {
@@ -5630,7 +5882,7 @@
       "address": "Kastelsedijk, Dessel, Belgium",
       "city": "Dessel",
       "country": "Belgium",
-      "official_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-vip-thursday-tickets/3117344",
+      "official_url": "https://www.graspop.be/en/",
       "ticket_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-vip-thursday-tickets/3117344"
     },
     {
@@ -5646,7 +5898,7 @@
       "address": "1415 O Street, Lincoln, USA",
       "city": "Lincoln",
       "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/avatar-across-the-underworld-bourbon-theatre-tickets/14444894",
+      "official_url": "https://avatarmetal.com/",
       "ticket_url": "https://www.ticketweb.com/event/avatar-across-the-underworld-bourbon-theatre-tickets/14444894"
     },
     {
@@ -5663,7 +5915,7 @@
       "address": "Kastelsedijk, Dessel, Belgium",
       "city": "Dessel",
       "country": "Belgium",
-      "official_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-combi-17--20-june-tickets/388909469",
+      "official_url": "https://www.graspop.be/en/",
       "ticket_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-combi-17--20-june-tickets/388909469"
     },
     {
@@ -5680,7 +5932,7 @@
       "address": "Kastelsedijk, Dessel, Belgium",
       "city": "Dessel",
       "country": "Belgium",
-      "official_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-vip-combi-17--20-june-tickets/1911832391",
+      "official_url": "https://www.graspop.be/en/",
       "ticket_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-vip-combi-17--20-june-tickets/1911832391"
     },
     {
@@ -5836,7 +6088,7 @@
       "address": "Brunswick Square, Southampton, UK",
       "city": "Southampton",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/type-of-negative-pantera-a-d-tickets-1JY352?ref=ticketmaster",
+      "official_url": "https://www.facebook.com/p/Type-Of-Negative-Type-O-Negative-Tribute-61558681672473/",
       "ticket_url": "https://www.universe.com/events/type-of-negative-pantera-a-d-tickets-1JY352?ref=ticketmaster"
     },
     {
@@ -5894,8 +6146,8 @@
         "post-punk",
         "synthpop"
       ],
-      "venue": "Manchester Academy",
-      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, UK",
+      "venue": "Manchester Academy, The University of Manchester Students' Union",
+      "address": "Oxford Road, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
@@ -5915,7 +6167,7 @@
       "address": "Chalk Farm Road, Camden, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/the-sisters-of-mercy-london-17-09-2027/event/1F00655ED9FE9142",
+      "official_url": "http://www.thesistersofmercy.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/the-sisters-of-mercy-london-17-09-2027/event/1F00655ED9FE9142"
     },
     {
@@ -5932,7 +6184,7 @@
       "address": "Chalk Farm Road, Camden, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/the-sisters-of-mercy-london-18-09-2027/event/1F00655EE84D9E77",
+      "official_url": "http://www.thesistersofmercy.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/the-sisters-of-mercy-london-18-09-2027/event/1F00655EE84D9E77"
     },
     {
@@ -5947,7 +6199,7 @@
         "synthpop"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-b-movie/",
@@ -5968,6 +6220,23 @@
       "venue": "Sandra",
       "address": "Sandra, Sweden, Sweden",
       "city": "Sweden",
+      "country": "Sweden",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/svartfest-ii-goth-synth-festival-2027-09-25",
+      "ticket_url": null
+    },
+    {
+      "id": "d5b17e16646409db",
+      "date": "2027-09-25",
+      "end_date": null,
+      "name": "Svartfest II Goth & Synth Festival",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Sandra",
+      "address": "Sandra, Kalmar, Sweden",
+      "city": "Kalmar",
       "country": "Sweden",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/svartfest-ii-goth-synth-festival-2027-09-25",
       "ticket_url": null
@@ -6004,7 +6273,7 @@
       "address": "Lijnbaansgracht 234 A, Amsterdam, Netherlands",
       "city": "Amsterdam",
       "country": "Netherlands",
-      "official_url": "https://www.ticketmaster.nl/event/lebanon-hanover-tickets/2064869705?language=en-us",
+      "official_url": "https://www.lebanonhanover.com/",
       "ticket_url": "https://www.ticketmaster.nl/event/lebanon-hanover-tickets/2064869705?language=en-us"
     },
     {
@@ -6020,7 +6289,7 @@
       "address": "Mavişehir MaviBahçe AVM, A Blok, Kat:3, No:304, İzmir, Turkey",
       "city": "İzmir",
       "country": "Turkey",
-      "official_url": "https://www.biletix.com/performance/5X024/001/TURKIYE/tr",
+      "official_url": "https://www.blackbriarmusic.com/",
       "ticket_url": "https://www.biletix.com/performance/5X024/001/TURKIYE/tr"
     },
     {
@@ -6036,7 +6305,7 @@
       "address": "Cihannüma Mah. Has Fırın Cad. Akmaz Çeşme Sok. No:26 Beşiktaş (BKM Karşı Sokağı), İstanbul, Turkey",
       "city": "İstanbul",
       "country": "Turkey",
-      "official_url": "https://www.biletix.com/performance/5X023/001/TURKIYE/tr",
+      "official_url": "https://www.blackbriarmusic.com/",
       "ticket_url": "https://www.biletix.com/performance/5X023/001/TURKIYE/tr"
     },
     {
@@ -6052,7 +6321,7 @@
       "address": "Arena Boulevard 590, Amsterdam, Netherlands",
       "city": "Amsterdam",
       "country": "Netherlands",
-      "official_url": "https://www.ticketmaster.nl/event/till-lindemann-%7C-premium-seats-tickets/583473767?language=en-us",
+      "official_url": "https://www.facebook.com/tilllindemann/",
       "ticket_url": "https://www.ticketmaster.nl/event/till-lindemann-%7C-premium-seats-tickets/583473767?language=en-us"
     },
     {
@@ -6067,7 +6336,7 @@
         "industrial"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-suicide-commando-miseria-ultima-breach-unit/",
@@ -6086,7 +6355,7 @@
       "address": "73 Dame Street, Dublin, Ireland",
       "city": "Dublin",
       "country": "Ireland",
-      "official_url": "https://www.ticketmaster.ie/peter-hook-and-the-light-dublin-11-11-2027/event/1800652EE1E25671",
+      "official_url": "https://peterhookandthelight.live",
       "ticket_url": "https://www.ticketmaster.ie/peter-hook-and-the-light-dublin-11-11-2027/event/1800652EE1E25671"
     },
     {
@@ -6102,7 +6371,7 @@
       "address": "17, Ormeau Avenue, Belfast, UK",
       "city": "Belfast",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.ie/peter-hook-and-the-light-unknown-belfast-12-11-2027/event/3800652AEAF2273E",
+      "official_url": "https://peterhookandthelight.live",
       "ticket_url": "https://www.ticketmaster.ie/peter-hook-and-the-light-unknown-belfast-12-11-2027/event/3800652AEAF2273E"
     },
     {
@@ -6118,7 +6387,7 @@
       "address": "Frederick Street, Wolverhampton, UK",
       "city": "Wolverhampton",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/peter-hook-the-light-tickets-SV9TXL?ref=ticketmaster",
+      "official_url": "https://peterhookandthelight.live",
       "ticket_url": "https://www.universe.com/events/peter-hook-the-light-tickets-SV9TXL?ref=ticketmaster"
     },
     {
@@ -6134,7 +6403,7 @@
       "address": "Barbaros Mah. Dereboyu Cad., İstanbul, Turkey",
       "city": "İstanbul",
       "country": "Turkey",
-      "official_url": "https://www.biletix.com/performance/5MTK1/001/TURKIYE/tr",
+      "official_url": "https://www.facebook.com/tilllindemann/",
       "ticket_url": "https://www.biletix.com/performance/5MTK1/001/TURKIYE/tr"
     },
     {
@@ -6150,7 +6419,7 @@
       "address": "2 Sandyford Road, Newcastle, UK",
       "city": "Newcastle",
       "country": "UK",
-      "official_url": "https://www.universe.com/events/js-promotions-peter-hook-the-light-tickets-ZPV2L0?ref=ticketmaster",
+      "official_url": "https://peterhookandthelight.live",
       "ticket_url": "https://www.universe.com/events/js-promotions-peter-hook-the-light-tickets-ZPV2L0?ref=ticketmaster"
     },
     {
@@ -6166,7 +6435,7 @@
       "address": "8 Talbot St., Nottingham, UK",
       "city": "Nottingham",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/peter-hook-the-light-nottingham-02-12-2027/event/1F00652A2ACD965B",
+      "official_url": "https://peterhookandthelight.live",
       "ticket_url": "https://www.ticketmaster.co.uk/peter-hook-the-light-nottingham-02-12-2027/event/1F00652A2ACD965B"
     },
     {
@@ -6182,7 +6451,7 @@
       "address": "Chalk Farm Road, Camden, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "https://www.ticketmaster.co.uk/peter-hook-and-the-light-london-03-12-2027/event/1F00653C8F1A185A",
+      "official_url": "https://peterhookandthelight.live",
       "ticket_url": "https://www.ticketmaster.co.uk/peter-hook-and-the-light-london-03-12-2027/event/1F00653C8F1A185A"
     }
   ]
