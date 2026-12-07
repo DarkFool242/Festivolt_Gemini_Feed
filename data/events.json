@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:19:23.062181+00:00",
+  "updated_at": "2026-12-07T17:36:49.557015+00:00",
   "events": [
     {
       "id": "0441732a0dcca8c4",
@@ -35,6 +35,23 @@
       "city": "Barcelona",
       "country": "Spain",
       "official_url": "https://other-voices.com/2026/12/05/barcelona-events-december-2026/",
+      "ticket_url": null
+    },
+    {
+      "id": "69221ef4579f0447",
+      "date": "2026-12-07",
+      "end_date": null,
+      "name": "Wednesday 13 & The Birthday Massacre: Cursed Blessings European Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "industrial"
+      ],
+      "venue": "Dynamo – Grosser Saal",
+      "address": "Dynamo – Grosser Saal, Zürich, Switzerland",
+      "city": "Zürich",
+      "country": "Switzerland",
+      "official_url": "https://loveofgothic.com/events/wednesday-13-the-birthday-massacre-cursed-blessings-european-tour/",
       "ticket_url": null
     },
     {
@@ -167,6 +184,26 @@
         "ebm",
         "electropop",
         "futurepop",
+        "synth-pop"
+      ],
+      "venue": "Darkflower",
+      "address": "Darkflower, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://darkflower.de/veranstaltung/konzert-11-12-20265?floor=second",
+      "ticket_url": "https://eventfrog.de/de/p/konzerte/electro/konzert-starsign-culture-kultuer-7511144625442149606.html"
+    },
+    {
+      "id": "ff84e7ad0de5096c",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "CULTURE KULTÜR & support: STARSIGN",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electropop",
+        "futurepop",
+        "industrial",
         "synth-pop"
       ],
       "venue": "Darkflower",
@@ -315,7 +352,7 @@
         "synthpop"
       ],
       "venue": "Electrowerkz",
-      "address": "7 Torrens Street Angel, Islington London EC1V 1NQ",
+      "address": "7 Torrens Street Angel, Islington, London, UK",
       "city": "London",
       "country": "UK",
       "official_url": "https://www.electrowerkz.co.uk/",
@@ -378,7 +415,8 @@
       "event_type": "klubb",
       "genres": [
         "goth",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "The Chamber",
       "address": "The Chamber, Vienna, Austria",
@@ -424,7 +462,7 @@
       "date": "2026-12-12",
       "end_date": null,
       "name": "BATSAVE ☥12☥12",
-      "event_type": "spelning",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "goth"
@@ -433,7 +471,7 @@
       "address": "Subzero Prague, Prague, Czech Republic",
       "city": "Prague",
       "country": "Czech Republic",
-      "official_url": "https://allevents.in/prague/batsave-☥12-☥12/200031054133947",
+      "official_url": "https://allevents.in/prague/batsave-☥12☥12/200031054133947",
       "ticket_url": null
     },
     {
@@ -532,6 +570,7 @@
       "name": "J1 | WEEEIRDOS x PAXXX: Lolsnake, Phase Fatale, PAWEL",
       "event_type": "klubb",
       "genres": [
+        "e.b.m.",
         "industrial",
         "post-punk"
       ],
@@ -639,11 +678,11 @@
         "industrial"
       ],
       "venue": "Electrowerkz",
-      "address": "7 Torrens Street Angel, Islington London EC1V 1NQ",
+      "address": "7 Torrens Street Angel, Islington, London, UK",
       "city": "London",
       "country": "UK",
       "official_url": "https://www.electrowerkz.co.uk/",
-      "ticket_url": "https://dice.fm/promoters/roast-p9ky?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeoYWYZQIFzFFIYRZMBTBX4LRekxdgvOAIsSv4ft0cXhePIllw4kgeqPWVtwQ_aem_phSFSAzT_noXUKqstM-qpA&utm_content=link_in_bio&utm_medium=social&utm_source=ig&_branch_match_id=1366693410703982930&_branch_referrer=H4sIAAAAAAAAAx3OTU%2BDMBgA4H%2Bzm4MoJmpCTJliUMsYoHxcGigvUKEttGUsHPztxl2f09MbM%2BknyxqZGPYNo7BvuaVkpc1zW9ORNW6Eyry36y7sy8w%2B4PQV0bf4XHbvGxXxj8f9lfqPU4ke7vFW3OJ0uAtf8HZMAztMB4QqkEVWlKfA33w%2FKOISe6mXO58xDJemOx9RoJOz0xqb5j1EwTiuztDBHGXfZj2RCjiZ%2BsRP0JYSIfOvj1kbfDNPaLcYTqgUBoRx%2F%2FeECVIzeXUODVu4qyVl1XgVLRdFwWXd7ldBC0ox0ZFayVWDcg%2B9khz%2BAJEItbcLAQAA"
+      "ticket_url": "https://dice.fm/promoters/roast-p9ky?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeoYWYZQIFzFFIYRZMBTBX4LRekxdgvOAIsSv4ft0cXhePIllw4kgeqPWVtwQ_aem_phSFSAzT_noXUKqstM-qpA&utm_content=link_in_bio&utm_medium=social&utm_source=ig&_branch_match_id=1366693410703982930&_branch_referrer=H4sIAAAAAAAAAx3OTU%2BDMBgA4H%2Bzm4MoJmpCTJliUMsYoHxcGigvUKEttGUsHPztxl2f09MbM%2BknyxqZGPYNo7BvuvlckvWZTW9ORNW6Eyry36y7sy8w%2B4PQV0bf4XHbvGxXxj8f9lfqPU4ke7vFW3OJ0uAtf8HzMAztMB4QqkEVWlKfA33w%2FKOISe6mXO58xDJemOx9RoJOz0xqb5j1EwTiuztDBHGXfZj2RCjiZ%2BsRP0JYSIfOvj1kbfDNPaLcYTqgUBoRx%2F%2FeECVIzeXUODVu4qyVl1XgVLRdFwWXd7ldBC0ox0ZFayVWDcg%2B9khz%2BAJEItbcLAQAA"
     },
     {
       "id": "1c847f66d6c46d09",
@@ -1106,7 +1145,7 @@
         "industrial",
         "synth"
       ],
-      "venue": "BodyBeats",
+      "venue": "BodyBeats Productions",
       "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
@@ -1325,8 +1364,8 @@
         "goth",
         "synthpop"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2026-juldagsdeppen-live-missiles-principe-valiente/",
@@ -1397,7 +1436,7 @@
         "synth",
         "synthpop"
       ],
-      "venue": "BodyBeats",
+      "venue": "BodyBeats Productions",
       "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
@@ -1567,6 +1606,7 @@
       "name": "Silvester Tunes",
       "event_type": "klubb",
       "genres": [
+        "ebm",
         "goth",
         "industrial",
         "synth"
@@ -1903,14 +1943,14 @@
       "date": "2027-01-15",
       "end_date": null,
       "name": "Klubb Död Compilation Vol. 2 Releaseparty",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "ebm",
         "goth",
         "synth"
       ],
       "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-klubb-dod-compilation-vol-2-releaseparty/",
@@ -2529,6 +2569,22 @@
       "ticket_url": null
     },
     {
+      "id": "de3bcae4ba63f91d",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "SPREADING ANXIETY TOUR | Dorian's Steaming Shadow + 25 Jesuses of Fear + Black Mynah",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Chmury",
+      "address": "Chmury, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://allevents.in/warsaw/post-punk",
+      "ticket_url": null
+    },
+    {
       "id": "36b911f2dda52b43",
       "date": "2027-01-30",
       "end_date": null,
@@ -2684,14 +2740,14 @@
       "id": "ac5172b9edb5bc7a",
       "date": "2027-02-06",
       "end_date": null,
-      "name": "Demonen, Sekret Teknik, Maskinpop",
+      "name": "Demonen + Sekret Teknik + Maskinpop",
       "event_type": "spelning",
       "genres": [
         "synth",
         "synthpop"
       ],
       "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
@@ -2838,6 +2894,24 @@
       "ticket_url": null
     },
     {
+      "id": "3af6ecb379453865",
+      "date": "2027-02-12",
+      "end_date": "2027-02-13",
+      "name": "The Legendary Pink Dots",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "Musik Loppen",
+      "address": "Sydområdet 4B, 1. sal 1440 København K.",
+      "city": "København",
+      "country": "Denmark",
+      "official_url": "https://loppen.dk/",
+      "ticket_url": null
+    },
+    {
       "id": "eb62f538366e3c8a",
       "date": "2027-02-12",
       "end_date": null,
@@ -2877,16 +2951,17 @@
       "id": "e02c5a68c75f889c",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Giftorm, Decibel, Blonde Deposit",
+      "name": "Giftorm + Decibel + Blonde Deposit",
       "event_type": "spelning",
       "genres": [
         "ebm",
         "goth",
         "industrial",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-giftorm-decibel-blonde-deposit/",
@@ -2926,17 +3001,34 @@
       "ticket_url": "https://billetto.se/e/slaktkyrkan-9-ar-biljetter-2105041"
     },
     {
+      "id": "1e4745b2d5bf81f6",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Slaktkyrkan 9 år",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Slaktkyrkan",
+      "address": "Styckmästargatan 10, Johanneshov",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://slakthusen.se/slaktkyrkan/",
+      "ticket_url": "https://billetto.se/e/slaktkyrkan-9-ar-biljetter-2105041"
+    },
+    {
       "id": "d4cfc87e651dc351",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Then Comes Silence, Canis Lupus",
+      "name": "Then Comes Silence + Canis Lupus",
       "event_type": "spelning",
       "genres": [
         "goth",
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-then-comes-silence-canis-lupus/",
@@ -3068,8 +3160,10 @@
       "name": "The Legendary Pink Dots",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "experimental",
-        "goth"
+        "goth",
+        "industrial"
       ],
       "venue": "Chelsea",
       "address": "Chelsea, Vienna, Austria",
@@ -3085,11 +3179,12 @@
       "name": "Laibach",
       "event_type": "spelning",
       "genres": [
+        "ebm",
         "experimental",
         "industrial"
       ],
-      "venue": "Arena Wien",
-      "address": "Arena Wien, Große Halle, Vienna, Austria",
+      "venue": "Arena Wien - Große Halle",
+      "address": "Arena Wien - Große Halle, Vienna, Austria",
       "city": "Vienna",
       "country": "Austria",
       "official_url": "https://www.gothic.at/",
@@ -3241,7 +3336,7 @@
         "ebm",
         "industrial"
       ],
-      "venue": "BodyBeats",
+      "venue": "BodyBeats Productions",
       "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
@@ -3256,10 +3351,11 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "goth",
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-white-birches/",
@@ -3404,6 +3500,7 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "goth",
         "post-punk"
       ],
       "venue": "Szene Wien",
@@ -3469,7 +3566,7 @@
       "id": "669b92f42f05db69",
       "date": "2027-02-26",
       "end_date": null,
-      "name": "Clock DVA, The Cassandra Complex, Rhys Fulber",
+      "name": "Clock DVA + The Cassandra Complex + Rhys Fulber",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -3478,7 +3575,7 @@
         "synth"
       ],
       "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-clock-dva-the-cassandra-complex-rhys-fulber/",
@@ -3747,6 +3844,24 @@
       "ticket_url": null
     },
     {
+      "id": "7b21ab91049cc2b3",
+      "date": "2027-03-04",
+      "end_date": null,
+      "name": "Linear Movement + War Kinder Aus Asbest",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "minimal wave",
+        "synth"
+      ],
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-inat-bakat-klubb-dod-linear-movement-var-kinder-aus-asbest/",
+      "ticket_url": null
+    },
+    {
       "id": "0bcba8c3b3ce9f27",
       "date": "2027-03-04",
       "end_date": null,
@@ -3761,6 +3876,24 @@
       "country": "UK",
       "official_url": "https://www.hmltd.org/",
       "ticket_url": "https://www.universe.com/events/hmltd-tickets-TLYN19?ref=ticketmaster"
+    },
+    {
+      "id": "663c40d9c6645ae2",
+      "date": "2027-03-05",
+      "end_date": "2027-03-06",
+      "name": "Blaze Festival: The KVB + Winona Ryders + Maquina + Clustersun + Golden Hours",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Musik Loppen",
+      "address": "Sydområdet 4B, 1. sal 1440 København K.",
+      "city": "København",
+      "country": "Denmark",
+      "official_url": "https://loppen.dk/kalender/blaze-festival",
+      "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
     },
     {
       "id": "35ffac02305e2b04",
@@ -4018,6 +4151,23 @@
       "venue": "Klubb Död",
       "address": "Klubb Död, Göteborg, Sweden",
       "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
+      "ticket_url": null
+    },
+    {
+      "id": "48b7fde33b078c42",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "The Chameleons",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Gothenburg, Sweden",
+      "city": "Gothenburg",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
       "ticket_url": null
@@ -4422,7 +4572,7 @@
         "synth"
       ],
       "venue": "Stora Klubben",
-      "address": "Järntorgsgatan 12–14",
+      "address": "Järntorgsgatan 12–14, Göteborg",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
@@ -4554,6 +4704,24 @@
       "ticket_url": null
     },
     {
+      "id": "85d751be875a1228",
+      "date": "2027-03-20",
+      "end_date": null,
+      "name": "Synthslaggan: Karin Park + Menticide + Comfort Module + Nox Moderna",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-synthslaggan-2027-live-karin-park-menticide-comfort-module-nox-moderna/",
+      "ticket_url": null
+    },
+    {
       "id": "6b6a932295eb88cf",
       "date": "2027-03-20",
       "end_date": null,
@@ -4569,7 +4737,7 @@
       "address": "Regeringsgatan 74, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
-      "official_url": "https://www.nalen.com/",
+      "official_url": "https://www.nalen.com/sv/konsert/synthslaggan-2027",
       "ticket_url": null
     },
     {
@@ -4749,6 +4917,24 @@
       "city": "Gothenburg",
       "country": "Sweden",
       "official_url": "https://www.monument031.com/event/my-secret-garden-synthfest-26-3/",
+      "ticket_url": null
+    },
+    {
+      "id": "fd5a9e92c7e4d037",
+      "date": "2027-03-26",
+      "end_date": null,
+      "name": "Påskmörker",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-paskmorker-3/",
       "ticket_url": null
     },
     {
@@ -5637,7 +5823,7 @@
         "synthpop"
       ],
       "venue": "Gianpula Main Room",
-      "address": "Zebbug, Malta",
+      "address": "L/O Zebbug, Malta",
       "city": "Zebbug",
       "country": "Malta",
       "official_url": "https://darkmaltafestival.com/",
@@ -5719,7 +5905,7 @@
       "date": "2027-04-17",
       "end_date": null,
       "name": "Depeche Mode B-Sides special 20.",
-      "event_type": "spelning",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "synth",
@@ -5941,7 +6127,7 @@
       "id": "bffc0a5db68403d2",
       "date": "2027-04-23",
       "end_date": null,
-      "name": "Black Doldrums, Aethereals",
+      "name": "Black Doldrums + Aethereals",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -5949,7 +6135,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-black-doldrums-aethereals/",
@@ -6246,11 +6432,13 @@
       "name": "Dark Force Fest",
       "event_type": "festival",
       "genres": [
+        "dark alternative",
         "goth",
-        "industrial"
+        "industrial",
+        "metal"
       ],
       "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd",
+      "address": "199 Smith Rd, Parsippany, NJ 07054",
       "city": "Parsippany",
       "country": "US",
       "official_url": "https://darkforcefest.com/",
@@ -7362,7 +7550,7 @@
         "synthpop"
       ],
       "venue": "Manchester Academy, The University of Manchester Students' Union",
-      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, UK",
+      "address": "Oxford Road, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
@@ -7435,7 +7623,7 @@
         "synthpop"
       ],
       "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-b-movie/",
@@ -7564,7 +7752,7 @@
       "id": "6e5ca6a7215f9da4",
       "date": "2027-10-22",
       "end_date": null,
-      "name": "Suicide Commando, Miseria Ultima, Breach Unit",
+      "name": "Suicide Commando + Miseria Ultima + Breach Unit",
       "event_type": "spelning",
       "genres": [
         "aggrotech",
@@ -7572,7 +7760,7 @@
         "industrial"
       ],
       "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-suicide-commando-miseria-ultima-breach-unit/",
