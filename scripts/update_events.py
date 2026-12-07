@@ -38,9 +38,7 @@ DEFAULT_SOURCES = [
     "single|https://klubbdod.se/events/",
     "single|https://blackplanet.se/",
     "single|https://monument031.com/",
-    "single|https://slakthusen.se/hus-7/",
     "single|https://slakthusen.se/slaktkyrkan/",
-    "single|https://www.planbmalmo.com/",
     "single|https://debaser.se/kalender",
     "single|https://pustervik.se/kalender/",
     "https://synth.nu/",
@@ -49,9 +47,7 @@ DEFAULT_SOURCES = [
     "single|https://www.magasin4.be/",
     "single|https://www.peek-a-boo-magazine.be/events",
     "single|https://dark-festivals.de/kalender/",
-    "single|https://www.livegigs.de/events/wave-gothic",
     "single|https://www.spontis.de/veranstaltungen/dunkeltanz/",
-    "single|https://www.andersartig.de/gothic-festival-kalender",
     "https://amodelofcontrol.com/events/",
     "https://infestuk.com/",
     "https://www.wave-gotik-treffen.de/english/",
@@ -174,7 +170,7 @@ class EventItem(BaseModel):
     city: str
     country: str = Field(description="Country name consistently, e.g. Sweden, Germany, UK, USA")
     official_url: str = Field(description="Official website or verified event page URL copied verbatim from data")
-    ticket_url: str | None = Field(default=None, description="Ticket purchase URL if explicitly in data, else null")
+    ticket_url: str | None = Field(default=None, description="Separate ticket URL if explicitly in data, else null")
 
 
 class EventBatch(BaseModel):
@@ -313,6 +309,14 @@ def upsert_event(
         *(g.strip().lower() for g in genres if g and g.strip()),
     }) or ["synth"]
 
+    chosen_ticket = ticket_url or existing.get("ticket_url")
+    chosen_official = official_url.strip()
+    prev_official = existing.get("official_url", "")
+
+    # Behåll en tidigare separat officiell länk om den nya råkar vara identisk med biljettlänken
+    if prev_official and chosen_official == (chosen_ticket or "") and prev_official != (chosen_ticket or ""):
+        chosen_official = prev_official
+
     events_by_id[ev_id] = {
         "id": ev_id,
         "date": date,
@@ -324,9 +328,23 @@ def upsert_event(
         "address": address.strip() or existing.get("address", ""),
         "city": city.strip() or existing.get("city", ""),
         "country": country.strip() or existing.get("country", ""),
-        "official_url": official_url.strip(),
-        "ticket_url": ticket_url or existing.get("ticket_url"),
+        "official_url": chosen_official,
+        "ticket_url": chosen_ticket,
     }
+
+
+def extract_tm_official_url(ev: dict, fallback_url: str) -> str:
+    """Försök hitta artistens/festivalens officiella hemsida från Ticketmaster attractions."""
+    attractions = (ev.get("_embedded") or {}).get("attractions") or []
+    for attr in attractions:
+        ext = attr.get("externalLinks") or {}
+        for key in ("homepage", "facebook", "instagram"):
+            links = ext.get(key) or []
+            for entry in links:
+                u = (entry.get("url") or "").strip()
+                if is_valid_url_format(u):
+                    return u
+    return fallback_url
 
 
 def fetch_mission_paid(client: genai.Client, mission: dict, today_str: str, horizon_str: str) -> list[EventItem]:
@@ -451,6 +469,7 @@ def fetch_ticketmaster_direct(
                 address = ", ".join(filter(None, [addr_line, city, country])) or venue_name
                 event_type = "festival" if "festival" in name.lower() else "spelning"
                 genres = sorted(set(default_genres))
+                official_url = extract_tm_official_url(ev, tm_url)
 
                 upsert_event(
                     events_by_id,
@@ -463,7 +482,7 @@ def fetch_ticketmaster_direct(
                     address=address,
                     city=city,
                     country=country,
-                    official_url=tm_url,
+                    official_url=official_url,
                     ticket_url=tm_url,
                 )
                 added += 1
@@ -588,7 +607,6 @@ def fetch_rss_with_articles(url: str, url_cache: dict[str, bool]) -> str:
                 if link and is_valid_url_format(link) and len(article_links_to_fetch) < 4:
                     article_links_to_fetch.append((title, link))
 
-        # Hämta hela artiklarna för turnéer/festivaler så att faktiska datum & städer kommer med
         for title, art_url in article_links_to_fetch:
             art_text = fetch_html_source(art_url, url_cache, max_text_chars=3500)
             if art_text:
@@ -654,8 +672,9 @@ def extract_events_with_gemini_free(
         "Rules:\n"
         "1. STRICT genre filter: ONLY keep synth, synthpop, goth, darkwave, coldwave, minimal wave, "
         "post-punk, EBM, industrial, or aggrotech. Skip unrelated metal/rock/pop/quiz/jazz/comedy shows.\n"
-        "2. NEVER invent or guess a URL. Copy official_url verbatim from LINKS/JSON-LD/URL in the data, "
-        "or use the SOURCE_URL if no specific event URL is written.\n"
+        "2. NEVER invent or guess a URL. Set official_url to the organizer/event page URL from the data "
+        "(or SOURCE_URL). Only set ticket_url if there is a separate ticket-buying link (Tickster, Billetto, Eventim, etc.); "
+        "if both would be identical, set ticket_url to null.\n"
         "3. Use 'klubb' for DJ/club nights, 'spelning' for concerts/gigs, and 'festival' for festivals.\n"
         "4. If street address is missing, set address to 'Venue, City, Country'.\n"
         "5. Only include events with a clear future start date (YYYY-MM-DD). Extract up to 45 events if present.\n\n"
