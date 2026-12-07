@@ -1,7 +1,7 @@
 name: Update Event Database
 
 on:
-schedule:
+  schedule:
     - cron: "37 2 * * *"
   workflow_dispatch:
     inputs:
