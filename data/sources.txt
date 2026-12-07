@@ -1,8 +1,7 @@
 # Egna källor för klubbar, spelställen, festivaler, RSS & .ics-kalendrar.
-# Lägg bara till nya länkar på en egen rad! (Rader med # ignoreras.)
 # Stora kalendersidor har "single|" före länken så de läses helt en och en.
 
-# --- Sverige & Norden ---
+# --- Sverige & Norden (klubbar & lokaler) ---
 https://klubbdod.se/events/
 https://blackplanet.se/
 https://monument031.com/
@@ -14,38 +13,54 @@ https://www.nalen.com/
 https://kollektivetlivet.se/
 https://kulturmejeriet.se/
 https://www.musikenshus.se/
+https://www.kafe44.org/
+https://stengade.dk/
+https://loppen.dk/
+https://www.revolveroslo.no/
 https://synth.nu/
 https://subkultfestivalen.se/
 
-# --- Europa & UK (småklubbar, lokaler & festivaler) ---
-https://www.electrowerkz.co.uk/
-https://amodelofcontrol.com/events/
-https://infestuk.com/
+# --- Samlingssidor för klubbar i Europa (per land/region) ---
+single|https://www.gothcalendar.co.uk/
+single|https://schwarze-news.de/
+single|https://www.schwarzes-bayern.info/
+single|https://www.nachtaktiv.de/
+single|https://www.gothic.at/
 single|https://www.twenty-four-hours.info/
+single|https://dark-festivals.de/kalender/
+single|https://www.spontis.de/veranstaltungen/dunkeltanz/
+https://amodelofcontrol.com/events/
+https://www.peek-a-boo-magazine.be/events
+https://www.festivalhopper.de/
+single|https://shotgun.live/en/cities/paris/dark-wave
+https://allevents.in/warsaw/post-punk
+https://allevents.in/prague/darkwave
+
+# --- Enskilda klubbar & scener i Europa & UK ---
+https://www.electrowerkz.co.uk/
 https://www.dunckerclub.de/
 https://www.urbanspree.com/program/concerts/
 https://markthalle-hamburg.de/
 https://www.matrix-bochum.de/
-single|https://dark-festivals.de/kalender/
-single|https://www.spontis.de/veranstaltungen/dunkeltanz/
+https://www.moritzbastei.de/
+https://darkflower.de/
 https://baroeg.nl/
 https://www.magasin4.be/
 http://www.bodybeats.be/
-https://www.peek-a-boo-magazine.be/events
-https://www.festivalhopper.de/
+https://infestuk.com/
 https://www.wave-gotik-treffen.de/english/
 https://amphi-festival.de/en/
 https://meraluna.de/
 https://castleparty.com/
 https://darkmaltafestival.com/
-single|https://shotgun.live/en/cities/paris/dark-wave
-https://allevents.in/warsaw/post-punk
-https://allevents.in/prague/darkwave
 
-# --- Nordamerika ---
+# --- Nordamerika (samlingssidor & klubbar) ---
+single|https://www.socalgoth.com/
 http://www.deathguild.com/
 single|https://www.dnalounge.com/calendar/
 https://dasbunker.org/
+https://www.nocturnachicago.com/
+https://www.thecastleybor.com/
 https://groundcontroltoronto.com/
 https://verbodenfestival.com/
 https://www.mechanismus.net/
