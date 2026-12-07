@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:57:23.721821+00:00",
+  "updated_at": "2026-12-07T17:19:23.062181+00:00",
   "events": [
     {
       "id": "0441732a0dcca8c4",
@@ -17,6 +17,24 @@
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://www.twenty-four-hours.info/berlin/the-dark-monday-duncker/",
+      "ticket_url": null
+    },
+    {
+      "id": "d9707f0972f57727",
+      "date": "2026-12-07",
+      "end_date": null,
+      "name": "Psicódromo 37th Anniversary",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "electro dark",
+        "industrial"
+      ],
+      "venue": "Sala Wolf",
+      "address": "Sala Wolf, Barcelona, Spain",
+      "city": "Barcelona",
+      "country": "Spain",
+      "official_url": "https://other-voices.com/2026/12/05/barcelona-events-december-2026/",
       "ticket_url": null
     },
     {
@@ -140,6 +158,25 @@
       "ticket_url": "https://www.ticketweb.com/event/escape-ism-with-benni-and-gasa-gasa-tickets/15078913"
     },
     {
+      "id": "5ac9c01fccd6d3d5",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "CULTURE KULTÜR & STARSIGN",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electropop",
+        "futurepop",
+        "synth-pop"
+      ],
+      "venue": "Darkflower",
+      "address": "Darkflower, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://darkflower.de/veranstaltung/konzert-11-12-20265?floor=second",
+      "ticket_url": "https://eventfrog.de/de/p/konzerte/electro/konzert-starsign-culture-kultuer-7511144625442149606.html"
+    },
+    {
       "id": "e274990fce83a34d",
       "date": "2026-12-11",
       "end_date": null,
@@ -217,15 +254,35 @@
       "name": "Project Pitchfork with Oberer Totpunkt",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "ebm",
         "electro",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "M.A.U. Club",
       "address": "M.A.U. Club, Rostock, Germany",
       "city": "Rostock",
       "country": "Germany",
       "official_url": "https://www.side-line.com/oberer-totpunkt-glut-album/",
+      "ticket_url": null
+    },
+    {
+      "id": "b96c12263b4e2907",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "Dark Christmas Festival 2026",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Sala Wolf",
+      "address": "Sala Wolf, Barcelona, Spain",
+      "city": "Barcelona",
+      "country": "Spain",
+      "official_url": "https://other-voices.com/2026/12/05/barcelona-events-december-2026/",
       "ticket_url": null
     },
     {
@@ -249,7 +306,7 @@
       "id": "77a818464ea55a93",
       "date": "2026-12-11",
       "end_date": null,
-      "name": "Slimelight x Torture Garden Takeover",
+      "name": "SLIMELIGHT X TORTURE GARDEN TAKEOVER",
       "event_type": "klubb",
       "genres": [
         "ebm",
@@ -258,7 +315,7 @@
         "synthpop"
       ],
       "venue": "Electrowerkz",
-      "address": "7 Torrens Street Angel, Islington",
+      "address": "7 Torrens Street Angel, Islington London EC1V 1NQ",
       "city": "London",
       "country": "UK",
       "official_url": "https://www.electrowerkz.co.uk/",
@@ -314,6 +371,23 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA781b"
     },
     {
+      "id": "ea3e40c20b936ed5",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Play Dead Stay Pretty",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "The Chamber",
+      "address": "The Chamber, Vienna, Austria",
+      "city": "Vienna",
+      "country": "Austria",
+      "official_url": "https://www.gothic.at/",
+      "ticket_url": null
+    },
+    {
       "id": "448adec5f642bae3",
       "date": "2026-12-12",
       "end_date": null,
@@ -350,7 +424,7 @@
       "date": "2026-12-12",
       "end_date": null,
       "name": "BATSAVE ☥12☥12",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "darkwave",
         "goth"
@@ -359,7 +433,7 @@
       "address": "Subzero Prague, Prague, Czech Republic",
       "city": "Prague",
       "country": "Czech Republic",
-      "official_url": "https://allevents.in/prague/batsave-☥12☥12/200031054133947",
+      "official_url": "https://allevents.in/prague/batsave-☥12-☥12/200031054133947",
       "ticket_url": null
     },
     {
@@ -421,15 +495,51 @@
       "name": "Project Pitchfork with Oberer Totpunkt",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "ebm",
         "electro",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "Markthalle",
       "address": "Markthalle, Hamburg, Germany",
       "city": "Hamburg",
       "country": "Germany",
       "official_url": "https://www.side-line.com/oberer-totpunkt-glut-album/",
+      "ticket_url": null
+    },
+    {
+      "id": "3c68a00499a0e551",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "COLD IN BERLIN",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Chmury",
+      "address": "Chmury, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://allevents.in/warsaw/cold-in-berlin-darkwave-party/200031138221412",
+      "ticket_url": null
+    },
+    {
+      "id": "4fee67a1bf660ca4",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "J1 | WEEEIRDOS x PAXXX: Lolsnake, Phase Fatale, PAWEL",
+      "event_type": "klubb",
+      "genres": [
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "Jasna 1",
+      "address": "Jasna 1, 00-013 Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://allevents.in/warsaw/j1-weeeirdos-x-paxxx-lolsnake-phase-fatale-pawel/200031129038500",
       "ticket_url": null
     },
     {
@@ -521,7 +631,7 @@
       "id": "9ef82c53ceabaec3",
       "date": "2026-12-12",
       "end_date": null,
-      "name": "Roast",
+      "name": "ROAST",
       "event_type": "klubb",
       "genres": [
         "ebm",
@@ -529,7 +639,7 @@
         "industrial"
       ],
       "venue": "Electrowerkz",
-      "address": "7 Torrens Street Angel, Islington",
+      "address": "7 Torrens Street Angel, Islington London EC1V 1NQ",
       "city": "London",
       "country": "UK",
       "official_url": "https://www.electrowerkz.co.uk/",
@@ -671,9 +781,11 @@
       "name": "Project Pitchfork with Oberer Totpunkt",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "ebm",
         "electro",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "MusikZentrum",
       "address": "MusikZentrum, Hannover, Germany",
@@ -969,7 +1081,7 @@
       "id": "060891294f860b30",
       "date": "2026-12-19",
       "end_date": null,
-      "name": "THE JUGGERNAUTS + SISTER MAY",
+      "name": "The Juggernauts + Sister May",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -991,13 +1103,14 @@
       "event_type": "spelning",
       "genres": [
         "ebm",
+        "industrial",
         "synth"
       ],
       "venue": "BodyBeats",
       "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/",
+      "official_url": "http://www.bodybeats.be/en/calendar/#event499",
       "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
@@ -1032,6 +1145,40 @@
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/facettenreich-kinky-dance-n-play-party-2026-12-19",
       "ticket_url": "https://www.eventim-light.com/de/a/6492022db8b7c0699c7cfb99/e/6adb69ede83e64e66f39ec1f"
+    },
+    {
+      "id": "c454a6f47550922e",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "It's OK to be GOTH - vol. 31",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "VooDoo Club",
+      "address": "VooDoo Club, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://allevents.in/warsaw/post-punk",
+      "ticket_url": null
+    },
+    {
+      "id": "55b8d1b8e125f384",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "J1 | Héctor Oaks, Magdalena May, MATRIX3K",
+      "event_type": "klubb",
+      "genres": [
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "Jasna 1",
+      "address": "Jasna 1, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://allevents.in/warsaw/j1-héctor-oaks-magdalena-may-matrix3k/200030955474840",
+      "ticket_url": null
     },
     {
       "id": "e0da0b7a26033ed4",
@@ -1073,6 +1220,7 @@
       "name": "Super Schwarzer Nachmittag",
       "event_type": "klubb",
       "genres": [
+        "darkwave",
         "ebm",
         "goth",
         "synth"
@@ -1241,24 +1389,26 @@
       "date": "2026-12-27",
       "end_date": null,
       "name": "In Between Days featuring Collapsing New People",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "coldwave",
         "ebm",
+        "post-punk",
+        "synth",
         "synthpop"
       ],
       "venue": "BodyBeats",
       "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/",
+      "official_url": "http://www.bodybeats.be/en/calendar/#event508",
       "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
       "id": "d90eb3702df61750",
       "date": "2026-12-27",
       "end_date": null,
-      "name": "In Between days with The Multicoloured Shades, Twin Noir, UV PØP & Hinfort",
+      "name": "In Between Days with The Multicoloured Shades, Twin Noir, UV PØP & Hinfort",
       "event_type": "festival",
       "genres": [
         "darkwave",
@@ -1344,7 +1494,7 @@
       "id": "ac264e738c0bff13",
       "date": "2026-12-28",
       "end_date": null,
-      "name": "In Between days: Tribute night with Fad Gadget + Ideal",
+      "name": "In Between Days: Tribute night with Fad Gadget & Ideal",
       "event_type": "festival",
       "genres": [
         "goth",
@@ -1408,6 +1558,24 @@
       "city": "Frankfurt",
       "country": "Germany",
       "official_url": "https://festhalle.messefrankfurt.com",
+      "ticket_url": null
+    },
+    {
+      "id": "20e087f09ed46755",
+      "date": "2026-12-31",
+      "end_date": null,
+      "name": "Silvester Tunes",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "The Chamber",
+      "address": "The Chamber, Vienna, Austria",
+      "city": "Vienna",
+      "country": "Austria",
+      "official_url": "https://www.gothic.at/",
       "ticket_url": null
     },
     {
@@ -1494,6 +1662,22 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7YAO"
     },
     {
+      "id": "521a6832d28608b4",
+      "date": "2027-01-03",
+      "end_date": null,
+      "name": "CHURCH OF HIVE",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Star Theater",
+      "address": "13 NW Sixth Avenue, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972103",
+      "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972103"
+    },
+    {
       "id": "7e0a5761e7d5081b",
       "date": "2027-01-08",
       "end_date": null,
@@ -1502,7 +1686,8 @@
       "genres": [
         "ebm",
         "electronic",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "Café Central",
       "address": "Café Central, Weinheim, Germany",
@@ -1781,10 +1966,27 @@
       "ticket_url": "https://www.ticketweb.com/event/modele-vazum-the-night-fallen-new-world-music-hall-tickets/14381754"
     },
     {
-      "id": "1b39fce65e698ddf",
+      "id": "0c835617294d3d7b",
       "date": "2027-01-16",
       "end_date": null,
       "name": "MIXED VISIONS' 23RD ELECTRO INDUSTRIAL TOP 100",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Den Aalmoezenier",
+      "address": "Den Aalmoezenier, Belgium, Belgium",
+      "city": "Belgium",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/mixed-visions-23rd-electro-industrial-top-100-2027-01-16",
+      "ticket_url": null
+    },
+    {
+      "id": "1b39fce65e698ddf",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Mixed Visions' 23rd Electro Industrial Top 100",
       "event_type": "klubb",
       "genres": [
         "ebm",
@@ -1800,20 +2002,21 @@
       "ticket_url": null
     },
     {
-      "id": "0c835617294d3d7b",
+      "id": "2658ba11df358fad",
       "date": "2027-01-16",
       "end_date": null,
-      "name": "MIXED VISIONS' 23RD ELECTRO INDUSTRIAL TOP 100",
+      "name": "VAMPIRIADA: MYSTIC CARNIVAL",
       "event_type": "klubb",
       "genres": [
-        "ebm",
-        "industrial"
+        "goth",
+        "industrial",
+        "synth"
       ],
-      "venue": "Den Aalmoezenier",
-      "address": "Den Aalmoezenier, Belgium, Belgium",
-      "city": "Belgium",
-      "country": "Belgium",
-      "official_url": "https://www.peek-a-boo-magazine.be/en/events/mixed-visions-23rd-electro-industrial-top-100-2027-01-16",
+      "venue": "AfterDark",
+      "address": "AfterDark, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://allevents.in/warsaw/post-punk",
       "ticket_url": null
     },
     {
@@ -1847,6 +2050,22 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/disintegration-a-goth-dark-thunderbird-lounge-tickets/14450344?REFERRAL_ID=tmfeed",
       "ticket_url": "https://www.ticketweb.com/event/disintegration-a-goth-dark-thunderbird-lounge-tickets/14450344?REFERRAL_ID=tmfeed"
+    },
+    {
+      "id": "72b41d612bbe34cc",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Dominion: Goth Night",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "The Song & Dance",
+      "address": "115 E Jefferson Street, Syracuse, USA",
+      "city": "Syracuse",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/dominion-goth-night-the-song-dance-tickets/15088763",
+      "ticket_url": "https://www.ticketweb.com/event/dominion-goth-night-the-song-dance-tickets/15088763"
     },
     {
       "id": "785ec51127354789",
@@ -1950,6 +2169,23 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x714"
     },
     {
+      "id": "2088f6e63160af17",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "Partikul III Album Release Party",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "La Brasserie de la Source",
+      "address": "La Brasserie de la Source, Brussels, Belgium",
+      "city": "Brussels",
+      "country": "Belgium",
+      "official_url": "https://www.side-line.com/partikul-depression-single/",
+      "ticket_url": null
+    },
+    {
       "id": "fbd191e3cacfc0e2",
       "date": "2027-01-23",
       "end_date": null,
@@ -1999,6 +2235,23 @@
       "country": "Canada",
       "official_url": "https://www.ticketweb.ca/event/traitrs-w-some-days-are-the-starlite-room-tickets/14373354",
       "ticket_url": "https://www.ticketweb.ca/event/traitrs-w-some-days-are-the-starlite-room-tickets/14373354"
+    },
+    {
+      "id": "d991448276c3db9f",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "It's OK to be GOTH - vol. 32",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "VooDoo Club",
+      "address": "VooDoo Club, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://allevents.in/warsaw/post-punk",
+      "ticket_url": null
     },
     {
       "id": "d5526cfca6c816ee",
@@ -2260,6 +2513,22 @@
       "ticket_url": "https://www.ticketmaster.ie/vnv-nation-limerick-city-30-01-2027/event/1800636A9D4FC64B"
     },
     {
+      "id": "41c26d3ab521772e",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "SPREADING ANXIETY TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Chmury",
+      "address": "Chmury, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://allevents.in/warsaw/post-punk",
+      "ticket_url": null
+    },
+    {
       "id": "36b911f2dda52b43",
       "date": "2027-01-30",
       "end_date": null,
@@ -2348,13 +2617,15 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
-        "post-punk"
+        "goth",
+        "post-punk",
+        "synth"
       ],
       "venue": "Palladium",
-      "address": "ul. Złota 9, Warsaw, Poland",
+      "address": "Palladium, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "http://www.shewantsrevenge.com/",
+      "official_url": "https://allevents.in/warsaw/post-punk",
       "ticket_url": "https://www.ticketmaster.pl/event/she-wants-revenge-tickets/1932724383?language=en-us"
     },
     {
@@ -2639,6 +2910,22 @@
       "ticket_url": null
     },
     {
+      "id": "bab95dc3ae312a78",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Slaktkyrkan 9 år",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Slaktkyrkan",
+      "address": "Styckmästargatan 10, Johanneshov, Sweden",
+      "city": "Johanneshov",
+      "country": "Sweden",
+      "official_url": "https://slakthusen.se/slaktkyrkan/",
+      "ticket_url": "https://billetto.se/e/slaktkyrkan-9-ar-biljetter-2105041"
+    },
+    {
       "id": "d4cfc87e651dc351",
       "date": "2027-02-12",
       "end_date": null,
@@ -2775,6 +3062,40 @@
       "ticket_url": "https://www.ticketweb.com/event/computer-kill-future-nobodies-brick-and-mortar-music-hall-tickets/15087033"
     },
     {
+      "id": "643113298604c5c7",
+      "date": "2027-02-16",
+      "end_date": null,
+      "name": "The Legendary Pink Dots",
+      "event_type": "spelning",
+      "genres": [
+        "experimental",
+        "goth"
+      ],
+      "venue": "Chelsea",
+      "address": "Chelsea, Vienna, Austria",
+      "city": "Vienna",
+      "country": "Austria",
+      "official_url": "https://www.gothic.at/",
+      "ticket_url": null
+    },
+    {
+      "id": "7f070257488acfd7",
+      "date": "2027-02-18",
+      "end_date": null,
+      "name": "Laibach",
+      "event_type": "spelning",
+      "genres": [
+        "experimental",
+        "industrial"
+      ],
+      "venue": "Arena Wien",
+      "address": "Arena Wien, Große Halle, Vienna, Austria",
+      "city": "Vienna",
+      "country": "Austria",
+      "official_url": "https://www.gothic.at/",
+      "ticket_url": null
+    },
+    {
       "id": "85c8c52b31dc4a92",
       "date": "2027-02-18",
       "end_date": null,
@@ -2877,6 +3198,23 @@
       "ticket_url": null
     },
     {
+      "id": "7d9822d8a4c72da3",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "International EBM Day",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "De Casino",
+      "address": "De Casino, Sint-Niklaas, Belgium",
+      "city": "Sint-Niklaas",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/international-ebm-day",
+      "ticket_url": null
+    },
+    {
       "id": "a2ce6ba3c811807e",
       "date": "2027-02-20",
       "end_date": null,
@@ -2907,7 +3245,7 @@
       "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/",
+      "official_url": "http://www.bodybeats.be/en/calendar/#event500",
       "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
@@ -3059,6 +3397,23 @@
       "ticket_url": "https://www.ticketmaster.com/peter-hook-the-light-birmingham-alabama-02-24-2027/event/200065149C4F2538"
     },
     {
+      "id": "61f41cb4007e8d7d",
+      "date": "2027-02-25",
+      "end_date": null,
+      "name": "Traitrs",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Szene Wien",
+      "address": "Szene Wien, Vienna, Austria",
+      "city": "Vienna",
+      "country": "Austria",
+      "official_url": "https://www.gothic.at/",
+      "ticket_url": null
+    },
+    {
       "id": "7ba2870c668cf2d6",
       "date": "2027-02-25",
       "end_date": null,
@@ -3100,7 +3455,8 @@
       "genres": [
         "darkwave",
         "goth",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "La Brugeoise",
       "address": "La Brugeoise, Bruges, Belgium",
@@ -3266,6 +3622,24 @@
       "ticket_url": "https://www.ticketweb.com/event/ventana-deadly-apples-the-fox-den-tickets/15010043"
     },
     {
+      "id": "dc1ac8721daa6e20",
+      "date": "2027-02-28",
+      "end_date": null,
+      "name": "The Cassandra Complex + Rhys Fulber",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Spillestedet Stengade",
+      "address": "Stengade 18",
+      "city": "København",
+      "country": "Denmark",
+      "official_url": "https://stengade.dk/",
+      "ticket_url": null
+    },
+    {
       "id": "8b5f130ae79b5b6e",
       "date": "2027-02-28",
       "end_date": null,
@@ -3332,10 +3706,10 @@
         "synth"
       ],
       "venue": "Urban Spree",
-      "address": "Revaler Straße 99, 10245 Berlin",
+      "address": "Revaler Str. 99, Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
-      "official_url": "https://www.urbanspree.com/program/concerts/the-cassandra-complex-special-guests-rhys-fulber-and-daniel-myer.html",
+      "official_url": "https://www.urbanspree.com/program/concerts/",
       "ticket_url": null
     },
     {
@@ -3361,6 +3735,7 @@
       "name": "Lebanon Hanover (DE) - Prague",
       "event_type": "spelning",
       "genres": [
+        "coldwave",
         "darkwave",
         "post-punk"
       ],
@@ -3386,6 +3761,24 @@
       "country": "UK",
       "official_url": "https://www.hmltd.org/",
       "ticket_url": "https://www.universe.com/events/hmltd-tickets-TLYN19?ref=ticketmaster"
+    },
+    {
+      "id": "35ffac02305e2b04",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Blaze Festival: The Kvb, Winona Ryders, Maquina., Clustersun, Golden Hours",
+      "event_type": "festival",
+      "genres": [
+        "industrial",
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Musik Loppen",
+      "address": "Sydområdet 4B, 1. sal 1440 København K.",
+      "city": "København K",
+      "country": "Denmark",
+      "official_url": "https://loppen.dk/kalender/blaze-festival",
+      "ticket_url": null
     },
     {
       "id": "b757ea3941ac1127",
@@ -3667,12 +4060,31 @@
       "id": "83279f999ded5404",
       "date": "2027-03-11",
       "end_date": null,
-      "name": "Diary of Dreams",
+      "name": "Diary Of Dreams",
       "event_type": "spelning",
       "genres": [
         "darkwave",
         "goth",
         "synth"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "56 Oswald Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "http://www.diaryofdreams.de/",
+      "ticket_url": "https://www.universe.com/events/diary-of-dreams-tickets-T5WNM2?ref=ticketmaster"
+    },
+    {
+      "id": "b003029ea9c35b2e",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "Diary of Dreams Live",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synth",
+        "synthpop"
       ],
       "venue": "Ivory Blacks",
       "address": "Ivory Blacks, Glasgow, UK",
@@ -3696,6 +4108,25 @@
       "country": "Canada",
       "official_url": "https://www.ticketweb.ca/event/the-saints-of-sickness-tour-ground-control-tickets/14992863",
       "ticket_url": "https://www.ticketweb.ca/event/the-saints-of-sickness-tour-ground-control-tickets/14992863"
+    },
+    {
+      "id": "8306ac98c443c6b0",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "Klubb DÖD på Babel",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Babel",
+      "address": "Spångatan 38, Malmö, Sweden",
+      "city": "Malmö",
+      "country": "Sweden",
+      "official_url": "https://babelmalmo.se/",
+      "ticket_url": null
     },
     {
       "id": "2b3af2bc1d8522e4",
@@ -3735,12 +4166,31 @@
       "id": "b4bc9cf64932b012",
       "date": "2027-03-12",
       "end_date": null,
-      "name": "Diary of Dreams",
+      "name": "Diary Of Dreams",
       "event_type": "spelning",
       "genres": [
         "darkwave",
         "goth",
         "synth"
+      ],
+      "venue": "Corporation",
+      "address": "Trafalgar Court, Sheffield, UK",
+      "city": "Sheffield",
+      "country": "UK",
+      "official_url": "http://www.diaryofdreams.de/",
+      "ticket_url": "https://www.universe.com/events/diary-of-dreams-tickets-R90KYX?ref=ticketmaster"
+    },
+    {
+      "id": "631994b7ca9665be",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "Diary of Dreams Live",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synth",
+        "synthpop"
       ],
       "venue": "Corporation",
       "address": "Corporation, Sheffield, UK",
@@ -3787,12 +4237,31 @@
       "id": "25c781bc71677425",
       "date": "2027-03-13",
       "end_date": null,
-      "name": "Diary of Dreams",
+      "name": "Diary Of Dreams",
       "event_type": "spelning",
       "genres": [
         "darkwave",
         "goth",
         "synth"
+      ],
+      "venue": "Nambucca",
+      "address": "596 Holloway Road, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "http://www.diaryofdreams.de/",
+      "ticket_url": "https://www.universe.com/events/diary-of-dreams-tickets-MKRX2T?ref=ticketmaster"
+    },
+    {
+      "id": "14b467472ed97f8b",
+      "date": "2027-03-13",
+      "end_date": null,
+      "name": "Diary of Dreams Live",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synth",
+        "synthpop"
       ],
       "venue": "Nambucca",
       "address": "Nambucca, London, UK",
@@ -3927,11 +4396,12 @@
     {
       "id": "7a8d83e725009e1d",
       "date": "2027-03-18",
-      "end_date": null,
+      "end_date": "2027-04-30",
       "name": "And One - Bägtuse Ruts Tour",
       "event_type": "spelning",
       "genres": [
         "ebm",
+        "synth",
         "synthpop"
       ],
       "venue": "Flensburg Venue",
@@ -3952,7 +4422,7 @@
         "synth"
       ],
       "venue": "Stora Klubben",
-      "address": "Järntorgsgatan 12–14, Göteborg",
+      "address": "Järntorgsgatan 12–14",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
@@ -4099,7 +4569,7 @@
       "address": "Regeringsgatan 74, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
-      "official_url": "https://www.nalen.com/sv/konsert/synthslaggan-2027",
+      "official_url": "https://www.nalen.com/",
       "ticket_url": null
     },
     {
@@ -4371,6 +4841,23 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jv8M"
+    },
+    {
+      "id": "403e59b225e86df1",
+      "date": "2027-03-29",
+      "end_date": null,
+      "name": "Colin James with Colin Linden - Playing The Changes",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Clarke Theatre",
+      "address": "33700 Prentis Avenue, Mission, Canada",
+      "city": "Mission",
+      "country": "Canada",
+      "official_url": "https://colinjames.com/",
+      "ticket_url": "https://www.ticketmaster.ca/colin-james-with-colin-linden-playing-mission-british-columbia-03-29-2027/event/11006579C2D6A9E2"
     },
     {
       "id": "c1d172a63d74e0f7",
@@ -4738,6 +5225,25 @@
       "ticket_url": "https://arema.mx/e/21353"
     },
     {
+      "id": "94214c449e482f4e",
+      "date": "2027-04-10",
+      "end_date": null,
+      "name": "Diary of Dreams Live",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Foro Alicia",
+      "address": "Foro Alicia, Ciudad de México, Mexico",
+      "city": "Ciudad de México",
+      "country": "Mexico",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://arema.mx/e/21353"
+    },
+    {
       "id": "774e1cf180553e48",
       "date": "2027-04-10",
       "end_date": null,
@@ -4830,6 +5336,25 @@
       "genres": [
         "darkwave",
         "synth"
+      ],
+      "venue": "Capital Live Concerts",
+      "address": "Capital Live Concerts, Bogotá, Colombia",
+      "city": "Bogotá",
+      "country": "Colombia",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": null
+    },
+    {
+      "id": "d6cf95f78e1baf4f",
+      "date": "2027-04-11",
+      "end_date": null,
+      "name": "Diary of Dreams Live",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synth",
+        "synthpop"
       ],
       "venue": "Capital Live Concerts",
       "address": "Capital Live Concerts, Bogotá, Colombia",
@@ -4939,6 +5464,24 @@
       "ticket_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-the-brickworks-tickets/15067533"
     },
     {
+      "id": "4b65d16000698438",
+      "date": "2027-04-15",
+      "end_date": null,
+      "name": "Black Marble",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Klub MECHanik",
+      "address": "Klub MECHanik, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://allevents.in/warsaw/post-punk",
+      "ticket_url": null
+    },
+    {
       "id": "c156e3d97e0dafb7",
       "date": "2027-04-15",
       "end_date": "2027-05-08",
@@ -4946,6 +5489,7 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "synth",
         "synthpop"
       ],
       "venue": "Whisky A Go Go",
@@ -5022,6 +5566,43 @@
       "ticket_url": "https://www.passline.com/eventos/diary-of-dreams-en-argentina"
     },
     {
+      "id": "0dfc0537f9b9b00c",
+      "date": "2027-04-16",
+      "end_date": null,
+      "name": "Diary of Dreams Live",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Marquee Session Live",
+      "address": "Marquee Session Live, Buenos Aires, Argentina",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.passline.com/eventos/diary-of-dreams-en-argentina"
+    },
+    {
+      "id": "f0fde1e0696a842f",
+      "date": "2027-04-16",
+      "end_date": null,
+      "name": "GIRLS UNDER GLASS + SUPPORT",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Urban Spree",
+      "address": "Revaler Str. 99, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.urbanspree.com/program/concerts/",
+      "ticket_url": null
+    },
+    {
       "id": "11941486abd893b2",
       "date": "2027-04-16",
       "end_date": null,
@@ -5036,24 +5617,6 @@
       ],
       "venue": "Urban Spree",
       "address": "Revaler Straße 99",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.urbanspree.com/program/concerts/",
-      "ticket_url": null
-    },
-    {
-      "id": "f0fde1e0696a842f",
-      "date": "2027-04-16",
-      "end_date": null,
-      "name": "Girls Under Glass + Support",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "goth",
-        "synthpop"
-      ],
-      "venue": "Urban Spree",
-      "address": "Revaler Str. 99",
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://www.urbanspree.com/program/concerts/",
@@ -5133,13 +5696,33 @@
       "ticket_url": "https://www.passline.com/eventos/diary-of-dreams-scl-chile"
     },
     {
+      "id": "37f08d2eec72bded",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "Diary of Dreams Live",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Sala RBX",
+      "address": "Sala RBX, Santiago de Chile, Chile",
+      "city": "Santiago de Chile",
+      "country": "Chile",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.passline.com/eventos/diary-of-dreams-scl-chile"
+    },
+    {
       "id": "04be4cc9ef2f38f5",
       "date": "2027-04-17",
       "end_date": null,
       "name": "Depeche Mode B-Sides special 20.",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "darkwave",
+        "synth",
         "synthpop"
       ],
       "venue": "Futurum Music Bar",
@@ -5210,6 +5793,25 @@
       "genres": [
         "darkwave",
         "synth"
+      ],
+      "venue": "Madame Underground Club",
+      "address": "Madame Underground Club, São Paulo, Brazil",
+      "city": "São Paulo",
+      "country": "Brazil",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://shotgun.live/en/events/diaryofdreamsbrasil"
+    },
+    {
+      "id": "ae3f7329f1848e04",
+      "date": "2027-04-18",
+      "end_date": null,
+      "name": "Diary of Dreams Live",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synth",
+        "synthpop"
       ],
       "venue": "Madame Underground Club",
       "address": "Madame Underground Club, São Paulo, Brazil",
@@ -5418,6 +6020,24 @@
       "country": "USA",
       "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAevZU",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAevZU"
+    },
+    {
+      "id": "e637b5a8d905dace",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "Gewalt, Mi6, Bass+Arts",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "Drink Drink",
+      "address": "Drink Drink, Brussels, Belgium",
+      "city": "Brussels",
+      "country": "Belgium",
+      "official_url": "https://www.peek-a-boo-magazine.be/en/events/gewalt-d-mi6-b-bassarts-d-tba-2027-04-24",
+      "ticket_url": null
     },
     {
       "id": "04898e15666782a8",
@@ -5695,6 +6315,7 @@
       "genres": [
         "darkwave",
         "ebm",
+        "goth",
         "industrial",
         "synth",
         "synthpop"
@@ -5903,6 +6524,7 @@
         "goth",
         "industrial",
         "post-punk",
+        "synth",
         "synthpop"
       ],
       "venue": "diverse",
@@ -6291,10 +6913,12 @@
         "ebm",
         "goth",
         "industrial",
+        "post-punk",
+        "synth",
         "synthpop"
       ],
-      "venue": "Wave-Gotik-Treffen Festival Ground",
-      "address": "Wave-Gotik-Treffen Festival Ground, Leipzig, Germany",
+      "venue": "Wave-Gotik-Treffen",
+      "address": "Wave-Gotik-Treffen, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://www.side-line.com/priest-2027-tour-dates/",
@@ -6307,12 +6931,14 @@
       "name": "Ritual Noize Fest",
       "event_type": "festival",
       "genres": [
+        "aggrotech",
         "darkwave",
         "ebm",
-        "industrial"
+        "industrial",
+        "synth"
       ],
-      "venue": "Ritual Noize Fest Venue",
-      "address": "Ritual Noize Fest Venue, Denver, USA",
+      "venue": "Ritual Noize Fest",
+      "address": "Ritual Noize Fest, Denver, USA",
       "city": "Denver",
       "country": "USA",
       "official_url": "https://www.side-line.com/priest-2027-tour-dates/",
@@ -6530,16 +7156,17 @@
       "name": "Subkultfestivalen 2027",
       "event_type": "festival",
       "genres": [
+        "ebm",
         "goth",
         "industrial",
         "punk",
         "synth"
       ],
       "venue": "Folkets Park",
-      "address": "Folkets Park, Trollhättan, Sverige",
+      "address": "Folkets Park, Trollhättan, Sweden",
       "city": "Trollhättan",
       "country": "Sweden",
-      "official_url": "https://subkultfestivalen.se",
+      "official_url": "https://subkultfestivalen.se/",
       "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
@@ -6558,6 +7185,26 @@
       "country": "Germany",
       "official_url": "https://www.urbanspree.com/program/concerts/",
       "ticket_url": null
+    },
+    {
+      "id": "b513b52c86dcd8ba",
+      "date": "2027-07-15",
+      "end_date": "2027-07-18",
+      "name": "Castle Party Festival 2027",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Bolków Castle",
+      "address": "Bolków Castle, Bolków, Poland",
+      "city": "Bolków",
+      "country": "Poland",
+      "official_url": "https://castleparty.com/",
+      "ticket_url": "https://biletomat.pl/embedded/rezerwacja/355945?salesChannelId=01992883-b022-7b66-a893-8eeb842e3e96&language=en"
     },
     {
       "id": "1cf22f184dab1ec5",
@@ -6595,6 +7242,7 @@
         "ebm",
         "goth",
         "industrial",
+        "synth",
         "synthpop"
       ],
       "venue": "Flugplatz Hildesheim Drispenstedt",
@@ -6602,7 +7250,7 @@
       "city": "Hildesheim",
       "country": "Germany",
       "official_url": "https://meraluna.de/",
-      "ticket_url": null
+      "ticket_url": "https://www.ticket-onlineshop.com/ols/meraluna/de"
     },
     {
       "id": "8095a738d33694d0",
@@ -6661,6 +7309,23 @@
       "country": "UK",
       "official_url": "https://www.facebook.com/p/Type-Of-Negative-Type-O-Negative-Tribute-61558681672473/",
       "ticket_url": "https://www.universe.com/events/type-of-negative-pantera-a-d-tickets-1JY352?ref=ticketmaster"
+    },
+    {
+      "id": "2eb0d5a0761fda73",
+      "date": "2027-08-11",
+      "end_date": null,
+      "name": "THE CULT",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Progresja",
+      "address": "Progresja, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://allevents.in/warsaw/post-punk",
+      "ticket_url": null
     },
     {
       "id": "dcd5301ca3b9d1e6",
@@ -6722,7 +7387,7 @@
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
-      "ticket_url": "http://infestuk.com/tickets"
+      "ticket_url": "https://infestuk.com/tickets"
     },
     {
       "id": "70df49468be9f149",
@@ -6823,7 +7488,7 @@
         "rock"
       ],
       "venue": "Stora Klubben",
-      "address": "Järntorgsgatan 12–14, Göteborg",
+      "address": "Järntorgsgatan 12–14",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
