@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Festivolt Feeder — Synth, Goth, EBM & Industrial</title>
+  <title>DARK CIRCUIT — Synth, Goth, EBM & Industrial</title>
   <style>
     :root {
       --bg: #0a0a0d;
@@ -337,9 +337,24 @@
       listEl.innerHTML = filtered.map(ev => {
         const official = safeUrl(ev.official_url);
         const ticket = safeUrl(ev.ticket_url);
+        const sameUrl = official && ticket && official.replace(/\/$/, "") === ticket.replace(/\/$/, "");
+        const isTicketSite = ticket && /(ticketmaster|livenation|tickster|billetto|eventim|dice\.fm|axs|seetickets|universe)/i.test(ticket);
+
         const genresHtml = (ev.genres || [])
           .map(g => `<span class="genre-tag">${escapeHtml(g)}</span>`)
           .join("");
+
+        let actionsHtml = "";
+        if (sameUrl) {
+          actionsHtml = `<a class="btn btn-primary" href="${escapeHtml(ticket)}" target="_blank" rel="noopener noreferrer">${isTicketSite ? "Biljetter" : "Info &amp; Biljetter"}</a>`;
+        } else {
+          if (ticket) {
+            actionsHtml += `<a class="btn btn-primary" href="${escapeHtml(ticket)}" target="_blank" rel="noopener noreferrer">Biljetter</a>`;
+          }
+          if (official) {
+            actionsHtml += `<a class="btn btn-secondary" href="${escapeHtml(official)}" target="_blank" rel="noopener noreferrer">Officiell länk</a>`;
+          }
+        }
 
         return `
           <article class="card">
@@ -356,10 +371,7 @@
               </div>
               <div class="genres">${genresHtml}</div>
             </div>
-            <div class="actions">
-              ${ticket ? `<a class="btn btn-primary" href="${escapeHtml(ticket)}" target="_blank" rel="noopener noreferrer">Biljetter</a>` : ""}
-              ${official ? `<a class="btn btn-secondary" href="${escapeHtml(official)}" target="_blank" rel="noopener noreferrer">Officiell länk</a>` : ""}
-            </div>
+            <div class="actions">${actionsHtml}</div>
           </article>
         `;
       }).join("");
