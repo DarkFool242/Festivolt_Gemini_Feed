@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-07T13:14:38.952690+00:00",
+  "updated_at": "2026-12-07T16:43:27.164150+00:00",
   "events": [
+    {
+      "id": "0441732a0dcca8c4",
+      "date": "2026-12-07",
+      "end_date": null,
+      "name": "The Dark Mønday",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Dunckerclub",
+      "address": "Dunckerclub, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/the-dark-monday-duncker/",
+      "ticket_url": null
+    },
     {
       "id": "a6310f137d73c50e",
       "date": "2026-12-07",
@@ -17,6 +35,24 @@
       "country": "USA",
       "official_url": "https://www.parkermccollum.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAebf_"
+    },
+    {
+      "id": "b8fb5883856c6785",
+      "date": "2026-12-08",
+      "end_date": null,
+      "name": "Desinteresse & Crush of Souls",
+      "event_type": "spelning",
+      "genres": [
+        "cold wave",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Kantine am Berghain",
+      "address": "Kantine am Berghain, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-08-desinteresse-crush-of-souls/",
+      "ticket_url": null
     },
     {
       "id": "41e78cc30af5e8ca",
@@ -192,6 +228,25 @@
       "ticket_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-birmingham-11-12-2026/event/3E0064CCED5FD99E"
     },
     {
+      "id": "77a818464ea55a93",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "Slimelight x Torture Garden Takeover",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial",
+        "synthpop"
+      ],
+      "venue": "Electrowerkz",
+      "address": "7 Torrens Street Angel, Islington",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.electrowerkz.co.uk/",
+      "ticket_url": null
+    },
+    {
       "id": "6a74ed2e6618c0da",
       "date": "2026-12-11",
       "end_date": null,
@@ -271,6 +326,40 @@
       "country": "Canada",
       "official_url": "https://www.ticketweb.ca/event/closer-goth-x-industrial-x-hard-luck-bar-tickets/14428274",
       "ticket_url": "https://www.ticketweb.ca/event/closer-goth-x-industrial-x-hard-luck-bar-tickets/14428274"
+    },
+    {
+      "id": "6c00cfc77eba2412",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "E:O:D – Empire of Darkness",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "gothic"
+      ],
+      "venue": "Matrix",
+      "address": "Matrix, Bochum, Germany",
+      "city": "Bochum",
+      "country": "Germany",
+      "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2026-12-12",
+      "ticket_url": "https://matrix.ticket.io/m7at8En2/"
+    },
+    {
+      "id": "133a2417ed329e5e",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "JOACHIM WITT – Lux fterna Kirchentour 2026",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
+        "rock"
+      ],
+      "venue": "Christuskirche Bochum",
+      "address": "Christuskirche Bochum, Bochum, Germany",
+      "city": "Bochum",
+      "country": "Germany",
+      "official_url": "https://matrix-bochum.de/event/joachim-witt-lux-aeterna-kirchentour-2026-2026-12-12",
+      "ticket_url": "https://mvp.reservix.de/p/reservix/event/2545712"
     },
     {
       "id": "b2b08a6d9ca58bfe",
@@ -376,6 +465,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-manchester-12-12-2026/event/1F0064CBD598CACF"
     },
     {
+      "id": "9ef82c53ceabaec3",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Roast",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "venue": "Electrowerkz",
+      "address": "7 Torrens Street Angel, Islington",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.electrowerkz.co.uk/",
+      "ticket_url": "https://dice.fm/promoters/roast-p9ky?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeoYWYZQIFzFFIYRZMBTBX4LRekxdgvOAIsSv4ft0cXhePIllw4kgeqPWVtwQ_aem_phSFSAzT_noXUKqstM-qpA&utm_content=link_in_bio&utm_medium=social&utm_source=ig&_branch_match_id=1366693410703982930&_branch_referrer=H4sIAAAAAAAAAx3OTU%2BDMBgA4H%2Bzm4MoJmpCTJliUMsYoHxcGigvUKEttGUsHPztxl2f09MbM%2BknyxqZGPYNo7BvuaVkpc1zW9ORNW6Eyry36y7sy8w%2B4PQV0bf4XHbvGxXxj8f9lfqPU4ke7vFW3OJ0uAtf8HZMAztMB4QqkEVWlKfA33w%2FKOISe6mXO58xDJemOx9RoJOz0xqb5j1EwTiuztDBHGXfZj2RCjiZ%2BsRP0JYSIfOvj1kbfDNPaLcYTqgUBoRx%2F%2FeECVIzeXUODVu4qyVl1XgVLRdFwWXd7ldBC0ox0ZFayVWDcg%2B9khz%2BAJEItbcLAQAA"
+    },
+    {
       "id": "1c847f66d6c46d09",
       "date": "2026-12-12",
       "end_date": null,
@@ -460,7 +567,7 @@
         "wave"
       ],
       "venue": "Franzis",
-      "address": "Franziskanerstraße 4–6, 35578 Wetzlar, Germany",
+      "address": "Franziskanerstraße 4–6, 35578 Wetzlar",
       "city": "Wetzlar",
       "country": "Germany",
       "official_url": "https://www.spontis.de/veranstaltungen/dunkeltanz/",
@@ -644,6 +751,7 @@
       "name": "Maria Violenza + JESSICA93 + La Scroafa Emputecida",
       "event_type": "spelning",
       "genres": [
+        "goth",
         "shoegaze",
         "synth-punk"
       ],
@@ -803,6 +911,23 @@
       "country": "Canada",
       "official_url": "https://www.ticketweb.ca/event/we-were-sharks-midlife-neon-the-27-club-tickets/14382584",
       "ticket_url": "https://www.ticketweb.ca/event/we-were-sharks-midlife-neon-the-27-club-tickets/14382584"
+    },
+    {
+      "id": "8fdafbc5872ee1ab",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "FACETTENREICH – Kinky Dance N Play Party",
+      "event_type": "klubb",
+      "genres": [
+        "alternative",
+        "gothic"
+      ],
+      "venue": "Matrix",
+      "address": "Matrix, Bochum, Germany",
+      "city": "Bochum",
+      "country": "Germany",
+      "official_url": "https://matrix-bochum.de/event/facettenreich-kinky-dance-n-play-party-2026-12-19",
+      "ticket_url": "https://www.eventim-light.com/de/a/6492022db8b7c0699c7cfb99/e/6adb69ede83e64e66f39ec1f"
     },
     {
       "id": "e0da0b7a26033ed4",
@@ -1045,6 +1170,23 @@
       "ticket_url": null
     },
     {
+      "id": "b469f041a995afbc",
+      "date": "2026-12-27",
+      "end_date": null,
+      "name": "DARK SUNDAY – Der Sunday Club",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "ebm"
+      ],
+      "venue": "Rockpalast",
+      "address": "Rockpalast, Bochum, Germany",
+      "city": "Bochum",
+      "country": "Germany",
+      "official_url": "https://matrix-bochum.de/event/dark-sunday-der-sunday-club-2026-12-27",
+      "ticket_url": "https://matrix.ticket.io/q88QpmLL/"
+    },
+    {
       "id": "2dc7792ea62700ff",
       "date": "2026-12-27",
       "end_date": null,
@@ -1111,6 +1253,22 @@
       "city": "Kortrijk",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/in-between-days-tribute-night-with-fad-gadget-by-collapsing-new-people-ideal-by-schone-frau-mit-geld",
+      "ticket_url": null
+    },
+    {
+      "id": "b7f804521fac64f7",
+      "date": "2026-12-30",
+      "end_date": null,
+      "name": "Take Me Out – Pre-Silvester",
+      "event_type": "klubb",
+      "genres": [
+        "indie"
+      ],
+      "venue": "Ilses Erika",
+      "address": "Bernhard-Göring-Str. 152, 04277 Leipzig",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.spontis.de/veranstaltungen/dunkeltanz/",
       "ticket_url": null
     },
     {
@@ -1282,6 +1440,23 @@
       "city": "Borgerhout",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/inclassable-ii-festival-of-new-dark-tendencies-2027-01-09",
+      "ticket_url": null
+    },
+    {
+      "id": "7e2a42947c611528",
+      "date": "2027-01-09",
+      "end_date": null,
+      "name": "E:O:D – Empire of Darkness",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "ebm"
+      ],
+      "venue": "Matrix",
+      "address": "Matrix, Bochum, Germany",
+      "city": "Bochum",
+      "country": "Germany",
+      "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2027-01-09",
       "ticket_url": null
     },
     {
@@ -1749,6 +1924,23 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/omar-doom-in-orlando-conduit-tickets/15087263",
       "ticket_url": "https://www.ticketweb.com/event/omar-doom-in-orlando-conduit-tickets/15087263"
+    },
+    {
+      "id": "6f89bbdaa41ed59c",
+      "date": "2027-01-25",
+      "end_date": null,
+      "name": "ANNE CLARK & Band – Edge Of Silence Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "synthpop"
+      ],
+      "venue": "Lichtburg Essen",
+      "address": "Lichtburg Essen, Essen, Germany",
+      "city": "Essen",
+      "country": "Germany",
+      "official_url": "https://matrix-bochum.de/event/anne-clark-und-band-edge-of-silence-tour-2027-2027-01-25",
+      "ticket_url": null
     },
     {
       "id": "8fd53927043c1034",
@@ -2232,6 +2424,22 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/haunt-me-midi-memory-stare-the-ritz-tickets/15074923",
       "ticket_url": "https://www.ticketweb.com/event/haunt-me-midi-memory-stare-the-ritz-tickets/15074923"
+    },
+    {
+      "id": "b81a586ed1a60f00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Tube Alloys",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Magasin 4",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
+      "city": "Brussels",
+      "country": "Belgium",
+      "official_url": "https://www.magasin4.be/concerts/53811/2027-02-12/",
+      "ticket_url": null
     },
     {
       "id": "eb62f538366e3c8a",
@@ -2959,10 +3167,11 @@
         "ebm",
         "goth",
         "industrial",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Urban Spree",
-      "address": "Revaler Straße 99",
+      "address": "Revaler Str. 99",
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://www.urbanspree.com/program/concerts/",
@@ -3710,6 +3919,25 @@
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-synthslaggan-2027-live-karin-park-menticide-comfort-module-nox-moderna/",
+      "ticket_url": null
+    },
+    {
+      "id": "6b6a932295eb88cf",
+      "date": "2027-03-20",
+      "end_date": null,
+      "name": "Synthsläggan 2027",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Nalen",
+      "address": "Regeringsgatan 74, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://www.nalen.com/sv/konsert/synthslaggan-2027",
       "ticket_url": null
     },
     {
@@ -4564,24 +4792,6 @@
       "ticket_url": "https://www.ticketweb.com/event/julien-k-priest-aeternum-whisky-a-go-go-tickets/15056893"
     },
     {
-      "id": "f0fde1e0696a842f",
-      "date": "2027-04-16",
-      "end_date": null,
-      "name": "GIRLS UNDER GLASS + SUPPORT",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "goth",
-        "synthpop"
-      ],
-      "venue": "Urban Spree",
-      "address": "Revaler Straße 99, 10245 Berlin",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.urbanspree.com/program/concerts/girls-under-glass-support.html",
-      "ticket_url": null
-    },
-    {
       "id": "11941486abd893b2",
       "date": "2027-04-16",
       "end_date": null,
@@ -4596,6 +4806,24 @@
       ],
       "venue": "Urban Spree",
       "address": "Revaler Straße 99",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.urbanspree.com/program/concerts/",
+      "ticket_url": null
+    },
+    {
+      "id": "f0fde1e0696a842f",
+      "date": "2027-04-16",
+      "end_date": null,
+      "name": "Girls Under Glass + Support",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Urban Spree",
+      "address": "Revaler Str. 99",
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://www.urbanspree.com/program/concerts/",
@@ -5991,10 +6219,10 @@
         "synth"
       ],
       "venue": "Folkets Park",
-      "address": "Folkets Park, Trollhättan, Sweden",
+      "address": "Folkets Park, Trollhättan, Sverige",
       "city": "Trollhättan",
       "country": "Sweden",
-      "official_url": "https://subkultfestivalen.se/",
+      "official_url": "https://subkultfestivalen.se",
       "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
@@ -6022,8 +6250,10 @@
       "event_type": "festival",
       "genres": [
         "aggrotech",
+        "dark rock",
         "darkwave",
         "ebm",
+        "electronic",
         "goth",
         "industrial",
         "post-punk",
@@ -6170,8 +6400,8 @@
         "post-punk",
         "synthpop"
       ],
-      "venue": "Manchester Academy, The University of Manchester Students' Union",
-      "address": "Oxford Road, Manchester, UK",
+      "venue": "Manchester Academy",
+      "address": "The University of Manchester Students' Union, Oxford Road",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
