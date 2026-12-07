@@ -1,71 +1,6 @@
 {
-  "updated_at": "2026-12-06T17:02:16.788296+00:00",
+  "updated_at": "2026-12-07T11:17:30.985782+00:00",
   "events": [
-    {
-      "id": "14e052010afa893a",
-      "date": "2026-12-06",
-      "end_date": null,
-      "name": "Polyphia - BE NOT AFRAID World Tour",
-      "event_type": "spelning",
-      "genres": [
-        "industrial",
-        "synthwave"
-      ],
-      "venue": "Oberhausen",
-      "address": "Im Lipperfeld 25, Oberhausen, Germany",
-      "city": "Oberhausen",
-      "country": "Germany",
-      "official_url": "https://www.ticketmaster.de/event/polyphia-be-not-afraid-world-tour-tickets/1190057883?language=en-us",
-      "ticket_url": "https://www.ticketmaster.de/event/polyphia-be-not-afraid-world-tour-tickets/1190057883?language=en-us"
-    },
-    {
-      "id": "be6a6087c9888050",
-      "date": "2026-12-06",
-      "end_date": null,
-      "name": "Blackbriar",
-      "event_type": "spelning",
-      "genres": [
-        "goth"
-      ],
-      "venue": "6:45 KK Ankara",
-      "address": "Tunus Cad. No:66 Kavaklıdere, Ankara, Turkey",
-      "city": "Ankara",
-      "country": "Turkey",
-      "official_url": "https://www.biletix.com/performance/5X026/001/TURKIYE/tr",
-      "ticket_url": "https://www.biletix.com/performance/5X026/001/TURKIYE/tr"
-    },
-    {
-      "id": "132f8c61b33ec76c",
-      "date": "2026-12-06",
-      "end_date": null,
-      "name": "Babe Haven, Spaced, Scarlet Demore, Echos, Summer Hoop",
-      "event_type": "spelning",
-      "genres": [
-        "goth"
-      ],
-      "venue": "Come and Take It Live",
-      "address": "2015 E Riverside Dr bldg 4, Austin, USA",
-      "city": "Austin",
-      "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/babe-haven-spaced-scarlet-demore-come-and-take-it-live-tickets/14192774",
-      "ticket_url": "https://www.ticketweb.com/event/babe-haven-spaced-scarlet-demore-come-and-take-it-live-tickets/14192774"
-    },
-    {
-      "id": "85f688681cc6d86a",
-      "date": "2026-12-06",
-      "end_date": null,
-      "name": "CHURCH OF HIVE",
-      "event_type": "spelning",
-      "genres": [
-        "goth"
-      ],
-      "venue": "Star Theater",
-      "address": "13 NW Sixth Avenue, Portland, USA",
-      "city": "Portland",
-      "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971603",
-      "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971603"
-    },
     {
       "id": "a6310f137d73c50e",
       "date": "2026-12-07",
@@ -108,13 +43,14 @@
       "event_type": "spelning",
       "genres": [
         "goth",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "MS Connexion",
       "address": "MS Connexion, Mannheim, Germany",
       "city": "Mannheim",
       "country": "Germany",
-      "official_url": "https://www.msconnexion.com",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
     },
     {
@@ -148,7 +84,7 @@
       "address": "MS Connexion, Mannheim, Germany",
       "city": "Mannheim",
       "country": "Germany",
-      "official_url": "https://www.msconnexion.com",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
     },
     {
@@ -181,7 +117,7 @@
       "address": "Schlachthof, Wiesbaden, Germany",
       "city": "Wiesbaden",
       "country": "Germany",
-      "official_url": "https://www.schlachthof-wiesbaden.de",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
     },
     {
@@ -217,7 +153,7 @@
       "address": "Schlachthof, Wiesbaden, Germany",
       "city": "Wiesbaden",
       "country": "Germany",
-      "official_url": "https://www.schlachthof-wiesbaden.de",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
     },
     {
@@ -431,7 +367,7 @@
         "industrial"
       ],
       "venue": "La Balle d'Argent",
-      "address": "La Balle d'Argent, Belgium",
+      "address": "La Balle d'Argent, Belgium, Belgium",
       "city": "Belgium",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/dark-sunday-2026-12-13",
@@ -470,6 +406,26 @@
       ],
       "venue": "Franzis",
       "address": "Franziskanerstraße 4–6, 35578 Wetzlar, Germany",
+      "city": "Wetzlar",
+      "country": "Germany",
+      "official_url": "https://www.spontis.de/veranstaltungen/dunkeltanz/",
+      "ticket_url": null
+    },
+    {
+      "id": "ba6c6db4316c0e56",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "Dark Sunday - Ideal für alle, die tanzen wollen, ohne die Nacht durchzumachen.",
+      "event_type": "klubb",
+      "genres": [
+        "dark wave",
+        "ebm",
+        "post-punk",
+        "synthpop",
+        "wave"
+      ],
+      "venue": "Franzis",
+      "address": "Franziskanerstraße 4–6, 35578 Wetzlar",
       "city": "Wetzlar",
       "country": "Germany",
       "official_url": "https://www.spontis.de/veranstaltungen/dunkeltanz/",
@@ -659,6 +615,23 @@
       "ticket_url": "https://www.ticketweb.com/event/young-in-france-diamond-bowery-palace-tickets/14401364"
     },
     {
+      "id": "9e661386a417bad2",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "Fliehende Stürme",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Alte Hackerei",
+      "address": "Alte Hackerei, Karlsruhe, Germany",
+      "city": "Karlsruhe",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
       "id": "bc0bf86049e154f5",
       "date": "2026-12-18",
       "end_date": null,
@@ -727,7 +700,7 @@
       "id": "060891294f860b30",
       "date": "2026-12-19",
       "end_date": null,
-      "name": "The Juggernauts + Sister May",
+      "name": "THE JUGGERNAUTS + SISTER MAY",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -735,7 +708,7 @@
         "synth"
       ],
       "venue": "YAP",
-      "address": "YAP, Belgium",
+      "address": "YAP, Belgium, Belgium",
       "city": "Belgium",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/the-juggernauts-sister-may",
@@ -789,6 +762,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/disintegration-a-goth-dark-thunderbird-lounge-tickets/14876443?REFERRAL_ID=tmfeed",
       "ticket_url": "https://www.ticketweb.com/event/disintegration-a-goth-dark-thunderbird-lounge-tickets/14876443?REFERRAL_ID=tmfeed"
+    },
+    {
+      "id": "147d6b87092ca109",
+      "date": "2026-12-20",
+      "end_date": null,
+      "name": "Super Schwarzer Nachmittag",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "goth",
+        "synth"
+      ],
+      "venue": "MS Connexion",
+      "address": "MS Connexion, Mannheim, Germany",
+      "city": "Mannheim",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
     },
     {
       "id": "e55f7345596dae3f",
@@ -855,6 +846,25 @@
       "ticket_url": "https://www.ticketweb.com/event/goth-night-hosted-by-gotica-vultures-tickets/14885103"
     },
     {
+      "id": "cb334d52f5f49bb6",
+      "date": "2026-12-25",
+      "end_date": null,
+      "name": "Dark Storm Festival",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial",
+        "synthpop"
+      ],
+      "venue": "Stadthalle",
+      "address": "Stadthalle, Chemnitz, Germany",
+      "city": "Chemnitz",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
       "id": "c0a218e20e1e5047",
       "date": "2026-12-25",
       "end_date": null,
@@ -875,7 +885,7 @@
       "id": "c3dcf4347274dac7",
       "date": "2026-12-25",
       "end_date": null,
-      "name": "Juldagsdeppen + Live Missiles + Principe Valiente",
+      "name": "Juldagsdeppen: Live Missiles, Principe Valiente",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -937,7 +947,7 @@
         "synthpop"
       ],
       "venue": "Mono - Delux",
-      "address": "Mono - Delux, Belgium",
+      "address": "Mono - Delux, Belgium, Belgium",
       "city": "Belgium",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/in-between-days-with-the-multicoloured-shades-twin-noir-uv-pp-hinfort",
@@ -979,16 +989,17 @@
       "id": "ac264e738c0bff13",
       "date": "2026-12-28",
       "end_date": null,
-      "name": "In Between days: Tribute night with Fad Gadget & Ideal",
+      "name": "In Between days: Tribute night with Fad Gadget + Ideal",
       "event_type": "festival",
       "genres": [
         "goth",
         "industrial",
+        "post-punk",
         "synth",
         "synthpop"
       ],
       "venue": "Mono - Delux",
-      "address": "Mono - Delux, Belgium",
+      "address": "Mono - Delux, Belgium, Belgium",
       "city": "Belgium",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/in-between-days-tribute-night-with-fad-gadget-by-collapsing-new-people-ideal-by-schone-frau-mit-geld",
@@ -1141,7 +1152,7 @@
         "post-punk"
       ],
       "venue": "Motown Concerts",
-      "address": "Motown Concerts, Belgium",
+      "address": "Motown Concerts, Belgium, Belgium",
       "city": "Belgium",
       "country": "Belgium",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/inclassable-ii-festival-of-new-dark-tendencies-2027-01-09",
@@ -1426,7 +1437,7 @@
       "address": "Das Bett, Frankfurt, Germany",
       "city": "Frankfurt",
       "country": "Germany",
-      "official_url": "https://www.bett-frankfurt.de",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
     },
     {
@@ -1922,7 +1933,7 @@
       "id": "5afb22099ae7d2d1",
       "date": "2027-02-06",
       "end_date": null,
-      "name": "Demonen + Sekret Teknik + Maskinpop + DJ The Fixx Bday Bash",
+      "name": "Demonen, Sekret Teknik, Maskinpop, DJ The Fixx Bday Bash",
       "event_type": "spelning",
       "genres": [
         "electronic",
@@ -1933,7 +1944,7 @@
       "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
-      "official_url": "https://klubbdod.se/events/",
+      "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
       "ticket_url": null
     },
     {
@@ -2079,7 +2090,7 @@
       "id": "e02c5a68c75f889c",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Giftorm + Decibel + Blonde Deposit",
+      "name": "Giftorm, Decibel, Blonde Deposit",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -2115,7 +2126,7 @@
       "id": "d4cfc87e651dc351",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Then Comes Silence + Canis Lupus",
+      "name": "Then Comes Silence, Canis Lupus",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -2569,7 +2580,7 @@
       "id": "669b92f42f05db69",
       "date": "2027-02-26",
       "end_date": null,
-      "name": "Clock DVA + The Cassandra Complex + Rhys Fulber",
+      "name": "Clock DVA, The Cassandra Complex, Rhys Fulber",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -2624,9 +2635,12 @@
       "name": "The Cassandra Complex, Clock DVA & Rhys Fulber",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "ebm",
+        "goth",
         "industrial",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Monument",
       "address": "Monument, Gothenburg, Sweden",
@@ -2758,12 +2772,13 @@
       "name": "The Cassandra Complex",
       "event_type": "spelning",
       "genres": [
+        "ebm",
         "goth",
         "industrial",
         "synth"
       ],
       "venue": "Urban Spree",
-      "address": "Revaler Straße 99, 10245 Berlin, Germany",
+      "address": "Revaler Straße 99",
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://www.urbanspree.com/program/concerts/",
@@ -3020,8 +3035,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Stockholm Venue",
-      "address": "Stockholm Venue, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
@@ -3054,8 +3069,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Göteborg Venue",
-      "address": "Göteborg Venue, Göteborg, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
@@ -3138,8 +3153,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Malmö Venue",
-      "address": "Malmö Venue, Malmö, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Malmö, Sweden",
       "city": "Malmö",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
@@ -3480,7 +3495,7 @@
       "id": "7c1661f5bc582f01",
       "date": "2027-03-20",
       "end_date": null,
-      "name": "Synthslaggan 2027 + Karin Park + Menticide + Comfort Module + Nox Moderna",
+      "name": "Synthslaggan 2027: Karin Park, Menticide, Comfort Module, Nox Moderna",
       "event_type": "festival",
       "genres": [
         "ebm",
@@ -3636,6 +3651,26 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8fb"
     },
     {
+      "id": "8202efef050bcb66",
+      "date": "2027-03-26",
+      "end_date": "2027-03-27",
+      "name": "My Secret Garden Synthfest",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Monument",
+      "address": "Monument, Gothenburg, Sweden",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "official_url": "https://www.monument031.com/event/my-secret-garden-synthfest-26-3/",
+      "ticket_url": null
+    },
+    {
       "id": "ad0ff4be673e9f54",
       "date": "2027-03-26",
       "end_date": "2027-03-27",
@@ -3658,7 +3693,7 @@
       "date": "2027-03-26",
       "end_date": null,
       "name": "Påskmörker 3",
-      "event_type": "klubb",
+      "event_type": "festival",
       "genres": [
         "darkwave",
         "goth",
@@ -3700,7 +3735,8 @@
         "darkwave",
         "ebm",
         "goth",
-        "industrial"
+        "industrial",
+        "post-punk"
       ],
       "venue": "East Club",
       "address": "East Club, Bischofswerda, Germany",
@@ -4326,6 +4362,24 @@
       "ticket_url": null
     },
     {
+      "id": "11941486abd893b2",
+      "date": "2027-04-16",
+      "end_date": null,
+      "name": "Girls Under Glass",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Urban Spree",
+      "address": "Revaler Straße 99",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.urbanspree.com/program/concerts/",
+      "ticket_url": null
+    },
+    {
       "id": "8be93ca6e50494a8",
       "date": "2027-04-16",
       "end_date": "2027-04-18",
@@ -4554,7 +4608,7 @@
       "id": "bffc0a5db68403d2",
       "date": "2027-04-23",
       "end_date": null,
-      "name": "Black Doldrums + Aethereals",
+      "name": "Black Doldrums, Aethereals",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -4633,6 +4687,23 @@
       "country": "USA",
       "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAevZU",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAevZU"
+    },
+    {
+      "id": "04898e15666782a8",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "Ministry, Die Krupps",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Columbiahalle",
+      "address": "Columbiahalle, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://musicbrainz.org/event/d4fd15c8-74c4-4e3a-bf67-d7406ed11ab0",
+      "ticket_url": null
     },
     {
       "id": "c7e24101a486fe47",
@@ -5651,6 +5722,23 @@
       "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
+      "id": "4b0c202f5143c563",
+      "date": "2027-07-03",
+      "end_date": null,
+      "name": "Berlin Breakout 2027",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "punk"
+      ],
+      "venue": "Urban Spree",
+      "address": "Revaler Straße 99",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.urbanspree.com/program/concerts/",
+      "ticket_url": null
+    },
+    {
       "id": "1cf22f184dab1ec5",
       "date": "2027-07-24",
       "end_date": "2027-07-25",
@@ -5725,7 +5813,8 @@
         "ebm",
         "goth",
         "industrial",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Flugplatz Hildesheim Drispenstedt",
       "address": "Flugplatz Hildesheim Drispenstedt, Hildesheim, Germany",
@@ -5877,7 +5966,7 @@
         "synthpop"
       ],
       "venue": "Sandra",
-      "address": "Sandra, Sweden",
+      "address": "Sandra, Sweden, Sweden",
       "city": "Sweden",
       "country": "Sweden",
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/svartfest-ii-goth-synth-festival-2027-09-25",
@@ -5970,7 +6059,7 @@
       "id": "6e5ca6a7215f9da4",
       "date": "2027-10-22",
       "end_date": null,
-      "name": "Suicide Commando + Miseria Ultima + Breach Unit",
+      "name": "Suicide Commando, Miseria Ultima, Breach Unit",
       "event_type": "spelning",
       "genres": [
         "aggrotech",
