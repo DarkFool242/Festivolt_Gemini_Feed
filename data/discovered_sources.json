@@ -1,4 +1,191 @@
 {
-  "updated_at": null,
-  "sources": []
+  "updated_at": "2026-12-08T14:14:32.419119+00:00",
+  "sources": [
+    {
+      "id": "ae37662d809dca58",
+      "added_at": "2026-12-08T14:14:32.419119+00:00",
+      "source_type": "klubb",
+      "name": "Vintage Industrial Bar",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "city": "Zagreb",
+      "country": "",
+      "url": "https://vintageindustrial-bar.com/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz Places",
+      "notes": "Scen/klubb taggad inom goth/ebm/industrial"
+    },
+    {
+      "id": "fe5193ea92844d74",
+      "added_at": "2026-12-08T14:14:32.419119+00:00",
+      "source_type": "band",
+      "name": "The Cure",
+      "genres": [
+        "synthpop"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "https://www.thecure.com/",
+      "tour_url": "https://www.thecure.com/shows/",
+      "discovered_from": "MusicBrainz (synthpop)",
+      "notes": "Aktivt band inom synthpop"
+    },
+    {
+      "id": "4cb612970d5df0ca",
+      "added_at": "2026-12-08T14:14:32.419119+00:00",
+      "source_type": "klubb",
+      "name": "The Budweiser Summer Stage at Tag’s",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "city": "Big Flats",
+      "country": "",
+      "url": "http://www.tagstickets.com/index.asp?pageId=16",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz Places",
+      "notes": "Scen/klubb taggad inom goth/ebm/industrial"
+    },
+    {
+      "id": "3a6523c280cf149e",
+      "added_at": "2026-12-08T14:14:32.419119+00:00",
+      "source_type": "band",
+      "name": "Syrian",
+      "genres": [
+        "futurepop"
+      ],
+      "city": "",
+      "country": "Italy",
+      "url": "http://www.spacetalk.net/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (futurepop)",
+      "notes": "Aktivt band inom futurepop"
+    },
+    {
+      "id": "7a54f31a02f55599",
+      "added_at": "2026-12-08T14:14:32.419119+00:00",
+      "source_type": "klubb",
+      "name": "PlusEtage",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "city": "Baarle-Nassau",
+      "country": "",
+      "url": "http://www.plusetage.nl/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz Places",
+      "notes": "Scen/klubb taggad inom goth/ebm/industrial"
+    },
+    {
+      "id": "9a4dd4762c916da4",
+      "added_at": "2026-12-08T14:14:32.419119+00:00",
+      "source_type": "band",
+      "name": "Pet Shop Boys",
+      "genres": [
+        "synthpop"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "http://www.petshopboys.co.uk/",
+      "tour_url": "https://www.petshopboys.co.uk/tour",
+      "discovered_from": "MusicBrainz (synthpop)",
+      "notes": "Aktivt band inom synthpop"
+    },
+    {
+      "id": "57fb68ee96b00974",
+      "added_at": "2026-12-08T14:14:32.419119+00:00",
+      "source_type": "band",
+      "name": "Paul McCartney",
+      "genres": [
+        "synthpop"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "https://www.paulmccartney.com/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (synthpop)",
+      "notes": "Aktivt band inom synthpop"
+    },
+    {
+      "id": "40e01aeed91f09c1",
+      "added_at": "2026-12-08T14:14:32.419119+00:00",
+      "source_type": "band",
+      "name": "Nine Inch Nails",
+      "genres": [
+        "synthpop"
+      ],
+      "city": "",
+      "country": "United States",
+      "url": "https://www.nin.com/",
+      "tour_url": "https://www.nin.com/live/",
+      "discovered_from": "MusicBrainz (synthpop)",
+      "notes": "Aktivt band inom synthpop"
+    },
+    {
+      "id": "9fb5a9e027a32054",
+      "added_at": "2026-12-08T14:14:32.419119+00:00",
+      "source_type": "band",
+      "name": "New Order",
+      "genres": [
+        "synthpop"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "http://www.neworder.com/",
+      "tour_url": "http://www.neworder.com/tour",
+      "discovered_from": "MusicBrainz (synthpop)",
+      "notes": "Aktivt band inom synthpop"
+    },
+    {
+      "id": "7babcb0de1eb1311",
+      "added_at": "2026-12-08T14:14:32.419119+00:00",
+      "source_type": "band",
+      "name": "Erasure",
+      "genres": [
+        "synthpop"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "http://www.erasureinfo.com/",
+      "tour_url": "https://www.erasureinfo.com/concerts/",
+      "discovered_from": "MusicBrainz (synthpop)",
+      "notes": "Aktivt band inom synthpop"
+    },
+    {
+      "id": "04b898ce8df05b83",
+      "added_at": "2026-12-08T14:14:32.419119+00:00",
+      "source_type": "band",
+      "name": "Duran Duran",
+      "genres": [
+        "synthpop"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "http://www.duranduran.com/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (synthpop)",
+      "notes": "Aktivt band inom synthpop"
+    },
+    {
+      "id": "a64baf7fe5deac37",
+      "added_at": "2026-12-08T14:14:32.419119+00:00",
+      "source_type": "band",
+      "name": "Depeche Mode",
+      "genres": [
+        "synthpop"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "https://www.depechemode.com/",
+      "tour_url": "https://archives.depechemode.com/past_tours/mementomoritour/dates.html",
+      "discovered_from": "MusicBrainz (synthpop)",
+      "notes": "Aktivt band inom synthpop"
+    }
+  ]
 }
