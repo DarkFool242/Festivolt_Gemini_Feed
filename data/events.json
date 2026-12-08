@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T10:13:08.893244+00:00",
+  "updated_at": "2026-12-08T10:52:09.230652+00:00",
   "events": [
     {
       "id": "b8fb5883856c6785",
@@ -46,6 +46,7 @@
       "event_type": "spelning",
       "genres": [
         "goth",
+        "industrial",
         "synth"
       ],
       "venue": "Backstage Halle",
@@ -106,6 +107,22 @@
       "ticket_url": null
     },
     {
+      "id": "0804e1e10c96efae",
+      "date": "2026-12-09",
+      "end_date": null,
+      "name": "Vlad in Tears - Undead Tour 2026",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Backstage Club",
+      "address": "Backstage Club, München, Germany",
+      "city": "München",
+      "country": "Germany",
+      "official_url": "https://schwarzes-muenchen.de/events/details/2124-vlad-in-tears-undead-tour-2026",
+      "ticket_url": null
+    },
+    {
       "id": "22e4581e0f5ed085",
       "date": "2026-12-09",
       "end_date": null,
@@ -158,6 +175,24 @@
       "ticket_url": null
     },
     {
+      "id": "8ad75483e09b15de",
+      "date": "2026-12-10",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "B90",
+      "address": "B90, Gdansk, Poland",
+      "city": "Gdansk",
+      "country": "Poland",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://kicket.com/wydarzenia/lebanon-hanover-27904?eventId=319118&fbclid=IwY2xjawM4vTlleHRuA2FlbQIxMABicmlkETBNS3M4cWR6Qmdzc1E4WW93AR5_OqfOd5zNcuysy5RRx1IwcBWZ6rvcvTUoLzwQ7nz7qx33xznAdfcb6I9P7w_aem_hoiqgeqfsPhyWCrIvk4fWg"
+    },
+    {
       "id": "db5949b1f7a7e500",
       "date": "2026-12-10",
       "end_date": null,
@@ -172,6 +207,40 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/escape-ism-with-benni-and-gasa-gasa-tickets/15078913",
       "ticket_url": "https://www.ticketweb.com/event/escape-ism-with-benni-and-gasa-gasa-tickets/15078913"
+    },
+    {
+      "id": "29240bd8125c0ad4",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "SOLVENTIS",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "Le Rex",
+      "address": "Le Rex, Toulouse, France",
+      "city": "Toulouse",
+      "country": "France",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://shotgun.live/fr/events/esthesis-solventis?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadiJDPaO2rVl-x9h3WcB9eAwLPykX4fWV__10_HXfVxUsHUsmtVgE-nsAWTlg_aem_BN_lAIVN8qjEPOXdDIoN1g"
+    },
+    {
+      "id": "ac83e52e21e0ed5a",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "Vera Daisies",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "La Grange à Musique",
+      "address": "La Grange à Musique, Creil, France",
+      "city": "Creil",
+      "country": "France",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://billetterie.gam-creil.fr/agenda/151-MDNS-Vera-Daisies"
     },
     {
       "id": "5ac9c01fccd6d3d5",
@@ -322,6 +391,24 @@
       "ticket_url": null
     },
     {
+      "id": "349f64c5ef22ff55",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Progresja",
+      "address": "Progresja, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "b96c12263b4e2907",
       "date": "2026-12-11",
       "end_date": null,
@@ -433,7 +520,8 @@
       "genres": [
         "goth",
         "post-punk",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "The Chamber",
       "address": "The Chamber, Vienna, Austria",
@@ -500,6 +588,7 @@
       "genres": [
         "darkwave",
         "ebm",
+        "goth",
         "gothic",
         "industrial"
       ],
@@ -535,7 +624,9 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "goth",
         "gothic",
+        "rock",
         "synthpop"
       ],
       "venue": "Christuskirche Bochum",
@@ -690,6 +781,24 @@
       "ticket_url": null
     },
     {
+      "id": "f195f2128860c25c",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Zaklęte Rewiry",
+      "address": "Zaklęte Rewiry, Wroclaw, Poland",
+      "city": "Wroclaw",
+      "country": "Poland",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "a91cd8d22cdcc233",
       "date": "2026-12-12",
       "end_date": "2026-12-13",
@@ -743,7 +852,7 @@
       "id": "31872009adf18259",
       "date": "2026-12-12",
       "end_date": null,
-      "name": "One Dimensional Creatures & Claudia at Northern Guitars Cafe Bar",
+      "name": "One Dimensional Creatures & Claudia at Northern Guitars Cafe Bar in Leeds",
       "event_type": "spelning",
       "genres": [
         "post-punk",
@@ -991,6 +1100,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZdby"
     },
     {
+      "id": "71005d72c4ab898f",
+      "date": "2026-12-14",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Klub Studio",
+      "address": "Klub Studio, Krakow, Poland",
+      "city": "Krakow",
+      "country": "Poland",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "458cef6eaf69913e",
       "date": "2026-12-15",
       "end_date": null,
@@ -1068,7 +1195,7 @@
         "synth-punk"
       ],
       "venue": "Magasin 4",
-      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, 1020 Brussels, Belgium",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
       "city": "Brussels",
       "country": "Belgium",
       "official_url": "https://www.magasin4.be/concerts/53337/2026-12-17/",
@@ -1090,6 +1217,24 @@
       "city": "Brussels",
       "country": "Belgium",
       "official_url": "https://www.magasin4.be/concerts/53337/2026-12-17/",
+      "ticket_url": null
+    },
+    {
+      "id": "f3c9accfe77e109d",
+      "date": "2026-12-17",
+      "end_date": null,
+      "name": "Bragolin + Carrellee",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "synth"
+      ],
+      "venue": "Le Chinois",
+      "address": "Le Chinois, Montreuil, France",
+      "city": "Montreuil",
+      "country": "France",
+      "official_url": "https://personagrataagency.com/events/",
       "ticket_url": null
     },
     {
@@ -1124,6 +1269,41 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/young-in-france-diamond-bowery-palace-tickets/14401364",
       "ticket_url": "https://www.ticketweb.com/event/young-in-france-diamond-bowery-palace-tickets/14401364"
+    },
+    {
+      "id": "cde96e1fb19a1157",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "Jessica 93, Noir Boy George, Maria Violenza, Badaboum Bal",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Chavaux",
+      "address": "Chavaux, Montreuil, France",
+      "city": "Montreuil",
+      "country": "France",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
+      "id": "7631739b9c29e4aa",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "Dance Dance Revolution: Dezember 2026",
+      "event_type": "klubb",
+      "genres": [
+        "coldwave",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Privatclub",
+      "address": "Privatclub, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://nocturna.events/event/3fd0759c-c9ac-45f1-aafd-d37ad6f0c88e",
+      "ticket_url": null
     },
     {
       "id": "ab471dba8c1fc338",
@@ -1170,6 +1350,7 @@
       "genres": [
         "darkwave",
         "goth",
+        "industrial",
         "synthpop"
       ],
       "venue": "Große Freiheit 36",
@@ -1187,6 +1368,7 @@
       "event_type": "klubb",
       "genres": [
         "ebm",
+        "industrial",
         "synth",
         "synthpop"
       ],
@@ -1841,7 +2023,9 @@
       "name": "Silvester Tunes",
       "event_type": "klubb",
       "genres": [
+        "darkwave",
         "ebm",
+        "electro",
         "goth",
         "industrial",
         "synth"
@@ -1862,6 +2046,7 @@
       "genres": [
         "darkwave",
         "goth",
+        "synth",
         "synthpop"
       ],
       "venue": "Feierwerk",
@@ -1869,6 +2054,22 @@
       "city": "München",
       "country": "Germany",
       "official_url": "https://schwarzes-muenchen.de/events/details/2152-hello-2027-silvester-bash-by-black-opera-katzenclub",
+      "ticket_url": null
+    },
+    {
+      "id": "a355cbae0e7c2d89",
+      "date": "2026-12-31",
+      "end_date": null,
+      "name": "The 69 Eyes - Silvester Show",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Backstage Werk",
+      "address": "Backstage Werk, München, Germany",
+      "city": "München",
+      "country": "Germany",
+      "official_url": "https://schwarzes-muenchen.de/events/details/2128-the-69-eyes-silvester-show",
       "ticket_url": null
     },
     {
@@ -2443,7 +2644,7 @@
         "synthpop"
       ],
       "venue": "Spillestedet Stengade",
-      "address": "Stengade 18, København, Denmark",
+      "address": "Stengade 18",
       "city": "København",
       "country": "Denmark",
       "official_url": "https://stengade.dk/show/2027/1/22/kryer-st-digue",
@@ -2565,6 +2766,23 @@
       "country": "Canada",
       "official_url": "https://www.ticketweb.ca/event/traitrs-w-some-days-are-the-starlite-room-tickets/14373354",
       "ticket_url": "https://www.ticketweb.ca/event/traitrs-w-some-days-are-the-starlite-room-tickets/14373354"
+    },
+    {
+      "id": "61d0dacec582f7dd",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "Kas Product",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "minimal wave"
+      ],
+      "venue": "Le Transbordeur",
+      "address": "Le Transbordeur, Villeurbanne, France",
+      "city": "Villeurbanne",
+      "country": "France",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://billetterie.seetickets.fr/club-punk-boite-a-rythmes-kas-product-transbordeur-villeurbanne-23-janvier-2027-css5-transbordeur-pg101-ri12017731.html"
     },
     {
       "id": "d991448276c3db9f",
@@ -2992,6 +3210,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeaqK"
     },
     {
+      "id": "168fe4c7f23c1e5e",
+      "date": "2027-01-31",
+      "end_date": null,
+      "name": "Qual",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Mexico City",
+      "address": "Mexico City, Mexico City, Mexico",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "7aee50cbd4c19f4d",
       "date": "2027-01-31",
       "end_date": null,
@@ -3005,10 +3241,10 @@
         "synthpop"
       ],
       "venue": "Palladium",
-      "address": "Palladium, Warsaw, Poland",
+      "address": "ul. Złota 9, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
+      "official_url": "http://www.shewantsrevenge.com/",
       "ticket_url": "https://www.ticketmaster.pl/event/she-wants-revenge-tickets/1932724383?language=en-us"
     },
     {
@@ -3064,6 +3300,24 @@
       "ticket_url": "https://www.ticketmaster.de/event/she-wants-revenge-europe-2027-tickets/1667171805?language=en-us"
     },
     {
+      "id": "92fd6618674e5a2f",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Lourdes Music Hall",
+      "address": "Lourdes Music Hall, Bogota, Colombia",
+      "city": "Bogota",
+      "country": "Colombia",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "bbd4cbbc3d05c79d",
       "date": "2027-02-06",
       "end_date": null,
@@ -3079,6 +3333,42 @@
       "city": "Montreuil",
       "country": "France",
       "official_url": "https://nocturna.events/event/4415f6a9-a623-40df-be3a-c5c419c3e478",
+      "ticket_url": null
+    },
+    {
+      "id": "7f445c6ecac9f910",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "Martin Dupont",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "minimal wave",
+        "synthpop"
+      ],
+      "venue": "Bal Chavaux",
+      "address": "Bal Chavaux, Montreuil, France",
+      "city": "Montreuil",
+      "country": "France",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://shotgun.live/fr/festivals/disorder-festival-a-dark-celebration"
+    },
+    {
+      "id": "861850e8930249eb",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "She Wants Revenge",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Trabendo",
+      "address": "Trabendo, Paris, France",
+      "city": "Paris",
+      "country": "France",
+      "official_url": "https://personagrataagency.com/events/",
       "ticket_url": null
     },
     {
@@ -3134,6 +3424,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70tu4"
     },
     {
+      "id": "140156c25c3c7a1f",
+      "date": "2027-02-07",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "CC Kantaro",
+      "address": "CC Kantaro, Lima, Peru",
+      "city": "Lima",
+      "country": "Peru",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "c15420c00f5827db",
       "date": "2027-02-07",
       "end_date": null,
@@ -3148,6 +3456,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/dropkick-murphys-st-the-sound-tickets/14339974",
       "ticket_url": "https://www.ticketweb.com/event/dropkick-murphys-st-the-sound-tickets/14339974"
+    },
+    {
+      "id": "bf164acc25228db8",
+      "date": "2027-02-10",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "El Teatrito",
+      "address": "El Teatrito, Buenos Aires, Argentina",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
     },
     {
       "id": "2a387ed7fa75dd80",
@@ -3272,6 +3598,24 @@
       "ticket_url": null
     },
     {
+      "id": "eeff623139db2375",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Blondie",
+      "address": "Blondie, Santiago, Chile",
+      "city": "Santiago",
+      "country": "Chile",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "3af6ecb379453865",
       "date": "2027-02-12",
       "end_date": "2027-02-13",
@@ -3307,6 +3651,24 @@
       "city": "Wiesbaden",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "ec28ba87c9114c6a",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Martin Dupont",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "minimal wave",
+        "synthpop"
+      ],
+      "venue": "Grauzone Festival",
+      "address": "Grauzone Festival, Den Haag, Holland",
+      "city": "Den Haag",
+      "country": "Holland",
+      "official_url": "https://personagrataagency.com/events/",
       "ticket_url": null
     },
     {
@@ -3481,6 +3843,42 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7IA-"
     },
     {
+      "id": "9126e3d2a81cd8a9",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "VIP ROOM",
+      "address": "VIP ROOM, Sao Paulo, Brazil",
+      "city": "Sao Paulo",
+      "country": "Brazil",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://101tickets.com.br/events/details/Lebanon-Hanover-em-Sao-Paulo-13"
+    },
+    {
+      "id": "a5d4990d469c4c0d",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "She Past Away",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Grauzone Festival",
+      "address": "Grauzone Festival, Den Haag, Holland",
+      "city": "Den Haag",
+      "country": "Holland",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "59a932e94f7a18fa",
       "date": "2027-02-13",
       "end_date": null,
@@ -3561,8 +3959,8 @@
         "experimental",
         "industrial"
       ],
-      "venue": "Arena Wien - Große Halle",
-      "address": "Arena Wien - Große Halle, Vienna, Austria",
+      "venue": "Arena Wien",
+      "address": "Arena Wien, Vienna, Austria",
       "city": "Vienna",
       "country": "Austria",
       "official_url": "https://www.gothic.at/",
@@ -3722,6 +4120,43 @@
       "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
+      "id": "87c2be060c06300b",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "Aurat",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk",
+        "synthwave"
+      ],
+      "venue": "Le Chinois",
+      "address": "Le Chinois, Paris, France",
+      "city": "Paris",
+      "country": "France",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
+      "id": "6e202c1f5efaf711",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "Das Ich + Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "venue": "Bal Chavaux",
+      "address": "Bal Chavaux, Montreuil, France",
+      "city": "Montreuil",
+      "country": "France",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "04aa22f67e7dc5e0",
       "date": "2027-02-20",
       "end_date": null,
@@ -3822,6 +4257,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvway"
     },
     {
+      "id": "06270ef747e896e1",
+      "date": "2027-02-24",
+      "end_date": null,
+      "name": "MAQUINA.",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "L'Autre Canal",
+      "address": "L'Autre Canal, Nancy, France",
+      "city": "Nancy",
+      "country": "France",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://lautrecanalnancy.fr/agenda/maquina"
+    },
+    {
       "id": "9e16841fd74d1934",
       "date": "2027-02-24",
       "end_date": null,
@@ -3877,6 +4330,7 @@
       "name": "Traitrs",
       "event_type": "spelning",
       "genres": [
+        "coldwave",
         "darkwave",
         "goth",
         "post-punk"
@@ -3886,6 +4340,24 @@
       "city": "Vienna",
       "country": "Austria",
       "official_url": "https://www.gothic.at/",
+      "ticket_url": null
+    },
+    {
+      "id": "815f4c593e889457",
+      "date": "2027-02-25",
+      "end_date": null,
+      "name": "MAQUINA.",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "LaPeniche",
+      "address": "LaPeniche, Chalon-sur-Saône, France",
+      "city": "Chalon-sur-Saône",
+      "country": "France",
+      "official_url": "https://personagrataagency.com/events/",
       "ticket_url": null
     },
     {
@@ -3991,6 +4463,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/violent-vickie-night-office-warhors3-new-world-music-hall-tickets/15067853",
       "ticket_url": "https://www.ticketweb.com/event/violent-vickie-night-office-warhors3-new-world-music-hall-tickets/15067853"
+    },
+    {
+      "id": "4fae09321b271b80",
+      "date": "2027-02-27",
+      "end_date": null,
+      "name": "MAQUINA.",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "La Cordo",
+      "address": "La Cordo, Romans-sur-Isère, France",
+      "city": "Romans-sur-Isère",
+      "country": "France",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
     },
     {
       "id": "ea090fc28568f55a",
@@ -4114,6 +4604,24 @@
       "ticket_url": "https://www.ticketweb.com/event/ventana-deadly-apples-the-fox-den-tickets/15010043"
     },
     {
+      "id": "822e0522aa82dfb2",
+      "date": "2027-02-28",
+      "end_date": null,
+      "name": "Ultra Sunn",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "ebm",
+        "minimal wave"
+      ],
+      "venue": "De Donkerste Beurs",
+      "address": "De Donkerste Beurs, Brugge, Belgium",
+      "city": "Brugge",
+      "country": "Belgium",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://shop.ticket.monster/event/de-donkerste-beurs-cxc94k"
+    },
+    {
       "id": "dc1ac8721daa6e20",
       "date": "2027-02-28",
       "end_date": null,
@@ -4126,6 +4634,24 @@
       ],
       "venue": "Spillestedet Stengade",
       "address": "Stengade 18, København, Denmark",
+      "city": "København",
+      "country": "Denmark",
+      "official_url": "https://stengade.dk/",
+      "ticket_url": null
+    },
+    {
+      "id": "3cdd0c2cca8509d2",
+      "date": "2027-02-28",
+      "end_date": null,
+      "name": "The Cassandra Complex + Special Guest: Rhys Fulber",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Spillestedet Stengade",
+      "address": "Stengade 18",
       "city": "København",
       "country": "Denmark",
       "official_url": "https://stengade.dk/",
@@ -4205,6 +4731,42 @@
       "ticket_url": null
     },
     {
+      "id": "773f950c609f3ad0",
+      "date": "2027-03-01",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Durer Kert",
+      "address": "Durer Kert, Budapest, Hungary",
+      "city": "Budapest",
+      "country": "Hungary",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://www.tixa.hu/lebanonhanover-budapest?fbclid=IwY2xjawT-vBZwZG9mBWV4dG4DYWVtAjEwAGJyaWQRMTNGRDNMYXBYWlhBcXdrNXlzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEewy7nIFXRigTmrGgM6Pttqfh8ciP8qdEvEAjzgtQ5g4KxQpuS0JmjYd7V1B0_aem_rpSSWlh24VJaI1HoPfF3KA"
+    },
+    {
+      "id": "37e94609ae262106",
+      "date": "2027-03-03",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Flex",
+      "address": "Flex, Wien, Austria",
+      "city": "Wien",
+      "country": "Austria",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "ea89412828ba9bfd",
       "date": "2027-03-03",
       "end_date": null,
@@ -4219,6 +4781,24 @@
       "country": "UK",
       "official_url": "http://www.instagram.com/happydazeuk/",
       "ticket_url": "https://www.universe.com/events/happydaze-tickets-J1DXT3?ref=ticketmaster"
+    },
+    {
+      "id": "96b006ad1a70b391",
+      "date": "2027-03-04",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Meet factory",
+      "address": "Meet factory, Praha, Czech Republic",
+      "city": "Praha",
+      "country": "Czech Republic",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://goout.net/cs/lebanon-hanover/szbkxpy/"
     },
     {
       "id": "e33bc91a580fbb9f",
@@ -4438,7 +5018,8 @@
       "genres": [
         "darkwave",
         "goth",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "MS Connexion",
       "address": "MS Connexion, Mannheim, Germany",
@@ -4457,7 +5038,8 @@
         "darkwave",
         "ebm",
         "goth",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "MS Connexion",
       "address": "MS Connexion, Mannheim, Germany",
@@ -4977,6 +5559,24 @@
       "ticket_url": "https://www.universe.com/events/core-presents-lebanon-hanover-tickets-TZF0LP?ref=ticketmaster"
     },
     {
+      "id": "75d44d1b347dcde5",
+      "date": "2027-03-16",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Saint Luke's",
+      "address": "Saint Luke's, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "af2e26a7fdaa9497",
       "date": "2027-03-16",
       "end_date": null,
@@ -5002,14 +5602,33 @@
       "genres": [
         "coldwave",
         "darkwave",
+        "goth",
         "post-punk"
       ],
       "venue": "Brudenell Social Club",
-      "address": "33 Queens Road, Leeds, UK",
+      "address": "Brudenell Social Club, Leeds, UK",
       "city": "Leeds",
       "country": "UK",
-      "official_url": "https://www.lebanonhanover.com/",
+      "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://www.universe.com/events/lebanon-hanover-tickets-HQW9XM?ref=ticketmaster"
+    },
+    {
+      "id": "8c5a1d4224480345",
+      "date": "2027-03-17",
+      "end_date": null,
+      "name": "ACTORS",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Bizarre Bar",
+      "address": "Bizarre Bar, Las Vegas, USA",
+      "city": "Las Vegas",
+      "country": "USA",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
     },
     {
       "id": "d7b6a3e7fde4f9a2",
@@ -5064,6 +5683,42 @@
       "ticket_url": "https://secure.tickster.com/sv/lf2rkyxuxnfwr5y/products"
     },
     {
+      "id": "0dae6d1fba01be87",
+      "date": "2027-03-18",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Rough Trade",
+      "address": "Rough Trade, Liverpool, UK",
+      "city": "Liverpool",
+      "country": "UK",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
+      "id": "d047994f7b82ba55",
+      "date": "2027-03-18",
+      "end_date": null,
+      "name": "ACTORS",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Palazzo",
+      "address": "Palazzo, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "f07d99a2f06096e4",
       "date": "2027-03-18",
       "end_date": null,
@@ -5096,6 +5751,42 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7qp8U"
+    },
+    {
+      "id": "c1e3b3b16dfbabd6",
+      "date": "2027-03-19",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Button Factory",
+      "address": "Button Factory, Dublin, Ireland",
+      "city": "Dublin",
+      "country": "Ireland",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
+      "id": "daa9e6f00f6603f2",
+      "date": "2027-03-19",
+      "end_date": null,
+      "name": "ACTORS",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "The Flyway",
+      "address": "The Flyway, Pomona, USA",
+      "city": "Pomona",
+      "country": "USA",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
     },
     {
       "id": "04b12c47b9d5296c",
@@ -5139,6 +5830,7 @@
       "name": "E-Tropolis Festival",
       "event_type": "festival",
       "genres": [
+        "aggrotech",
         "ebm",
         "industrial",
         "synth",
@@ -6351,7 +7043,7 @@
         "synthpop"
       ],
       "venue": "Gianpula Main Room",
-      "address": "L/O Zebbug, Malta",
+      "address": "Zebbug, Malta",
       "city": "Zebbug",
       "country": "Malta",
       "official_url": "https://darkmaltafestival.com/",
@@ -6970,9 +7662,9 @@
         "metal"
       ],
       "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd",
+      "address": "199 Smith Rd, Parsippany, NJ, 07054",
       "city": "Parsippany",
-      "country": "USA",
+      "country": "US",
       "official_url": "https://darkforcefest.com/",
       "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
     },
@@ -8001,6 +8693,7 @@
         "dark rock",
         "darkwave",
         "ebm",
+        "electro-pop",
         "electronic",
         "goth",
         "industrial",
@@ -8009,7 +8702,7 @@
         "synthpop"
       ],
       "venue": "Tanzbrunnen",
-      "address": "Tanzbrunnen, Cologne, Germany",
+      "address": "Tanzbrunnen Cologne, Cologne, Germany",
       "city": "Cologne",
       "country": "Germany",
       "official_url": "https://amphi-festival.de/en/",
