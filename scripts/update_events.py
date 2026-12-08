@@ -942,3 +942,199 @@ def process_and_store(
         ticket_url = item.ticket_url.strip() if item.ticket_url else None
         if ticket_url and not check_url_alive(ticket_url, url_cache):
             ticket_url = None
+
+        upsert_event(
+            events_by_id,
+            date=item.date,
+            end_date=item.end_date,
+            name=item.name,
+            event_type=item.event_type,
+            genres=item.genres,
+            venue=item.venue,
+            address=item.address,
+            city=item.city,
+            country=item.country,
+            official_url=official_url,
+            ticket_url=ticket_url,
+        )
+        count += 1
+    return count
+
+
+def main():
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        raise RuntimeError("GEMINI_API_KEY saknas i environment variables!")
+
+    paid_client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(
+            timeout=25_000,
+            retry_options=types.HttpRetryOptions(attempts=1),
+        ),
+    )
+    free_client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(
+            timeout=90_000,
+            retry_options=types.HttpRetryOptions(attempts=2, initial_delay=5.0, max_delay=15.0),
+        ),
+    )
+
+    now = datetime.now(timezone.utc)
+    today_str = now.date().isoformat()
+    horizon_str = (now.date() + timedelta(days=365)).isoformat()
+    day_index = now.timetuple().tm_yday
+    scan_mode = os.environ.get("SCAN_MODE", "daily").strip().lower()
+
+    events_by_id = load_existing()
+    url_cache: dict[str, bool] = {}
+    added_or_updated = 0
+    paid_search_allowed = True
+
+    print(f"[Start] Körläge: {scan_mode}")
+
+    # Läs källor och extra JSON-filer i data/
+    sources = load_sources_list()
+    seen_url_keys = {normalize_url_key(s["url"]) for s in sources}
+    extra_json_sources, extra_artists = load_extra_json_data(seen_url_keys)
+
+    # 1. Ticketmaster globalt (inkl. roterande artister från artist_sites.json)
+    added_or_updated += fetch_ticketmaster_direct(
+        events_by_id, today_str, horizon_str, extra_artists, day_index, scan_mode
+    )
+
+    # 2. Testa betald Google Search om Paid Tier är aktiverad
+    print("\n[Läge] Testar betald Google Search...")
+    missions_paid = (
+        PAID_MISSIONS if scan_mode == "full_world" else [PAID_MISSIONS[day_index % len(PAID_MISSIONS)]]
+    )
+    for mission in missions_paid:
+        if not paid_search_allowed:
+            break
+        print(f"\nSöker (Paid): {mission['label']}...")
+        try:
+            found = fetch_mission_paid(paid_client, mission, today_str, horizon_str)
+            print(f"  [Paid Google Search] Hittade {len(found)} förslag.")
+            added_or_updated += process_and_store(found, events_by_id, today_str, url_cache)
+        except Exception as exc:
+            if is_paid_search_blocked_error(exc):
+                paid_search_allowed = False
+                print(
+                    "  [Läge] Betald Google Search ej aktiverad (Free Tier). "
+                    "Läser sources.txt + extra JSON-filer + MusicBrainz!"
+                )
+            else:
+                print(f"  Fel vid Paid Search: {exc}")
+
+    # 3. Gratisläge: sources.txt + alla extra JSON-listor + MusicBrainz
+    if not paid_search_allowed:
+        if scan_mode != "full_world" and len(sources) > 6:
+            bucket = day_index % 3
+            sources = [s for idx, s in enumerate(sources) if idx % 3 == bucket]
+
+        free_inputs: list[tuple[str, str, str | None]] = []
+        grouped_html_chunks: list[str] = []
+
+        print(f"\nHämtar {len(sources)} källor från {SOURCES_FILE}...")
+        for src in sources:
+            kind, url = src["kind"], src["url"]
+            if kind == "single_html":
+                txt = fetch_html_source(url, url_cache, max_text_chars=22000)
+                if txt:
+                    free_inputs.append((url, txt, url))
+            elif kind == "ical":
+                txt = fetch_ical_source(url, today_str, url_cache)
+                if txt:
+                    free_inputs.append((f"iCal {url}", txt, url))
+            elif kind == "rss":
+                txt = fetch_rss_with_articles(url, url_cache)
+                if txt:
+                    free_inputs.append((f"RSS {url}", txt, url))
+            else:
+                txt = fetch_html_source(url, url_cache, max_text_chars=4500)
+                if txt:
+                    grouped_html_chunks.append(txt)
+
+        # Hämta extra JSON-listor parallellt med 14 trådar
+        if extra_json_sources:
+            max_extra = 300 if scan_mode == "full_world" else 90
+            start = (day_index * max_extra) % len(extra_json_sources)
+            extra_slice = (extra_json_sources[start:] + extra_json_sources[:start])[:max_extra]
+
+            known_bands = {q[0].lower() for q in TICKETMASTER_QUERIES if len(q[0]) >= 5}
+            known_bands.update(a.lower() for a in extra_artists[:200] if len(a) >= 5)
+            scene_match_terms = tuple(sorted(set(SCENE_PREFILTER_KEYWORDS) | known_bands))
+
+            print(f"\n[Extra JSON] Hämtar {len(extra_slice)} adresser parallellt (14 trådar)...")
+            matched_extra = 0
+            with concurrent.futures.ThreadPoolExecutor(max_workers=14) as executor:
+                futures = [
+                    executor.submit(fetch_extra_site_worker, item, scene_match_terms)
+                    for item in extra_slice
+                ]
+                for fut in concurrent.futures.as_completed(futures):
+                    u, txt = fut.result()
+                    if txt:
+                        url_cache[u] = True
+                        grouped_html_chunks.append(txt)
+                        matched_extra += 1
+            print(f"[Extra JSON] Klart! {matched_extra} sidor passerade datum-/genrefiltret och skickas till AI.")
+
+        # Packa ihop i lagom batcher (~21 000 tecken per Gemini-anrop)
+        buf = ""
+        part = 1
+        max_total_batches = 26 if scan_mode == "full_world" else 14
+        for ch in grouped_html_chunks:
+            if len(buf) + len(ch) > 21000 and buf:
+                free_inputs.append((f"Samlade källor (del {part})", buf, None))
+                buf = ch
+                part += 1
+            else:
+                buf = f"{buf}\n\n---\n\n{ch}" if buf else ch
+        if buf:
+            free_inputs.append((f"Samlade källor (del {part})", buf, None))
+
+        print("\nHämtar MusicBrainz...")
+        mb_text = fetch_musicbrainz_context(today_str, horizon_str)
+        if mb_text:
+            free_inputs.append(("MusicBrainz Global", mb_text, None))
+
+        # Begränsa antal Gemini-anrop per körning så vi inte spräcker tid/kvot
+        if len(free_inputs) > max_total_batches:
+            print(f"\n[Info] Begränsar till {max_total_batches} av {len(free_inputs)} AI-batcher denna runda.")
+            free_inputs = free_inputs[:max_total_batches]
+
+        consecutive_errors = 0
+        for idx, (label, raw_text, fallback_url) in enumerate(free_inputs):
+            print(f"\n[{idx + 1}/{len(free_inputs)}] Analyserar '{label}' med Gemini...")
+            try:
+                found = extract_events_with_gemini_free(free_client, label, raw_text, today_str, horizon_str)
+                print(f"  Gemini plockade ut {len(found)} event.")
+                added_or_updated += process_and_store(
+                    found, events_by_id, today_str, url_cache, fallback_url=fallback_url
+                )
+                consecutive_errors = 0
+            except Exception as exc:
+                print(f"  Fel vid analys av '{label}': {exc}")
+                consecutive_errors += 1
+                if consecutive_errors >= 2 and "429" in str(exc):
+                    print("  Avbryter AI-anropen för nu (kvotgräns nådd) och sparar allt som redan hämtats!")
+                    break
+
+            if idx < len(free_inputs) - 1:
+                time.sleep(4)
+
+    sorted_events = sorted(events_by_id.values(), key=lambda e: (e["date"], e["country"], e["name"]))
+    output = {
+        "updated_at": now.isoformat(),
+        "events": sorted_events,
+    }
+
+    DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
+    DATA_FILE.write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"\nKlart! Totalt {len(sorted_events)} kommande event sparade ({added_or_updated} bearbetade).")
+
+
+if __name__ == "__main__":
+    main()
