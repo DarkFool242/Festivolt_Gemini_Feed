@@ -29,15 +29,15 @@
     }
 
     .container {
-      max-width: 1120px;
+      max-width: 1140px;
       margin: 0 auto;
       padding: 2rem 1rem 4rem;
     }
 
     header {
       border-bottom: 1px solid var(--border);
-      padding-bottom: 1.5rem;
-      margin-bottom: 1.5rem;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.25rem;
     }
 
     h1 {
@@ -58,20 +58,51 @@
     .meta-bar {
       display: flex;
       flex-wrap: wrap;
-      gap: 1rem;
+      gap: 0.85rem;
       margin-top: 0.85rem;
       font-size: 0.85rem;
       color: var(--muted);
+      align-items: center;
+    }
+
+    .meta-bar a {
+      color: var(--cyan);
+      text-decoration: none;
+    }
+    .meta-bar a:hover { text-decoration: underline; }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .tab-btn {
+      padding: 0.55rem 1.05rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
     }
 
     .filters {
       display: grid;
-      grid-template-columns: 2fr 1fr 1fr 1fr;
+      grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
       gap: 0.75rem;
       margin-bottom: 1.5rem;
     }
 
-    @media (max-width: 820px) {
+    @media (max-width: 920px) {
       .filters { grid-template-columns: 1fr 1fr; }
     }
     @media (max-width: 500px) {
@@ -104,7 +135,7 @@
       border-radius: 10px;
       padding: 1.15rem 1.25rem;
       display: grid;
-      grid-template-columns: 120px 1fr auto;
+      grid-template-columns: 135px 1fr auto;
       gap: 1.2rem;
       align-items: center;
       transition: background 0.15s ease, border-color 0.15s ease;
@@ -129,13 +160,15 @@
 
     .date-main {
       font-weight: 700;
-      font-size: 1.05rem;
+      font-size: 1.03rem;
       font-variant-numeric: tabular-nums;
     }
 
-    .date-end {
-      font-size: 0.8rem;
+    .date-end, .added-date {
+      font-size: 0.78rem;
       color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      margin-top: 0.15rem;
     }
 
     .type-badge {
@@ -209,17 +242,8 @@
     }
 
     .btn:hover { opacity: 0.88; }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #fff;
-    }
-
-    .btn-secondary {
-      background: transparent;
-      border: 1px solid var(--border);
-      color: var(--text);
-    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-secondary { background: transparent; border: 1px solid var(--border); color: var(--text); }
 
     .empty-state {
       text-align: center;
@@ -235,26 +259,33 @@
   <div class="container">
     <header>
       <h1>DARK <span>CIRCUIT</span></h1>
-      <p class="subtitle">Global databas för klubbar, spelningar &amp; festivaler inom synth, goth, EBM &amp; industri</p>
+      <p class="subtitle">Global databas &amp; tipsmatare för klubbar, spelningar &amp; festivaler inom synth, goth, EBM &amp; industri</p>
       <div class="meta-bar">
-        <span id="count-info">Laddar event...</span>
+        <span id="count-info">Laddar...</span>
         <span id="updated-info"></span>
+        <span>• JSON-feeds: <a href="./data/events.json" target="_blank">events.json</a> | <a href="./data/discovered_sources.json" target="_blank">discovered_sources.json</a></span>
       </div>
     </header>
+
+    <div class="tabs">
+      <button id="tab-events" class="tab-btn active" type="button">Kommande Event (<span id="badge-events">0</span>)</button>
+      <button id="tab-tips" class="tab-btn" type="button">Nya Klubb- &amp; Bandtips (<span id="badge-tips">0</span>)</button>
+    </div>
 
     <section class="filters">
       <input id="search" type="search" placeholder="Sök namn, stad, lokal, adress eller genre..." />
       <select id="filter-type">
         <option value="">Alla typer</option>
-        <option value="klubb">Klubb</option>
-        <option value="spelning">Spelning</option>
-        <option value="festival">Festival</option>
       </select>
       <select id="filter-country">
         <option value="">Alla länder</option>
       </select>
       <select id="filter-genre">
         <option value="">Alla genrer</option>
+      </select>
+      <select id="sort-mode">
+        <option value="date_asc">Datum (närmast först)</option>
+        <option value="added_desc">Senast tillagda först</option>
       </select>
     </section>
 
@@ -263,6 +294,8 @@
 
   <script>
     let allEvents = [];
+    let allTips = [];
+    let activeTab = "events";
 
     function escapeHtml(str) {
       return String(str ?? "")
@@ -283,25 +316,32 @@
       }
     }
 
-    function populateFilters(events) {
-      const countries = [...new Set(events.map(e => e.country).filter(Boolean))].sort();
-      const genres = [...new Set(events.flatMap(e => e.genres || []).filter(Boolean))].sort();
+    function formatAdded(iso) {
+      return iso ? String(iso).slice(0, 10) : "—";
+    }
 
-      const countrySelect = document.getElementById("filter-country");
-      countries.forEach(c => {
-        const opt = document.createElement("option");
-        opt.value = c;
-        opt.textContent = c;
-        countrySelect.appendChild(opt);
-      });
+    function populateFilters() {
+      const source = activeTab === "events" ? allEvents : allTips;
+      const types = [...new Set(source.map(e => activeTab === "events" ? e.event_type : e.source_type).filter(Boolean))].sort();
+      const countries = [...new Set(source.map(e => e.country).filter(Boolean))].sort();
+      const genres = [...new Set(source.flatMap(e => e.genres || []).filter(Boolean))].sort();
 
-      const genreSelect = document.getElementById("filter-genre");
-      genres.forEach(g => {
-        const opt = document.createElement("option");
-        opt.value = g;
-        opt.textContent = g;
-        genreSelect.appendChild(opt);
-      });
+      const fillSelect = (id, allLabel, items) => {
+        const sel = document.getElementById(id);
+        const prev = sel.value;
+        sel.innerHTML = `<option value="">${allLabel}</option>`;
+        items.forEach(v => {
+          const opt = document.createElement("option");
+          opt.value = v;
+          opt.textContent = v;
+          sel.appendChild(opt);
+        });
+        if (items.includes(prev)) sel.value = prev;
+      };
+
+      fillSelect("filter-type", "Alla typer", types);
+      fillSelect("filter-country", "Alla länder", countries);
+      fillSelect("filter-genre", "Alla genrer", genres);
     }
 
     function render() {
@@ -309,97 +349,171 @@
       const typeFilter = document.getElementById("filter-type").value;
       const countryFilter = document.getElementById("filter-country").value;
       const genreFilter = document.getElementById("filter-genre").value;
-
-      const filtered = allEvents.filter(ev => {
-        if (typeFilter && ev.event_type !== typeFilter) return false;
-        if (countryFilter && ev.country !== countryFilter) return false;
-        if (genreFilter && !(ev.genres || []).includes(genreFilter)) return false;
-        if (q) {
-          const haystack = [
-            ev.name, ev.venue, ev.address, ev.city, ev.country, ...(ev.genres || [])
-          ].join(" ").toLowerCase();
-          if (!haystack.includes(q)) return false;
-        }
-        return true;
-      });
-
-      document.getElementById("count-info").textContent =
-        `Visar ${filtered.length} av ${allEvents.length} kommande event`;
+      const sortMode = document.getElementById("sort-mode").value;
 
       const listEl = document.getElementById("event-list");
-      if (filtered.length === 0) {
-        listEl.innerHTML = `<div class="empty-state">
-          Inga matchande event hittades ännu. Kör workflowen under <strong>Actions</strong> på GitHub för att fylla databasen!
-        </div>`;
-        return;
-      }
 
-      listEl.innerHTML = filtered.map(ev => {
-        const official = safeUrl(ev.official_url);
-        const ticket = safeUrl(ev.ticket_url);
-        const sameUrl = official && ticket && official.replace(/\/$/, "") === ticket.replace(/\/$/, "");
-        const isTicketSite = ticket && /(ticketmaster|livenation|tickster|billetto|eventim|dice\.fm|axs|seetickets|universe)/i.test(ticket);
+      if (activeTab === "events") {
+        let filtered = allEvents.filter(ev => {
+          if (typeFilter && ev.event_type !== typeFilter) return false;
+          if (countryFilter && ev.country !== countryFilter) return false;
+          if (genreFilter && !(ev.genres || []).includes(genreFilter)) return false;
+          if (q) {
+            const haystack = [ev.name, ev.venue, ev.address, ev.city, ev.country, ...(ev.genres || [])].join(" ").toLowerCase();
+            if (!haystack.includes(q)) return false;
+          }
+          return true;
+        });
 
-        const genresHtml = (ev.genres || [])
-          .map(g => `<span class="genre-tag">${escapeHtml(g)}</span>`)
-          .join("");
-
-        let actionsHtml = "";
-        if (sameUrl) {
-          actionsHtml = `<a class="btn btn-primary" href="${escapeHtml(ticket)}" target="_blank" rel="noopener noreferrer">${isTicketSite ? "Biljetter" : "Info &amp; Biljetter"}</a>`;
+        if (sortMode === "added_desc") {
+          filtered.sort((a, b) => (b.added_at || "").localeCompare(a.added_at || "") || (a.date || "").localeCompare(b.date || ""));
         } else {
-          if (ticket) {
-            actionsHtml += `<a class="btn btn-primary" href="${escapeHtml(ticket)}" target="_blank" rel="noopener noreferrer">Biljetter</a>`;
-          }
-          if (official) {
-            actionsHtml += `<a class="btn btn-secondary" href="${escapeHtml(official)}" target="_blank" rel="noopener noreferrer">Officiell länk</a>`;
-          }
+          filtered.sort((a, b) => (a.date || "").localeCompare(b.date || ""));
         }
 
-        return `
-          <article class="card">
-            <div class="date-box">
-              <div class="date-main">${escapeHtml(ev.date)}</div>
-              ${ev.end_date ? `<div class="date-end">t.o.m. ${escapeHtml(ev.end_date)}</div>` : ""}
-              <span class="type-badge">${escapeHtml(ev.event_type)}</span>
-            </div>
-            <div>
-              <div class="event-title">${escapeHtml(ev.name)}</div>
-              <div class="event-location">
-                <strong>${escapeHtml(ev.venue)}</strong> — ${escapeHtml(ev.address)}
-                (${escapeHtml(ev.city)}, ${escapeHtml(ev.country)})
+        document.getElementById("count-info").textContent = `Visar ${filtered.length} av ${allEvents.length} kommande event`;
+        if (!filtered.length) {
+          listEl.innerHTML = `<div class="empty-state">Inga matchande event hittades.</div>`;
+          return;
+        }
+
+        listEl.innerHTML = filtered.map(ev => {
+          const official = safeUrl(ev.official_url);
+          const ticket = safeUrl(ev.ticket_url);
+          const sameUrl = official && ticket && official.replace(/\/$/, "") === ticket.replace(/\/$/, "");
+          const isTicketSite = ticket && /(ticketmaster|livenation|tickster|billetto|eventim|dice\.fm|axs|seetickets|universe)/i.test(ticket);
+          const genresHtml = (ev.genres || []).map(g => `<span class="genre-tag">${escapeHtml(g)}</span>`).join("");
+
+          let actionsHtml = "";
+          if (sameUrl) {
+            actionsHtml = `<a class="btn btn-primary" href="${escapeHtml(ticket)}" target="_blank" rel="noopener noreferrer">${isTicketSite ? "Biljetter" : "Info &amp; Biljetter"}</a>`;
+          } else {
+            if (ticket) actionsHtml += `<a class="btn btn-primary" href="${escapeHtml(ticket)}" target="_blank" rel="noopener noreferrer">Biljetter</a>`;
+            if (official) actionsHtml += `<a class="btn btn-secondary" href="${escapeHtml(official)}" target="_blank" rel="noopener noreferrer">Officiell länk</a>`;
+          }
+
+          return `
+            <article class="card">
+              <div class="date-box">
+                <div class="date-main">${escapeHtml(ev.date)}</div>
+                ${ev.end_date ? `<div class="date-end">t.o.m. ${escapeHtml(ev.end_date)}</div>` : ""}
+                <div class="added-date">Tillagd: ${escapeHtml(formatAdded(ev.added_at))}</div>
+                <span class="type-badge">${escapeHtml(ev.event_type)}</span>
               </div>
-              <div class="genres">${genresHtml}</div>
-            </div>
-            <div class="actions">${actionsHtml}</div>
-          </article>
-        `;
-      }).join("");
+              <div>
+                <div class="event-title">${escapeHtml(ev.name)}</div>
+                <div class="event-location">
+                  <strong>${escapeHtml(ev.venue)}</strong> — ${escapeHtml(ev.address)} (${escapeHtml(ev.city)}, ${escapeHtml(ev.country)})
+                </div>
+                <div class="genres">${genresHtml}</div>
+              </div>
+              <div class="actions">${actionsHtml}</div>
+            </article>
+          `;
+        }).join("");
+      } else {
+        let filtered = allTips.filter(t => {
+          if (typeFilter && t.source_type !== typeFilter) return false;
+          if (countryFilter && t.country !== countryFilter) return false;
+          if (genreFilter && !(t.genres || []).includes(genreFilter)) return false;
+          if (q) {
+            const haystack = [t.name, t.city, t.country, t.notes, t.discovered_from, ...(t.genres || [])].join(" ").toLowerCase();
+            if (!haystack.includes(q)) return false;
+          }
+          return true;
+        });
+
+        filtered.sort((a, b) => (b.added_at || "").localeCompare(a.added_at || "") || (a.name || "").localeCompare(b.name || ""));
+        document.getElementById("count-info").textContent = `Visar ${filtered.length} av ${allTips.length} upptäckta klubb- & bandtips`;
+
+        if (!filtered.length) {
+          listEl.innerHTML = `<div class="empty-state">Inga tips hittade ännu. Kör workflowen <strong>Discover New Clubs &amp; Bands</strong> under Actions på GitHub!</div>`;
+          return;
+        }
+
+        listEl.innerHTML = filtered.map(t => {
+          const siteUrl = safeUrl(t.url);
+          const tourUrl = safeUrl(t.tour_url);
+          const genresHtml = (t.genres || []).map(g => `<span class="genre-tag">${escapeHtml(g)}</span>`).join("");
+          const loc = [t.city, t.country].filter(Boolean).join(", ");
+
+          return `
+            <article class="card">
+              <div class="date-box">
+                <div class="date-main">${escapeHtml(formatAdded(t.added_at))}</div>
+                <div class="added-date">Tillagd</div>
+                <span class="type-badge">${escapeHtml(t.source_type)}</span>
+              </div>
+              <div>
+                <div class="event-title">${escapeHtml(t.name)}</div>
+                <div class="event-location">
+                  ${loc ? `<strong>${escapeHtml(loc)}</strong> • ` : ""}${escapeHtml(t.notes || "")}
+                  ${t.discovered_from ? ` <span style="opacity:.75">(${escapeHtml(t.discovered_from)})</span>` : ""}
+                </div>
+                <div class="genres">${genresHtml}</div>
+              </div>
+              <div class="actions">
+                ${tourUrl ? `<a class="btn btn-primary" href="${escapeHtml(tourUrl)}" target="_blank" rel="noopener noreferrer">Turnésida</a>` : ""}
+                ${siteUrl ? `<a class="btn ${tourUrl ? "btn-secondary" : "btn-primary"}" href="${escapeHtml(siteUrl)}" target="_blank" rel="noopener noreferrer">Hemsida</a>` : ""}
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
     }
 
     async function init() {
+      const today = new Date().toISOString().slice(0, 10);
       try {
-        const res = await fetch(`./data/events.json?t=${Date.now()}`, { cache: "no-store" });
-        const data = await res.json();
-        const today = new Date().toISOString().slice(0, 10);
+        const [evRes, tipRes] = await Promise.all([
+          fetch(`./data/events.json?t=${Date.now()}`, { cache: "no-store" }),
+          fetch(`./data/discovered_sources.json?t=${Date.now()}`, { cache: "no-store" }).catch(() => null),
+        ]);
 
-        allEvents = (data.events || []).filter(ev => (ev.end_date || ev.date) >= today);
+        const evData = await evRes.json();
+        allEvents = (evData.events || []).filter(ev => (ev.end_date || ev.date) >= today);
 
-        if (data.updated_at) {
-          const dt = new Date(data.updated_at);
-          document.getElementById("updated-info").textContent =
-            `• Senast uppdaterad: ${dt.toLocaleString("sv-SE")}`;
+        if (tipRes && tipRes.ok) {
+          const tipData = await tipRes.json();
+          allTips = tipData.sources || [];
         }
 
-        populateFilters(allEvents);
+        document.getElementById("badge-events").textContent = allEvents.length;
+        document.getElementById("badge-tips").textContent = allTips.length;
+
+        if (evData.updated_at) {
+          const dt = new Date(evData.updated_at);
+          document.getElementById("updated-info").textContent = `• Senast uppdaterad: ${dt.toLocaleString("sv-SE")}`;
+        }
+
+        populateFilters();
         render();
       } catch (err) {
         document.getElementById("event-list").innerHTML =
-          `<div class="empty-state">Kunde inte ladda data/events.json (${escapeHtml(err.message)}).</div>`;
+          `<div class="empty-state">Kunde inte ladda data (${escapeHtml(err.message)}).</div>`;
       }
     }
 
-    ["search", "filter-type", "filter-country", "filter-genre"].forEach(id => {
+    document.getElementById("tab-events").addEventListener("click", () => {
+      activeTab = "events";
+      document.getElementById("tab-events").classList.add("active");
+      document.getElementById("tab-tips").classList.remove("active");
+      document.getElementById("sort-mode").disabled = false;
+      populateFilters();
+      render();
+    });
+
+    document.getElementById("tab-tips").addEventListener("click", () => {
+      activeTab = "tips";
+      document.getElementById("tab-tips").classList.add("active");
+      document.getElementById("tab-events").classList.remove("active");
+      document.getElementById("sort-mode").value = "added_desc";
+      document.getElementById("sort-mode").disabled = true;
+      populateFilters();
+      render();
+    });
+
+    ["search", "filter-type", "filter-country", "filter-genre", "sort-mode"].forEach(id => {
       document.getElementById(id).addEventListener("input", render);
       document.getElementById(id).addEventListener("change", render);
     });
