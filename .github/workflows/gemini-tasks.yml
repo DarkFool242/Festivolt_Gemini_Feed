@@ -1,0 +1,47 @@
+name: Festivolts questions for Gemini
+
+# Owner 2026-12-08: Festivolts hands over its questions once a day (venues, bands and festivals without a website,
+# scene clubs per town, booking agencies per country, Google News links); this job answers them and saves the
+# answers in data/, where Festivolts checks every address before using it.
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  answer:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Ask Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FESTIVOLTS_TASKS_SECRET: ${{ secrets.FESTIVOLTS_TASKS_SECRET }}
+        run: python scripts/gemini_tasks.py
+
+      - name: Commit and push answers
+        run: |
+          git config user.name "DarkSceneBot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet && exit 0
+          git commit -m "Gemini answers for Festivolts"
+          git pull --rebase
+          git push
