@@ -1,0 +1,38 @@
+name: Discover New Clubs & Bands
+
+on:
+  schedule:
+    - cron: "17 4 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Discover new clubs and band tour pages
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+        run: python scripts/discover_sources.py
+
+      - name: Commit and push discovered sources
+        run: |
+          git config user.name "DarkSceneBot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/discovered_sources.json
+          git diff --staged --quiet || git commit -m "Auto-discover new clubs & bands"
+          git push
