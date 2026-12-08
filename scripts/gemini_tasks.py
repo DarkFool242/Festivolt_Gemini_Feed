@@ -244,11 +244,14 @@ def decode_google_news(urls: list[str]) -> None:
 def main():
     secret = os.environ.get("FESTIVOLTS_TASKS_SECRET")
     if not secret:
-        print("FESTIVOLTS_TASKS_SECRET saknas – inget att göra")
-        return
+        # Fails the run (red) so a missing secret is seen in GitHub, instead of a green run that did nothing.
+        print("FEL: hemligheten FESTIVOLTS_TASKS_SECRET saknas i jobbet. Lägg in den under Settings → Secrets and "
+              "variables → Actions → fliken Secrets → 'New repository secret' (inte under Variables eller Environments).")
+        sys.exit(1)
     r = requests.get(TASKS_URL, headers={"x-festivolts-tasks": secret, "User-Agent": "FestivoltsGeminiJob/1.0"}, timeout=120)
     if r.status_code != 200:
-        print(f"Kunde inte hämta frågorna: HTTP {r.status_code}")
+        print(f"FEL: kunde inte hämta frågorna från festivolts.com: HTTP {r.status_code}. "
+              "404 = Lovable är inte publicerat med den nya koden, eller hemligheten skiljer sig från GEMINI_TASKS_SECRET i Lovable.")
         sys.exit(1)
     tasks = r.json()
     DATA.mkdir(exist_ok=True)
