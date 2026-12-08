@@ -1,3 +1,4 @@
+import concurrent.futures
 import hashlib
 import json
 import os
@@ -8,7 +9,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Literal
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -18,8 +19,9 @@ from pydantic import BaseModel, Field
 
 sys.stdout.reconfigure(line_buffering=True)
 
-DATA_FILE = Path("data/events.json")
-SOURCES_FILE = Path("data/sources.txt")
+DATA_DIR = Path("data")
+DATA_FILE = DATA_DIR / "events.json"
+SOURCES_FILE = DATA_DIR / "sources.txt"
 MODEL_ID = "gemini-3.5-flash-lite"
 
 HEADERS = {
@@ -34,30 +36,53 @@ MB_HEADERS = {
     "Accept": "application/json",
 }
 
+SKIP_DOMAINS = (
+    "facebook.com",
+    "fb.com",
+    "instagram.com",
+    "youtube.com",
+    "youtu.be",
+    "tiktok.com",
+    "spotify.com",
+    "twitter.com",
+    "x.com",
+    "reddit.com",
+    "wikipedia.org",
+    "google.com/maps",
+    "maps.app.goo.gl",
+    "songkick.com",
+    "bandsintown.com",
+    "residentadvisor.net",
+    "ra.co",
+)
+
+SCENE_PREFILTER_KEYWORDS = (
+    "synth", "synthpop", "synthwave", "darksynth", "goth", "gothic",
+    "darkwave", "coldwave", "minimal wave", "ebm", "industrial",
+    "aggrotech", "futurepop", "post-punk", "postpunk", "deathrock",
+    "new beat", "electro-industrial", "neofolk",
+)
+
 DEFAULT_SOURCES = [
-    "single|https://klubbdod.se/events/",
-    "single|https://blackplanet.se/",
-    "single|https://monument031.com/",
-    "single|https://slakthusen.se/slaktkyrkan/",
+    "https://klubbdod.se/events/",
+    "https://blackplanet.se/",
+    "https://monument031.com/",
+    "https://slakthusen.se/slaktkyrkan/",
     "single|https://debaser.se/kalender",
     "single|https://pustervik.se/kalender/",
     "https://synth.nu/",
     "https://subkultfestivalen.se/",
-    "single|https://www.urbanspree.com/program/concerts/",
-    "single|https://www.magasin4.be/",
-    "single|https://www.peek-a-boo-magazine.be/events",
+    "single|https://nocturna.events/events",
+    "single|https://loveofgothic.com/events/",
+    "single|https://www.gothcalendar.co.uk/",
+    "single|https://www.gothboy.de/",
     "single|https://dark-festivals.de/kalender/",
-    "single|https://www.spontis.de/veranstaltungen/dunkeltanz/",
     "https://amodelofcontrol.com/events/",
-    "https://infestuk.com/",
     "https://www.wave-gotik-treffen.de/english/",
     "https://amphi-festival.de/en/",
     "https://meraluna.de/",
-    "https://darkmaltafestival.com/",
-    "https://www.coldwaves.net/",
     "https://post-punk.com/feed/",
     "https://www.side-line.com/feed/",
-    "https://www.synthpopfanatic.com/feed/",
 ]
 
 PAID_MISSIONS = [
@@ -181,6 +206,16 @@ def is_valid_url_format(url: str | None) -> bool:
     return bool(url and re.match(r"^https?://[^\s/$.?#].[^\s]*$", url.strip(), re.IGNORECASE))
 
 
+def is_skip_domain(url: str) -> bool:
+    low = url.lower()
+    host = urlparse(low).netloc
+    return any(d in host or d in low for d in SKIP_DOMAINS)
+
+
+def normalize_url_key(url: str) -> str:
+    return url.strip().rstrip("/").lower().replace("http://", "https://")
+
+
 def check_url_alive(url: str | None, cache: dict[str, bool]) -> bool:
     if not is_valid_url_format(url):
         return False
@@ -188,10 +223,10 @@ def check_url_alive(url: str | None, cache: dict[str, bool]) -> bool:
     if clean in cache:
         return cache[clean]
     try:
-        resp = requests.head(clean, headers=HEADERS, timeout=(4, 5), allow_redirects=True)
+        resp = requests.head(clean, headers=HEADERS, timeout=(3, 4), allow_redirects=True)
         ok = resp.status_code < 400 or resp.status_code in (401, 403, 405, 429)
         if not ok:
-            resp = requests.get(clean, headers=HEADERS, timeout=(4, 6), allow_redirects=True, stream=True)
+            resp = requests.get(clean, headers=HEADERS, timeout=(3, 5), allow_redirects=True, stream=True)
             ok = resp.status_code < 400 or resp.status_code in (401, 403, 405, 429)
         cache[clean] = ok
         return ok
@@ -287,6 +322,86 @@ def load_sources_list() -> list[dict]:
     return parsed
 
 
+def load_extra_json_data(seen_url_keys: set[str]) -> tuple[list[dict], list[str]]:
+    """Läser alla extra .json-filer i data/ (artist_sites, club_pages, festival_sites, google_news, organizers, venue_sites)."""
+    extra_sources: list[dict] = []
+    artist_names: list[str] = []
+    seen_artists = {q[0].lower() for q in TICKETMASTER_QUERIES}
+
+    if not DATA_DIR.exists():
+        return extra_sources, artist_names
+
+    json_files = sorted(p for p in DATA_DIR.glob("*.json") if p.name != "events.json")
+    for path in json_files:
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+        except Exception as exc:
+            print(f"[Extra JSON] Kunde inte läsa {path.name}: {exc}")
+            continue
+
+        fname = path.name.lower()
+        is_venue_mixed = "venue" in fname
+        is_artist_file = "artist" in fname
+        is_club_file = "club" in fname
+        is_festival_file = "festival" in fname
+
+        items: list[dict] = []
+        if isinstance(payload, list):
+            items = [x for x in payload if isinstance(x, dict)]
+        elif isinstance(payload, dict):
+            for val in payload.values():
+                if isinstance(val, list):
+                    items.extend(x for x in val if isinstance(x, dict))
+
+        added_from_file = 0
+        for item in items:
+            name = (item.get("name") or item.get("artist") or item.get("band") or item.get("title") or "").strip()
+            if is_artist_file and len(name) >= 3 and name.lower() not in seen_artists:
+                seen_artists.add(name.lower())
+                artist_names.append(name)
+
+            raw_url = None
+            for key in ("url", "website", "official_url", "rss", "feed", "feed_url", "link"):
+                val = item.get(key)
+                if isinstance(val, str) and val.strip():
+                    raw_url = val.strip()
+                    break
+
+            if not raw_url or raw_url.lower() in ("unknown", "none", "null"):
+                continue
+            if not is_valid_url_format(raw_url) or is_skip_domain(raw_url):
+                continue
+
+            ukey = normalize_url_key(raw_url)
+            if ukey in seen_url_keys:
+                continue
+            seen_url_keys.add(ukey)
+
+            city = (item.get("city") or "").strip()
+            country = (item.get("country") or "").strip()
+            if not city and isinstance(item.get("_asked_for"), str) and ":" in item["_asked_for"]:
+                parts = item["_asked_for"].split(":")
+                if len(parts) >= 3:
+                    city = parts[1].strip()
+                    country = parts[2].strip()
+
+            hint_type = "festival" if is_festival_file else ("klubb" if is_club_file else "")
+            extra_sources.append({
+                "source_file": path.name,
+                "url": raw_url,
+                "name": name,
+                "city": city,
+                "country": country,
+                "hint_type": hint_type,
+                "requires_scene_prefilter": is_venue_mixed,
+            })
+            added_from_file += 1
+
+        print(f"[Extra JSON] {path.name}: {added_from_file} användbara webbadresser")
+
+    return extra_sources, artist_names
+
+
 def upsert_event(
     events_by_id: dict[str, dict],
     *,
@@ -313,7 +428,6 @@ def upsert_event(
     chosen_official = official_url.strip()
     prev_official = existing.get("official_url", "")
 
-    # Behåll en tidigare separat officiell länk om den nya råkar vara identisk med biljettlänken
     if prev_official and chosen_official == (chosen_ticket or "") and prev_official != (chosen_ticket or ""):
         chosen_official = prev_official
 
@@ -334,13 +448,11 @@ def upsert_event(
 
 
 def extract_tm_official_url(ev: dict, fallback_url: str) -> str:
-    """Försök hitta artistens/festivalens officiella hemsida från Ticketmaster attractions."""
     attractions = (ev.get("_embedded") or {}).get("attractions") or []
     for attr in attractions:
         ext = attr.get("externalLinks") or {}
         for key in ("homepage", "facebook", "instagram"):
-            links = ext.get(key) or []
-            for entry in links:
+            for entry in ext.get(key) or []:
                 u = (entry.get("url") or "").strip()
                 if is_valid_url_format(u):
                     return u
@@ -377,18 +489,32 @@ def fetch_mission_paid(client: genai.Client, mission: dict, today_str: str, hori
 
 
 def fetch_ticketmaster_direct(
-    events_by_id: dict[str, dict], today_str: str, horizon_str: str
+    events_by_id: dict[str, dict],
+    today_str: str,
+    horizon_str: str,
+    extra_artists: list[str],
+    day_index: int,
+    scan_mode: str,
 ) -> int:
     tm_key = os.environ.get("TICKETMASTER_API_KEY", "").strip()
     if not tm_key:
         print("\n[Ticketmaster] Ingen TICKETMASTER_API_KEY hittad, hoppar över.")
         return 0
 
-    print(f"\n[Ticketmaster] Söker globalt via {len(TICKETMASTER_QUERIES)} genrer & band...")
+    queries: list[tuple[str, list[str], bool]] = list(TICKETMASTER_QUERIES)
+    if extra_artists:
+        # Rotera in upp till 45 extra artister per körning från artist_sites.json
+        batch_size = 45 if scan_mode == "full_world" else 25
+        start = (day_index * batch_size) % len(extra_artists)
+        rotated = (extra_artists[start:] + extra_artists[:start])[:batch_size]
+        for art in rotated:
+            queries.append((art, ["synth", "goth"], False))
+
+    print(f"\n[Ticketmaster] Söker globalt via {len(queries)} genrer & band...")
     added = 0
     seen_tm_ids = set()
 
-    for query, default_genres, strict_filter in TICKETMASTER_QUERIES:
+    for query, default_genres, strict_filter in queries:
         try:
             resp = requests.get(
                 "https://app.ticketmaster.com/discovery/v2/events.json",
@@ -407,7 +533,6 @@ def fetch_ticketmaster_direct(
                 time.sleep(2.0)
                 continue
             if resp.status_code >= 400:
-                print(f"  [Ticketmaster] '{query}' HTTP {resp.status_code}")
                 continue
 
             raw_events = (resp.json().get("_embedded") or {}).get("events", [])
@@ -468,7 +593,6 @@ def fetch_ticketmaster_direct(
 
                 address = ", ".join(filter(None, [addr_line, city, country])) or venue_name
                 event_type = "festival" if "festival" in name.lower() else "spelning"
-                genres = sorted(set(default_genres))
                 official_url = extract_tm_official_url(ev, tm_url)
 
                 upsert_event(
@@ -477,7 +601,7 @@ def fetch_ticketmaster_direct(
                     end_date=end_date,
                     name=name,
                     event_type=event_type,
-                    genres=genres,
+                    genres=sorted(set(default_genres)),
                     venue=venue_name or city,
                     address=address,
                     city=city,
@@ -487,12 +611,12 @@ def fetch_ticketmaster_direct(
                 )
                 added += 1
 
-        except Exception as exc:
-            print(f"  [Ticketmaster] Fel för '{query}': {exc}")
+        except Exception:
+            pass
 
-        time.sleep(0.28)
+        time.sleep(0.25)
 
-    print(f"  [Ticketmaster] Klart! Sparade {added} verifierade globala spelningar.")
+    print(f"  [Ticketmaster] Klart! Sparade/uppdaterade {added} globala spelningar.")
     return added
 
 
@@ -500,7 +624,6 @@ def fetch_ical_source(url: str, today_str: str, url_cache: dict[str, bool]) -> s
     try:
         resp = requests.get(url, headers=HEADERS, timeout=(5, 12), allow_redirects=True)
         if resp.status_code >= 400:
-            print(f"  [{url}] iCal HTTP {resp.status_code}")
             return ""
         url_cache[url] = True
         unfolded = re.sub(r"\r?\n[ \t]", "", resp.text)
@@ -531,8 +654,7 @@ def fetch_ical_source(url: str, today_str: str, url_cache: dict[str, bool]) -> s
 
         print(f"  [{url}] iCal OK ({kept} kommande event)")
         return "\n".join(lines) if kept else ""
-    except Exception as exc:
-        print(f"  [{url}] iCal-fel: {exc}")
+    except Exception:
         return ""
 
 
@@ -619,6 +741,94 @@ def fetch_rss_with_articles(url: str, url_cache: dict[str, bool]) -> str:
         return ""
 
 
+def fetch_extra_site_worker(item: dict, scene_match_terms: tuple[str, ...]) -> tuple[str, str]:
+    """Parallell hämtning + blixtsnabb för-filtrering för extra JSON-källor."""
+    url = item["url"]
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=(4, 7), allow_redirects=True)
+        if resp.status_code >= 400:
+            return url, ""
+
+        ctype = resp.headers.get("content-type", "").lower()
+        body = resp.text[:400_000]
+
+        # RSS / Atom-stöd (t.ex. från google_news.json)
+        if "xml" in ctype or body.lstrip().startswith(("<?xml", "<rss", "<feed")):
+            try:
+                root = ET.fromstring(resp.content)
+                rss_items = root.findall(".//item")[:15] or root.findall(".//{http://www.w3.org/2005/Atom}entry")[:15]
+                lines = [f"RSS_SOURCE: {url}"]
+                for ri in rss_items:
+                    t = (ri.findtext("title") or ri.findtext("{http://www.w3.org/2005/Atom}title") or "").strip()
+                    l_el = ri.find("link")
+                    l_txt = (l_el.text or l_el.attrib.get("href", "") if l_el is not None else "").strip()
+                    d = BeautifulSoup(ri.findtext("description") or "", "html.parser").get_text(" ", strip=True)[:350]
+                    if t:
+                        lines.append(f"- {t} ({l_txt}): {d}")
+                if len(lines) > 1:
+                    return url, "\n".join(lines)[:4000]
+            except Exception:
+                pass
+
+        if "html" not in ctype and "<html" not in body[:300].lower():
+            return url, ""
+
+        soup = BeautifulSoup(body, "html.parser")
+        json_ld_chunks = []
+        for script in soup.find_all("script", type="application/ld+json"):
+            c = (script.string or "").strip()
+            if any(t in c for t in ("Event", "MusicEvent", "Festival", "startDate")):
+                json_ld_chunks.append(c[:1800])
+
+        links = []
+        for a in soup.find_all("a", href=True):
+            href = urljoin(url, a["href"].strip())
+            txt = a.get_text(" ", strip=True)
+            low = (href + " " + txt).lower()
+            if txt and is_valid_url_format(href) and any(
+                k in low for k in ("ticket", "biljett", "event", "tour", "concert", "live", "2026", "2027")
+            ):
+                links.append(f"{txt[:45]} -> {href}")
+                if len(links) >= 12:
+                    break
+
+        for tag in soup(["script", "style", "noscript", "svg"]):
+            tag.decompose()
+        visible = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:4200]
+        if len(visible) < 120 and not json_ld_chunks:
+            return url, ""
+
+        haystack = (visible + " " + " ".join(json_ld_chunks)).lower()
+
+        # Kräv minst någon datum-/eventindikation för att inte skicka helt statiska sidor
+        if not any(m in haystack for m in ("2026", "2027", "2028", "ticket", "event", "tour", "concert", "klubb", "festival", "startDate".lower())):
+            return url, ""
+
+        # För blandade lokaler (venue_sites.json): kräv matchning på genre eller godkänt bandnamn
+        if item["requires_scene_prefilter"]:
+            if not any(term in haystack for term in scene_match_terms):
+                return url, ""
+
+        hint = " | ".join(filter(None, [
+            f"NAME_HINT: {item['name']}" if item["name"] else "",
+            f"CITY_HINT: {item['city']}" if item["city"] else "",
+            f"COUNTRY_HINT: {item['country']}" if item["country"] else "",
+            f"TYPE_HINT: {item['hint_type']}" if item["hint_type"] else "",
+        ]))
+
+        parts = [f"SOURCE_URL: {url}"]
+        if hint:
+            parts.append(hint)
+        if json_ld_chunks:
+            parts.append("JSON-LD: " + " | ".join(json_ld_chunks[:2]))
+        if links:
+            parts.append("LINKS: " + " | ".join(links))
+        parts.append("TEXT: " + visible[:3400])
+        return url, "\n".join(parts)
+    except Exception:
+        return url, ""
+
+
 def fetch_musicbrainz_context(today_str: str, horizon_str: str) -> str:
     query = (
         f'(tag:goth OR tag:ebm OR tag:industrial OR tag:darkwave OR tag:synthpop OR tag:"post-punk") '
@@ -632,7 +842,6 @@ def fetch_musicbrainz_context(today_str: str, horizon_str: str) -> str:
             timeout=(5, 12),
         )
         if resp.status_code >= 400:
-            print(f"  [MusicBrainz] HTTP {resp.status_code}")
             return ""
         events = resp.json().get("events", [])
         lines = ["MUSICBRAINZ EVENTS:"]
@@ -655,8 +864,7 @@ def fetch_musicbrainz_context(today_str: str, horizon_str: str) -> str:
             )
         print(f"  [MusicBrainz] OK ({len(events)} globala event)")
         return "\n".join(lines) if events else ""
-    except Exception as exc:
-        print(f"  [MusicBrainz] Fel: {exc}")
+    except Exception:
         return ""
 
 
@@ -671,13 +879,14 @@ def extract_events_with_gemini_free(
         f"from '{label}' using ONLY the data below.\n"
         "Rules:\n"
         "1. STRICT genre filter: ONLY keep synth, synthpop, goth, darkwave, coldwave, minimal wave, "
-        "post-punk, EBM, industrial, or aggrotech. Skip unrelated metal/rock/pop/quiz/jazz/comedy shows.\n"
+        "post-punk, EBM, industrial, or aggrotech. Skip unrelated rock/metal/pop/jazz/comedy shows.\n"
         "2. NEVER invent or guess a URL. Set official_url to the organizer/event page URL from the data "
-        "(or SOURCE_URL). Only set ticket_url if there is a separate ticket-buying link (Tickster, Billetto, Eventim, etc.); "
+        "(or SOURCE_URL). Only set ticket_url if there is a separate ticket-buying link; "
         "if both would be identical, set ticket_url to null.\n"
         "3. Use 'klubb' for DJ/club nights, 'spelning' for concerts/gigs, and 'festival' for festivals.\n"
-        "4. If street address is missing, set address to 'Venue, City, Country'.\n"
-        "5. Only include events with a clear future start date (YYYY-MM-DD). Extract up to 45 events if present.\n\n"
+        "4. Use CITY_HINT / COUNTRY_HINT / NAME_HINT if city/country/venue is omitted in the text.\n"
+        "5. If street address is missing, set address to 'Venue, City, Country'.\n"
+        "6. Only include events with a clear future start date (YYYY-MM-DD). Extract up to 45 events.\n\n"
         f"DATA:\n{raw_text[:28000]}"
     )
 
@@ -728,162 +937,8 @@ def process_and_store(
             if fallback_url and check_url_alive(fallback_url, url_cache):
                 official_url = fallback_url
             else:
-                print(f"  Hoppar över '{item.name}' (ogiltig länk: {item.official_url})")
                 continue
 
         ticket_url = item.ticket_url.strip() if item.ticket_url else None
         if ticket_url and not check_url_alive(ticket_url, url_cache):
             ticket_url = None
-
-        upsert_event(
-            events_by_id,
-            date=item.date,
-            end_date=item.end_date,
-            name=item.name,
-            event_type=item.event_type,
-            genres=item.genres,
-            venue=item.venue,
-            address=item.address,
-            city=item.city,
-            country=item.country,
-            official_url=official_url,
-            ticket_url=ticket_url,
-        )
-        count += 1
-    return count
-
-
-def main():
-    api_key = os.environ.get("GEMINI_API_KEY")
-    if not api_key:
-        raise RuntimeError("GEMINI_API_KEY saknas i environment variables!")
-
-    paid_client = genai.Client(
-        api_key=api_key,
-        http_options=types.HttpOptions(
-            timeout=25_000,
-            retry_options=types.HttpRetryOptions(attempts=1),
-        ),
-    )
-    free_client = genai.Client(
-        api_key=api_key,
-        http_options=types.HttpOptions(
-            timeout=90_000,
-            retry_options=types.HttpRetryOptions(attempts=2, initial_delay=5.0, max_delay=15.0),
-        ),
-    )
-
-    now = datetime.now(timezone.utc)
-    today_str = now.date().isoformat()
-    horizon_str = (now.date() + timedelta(days=365)).isoformat()
-    scan_mode = os.environ.get("SCAN_MODE", "daily").strip().lower()
-
-    events_by_id = load_existing()
-    url_cache: dict[str, bool] = {}
-    added_or_updated = 0
-    paid_search_allowed = True
-
-    print(f"[Start] Körläge: {scan_mode}")
-
-    # 1. Ticketmaster globalt (gratis, snabbt)
-    added_or_updated += fetch_ticketmaster_direct(events_by_id, today_str, horizon_str)
-
-    # 2. Testa betald Google Search om Paid Tier är aktiverad
-    print("\n[Läge] Testar betald Google Search...")
-    missions_paid = (
-        PAID_MISSIONS
-        if scan_mode == "full_world"
-        else [PAID_MISSIONS[now.timetuple().tm_yday % len(PAID_MISSIONS)]]
-    )
-    for mission in missions_paid:
-        if not paid_search_allowed:
-            break
-        print(f"\nSöker (Paid): {mission['label']}...")
-        try:
-            found = fetch_mission_paid(paid_client, mission, today_str, horizon_str)
-            print(f"  [Paid Google Search] Hittade {len(found)} förslag.")
-            added_or_updated += process_and_store(found, events_by_id, today_str, url_cache)
-        except Exception as exc:
-            if is_paid_search_blocked_error(exc):
-                paid_search_allowed = False
-                print(
-                    "  [Läge] Betald Google Search ej aktiverad (Free Tier). "
-                    "Läser källor från data/sources.txt + MusicBrainz!"
-                )
-            else:
-                print(f"  Fel vid Paid Search: {exc}")
-
-    # 3. Gratisläge: läs källor från data/sources.txt + MusicBrainz
-    if not paid_search_allowed:
-        sources = load_sources_list()
-        if scan_mode != "full_world" and len(sources) > 6:
-            bucket = now.timetuple().tm_yday % 3
-            sources = [s for idx, s in enumerate(sources) if idx % 3 == bucket]
-
-        free_inputs: list[tuple[str, str, str | None]] = []
-        grouped_html_chunks: list[str] = []
-
-        print(f"\nHämtar {len(sources)} källor från {SOURCES_FILE}...")
-        for src in sources:
-            kind, url = src["kind"], src["url"]
-            if kind == "single_html":
-                txt = fetch_html_source(url, url_cache, max_text_chars=22000)
-                if txt:
-                    free_inputs.append((url, txt, url))
-            elif kind == "ical":
-                txt = fetch_ical_source(url, today_str, url_cache)
-                if txt:
-                    free_inputs.append((f"iCal {url}", txt, url))
-            elif kind == "rss":
-                txt = fetch_rss_with_articles(url, url_cache)
-                if txt:
-                    free_inputs.append((f"RSS {url}", txt, url))
-            else:
-                txt = fetch_html_source(url, url_cache, max_text_chars=5000)
-                if txt:
-                    grouped_html_chunks.append(txt)
-
-        buf = ""
-        part = 1
-        for ch in grouped_html_chunks:
-            if len(buf) + len(ch) > 20000 and buf:
-                free_inputs.append((f"Festivaler & klubbsidor (del {part})", buf, None))
-                buf = ch
-                part += 1
-            else:
-                buf = f"{buf}\n\n---\n\n{ch}" if buf else ch
-        if buf:
-            free_inputs.append((f"Festivaler & klubbsidor (del {part})", buf, None))
-
-        print("\nHämtar MusicBrainz...")
-        mb_text = fetch_musicbrainz_context(today_str, horizon_str)
-        if mb_text:
-            free_inputs.append(("MusicBrainz Global", mb_text, None))
-
-        for idx, (label, raw_text, fallback_url) in enumerate(free_inputs):
-            print(f"\nAnalyserar '{label}' med Gemini Free Tier...")
-            try:
-                found = extract_events_with_gemini_free(free_client, label, raw_text, today_str, horizon_str)
-                print(f"  Gemini plockade ut {len(found)} event.")
-                added_or_updated += process_and_store(
-                    found, events_by_id, today_str, url_cache, fallback_url=fallback_url
-                )
-            except Exception as exc:
-                print(f"  Fel vid analys av '{label}': {exc}")
-
-            if idx < len(free_inputs) - 1:
-                time.sleep(5)
-
-    sorted_events = sorted(events_by_id.values(), key=lambda e: (e["date"], e["country"], e["name"]))
-    output = {
-        "updated_at": now.isoformat(),
-        "events": sorted_events,
-    }
-
-    DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
-    DATA_FILE.write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"\nKlart! Totalt {len(sorted_events)} kommande event sparade ({added_or_updated} bearbetade).")
-
-
-if __name__ == "__main__":
-    main()
