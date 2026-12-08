@@ -1,1 +1,282 @@
-File Created
+[
+ {
+  "slug": "nena",
+  "name": "Nena",
+  "country": "Germany",
+  "url": "https://www.nena.de",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "sally-dige",
+  "name": "Sally Dige",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "french-police",
+  "name": "French Police",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "underscores",
+  "name": "underscores",
+  "country": "United States",
+  "url": "https://www.underscores.us",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "echo-och-the-bunnymen",
+  "name": "Echo & the Bunnymen",
+  "country": "United Kingdom",
+  "url": "https://www.bunnymen.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "mana",
+  "name": "Mana",
+  "country": "JP",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "morgana",
+  "name": "Morgana",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "d4rkstar",
+  "name": "D4RKSTAR",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "dark-chisme",
+  "name": "Dark Chisme",
+  "country": "US",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "lejonhjarta",
+  "name": "Lejonhjärta",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "pond",
+  "name": "Pond",
+  "country": "Australia",
+  "url": "https://www.pondband.net",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "twin-ritual",
+  "name": "Twin Ritual",
+  "country": "US",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "unheilig",
+  "name": "Unheilig",
+  "country": "DE",
+  "url": "https://www.unheilig.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "anarchotech",
+  "name": "Anarchotech",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "baths",
+  "name": "Baths",
+  "country": "US",
+  "url": "https://www.bathsmusic.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "holly-humberstone",
+  "name": "Holly Humberstone",
+  "country": "United Kingdom",
+  "url": "https://www.hollyhumberstone.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "placebo-effect",
+  "name": "Placebo Effect",
+  "country": "DE",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "propaganda",
+  "name": "Propaganda",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "seigmen",
+  "name": "Seigmen",
+  "country": "NO",
+  "url": "https://www.seigmen.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "selofan",
+  "name": "Selofan",
+  "country": "GR",
+  "url": "https://www.selofan.gr",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "the-lightning-seeds",
+  "name": "The Lightning Seeds",
+  "country": "United Kingdom",
+  "url": "https://www.lightningseeds.co.uk",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "velvet-rush",
+  "name": "Velvet Rush",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "alienare",
+  "name": "Alienare",
+  "country": "DE",
+  "url": "https://www.alienare.de",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "bow-wow-wow",
+  "name": "Bow Wow Wow",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "deafkids",
+  "name": "DEAFKIDS",
+  "country": "Brazil",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "dj-hell",
+  "name": "DJ Hell",
+  "country": "DE",
+  "url": "https://www.djhell.de",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "earl-sweatshirt",
+  "name": "Earl Sweatshirt",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "filter",
+  "name": "Filter",
+  "country": "US",
+  "url": "https://www.officialfilter.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "neuroticfish",
+  "name": "Neuroticfish",
+  "country": "DE",
+  "url": "https://www.neuroticfish.de",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "ratio-strain",
+  "name": "Ratio Strain",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "spray",
+  "name": "Spray",
+  "country": "GB",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "susanne-sundf-r",
+  "name": "Susanne Sundfør",
+  "country": "NO",
+  "url": "https://www.susannesundfor.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "under-cover",
+  "name": "Under Cover",
+  "country": "ES",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "wisborg",
+  "name": "Wisborg",
+  "country": "Germany",
+  "url": "https://www.wisborg-band.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "wolfgang-flur",
+  "name": "Wolfgang Flür",
+  "country": "DE",
+  "url": "https://www.wolfgangfluer.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "go-west",
+  "name": "Go West",
+  "country": "United Kingdom",
+  "url": "https://www.gowest.org.uk",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "subject-sue",
+  "name": "Subject Sue",
+  "country": "NL",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "hand-of-juno",
+  "name": "Hand of Juno",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "battle-scream",
+  "name": "Battle Scream",
+  "country": "DE",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "blutengel",
+  "name": "Blutengel",
+  "country": "DE",
+  "url": "https://www.blutengel.de",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ }
+]

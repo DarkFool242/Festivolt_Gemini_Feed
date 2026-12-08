@@ -1,1 +1,54 @@
-File created
+[
+ {
+  "_asked_for": "org::United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "name": "Junk Mail Agency",
+  "city": "London",
+  "country": "United Kingdom",
+  "url": "https://www.junkmailagency.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "org::United Kingdom"
+ },
+ {
+  "_asked_for": "org::Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "name": "Black Rabbit Agency",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://blackrabbitagency.net",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "org::Germany"
+ },
+ {
+  "name": "Amphi Festival Booking",
+  "city": "Cologne",
+  "country": "Germany",
+  "url": "https://www.amphi-festival.de",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "org::Germany"
+ },
+ {
+  "name": "Extratours Konzertbüro",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://www.extratours-konzertbuero.de",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "org::Germany"
+ },
+ {
+  "name": "Prophecy Productions Booking",
+  "city": "Wenden",
+  "country": "Germany",
+  "url": "https://prophecy.de",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "org::Germany"
+ }
+]

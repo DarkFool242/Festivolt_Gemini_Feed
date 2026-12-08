@@ -1,1 +1,110 @@
-File created
+[
+ {
+  "_asked_for": "club:London:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "_asked_for": "club:Berlin:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "name": "Matrix Berlin",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://www.matrix-berlin.de",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "club:Berlin:Germany"
+ },
+ {
+  "name": "SO36",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://www.so36.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "club:Berlin:Germany"
+ },
+ {
+  "name": "Cassiopeia",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://cassiopeia-berlin.de",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "club:Berlin:Germany"
+ },
+ {
+  "_asked_for": "club:Glasgow:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "name": "Release Glasgow",
+  "city": "Glasgow",
+  "country": "United Kingdom",
+  "url": "https://www.facebook.com/ReleaseGlasgow",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "club:Glasgow:United Kingdom"
+ },
+ {
+  "_asked_for": "club:Paris:France",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "name": "Worship",
+  "city": "Paris",
+  "country": "France",
+  "url": "https://www.facebook.com/WorshipParis",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "club:Paris:France"
+ },
+ {
+  "name": "Bats",
+  "city": "Paris",
+  "country": "France",
+  "url": "https://www.facebook.com/batsclubparis",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "club:Paris:France"
+ },
+ {
+  "name": "Le Klub",
+  "city": "Paris",
+  "country": "France",
+  "url": "https://leklub-paris.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "club:Paris:France"
+ },
+ {
+  "_asked_for": "club:Manchester:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "_asked_for": "club:Hamburg:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "name": "Schwarzer Donnerstag",
+  "city": "Hamburg",
+  "country": "Germany",
+  "url": "https://www.headcrash-hamburg.de",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "club:Hamburg:Germany"
+ },
+ {
+  "name": "Klub Konsulat",
+  "city": "Hamburg",
+  "country": "Germany",
+  "url": "https://www.facebook.com/KlubKonsulat",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00",
+  "_asked_for": "club:Hamburg:Germany"
+ }
+]

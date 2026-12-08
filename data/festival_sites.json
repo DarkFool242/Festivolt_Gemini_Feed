@@ -1,1 +1,322 @@
-File created
+[
+ {
+  "id": "0cc5a954-1d61-4321-ae5e-452305566e17",
+  "name": "Unholy X-Mas",
+  "city": "Bärenstein",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "9183477e-e198-410e-8386-c99ee7b89077",
+  "name": "Lordfest",
+  "city": "Hamburg",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "6c90bd1d-74f4-46b6-90b6-76b99ad8a76f",
+  "name": "Totally Tubular Festival",
+  "city": "Rancho Mirage",
+  "country": "United States",
+  "url": "https://www.totallytubularfestival.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "5d4ff24a-6909-4efc-be87-34cb18e0f349",
+  "name": "Totally Tubular Festival",
+  "city": "Pala",
+  "country": "United States",
+  "url": "https://www.totallytubularfestival.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "e2004a0d-9845-4aee-acc6-d428f8f9b80a",
+  "name": "Aggrotech Night Vol. 2",
+  "city": "Erfurt",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "c418d130-20f4-44bd-bd84-92865333d9bd",
+  "name": "Deep Winter electric",
+  "city": "Dalby",
+  "country": "Sverige",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "88d6c870-dfca-4581-a7a5-ad70d2936ec7",
+  "name": "Disorder Festival",
+  "city": "Montreuil",
+  "country": "Frankrike",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "15138647-6612-434d-a1f3-7e73da58e2f4",
+  "name": "Niebla Sònica",
+  "city": "Barcelona",
+  "country": "Spain",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "4e51444f-75c4-4a75-a504-0b99f19165a2",
+  "name": "Winter Prague Gothic Treffen",
+  "city": "Prague",
+  "country": "Czechia",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "5c53af51-16c7-4d42-a745-15bc18a6ebd0",
+  "name": "My Secret Garden Synthfest",
+  "city": "Göteborg",
+  "country": "Sverige",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "588dd9a7-0490-4ce4-8735-adb6c5dfe298",
+  "name": "Clan of Xymox – Dark East Festival",
+  "city": "Bischofswerda",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "3b93aef3-d574-45c2-aaff-8a5271b84934",
+  "name": "KIELECTRIC [Solitary Experiments-Code64-Destroy Me Again -Electronic Frequency-MNAE] Pumpe",
+  "city": "Kiel",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "1b99ad98-63ef-44dc-8ed7-c81f140e4898",
+  "name": "POPSALON15",
+  "city": "Osnabrück",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "843d4140-3cb0-4cc3-ad7e-4c03ae06154e",
+  "name": "Sonic Temple Art + Music Festival",
+  "city": "Columbus",
+  "country": "United States",
+  "url": "https://sonictemplefestival.com",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "e8875020-4da5-4254-99e5-71a08209ec96",
+  "name": "Rewind On Sea",
+  "city": "Margate",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "755860a6-2df1-4a0f-9256-ee4e7c4b942f",
+  "name": "Graspop Metal Meeting , Saturday: South Stage",
+  "city": "Dessel",
+  "country": "Belgium",
+  "url": "https://www.graspop.be",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "4f5948ca-596d-49b0-945a-144b36932e7f",
+  "name": "Midnight Sun Festival",
+  "city": "Morecambe",
+  "country": "Storbritannien",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "3717c68e-078a-49b7-8e81-3fde12a87fec",
+  "name": "The Brit Fest",
+  "city": "Ashley",
+  "country": "United Kingdom",
+  "url": "https://thebritfest.co.uk",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "3769f52a-8bc9-4ad9-82d1-e59a73f4ae8c",
+  "name": "Blackpool 80s Weekender",
+  "city": "Blackpool",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "04dd7d7e-ef60-4cb1-b690-0314bb0b3673",
+  "name": "Individual General Corona Capital",
+  "city": "México",
+  "country": "Mexico",
+  "url": "https://www.coronacapital.com.mx",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "067bbd68-c849-490d-9763-0f10f8c5b689",
+  "name": "New Mexico Goth Fest",
+  "city": "Albuquerque",
+  "country": "USA",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "0d8a9fb4-1d01-4675-a93f-f499fb00137d",
+  "name": "Cold Temple Festival",
+  "city": "Oberhausen",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "0fadd3fc-f1b4-405e-b403-5c6431988be6",
+  "name": "Cold Waves",
+  "city": "Chicago",
+  "country": "USA",
+  "url": "https://coldwaves.net",
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "13c75a31-acdb-4da9-93ad-02f3fcbf3cce",
+  "name": "Freak Frequenz",
+  "city": "Nantes",
+  "country": "Frankrike",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "20be52f9-fce8-4455-9a9e-baee8248bd89",
+  "name": "Undergoth Festival",
+  "city": "Göteborg",
+  "country": "Sverige",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "3078eb8a-5af1-4cea-ba24-1aa2d9e7e9b2",
+  "name": "Darker Days Festival",
+  "city": "Leicester",
+  "country": "Storbritannien",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "3c0c5d6e-c92e-4d92-b7a4-7d8b40b4c5fa",
+  "name": "Dark Void Festival",
+  "city": "Lindau (Bodensee)",
+  "country": "Tyskland",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "4e8666fa-37c5-4668-a297-526534930410",
+  "name": "AMP Industrial Festival",
+  "city": "Montreal",
+  "country": "Kanada",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "5218bc76-926e-46c8-8048-5cce5e89ae51",
+  "name": "Ritual Siniestro",
+  "city": "Mexico City",
+  "country": "Mexiko",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "52b9e38f-1ca3-4c7a-8e9a-4853d241b4de",
+  "name": "Dark Decay Festival",
+  "city": "Poznań",
+  "country": "Polen",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "5424e34d-401b-474a-9375-ed7132f0e9fc",
+  "name": "Still We Dark",
+  "city": "Montereale Valcellina",
+  "country": "Italien",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "598a4cdd-cf2f-4f74-bd38-aacd145cf83d",
+  "name": "Dark Wave Festival",
+  "city": "Garden Grove",
+  "country": "USA",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "81164260-b445-4634-90e5-f4b1025ffca5",
+  "name": "World Goth Day Guadalajara",
+  "city": "Guadalajara",
+  "country": "Mexiko",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "837730f3-dc47-46f6-ae3a-df750fa47486",
+  "name": "Belgian Electrowave Is Not Dead",
+  "city": "Wommelgem",
+  "country": "Belgien",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "96a914ab-e224-48eb-b19c-bb4f049855b9",
+  "name": "Deadinburgh Festival",
+  "city": "Edinburgh",
+  "country": "Storbritannien",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "9b708d5b-7c5b-4da2-8f6c-cd2e72b28e08",
+  "name": ":sine lumine: Fest",
+  "city": "Castelfranco Veneto",
+  "country": "Italien",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "a455cd78-ab7a-4629-ad65-8dfc5c6d71c6",
+  "name": "Retrowave Barcelona Fest",
+  "city": "Barcelona",
+  "country": "Spanien",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "be2a4ce8-305e-41be-a802-e7b587d15bd4",
+  "name": "Nordfest",
+  "city": "Sundsvall",
+  "country": "Sverige",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "de7b66d4-a03a-4e1e-a981-e2904355b2f9",
+  "name": "Eutanasia Fest",
+  "city": "Mexico City",
+  "country": "Mexiko",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "f4b50c59-5d08-466d-895f-5f18ad2cc3a4",
+  "name": "Elektrisch Festival",
+  "city": "Zwickau",
+  "country": "Tyskland",
+  "url": null,
+  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ }
+]
