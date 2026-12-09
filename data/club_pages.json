@@ -214,5 +214,73 @@
   "url": "https://www.subkultur-hannover.de",
   "asked_at": "2026-12-09T10:17:27.045586+00:00",
   "_asked_for": "club:Hannover:Germany"
+ },
+ {
+  "_asked_for": "club:Stockholm:Sweden",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "name": "Bodyfest",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "url": "https://bodyfest.se",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00",
+  "_asked_for": "club:Stockholm:Sweden"
+ },
+ {
+  "_asked_for": "club:Leeds:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "_asked_for": "club:München:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "name": "Schwarzer Donnerstag at Backstage",
+  "city": "München",
+  "country": "Germany",
+  "url": "https://backstage.eu",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00",
+  "_asked_for": "club:München:Germany"
+ },
+ {
+  "name": "Nacht der Lichter at Feierwerk",
+  "city": "München",
+  "country": "Germany",
+  "url": "https://www.feierwerk.de",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00",
+  "_asked_for": "club:München:Germany"
+ },
+ {
+  "_asked_for": "club:Oberhausen:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "name": "Kulttempel",
+  "city": "Oberhausen",
+  "country": "Germany",
+  "url": "https://www.kulttempel.com",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00",
+  "_asked_for": "club:Oberhausen:Germany"
+ },
+ {
+  "_asked_for": "club:Bristol:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "_asked_for": "club:Newcastle Upon Tyne:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
  }
 ]

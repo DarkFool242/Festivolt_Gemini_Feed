@@ -1,5 +1,65 @@
 [
  {
+  "run_id": "gh-20261209-145901",
+  "date": "2026-12-09",
+  "started_at": "2026-12-09T14:59:01.209237+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 513.2,
+  "checked_count": 157,
+  "verified_count": 81,
+  "resolved_free": 47,
+  "resolved_gemini": 26,
+  "still_null": 62,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 32,
+    "verified": 32
+   },
+   "venues": {
+    "checked": 60,
+    "verified": 36,
+    "free": 18,
+    "gemini": 18
+   },
+   "artists": {
+    "checked": 75,
+    "verified": 37,
+    "free": 29,
+    "gemini": 8
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Rotterdam → https://www.rotterdam.nl/ (wikidata_free)",
+   "Cambridge Junction → https://www.junction.co.uk/ (musicbrainz_free)",
+   "ROCHER DE PALMER → https://lerocherdepalmer.fr/ (wikidata_free)",
+   "República da Música → https://republicadamusica.pt/ (musicbrainz_free)",
+   "Electric Ballroom → https://electricballroom.co.uk/ (wikidata_free)",
+   "Alcatraz → https://www.nps.gov/alca/index.htm (wikidata_free)",
+   "The Attic → https://theattic.se/ (wikidata_free)",
+   "Arena Wien → https://arena.wien/ (musicbrainz_free)",
+   "La Perla Nera Music House APS → http://perla-audio.net/ (musicbrainz_free)",
+   "LE TRANSBORDEUR → https://www.transbordeur.fr/en/ (wikidata_free)",
+   "Brooklyn Steel → https://www.bowerypresents.com/venues/brooklyn-steel (musicbrainz_free)",
+   "Grabenhalle → http://www.grabenhalle.ch/ (wikidata_free)",
+   "Mortgage Matchup Center → https://mortgagematchupcenter.com/ (musicbrainz_free)",
+   "ESPACE JULIEN → https://espace-julien.com/ (wikidata_free)",
+   "Howard Theatre → https://www.unionstagepresents.com/the-howard/shows (musicbrainz_free)",
+   "The Old Blue Last → https://www.theoldbluelast.com/ (wikidata_free)",
+   "Zenith, die Kulturhalle → https://muenchen.motorworld.de/ (musicbrainz_free)",
+   "Ambassador Theatre → https://www.ambassadortheater.com/ (wikidata_free)",
+   "Alte Oper → https://alte-oper-erfurt.de/ (gemini+http)",
+   "Taupo Amphitheatre & Riverside Park → https://www.lovetaupo.com/en/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261209-101727",
   "date": "2026-12-09",
   "started_at": "2026-12-09T10:17:27.045586+00:00",

@@ -2384,5 +2384,485 @@
   "country": "United States",
   "url": null,
   "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "3523c27f-22c6-40b9-a4f4-70b5534e4fa1",
+  "name": "Rotterdam",
+  "city": "Baroeg",
+  "country": "Netherlands",
+  "url": "https://www.rotterdam.nl/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "6c32d47d-c8a9-4cfe-b5a4-fee0e527f25b",
+  "name": "Cambridge Junction",
+  "city": "Cambridge",
+  "country": "United Kingdom",
+  "url": "https://www.junction.co.uk/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "cd419af7-223c-490e-8f2e-14d8265f9908",
+  "name": "ROCHER DE PALMER",
+  "city": "Cenon",
+  "country": "France",
+  "url": "https://lerocherdepalmer.fr/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "76b850f6-7be6-4f46-83bd-0ad143186c27",
+  "name": "República da Música",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "url": "https://republicadamusica.pt/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "f1670f26-5e21-4b0e-a14a-71a3bf00479e",
+  "name": "Electric Ballroom",
+  "city": "London",
+  "country": "United Kingdom",
+  "url": "https://electricballroom.co.uk/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "0c9029d1-65a1-4ca8-a871-ddf548e5ea4e",
+  "name": "Alcatraz",
+  "city": "Milan",
+  "country": "Italy",
+  "url": "https://www.nps.gov/alca/index.htm",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "0fc77d0b-0df1-45de-b8cf-a67e8fc3b869",
+  "name": "The Attic",
+  "city": "Leeds",
+  "country": "United Kingdom",
+  "url": "https://theattic.se/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "30ca55a0-9836-4994-8149-e1330c6cc314",
+  "name": "Arena Wien",
+  "city": "Vienna",
+  "country": "Austria",
+  "url": "https://arena.wien/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "653e24e5-7b97-4eb5-8755-de67f2a6cc2e",
+  "name": "La Perla Nera Music House APS",
+  "city": "Castelmassimo",
+  "country": "Italy",
+  "url": "http://perla-audio.net/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "73d163b6-ee28-4e83-8f92-f217e9623617",
+  "name": "LE TRANSBORDEUR",
+  "city": "Villeurbanne",
+  "country": "France",
+  "url": "https://www.transbordeur.fr/en/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "80aa0c4b-04c3-4611-bb36-68f7b951b794",
+  "name": "Brooklyn Steel",
+  "city": "Brooklyn",
+  "country": "United States",
+  "url": "https://www.bowerypresents.com/venues/brooklyn-steel",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "f17bc8aa-2f65-43e2-af5e-e1a4d4a097fc",
+  "name": "Grabenhalle",
+  "city": "St. Gallen",
+  "country": "Switzerland",
+  "url": "http://www.grabenhalle.ch/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "06b13dcc-cf41-4f49-86c6-28acb184de42",
+  "name": "Mortgage Matchup Center",
+  "city": "Phoenix",
+  "country": "United States",
+  "url": "https://mortgagematchupcenter.com/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "1bcc617f-3407-48df-8fc1-55ec68bc5925",
+  "name": "ESPACE JULIEN",
+  "city": "Marseille",
+  "country": "France",
+  "url": "https://espace-julien.com/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "40d26bd5-845e-44d3-afde-ee5bfb01eec2",
+  "name": "Howard Theatre",
+  "city": "Washington",
+  "country": "United States",
+  "url": "https://www.unionstagepresents.com/the-howard/shows",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "bb8b1b16-6b2a-4b51-96d5-3777282223c2",
+  "name": "The Old Blue Last",
+  "city": "London",
+  "country": "United Kingdom",
+  "url": "https://www.theoldbluelast.com/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "4746f4ba-b022-4cc5-bd4d-109893af189a",
+  "name": "Zenith, die Kulturhalle",
+  "city": "Munich",
+  "country": "Germany",
+  "url": "https://muenchen.motorworld.de/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "52316854-352b-4ccc-b646-bd8847160ed0",
+  "name": "Ambassador Theatre",
+  "city": "Dublin",
+  "country": "Ireland",
+  "url": "https://www.ambassadortheater.com/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "0b0e4cb5-e262-4387-af4f-bce0c56c8b51",
+  "name": "Alte Oper",
+  "city": "Erfurt",
+  "country": "Germany",
+  "url": "https://alte-oper-erfurt.de/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "81c5d7a8-d3b7-465f-95d7-7cf41b85ba6e",
+  "name": "Taupo Amphitheatre & Riverside Park",
+  "city": "Taupo",
+  "country": "New Zealand",
+  "url": "https://www.lovetaupo.com/en/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "89517bc6-4b52-4849-ba06-ea79e6f942be",
+  "name": "The Auditorium",
+  "city": "Thunder Bay",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "db02fdfe-7fc0-4fff-b0c3-b9bccd3dd51a",
+  "name": "A2 Centrum Koncertowe",
+  "city": "Wrocław",
+  "country": "Poland",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "f7649c15-7775-4a3f-9152-99ab67faf42c",
+  "name": "Palladium",
+  "city": "Warszawa",
+  "country": "Poland",
+  "url": "https://palladium.pl/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "255c869c-1e4c-41d4-a486-49d4d6910f37",
+  "name": "BAL CHAVAUX",
+  "city": "Montreuil",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "6e9533ad-fdf6-4bc2-8fbc-c69ed4ffa491",
+  "name": "The Garage",
+  "city": "Glasgow",
+  "country": "United Kingdom",
+  "url": "https://garageglasgow.co.uk/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "f07c79ab-6fd9-44d4-a70f-5526befcbeca",
+  "name": "Aisle 5",
+  "city": "Atlanta",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "1725125d-678d-42ae-9ca8-15b108da98ec",
+  "name": "The Lanes",
+  "city": "Bristol",
+  "country": "United Kingdom",
+  "url": "https://www.thelanesbristol.com/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "4c67dbd1-7ef6-44d3-b7c3-93ad3d90db94",
+  "name": "X-TRA",
+  "city": "Zürich",
+  "country": "Switzerland",
+  "url": "https://x-tra.ch/en/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "7da5d6fc-c9f6-44c5-ba83-917a430d143b",
+  "name": "Klub B17",
+  "city": "Poznań",
+  "country": "Poland",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "8c539a2c-e6b5-466c-af87-e6fb34538405",
+  "name": "Paradise Rock Club presented by Citizens",
+  "city": "Boston",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "c57b49a8-1351-44c9-851e-5a519fb4ec9c",
+  "name": "Static Age Records",
+  "city": "Asheville",
+  "country": "USA",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "1811da1c-eace-4706-b5fc-83b30933eda4",
+  "name": "Revi Live",
+  "city": "Madrid",
+  "country": "Spain",
+  "url": "https://revilive.com/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "4d4c9e20-8ab1-46d9-b132-89e106d084f4",
+  "name": "THEATRE GALLI",
+  "city": "Sanary Sur Mer",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "59494b58-109b-41c7-99bf-b7afa847de8f",
+  "name": "Amon Solar",
+  "city": "San Jose",
+  "country": "Costa Rica",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "5c0df10d-0fee-4670-80bd-6ee10c03329d",
+  "name": "Flucc Wanne",
+  "city": "Vienna",
+  "country": "Austria",
+  "url": "https://flucc.at/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "7bafc289-8d31-4ff0-831c-f1f2178e0526",
+  "name": "Centrum Koncertowe A2",
+  "city": "Wrocław",
+  "country": "Poland",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "a9e9c619-4d59-4fd4-8487-cd720cc6c49c",
+  "name": "Boćarski dom",
+  "city": "Zagreb",
+  "country": "Croatia",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "01388795-1df0-46b8-83f7-36efdb63f7b4",
+  "name": "La Mécanique Ondulatoire",
+  "city": "Paris",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "0eae18e6-f533-45c1-ab0d-39a6c1f6579a",
+  "name": "Arizona Financial Theatre",
+  "city": "Phoenix",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "16d06632-ad55-484a-8533-3558d860f962",
+  "name": "La Gespe",
+  "city": "Tarbes",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "1cc04131-c3d2-4df3-8c5a-918a2c320f3f",
+  "name": "Colos-Saal",
+  "city": "Aschaffenburg",
+  "country": "Germany",
+  "url": "https://colos-saal.de/startseite.html",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "47220632-b020-44d4-b8c7-ea621da9a70b",
+  "name": "Electric Studios",
+  "city": "Sheffield",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "97d38490-aadf-486f-be33-65c3f57a3fa7",
+  "name": "Hafenklang",
+  "city": "Hamburg",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "ca65e9bc-e431-43b2-8a45-3a22459e220b",
+  "name": "Exchange LA",
+  "city": "Los Angeles (LA)",
+  "country": "Canada",
+  "url": "https://exchangela.com/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "d5394070-99ea-4e9d-b41f-95157e0a159e",
+  "name": "Fléda Club",
+  "city": "Brno",
+  "country": "Czechia",
+  "url": "https://www.fleda.cz/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "dbb4e4c2-3e31-4f23-a412-dbe596260899",
+  "name": "Probonio Arena",
+  "city": "Kassel",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "e1cbf48c-29d9-4948-8738-08ed9c415e71",
+  "name": "Le Studio TD",
+  "city": "Montreal",
+  "country": "Canada",
+  "url": "https://studiotd.com/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "1f44f10b-a0e2-4efb-a711-126ffff53788",
+  "name": "Lourdes Music Hall",
+  "city": "Bogota",
+  "country": "Colombia",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "406dc7c3-992a-40fb-a534-0e4fc44c2467",
+  "name": "La Source",
+  "city": "Brussels",
+  "country": "Belgium",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "8720a3cc-7b62-4ef7-a6e6-9401fa2a8cc4",
+  "name": "Victoire 2",
+  "city": "St Jean De Vedas",
+  "country": "France",
+  "url": "https://www.victoire2.com/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "8c2a3431-78a1-45c5-bfbf-05ee218b90df",
+  "name": "Klub 20/44",
+  "city": "Belgrade",
+  "country": "Serbia",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "a018de0c-bd3a-450f-b8a3-f7ccbccaf631",
+  "name": "The Bronson",
+  "city": "Ottawa",
+  "country": "Canada",
+  "url": "https://bronsoncentre.ca/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "c2d400b4-206a-48b6-aaee-8c4a19eaf361",
+  "name": "La Marbrerie",
+  "city": "Paris",
+  "country": "France",
+  "url": "https://lamarbrerie.fr/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "ce5fe8ef-d7f1-4dce-a729-0e90aa8a38ff",
+  "name": "Stage",
+  "city": "Umeå",
+  "country": "Sweden",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "d2dd0fde-718e-4570-9ee3-13c35d6d4619",
+  "name": "SaSaZu",
+  "city": "Praha",
+  "country": "Czechia",
+  "url": "https://www.sasazu.com/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "d2ef5abe-bb2d-49bd-ade2-e9b7a23a1c0e",
+  "name": "House of Blues Las Vegas",
+  "city": "Las Vegas",
+  "country": "USA",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "de4c2592-9ded-4f8d-aab5-05bc7d5e45e0",
+  "name": "Gaswerk",
+  "city": "Winterthur",
+  "country": "Switzerland",
+  "url": "https://www.gaswerk.ch/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "f4d7d9a8-c139-4b32-b9f2-126169cd294f",
+  "name": "Heartbreakers",
+  "city": "Southampton",
+  "country": "United Kingdom",
+  "url": "https://www.heartbreakersmidtown.com/",
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "45a89a9a-9f3b-4514-94c8-3acedfe179db",
+  "name": "Le Dodu",
+  "city": "Marseille",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "4a7c20b0-2849-41fe-a314-8ad9dfaabda9",
+  "name": "The Wiltern",
+  "city": "Los Angeles",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-09T14:59:01.209237+00:00"
  }
 ]
