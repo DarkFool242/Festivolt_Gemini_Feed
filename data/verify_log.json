@@ -1,0 +1,66 @@
+[
+ {
+  "run_id": "gh-20261209-101727",
+  "date": "2026-12-09",
+  "started_at": "2026-12-09T10:17:27.045586+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 1911.5,
+  "checked_count": 164,
+  "verified_count": 89,
+  "resolved_free": 47,
+  "resolved_gemini": 24,
+  "still_null": 64,
+  "error_count": 1,
+  "breakdown": {
+   "google_news": {
+    "checked": 120,
+    "verified": 120
+   },
+   "venues": {
+    "checked": 60,
+    "verified": 29,
+    "free": 13,
+    "gemini": 16
+   },
+   "artists": {
+    "checked": 75,
+    "verified": 42,
+    "free": 34,
+    "gemini": 8
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "queued_gigs": {
+    "checked": 1,
+    "verified": 0
+   }
+  },
+  "highlights": [
+   "Art Bar → https://www.downtowngrand.com/art-bar (musicbrainz_free)",
+   "Black Cat Bar → https://www.blackcatdc.com/ (musicbrainz_free)",
+   "Trefoldighetskirken → https://www.kirken.no/nb-NO/fellesrad/kirkeneioslo/menigheter/trefoldighetskirken/ (wikidata_free)",
+   "CASINO BARRIERE BORDEAUX → https://www.casinosbarriere.com/toulouse (musicbrainz_free)",
+   "Traffic → https://akihirosuema.wixsite.com/traffic-tokyo (musicbrainz_free)",
+   "NNHMN → https://nnhmn.com/ (wikidata_free)",
+   "Zenith → https://zeniththegame.com/en/maineng/ (wikidata_free)",
+   "SALLE PLEYEL → https://www.sallepleyel.com/ (wikidata_free)",
+   "Mojo Club → https://www.mojo.de/ (wikidata_free)",
+   "O2 Academy Oxford → https://www.academymusicgroup.com/o2academyoxford (wikidata_free)",
+   "O2 arena → https://www.theo2.co.uk/ (wikidata_free)",
+   "Wunderino Arena → https://www.merkur-ostseehalle.de/home (wikidata_free)",
+   "Razzmatazz → https://www.salarazzmatazz.com/ (musicbrainz_free)",
+   "McChuills → https://www.mcchuillsbar.com (gemini+http)",
+   "Le Chinois → https://lechinois.fr/ (gemini+http)",
+   "SALLE LA GRANDE OURSE → https://lagrandeourse.fr/ (gemini+http)",
+   "Hydrozagadka → https://hydrozagadka.pl/ (gemini+http)",
+   "CC Matienzo Nuevo → https://ccmatienzo.com.ar/ (gemini+http)",
+   "Le Club DIX30 → https://www.leclubdix30.com/ (gemini+http)",
+   "NOS Events Center → https://nosevents.com/ (gemini+http)"
+  ]
+ }
+]

@@ -88,7 +88,8 @@
   "name": "Art Bar",
   "city": "Brno",
   "country": "Czechia",
-  "url": "unknown"
+  "url": "https://www.downtowngrand.com/art-bar",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "05a00b40-b8a0-40dd-b84c-fda8af9633b6",
@@ -137,21 +138,24 @@
   "name": "Zappa Barka",
   "city": "Belgrade",
   "country": "Serbia",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "78c7c541-0b9a-4c90-b494-a5cf2684b637",
   "name": "180g café - disquaire",
   "city": "Montréal",
   "country": "Canada",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "26f08778-b35c-41fb-9960-2572310ff898",
   "name": "DUST",
   "city": "Brighton",
   "country": "United Kingdom",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "71675014-d51c-4402-9ed4-fb6d86c08666",
@@ -165,7 +169,8 @@
   "name": "McChuills",
   "city": "Glasgow",
   "country": "United Kingdom",
-  "url": "unknown"
+  "url": "https://www.mcchuillsbar.com",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "8b5b99d9-e940-4c9b-b67a-63b4e0538a32",
@@ -186,7 +191,8 @@
   "name": "Theatre Le Poche",
   "city": "Bethune",
   "country": "France",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "f7533b03-12d9-4b2c-9e6d-22085e258e84",
@@ -228,7 +234,8 @@
   "name": "Le Chinois",
   "city": "Montreuil",
   "country": "France",
-  "url": "unknown"
+  "url": "https://lechinois.fr/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "ac11c8a4-e47e-4749-9999-a744ba36c6ed",
@@ -263,14 +270,16 @@
   "name": "Sniffin' Glue",
   "city": "Vienna",
   "country": "Austria",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "b5bcc7b0-092f-4dcb-a647-dfdd68b8a666",
   "name": "The Pit, Loud Music Bar",
   "city": "Sofia",
   "country": "Bulgaria",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "5b9c1680-69e4-441e-89ec-8b10e82fbf7f",
@@ -284,7 +293,8 @@
   "name": "Klub MECHanik",
   "city": "Warszawa",
   "country": "Poland",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "77605c28-fcbb-4e1d-8f44-e7877025e534",
@@ -312,14 +322,16 @@
   "name": "The Adrian Flux Waterfront",
   "city": "Norwich",
   "country": "United Kingdom",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "f5a3abc1-20c4-4a58-ba0c-1ca0251c42e1",
   "name": "Marquis",
   "city": "Denver",
   "country": "United States",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "34949ea2-3c44-4520-b942-2cc5d78d5ce8",
@@ -368,7 +380,8 @@
   "name": "Chmury",
   "city": "Warsaw",
   "country": "Poland",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "c6ffde9a-df64-43ad-9e1c-f8ff24e9810e",
@@ -466,7 +479,8 @@
   "name": "Machito live club",
   "city": "Torino",
   "country": "Italy",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "90267caf-c7b7-4ba3-bc1b-1e3d4ab03fa7",
@@ -480,7 +494,8 @@
   "name": "House of Blues Myrtle Beach",
   "city": "North Myrtle Beach",
   "country": "United States",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "7ae83924-bae2-4048-b1ad-042c7607ea7d",
@@ -501,7 +516,8 @@
   "name": "Primm Valley Event Center",
   "city": "Primm",
   "country": "United States",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "94318c95-3291-4132-b103-e56dd3a4c020",
@@ -515,7 +531,8 @@
   "name": "SALLE LA GRANDE OURSE",
   "city": "St Agathon",
   "country": "France",
-  "url": "unknown"
+  "url": "https://lagrandeourse.fr/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "579edf18-1cd7-4a8e-86e2-20244e15438d",
@@ -620,7 +637,8 @@
   "name": "Isar Philharmonic",
   "city": "Munich",
   "country": "Germany",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "422d07e5-cec0-44e6-b4f2-0610314c023b",
@@ -886,7 +904,8 @@
   "name": "Altes Krematorium",
   "city": "Zürich",
   "country": "Switzerland",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "76f595d7-c11b-46eb-a2c5-3d765a9d3206",
@@ -935,7 +954,8 @@
   "name": "Hydrozagadka",
   "city": "Warszawa",
   "country": "Poland",
-  "url": "unknown"
+  "url": "https://hydrozagadka.pl/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "bbaf5f73-3d63-4ec1-9f12-40e81944b5ff",
@@ -963,7 +983,8 @@
   "name": "ILION plus",
   "city": "Athens",
   "country": "Greece",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "a79a484a-003a-4ebf-a261-04fc6e491c78",
@@ -1054,7 +1075,8 @@
   "name": "Le Club DIX30",
   "city": "Brossard",
   "country": "Canada",
-  "url": "unknown"
+  "url": "https://www.leclubdix30.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "42143f3f-b568-4af8-9641-7f8241b51cf8",
@@ -1075,7 +1097,8 @@
   "name": "CC Matienzo Nuevo",
   "city": "Buenos Aires",
   "country": "Argentina",
-  "url": "unknown"
+  "url": "https://ccmatienzo.com.ar/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "a2a2303c-2a88-4963-b66c-7d6ea8fcab3f",
@@ -1096,7 +1119,8 @@
   "name": "Trefoldighetskirken",
   "city": "Oslo",
   "country": "Norway",
-  "url": "unknown"
+  "url": "https://www.kirken.no/nb-NO/fellesrad/kirkeneioslo/menigheter/trefoldighetskirken/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "d03351a5-939d-4c4b-a6ca-bfb771bf4b04",
@@ -1257,14 +1281,16 @@
   "name": "NEXT LIVE DATE: DARK SCENE",
   "city": "London",
   "country": "United Kingdom",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "123430d0-c7dc-40a1-afa0-621d5fa09dc4",
   "name": "West Princes Street Gardens",
   "city": "Edinburgh",
   "country": "United Kingdom",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "cb0d8066-263d-46b6-ae5f-c7c8fd0da4d3",
@@ -1285,7 +1311,8 @@
   "name": "The Domain",
   "city": "Sydney",
   "country": "Australia",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "27974e8f-c835-4305-97c4-05f0dd543b9f",
@@ -1299,7 +1326,8 @@
   "name": "Pier 48",
   "city": "San Francisco",
   "country": "United States",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "31cbcfb1-8b60-4e06-bc0b-d60d964c2c35",
@@ -1355,7 +1383,8 @@
   "name": "The Rebel Lounge",
   "city": "Phoenix",
   "country": "United States",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "96911830-e02a-43fc-934f-6b7c1c9f74bc",
@@ -1376,7 +1405,8 @@
   "name": "ÖVB - Arena",
   "city": "Bremen",
   "country": "Germany",
-  "url": "unknown"
+  "url": "https://oevb-arena.de/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "f9d2b72b-898f-4f83-be2d-4595b4e11a77",
@@ -1397,7 +1427,8 @@
   "name": "Athens Greece",
   "city": "Temple",
   "country": "United States",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "a1cc0a88-f7bc-4ea5-a750-08c0f5a0e526",
@@ -1425,14 +1456,16 @@
   "name": "Traffic",
   "city": "Rome",
   "country": "Italy",
-  "url": "unknown"
+  "url": "https://akihirosuema.wixsite.com/traffic-tokyo",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "3a15739b-70a0-4582-b377-2d136a58d703",
   "name": "CASINO BARRIERE BORDEAUX",
   "city": "Bordeaux",
   "country": "France",
-  "url": "unknown"
+  "url": "https://www.casinosbarriere.com/toulouse",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "34679569-95c0-4754-8567-bab319e1f942",
@@ -1460,7 +1493,8 @@
   "name": "NNHMN",
   "city": "London",
   "country": "United Kingdom",
-  "url": "unknown"
+  "url": "https://nnhmn.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "de91dc52-5b2a-4ba1-a1a2-745e0b17e9a3",
@@ -1548,7 +1582,8 @@
   "name": "Zenith",
   "city": "München",
   "country": "Germany",
-  "url": "unknown"
+  "url": "https://zeniththegame.com/en/maineng/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  },
  {
   "id": "a5fd2b7d-2579-4f73-a697-4b7729f967f6",
@@ -2149,5 +2184,205 @@
   "country": "Canada",
   "url": "https://www.clubregent.com",
   "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "id": "35f719a1-31a4-4f8b-9ec9-19b709d03517",
+  "name": "Black Cat Bar",
+  "city": "San Diego",
+  "country": "United States",
+  "url": "https://www.blackcatdc.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "5ace83c5-f818-4f5a-bdfe-e8a571f54466",
+  "name": "SALLE PLEYEL",
+  "city": "Paris",
+  "country": "France",
+  "url": "https://www.sallepleyel.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "8b1e4ce3-728a-4093-8bc5-9dba05e14227",
+  "name": "Mojo Club",
+  "city": "Hamburg",
+  "country": "Germany",
+  "url": "https://www.mojo.de/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "90c6eff6-c8dc-47e2-934a-24c4fbbebcc4",
+  "name": "O2 Academy Oxford",
+  "city": "Oxford",
+  "country": "United Kingdom",
+  "url": "https://www.academymusicgroup.com/o2academyoxford",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "b2b86d43-1590-4edc-93e3-ae7327c14812",
+  "name": "O2 arena",
+  "city": "Praha",
+  "country": "Czechia",
+  "url": "https://www.theo2.co.uk/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "c06c8147-0997-4044-9dc2-48aef5189bd2",
+  "name": "Wunderino Arena",
+  "city": "Kiel",
+  "country": "Germany",
+  "url": "https://www.merkur-ostseehalle.de/home",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "3144cc8d-96c3-4796-bfdf-ac38ab15b5ab",
+  "name": "Razzmatazz",
+  "city": "Barcelona",
+  "country": "Spain",
+  "url": "https://www.salarazzmatazz.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "c18b0215-2a99-45a4-936c-fa8a3d19af05",
+  "name": "The Slipper Clutch",
+  "city": "Los Angeles",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "68a81e9a-fd9a-48b4-a5db-7b14614d113d",
+  "name": "NOS Events Center",
+  "city": "San Bernardino",
+  "country": "United States",
+  "url": "https://nosevents.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "8316f534-5113-41fd-84f0-bc77c02b709a",
+  "name": "The Show - Agua Caliente Casino",
+  "city": "Rancho Mirage",
+  "country": "United States",
+  "url": "https://www.aguacalientecasinos.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "05481c0d-fc07-41c0-8e1a-594f8f71452b",
+  "name": "Churchill's Pub",
+  "city": "Miami",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "41aa0e4b-da97-4b19-b395-519f2a021082",
+  "name": "The Starlite Room - Temple",
+  "city": "Edmonton",
+  "country": "Canada",
+  "url": "https://www.starliteroom.ca/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "15662081-e50e-42d7-ae3b-dc7e483f04a3",
+  "name": "Le Rock'Sane",
+  "city": "Bergerac",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "21ba49c5-712e-4863-9e69-1b6ef0fb15ba",
+  "name": "Music Hall, Dundee",
+  "city": "Dundee",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "28f0523a-9af4-4726-bc9a-d8345e6a337b",
+  "name": "Three Parks Outdoor Arena",
+  "city": "Wanaka",
+  "country": "New Zealand",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "30fcb7cd-ea96-4ca1-bc5a-a5138dfecf8d",
+  "name": "muziekclub N9",
+  "city": "Eeklo",
+  "country": "Belgium",
+  "url": "https://n9.be/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "35fa4254-f285-4a9c-923b-9e05cabc489e",
+  "name": "Arena Næstved",
+  "city": "Næstved",
+  "country": "Denmark",
+  "url": "https://arenanaestved.dk/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "3fb6c32d-2d32-456b-a79d-d86ae202cde0",
+  "name": "Circolo Arci Bellezza",
+  "city": "Milano",
+  "country": "Italy",
+  "url": "https://arcibellezza.it/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "5fa138eb-80e8-4825-be89-5617f3424590",
+  "name": "Destination Dalby",
+  "city": "Dalby",
+  "country": "Sverige",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "7c967583-6bb7-4efc-857f-a512a7936ef6",
+  "name": "The Beacham",
+  "city": "Orlando",
+  "country": "United States",
+  "url": "https://www.thebeacham.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "88c5010a-fe6e-4d99-acc7-fce0012d424d",
+  "name": "Harderwijk",
+  "city": "Estrado",
+  "country": "Netherlands",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "9177cfbb-bf18-4a80-8a89-df19ec817bfe",
+  "name": "Auditorio - Roig Arena",
+  "city": "Valencia",
+  "country": "Spain",
+  "url": "https://www.roigarena.com/es/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "99469ce9-daf1-4421-a421-1e85009ea4a3",
+  "name": "Torn1",
+  "city": "Linköping",
+  "country": "Sweden",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "c54ea09d-aa3e-4dea-a15e-f906c7f00338",
+  "name": "MIR",
+  "city": "Oslo",
+  "country": "Norway",
+  "url": "https://www.mir.no/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "id": "feba77cb-3d4f-41a5-a110-f3eb17648a2a",
+  "name": "The Church Nightclub",
+  "city": "Denver",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  }
 ]

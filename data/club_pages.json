@@ -106,5 +106,113 @@
   "url": "https://www.facebook.com/KlubKonsulat",
   "asked_at": "2026-12-08T11:32:34.988967+00:00",
   "_asked_for": "club:Hamburg:Germany"
+ },
+ {
+  "_asked_for": "club:Dublin:Ireland",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "_asked_for": "club:Leipzig:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "name": "Darkflower",
+  "city": "Leipzig",
+  "country": "Germany",
+  "url": "https://www.darkflower.de",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "club:Leipzig:Germany"
+ },
+ {
+  "name": "Moritzbastei",
+  "city": "Leipzig",
+  "country": "Germany",
+  "url": "https://www.moritzbastei.de",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "club:Leipzig:Germany"
+ },
+ {
+  "name": "Täubchenthal",
+  "city": "Leipzig",
+  "country": "Germany",
+  "url": "https://www.taeubchenthal.com",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "club:Leipzig:Germany"
+ },
+ {
+  "name": "Werk 2",
+  "city": "Leipzig",
+  "country": "Germany",
+  "url": "https://www.werk-2.de",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "club:Leipzig:Germany"
+ },
+ {
+  "_asked_for": "club:Köln:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "name": "Blue Shell (Various Events)",
+  "city": "Köln",
+  "country": "Germany",
+  "url": "https://blue-shell.de",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "club:Köln:Germany"
+ },
+ {
+  "_asked_for": "club:Birmingham:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "_asked_for": "club:Dresden:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "name": "Scheune",
+  "city": "Dresden",
+  "country": "Germany",
+  "url": "https://www.scheune.org",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "club:Dresden:Germany"
+ },
+ {
+  "name": "Objekt klein a",
+  "city": "Dresden",
+  "country": "Germany",
+  "url": "https://www.objektkleina.com",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "club:Dresden:Germany"
+ },
+ {
+  "name": "Groovestation",
+  "city": "Dresden",
+  "country": "Germany",
+  "url": "https://www.groovestation.de",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "club:Dresden:Germany"
+ },
+ {
+  "_asked_for": "club:Hannover:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "name": "Gothic Night at Subkultur",
+  "city": "Hannover",
+  "country": "Germany",
+  "url": "https://www.subkultur-hannover.de",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "club:Hannover:Germany"
  }
 ]

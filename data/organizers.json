@@ -50,5 +50,89 @@
   "url": "https://prophecy.de",
   "asked_at": "2026-12-08T11:32:34.988967+00:00",
   "_asked_for": "org::Germany"
+ },
+ {
+  "_asked_for": "org::United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "name": "Metropolis Records",
+  "city": "Philadelphia",
+  "country": "United States",
+  "url": "https://www.metropolis-records.com",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "org::United States"
+ },
+ {
+  "name": "Cleopatra Records",
+  "city": "Los Angeles",
+  "country": "United States",
+  "url": "https://cleorecs.com",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "org::United States"
+ },
+ {
+  "name": "Cold Transmission Music",
+  "city": "",
+  "country": "United States",
+  "url": "https://coldtransmission.com",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "org::United States"
+ },
+ {
+  "name": "Das Bunker",
+  "city": "Los Angeles",
+  "country": "United States",
+  "url": "https://dasbunker.org",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "org::United States"
+ },
+ {
+  "name": "Brutal Resonance",
+  "city": "",
+  "country": "United States",
+  "url": "https://brutalresonance.com",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "org::United States"
+ },
+ {
+  "name": "Negative Gain Productions",
+  "city": "Chicago",
+  "country": "United States",
+  "url": "https://negativegain.com",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "org::United States"
+ },
+ {
+  "_asked_for": "org::France",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "name": "Garmonbozia Inc.",
+  "city": "Rennes",
+  "country": "France",
+  "url": "https://www.garmonbozia-inc.com",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "org::France"
+ },
+ {
+  "name": "Base Productions",
+  "city": "Paris",
+  "country": "France",
+  "url": "https://www.base-productions.com",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "org::France"
+ },
+ {
+  "name": "Alternative Live",
+  "city": "Paris",
+  "country": "France",
+  "url": "https://www.alternativelive.com",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00",
+  "_asked_for": "org::France"
  }
 ]

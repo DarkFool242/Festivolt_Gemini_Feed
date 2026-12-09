@@ -278,5 +278,530 @@
   "country": "DE",
   "url": "https://www.blutengel.de",
   "asked_at": "2026-12-08T11:32:34.988967+00:00"
+ },
+ {
+  "slug": "blue-october",
+  "name": "Blue October",
+  "country": null,
+  "url": "https://www.blueoctober.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "gorillaz",
+  "name": "Gorillaz",
+  "country": "GB",
+  "url": "https://gorillaz.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "interpol",
+  "name": "Interpol",
+  "country": "US",
+  "url": "https://www.interpolnyc.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "men-without-hats",
+  "name": "Men Without Hats",
+  "country": "CA",
+  "url": "https://www.safetydance.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "sigrid",
+  "name": "Sigrid",
+  "country": "Norway",
+  "url": "https://www.thisissigrid.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "abc",
+  "name": "ABC",
+  "country": "GB",
+  "url": "https://abc.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "artemas",
+  "name": "Artemas",
+  "country": "GB",
+  "url": "https://www.artemas.uk/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "atreyu",
+  "name": "Atreyu",
+  "country": "United States",
+  "url": "https://www.atreyurock.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "combichrist",
+  "name": "Combichrist",
+  "country": "US",
+  "url": "https://combichristchurch.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "culture-club",
+  "name": "Culture Club",
+  "country": "United Kingdom",
+  "url": "http://www.culture-club.co.uk/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "die-wilde-jagd",
+  "name": "Die Wilde Jagd",
+  "country": "DE",
+  "url": "https://diewildejagd.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "in-extremo",
+  "name": "In Extremo",
+  "country": "Germany",
+  "url": "https://www.inextremo.de/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "ministry",
+  "name": "MINISTRY",
+  "country": "US",
+  "url": "https://ministryband.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "pig",
+  "name": "Pig",
+  "country": "United Kingdom",
+  "url": "https://pigindustries.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "aly-och-aj",
+  "name": "Aly & AJ",
+  "country": "United States",
+  "url": "https://alyandaj.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "art-fact",
+  "name": "Art Fact",
+  "country": "SE",
+  "url": "https://www.artfact.se/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "closterkeller",
+  "name": "Closterkeller",
+  "country": "PL",
+  "url": "http://www.closterkeller.pl/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "lindsey-stirling",
+  "name": "Lindsey Stirling",
+  "country": "US",
+  "url": "https://www.lindseystirling.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "manntra",
+  "name": "Manntra",
+  "country": "HR",
+  "url": "https://manntra.hr/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "orgy",
+  "name": "Orgy",
+  "country": "United States",
+  "url": "https://orgymusic.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "perturbator",
+  "name": "Perturbator",
+  "country": "FR",
+  "url": "https://perturbator.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "rick-springfield",
+  "name": "Rick Springfield",
+  "country": "AU",
+  "url": "https://rickspringfield.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "she-wants-revenge",
+  "name": "She Wants Revenge",
+  "country": "United States",
+  "url": "https://www.shewantsrevenge.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "tahiti-80",
+  "name": "Tahiti 80",
+  "country": "FR",
+  "url": "http://www.tahiti80.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "the-birthday-massacre",
+  "name": "The Birthday Massacre",
+  "country": "CA",
+  "url": "https://thebirthdaymassacre.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "thief",
+  "name": "Thief",
+  "country": "GB",
+  "url": "https://thiefvr.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "thievery-corporation",
+  "name": "Thievery Corporation",
+  "country": "US",
+  "url": "https://thieverycorporation.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "deathboy",
+  "name": "DeathBoy",
+  "country": null,
+  "url": "https://www.deathboy.co.uk/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "eisfabrik",
+  "name": "Eisfabrik",
+  "country": "DE",
+  "url": "https://www.eismusik.de/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "fat-dog",
+  "name": "Fat Dog",
+  "country": "United Kingdom",
+  "url": "https://fatdogfatdogfatdog.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "lcd-soundsystem",
+  "name": "LCD SOUNDSYSTEM",
+  "country": "United States",
+  "url": "https://lcdsoundsystem.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "priest",
+  "name": "Priest",
+  "country": "Sweden",
+  "url": "https://www.judaspriest.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "starship",
+  "name": "Starship",
+  "country": "United States",
+  "url": "https://www.starshipcontrol.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "unto-others",
+  "name": "Unto Others",
+  "country": "United States",
+  "url": "https://www.untoothers.net/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "hey-colossus",
+  "name": "Hey Colossus",
+  "country": "GB",
+  "url": "https://heycolossusband.wordpress.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "tania-cassette",
+  "name": "Tania Cassette",
+  "country": "US",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "trevor-horn",
+  "name": "Trevor Horn",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "gwendoline",
+  "name": "Gwendoline",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "shadowplay-theatre",
+  "name": "Shadowplay Theatre",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "the-black-queen",
+  "name": "The Black Queen",
+  "country": "US",
+  "url": "https://www.theblackqueen.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "tina-sandwich",
+  "name": "Tina Sandwich",
+  "country": "GB",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "antibody",
+  "name": "Antibody",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "caifanes",
+  "name": "Caifanes",
+  "country": "MX",
+  "url": "https://caifanes.com.mx/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "cyborg-projekt-x",
+  "name": "Cyborg Projekt X",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "desinteresse",
+  "name": "Desinteresse",
+  "country": "NL",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "frustration",
+  "name": "Frustration",
+  "country": "FR",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "krampuse-certi-ze-severus",
+  "name": "Krampuse Certi Ze Severus",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "master-boot-record",
+  "name": "MASTER BOOT RECORD",
+  "country": "IT",
+  "url": "https://mbrserver.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "oberer-totpunkt",
+  "name": "Oberer Totpunkt",
+  "country": "DE",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "pain-behavior",
+  "name": "Pain Behavior",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "patriarchy",
+  "name": "Patriarchy",
+  "country": "United States",
+  "url": "https://patriarchy.band/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "rj-pasin",
+  "name": "RJ Pasin",
+  "country": "US",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "subway-to-sally",
+  "name": "Subway To Sally",
+  "country": "DE",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "twin-noir",
+  "name": "Twin Noir",
+  "country": "DE",
+  "url": "https://www.twinnoir.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "winter",
+  "name": "Winter",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "a-a-williams",
+  "name": "A.A. Williams",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "black-nail-cabaret",
+  "name": "Black Nail Cabaret",
+  "country": "HU",
+  "url": "https://blacknailcabaret.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "china-crisis",
+  "name": "China Crisis",
+  "country": "GB",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "destroy-me-again",
+  "name": "Destroy Me Again",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "gold",
+  "name": "Gold",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "in-strict-confidence",
+  "name": "In Strict Confidence",
+  "country": "DE",
+  "url": "https://www.instrictconfidence.com/",
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "ivardensphere",
+  "name": "iVardensphere",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "killus",
+  "name": "Killus",
+  "country": "ES",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "kyd-barrett",
+  "name": "Kyd Barrett",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "malefixio",
+  "name": "Malefixio",
+  "country": "Spain",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "masquerade",
+  "name": "Masquerade",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "matt-hart",
+  "name": "Matt Hart",
+  "country": "GB",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "orange-sector",
+  "name": "Orange Sector",
+  "country": "DE",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "perkele",
+  "name": "Perkele",
+  "country": "Finland",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "reaper",
+  "name": "Reaper",
+  "country": "DE",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "s-p-o-c-k",
+  "name": "S.P.O.C.K",
+  "country": "SE",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "statiqbloom",
+  "name": "Statiqbloom",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "the-creeping-terrors",
+  "name": "The Creeping Terrors",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "trsh",
+  "name": "TRSH",
+  "country": "US",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+ },
+ {
+  "slug": "friends",
+  "name": "Friends",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-09T10:17:27.045586+00:00"
  }
 ]
