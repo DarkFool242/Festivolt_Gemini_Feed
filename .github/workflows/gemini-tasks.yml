@@ -1,11 +1,9 @@
-name: Festivolts questions for Gemini
+name: Festivolts verifiering & frågor
 
-# Owner 2026-12-08: Festivolts hands over its questions once a day (venues, bands and festivals without a website,
-# scene clubs per town, booking agencies per country, Google News links); this job answers them and saves the
-# answers in data/, where Festivolts checks every address before using it.
 on:
   schedule:
-    - cron: "17 4 * * *"
+    - cron: "43 21 * * *"
+    - cron: "19 6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -30,18 +28,20 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Ask Gemini
+      - name: Run verification engine & Gemini tasks
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FESTIVOLTS_TASKS_SECRET: ${{ secrets.FESTIVOLTS_TASKS_SECRET }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-lite' }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
         run: python scripts/gemini_tasks.py
 
-      - name: Commit and push answers
+      - name: Commit and push updated data & verify_log.json
         run: |
           git config user.name "DarkSceneBot"
           git config user.email "bot@users.noreply.github.com"
           git add data/
           git diff --staged --quiet && exit 0
-          git commit -m "Gemini answers for Festivolts"
+          git commit -m "Auto-verify sites, gigs and update verify_log.json"
           git pull --rebase
           git push
