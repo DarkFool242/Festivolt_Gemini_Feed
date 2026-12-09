@@ -1,6 +1,583 @@
 {
-  "updated_at": "2026-12-08T14:14:32.419119+00:00",
+  "updated_at": "2026-12-09T08:58:27.033160+00:00",
   "sources": [
+    {
+      "id": "8e83651993103372",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "band",
+      "name": "U2",
+      "genres": [
+        "post-punk"
+      ],
+      "city": "",
+      "country": "Ireland",
+      "url": "https://www.u2.com/",
+      "tour_url": "https://www.u2.com/pages/tours",
+      "discovered_from": "MusicBrainz (post-punk)",
+      "notes": "Aktivt band inom post-punk"
+    },
+    {
+      "id": "4c5aa89b9afcbda5",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Täubchental",
+      "genres": [
+        "80er",
+        "depeche mode"
+      ],
+      "city": "Leipzig",
+      "country": "Germany",
+      "url": "https://www.taeubchenthal.com/",
+      "tour_url": "https://www.taeubchenthal.com/programm/leipzig-xxl-dezember-2026",
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Synth/Depeche Mode events"
+    },
+    {
+      "id": "8687273c65aa8f26",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Tommyhaus",
+      "genres": [
+        "coldwave",
+        "minimal",
+        "new wave",
+        "post-punk"
+      ],
+      "city": "Berlin",
+      "country": "Germany",
+      "url": "https://www.tommyhaus.org/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Flower of Romance party"
+    },
+    {
+      "id": "aae7b65abb3c8ec0",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "band",
+      "name": "They Might Be Giants",
+      "genres": [
+        "post-punk"
+      ],
+      "city": "",
+      "country": "United States",
+      "url": "http://www.tmbg.com/",
+      "tour_url": "http://www.tmbg.com/shows",
+      "discovered_from": "MusicBrainz (post-punk)",
+      "notes": "Aktivt band inom post-punk"
+    },
+    {
+      "id": "48ba52cf34542e65",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "band",
+      "name": "The Smashing Pumpkins",
+      "genres": [
+        "industrial"
+      ],
+      "city": "",
+      "country": "United States",
+      "url": "https://www.smashingpumpkins.com/",
+      "tour_url": "https://www.smashingpumpkins.com/#tour",
+      "discovered_from": "MusicBrainz (industrial)",
+      "notes": "Aktivt band inom industrial"
+    },
+    {
+      "id": "c62407f6411df226",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Tanzcafé Ilses Erika",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "ebm",
+        "gothic",
+        "industrial",
+        "minimal",
+        "post-punk",
+        "synthpop",
+        "synthwave"
+      ],
+      "city": "Leipzig",
+      "country": "Germany",
+      "url": "http://www.ilseserika.de/termine-63.html",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Dark Ilse & Terror Dance parties"
+    },
+    {
+      "id": "539ae50aefd9e601",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "TV-Club",
+      "genres": [
+        "ebm",
+        "elektro",
+        "indie",
+        "synthpop"
+      ],
+      "city": "Leipzig",
+      "country": "Germany",
+      "url": "https://www.tv-club-leipzig.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "DJ-klubb (EBM/Electro/Synthpop)"
+    },
+    {
+      "id": "f7f87dbf7fb5ffb5",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Strasse E",
+      "genres": [
+        "80er",
+        "darkwave",
+        "depeche mode",
+        "ebm",
+        "gothic",
+        "industrial",
+        "neofolk"
+      ],
+      "city": "Dresden",
+      "country": "Germany",
+      "url": "http://www.strasse-e.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "DJ-klubb (EBM/Goth/Industrial)"
+    },
+    {
+      "id": "cfe7a8e58cb720ae",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Slaughterhouse",
+      "genres": [
+        "80er",
+        "coldwave",
+        "gothic",
+        "indie",
+        "post-punk",
+        "synthpop",
+        "wave"
+      ],
+      "city": "Berlin",
+      "country": "Germany",
+      "url": "https://slaughterhouse-berlin.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Factory party"
+    },
+    {
+      "id": "1c556c4a91e39d62",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "band",
+      "name": "Simple Minds",
+      "genres": [
+        "post-punk"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "https://www.simpleminds.com/",
+      "tour_url": "https://www.simpleminds.com/#tour-dates",
+      "discovered_from": "MusicBrainz (post-punk)",
+      "notes": "Aktivt band inom post-punk"
+    },
+    {
+      "id": "149b7a2fc54ad900",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Silverwings",
+      "genres": [
+        "80er",
+        "darkwave",
+        "ebm",
+        "futurepop",
+        "new wave",
+        "post-punk",
+        "synthpop"
+      ],
+      "city": "Berlin",
+      "country": "Germany",
+      "url": "http://silverwings.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Linientreu & Transition parties"
+    },
+    {
+      "id": "5fa426f3f09ac88d",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Seven Club",
+      "genres": [
+        "80er",
+        "darkwave",
+        "elektro",
+        "futurepop",
+        "gothic-rock"
+      ],
+      "city": "Gera",
+      "country": "Germany",
+      "url": "https://www.seven-gera.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Dark Side Night"
+    },
+    {
+      "id": "eee1dd39ab6b42d7",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Sama32",
+      "genres": [
+        "darkwave",
+        "gothic",
+        "wave"
+      ],
+      "city": "Berlin",
+      "country": "Germany",
+      "url": "https://www.sama32.squat.net/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "The Smallest Goth Party Ever"
+    },
+    {
+      "id": "76ef3abbf658efe1",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "band",
+      "name": "Rammstein",
+      "genres": [
+        "industrial"
+      ],
+      "city": "",
+      "country": "Germany",
+      "url": "https://www.rammstein.de/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (industrial)",
+      "notes": "Aktivt band inom industrial"
+    },
+    {
+      "id": "8e8b8883feb934f6",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Privatclub Berlin",
+      "genres": [
+        "80er",
+        "darkwave",
+        "ebm",
+        "futurepop",
+        "gothic-rock",
+        "minimal",
+        "new wave",
+        "post-punk",
+        "synthpop"
+      ],
+      "city": "Berlin",
+      "country": "Germany",
+      "url": "https://privatclub-berlin.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Dance Dance Revolution & Eisbaer-Party"
+    },
+    {
+      "id": "4dee50559d8d3756",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Noch Besser Leben",
+      "genres": [
+        "gothic",
+        "post-punk",
+        "wave"
+      ],
+      "city": "Leipzig",
+      "country": "Germany",
+      "url": "https://www.nochbesserleben.com/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Concerts with dark underground profile"
+    },
+    {
+      "id": "89bdc4d64b6c4be0",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Nil Klub",
+      "genres": [
+        "gothic",
+        "wave"
+      ],
+      "city": "Potsdam",
+      "country": "Germany",
+      "url": "http://nilklub.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Monochrom club"
+    },
+    {
+      "id": "3bd07bb0acdb20c9",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "band",
+      "name": "Nick Cave & the Bad Seeds",
+      "genres": [
+        "post-punk"
+      ],
+      "city": "",
+      "country": "Australia",
+      "url": "https://www.nickcave.com/",
+      "tour_url": "https://www.nickcave.com/tour-dates/",
+      "discovered_from": "MusicBrainz (post-punk)",
+      "notes": "Aktivt band inom post-punk"
+    },
+    {
+      "id": "62a339fd32490aee",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Mühlkeller",
+      "genres": [
+        "elektro",
+        "neofolk",
+        "post-punk",
+        "synthpop",
+        "wave"
+      ],
+      "city": "Leipzig",
+      "country": "Germany",
+      "url": "https://www.muehlstrasse.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Noir Classique & Post-Punk events"
+    },
+    {
+      "id": "b36e9dce29d7e3ab",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "band",
+      "name": "Leæther Strip",
+      "genres": [
+        "industrial"
+      ],
+      "city": "",
+      "country": "Denmark",
+      "url": "https://leaetherstrip.bandcamp.com/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (industrial)",
+      "notes": "Aktivt band inom industrial"
+    },
+    {
+      "id": "d1dabcff2c6366d6",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Kulturfabrik Moabit",
+      "genres": [
+        "80er",
+        "90er",
+        "gothic",
+        "indie",
+        "ndw",
+        "synthpop",
+        "wave"
+      ],
+      "city": "Berlin",
+      "country": "Germany",
+      "url": "http://www.kulturfabrik-moabit.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Factory party"
+    },
+    {
+      "id": "5ced27d8cf09951b",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Kir",
+      "genres": [
+        "elektro",
+        "gothic",
+        "synthpop",
+        "wave"
+      ],
+      "city": "Hamburg",
+      "country": "Germany",
+      "url": "http://kir-hamburg.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Creatures Of The Night"
+    },
+    {
+      "id": "a74f413440a591ba",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "band",
+      "name": "Green Day",
+      "genres": [
+        "post-punk"
+      ],
+      "city": "",
+      "country": "United States",
+      "url": "https://greenday.com/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (post-punk)",
+      "notes": "Aktivt band inom post-punk"
+    },
+    {
+      "id": "79234ab4db810aff",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Ghostline",
+      "genres": [
+        "alternative",
+        "indie"
+      ],
+      "city": "Chemnitz",
+      "country": "Germany",
+      "url": "http://www.suedbahnhofchemnitz.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Alternative Crossing"
+    },
+    {
+      "id": "ba2f60334f606b1b",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "GAG18",
+      "genres": [
+        "80er",
+        "90er",
+        "ebm",
+        "gothic",
+        "indie"
+      ],
+      "city": "Dresden",
+      "country": "Germany",
+      "url": "https://www.gag-18.com/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "DJ-klubb (EBM/Goth)"
+    },
+    {
+      "id": "0028d34553c48227",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "band",
+      "name": "Faith No More",
+      "genres": [
+        "post-punk"
+      ],
+      "city": "",
+      "country": "United States",
+      "url": "https://www.fnm.com/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (post-punk)",
+      "notes": "Aktivt band inom post-punk"
+    },
+    {
+      "id": "92403fb4e3f37ed0",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Elipamanoke",
+      "genres": [
+        "ebm",
+        "wave"
+      ],
+      "city": "Leipzig",
+      "country": "Germany",
+      "url": "https://www.elipamanoke.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "DJ-klubb (EBM/Wave)"
+    },
+    {
+      "id": "f77ce753b9c0cd8d",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Club Kiste e.V.",
+      "genres": [
+        "darkwave",
+        "elektro",
+        "gothic",
+        "post-punk"
+      ],
+      "city": "Greifswald",
+      "country": "Germany",
+      "url": "https://kistehgw.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Dark Theatre"
+    },
+    {
+      "id": "93f427449002cd93",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Cascadas",
+      "genres": [
+        "depeche mode"
+      ],
+      "city": "Hamburg",
+      "country": "Germany",
+      "url": "https://cascadas.club/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Depeche Mode Club Party"
+    },
+    {
+      "id": "b6b658c5701fbf63",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Bärenzwinger",
+      "genres": [
+        "80er",
+        "darkwave",
+        "gothic",
+        "indie"
+      ],
+      "city": "Dresden",
+      "country": "Germany",
+      "url": "https://www.baerenzwinger.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "DJ-klubb (Darkwave/Goth)"
+    },
+    {
+      "id": "effdfd076e899225",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Bunker",
+      "genres": [
+        "80er",
+        "aggrotech",
+        "ebm",
+        "industrial",
+        "synthpop"
+      ],
+      "city": "Rostock",
+      "country": "Germany",
+      "url": "http://www.bunker-rostock.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "DJ-klubb (EBM/Industrial/Synthpop)"
+    },
+    {
+      "id": "c198c010ccb23ccb",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "klubb",
+      "name": "Alte Kaffeerösterei",
+      "genres": [
+        "80er",
+        "alternative",
+        "gothic",
+        "wave"
+      ],
+      "city": "Plauen",
+      "country": "Germany",
+      "url": "http://www.altekaffeeroesterei.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Independence party"
+    },
+    {
+      "id": "2c9fb16caef400e8",
+      "added_at": "2026-12-09T08:58:27.033160+00:00",
+      "source_type": "band",
+      "name": ":wumpscut:",
+      "genres": [
+        "industrial"
+      ],
+      "city": "",
+      "country": "Germany",
+      "url": "http://www.wumpscut.com/",
+      "tour_url": "https://wumpscut.com/diy/1xbet-apk-updates-choose-the-right-settings/",
+      "discovered_from": "MusicBrainz (industrial)",
+      "notes": "Aktivt band inom industrial"
+    },
     {
       "id": "ae37662d809dca58",
       "added_at": "2026-12-08T14:14:32.419119+00:00",
