@@ -1,0 +1,17 @@
+[
+  {
+    "id": "vq-example-traitrs-2027-01-16",
+    "name": "TRAITRS",
+    "start_date": "2027-01-16",
+    "city": "Oberhausen",
+    "country": "Germany",
+    "event_type": "concert",
+    "genres": [
+      "darkwave",
+      "post-punk"
+    ],
+    "status": "pending",
+    "source_url": "",
+    "note": "Klistra in väntande spelningar här från Morgonrapporten (status: pending)."
+  }
+]
