@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-09T08:58:27.033160+00:00",
+  "updated_at": "2026-12-09T11:45:42.864068+00:00",
   "sources": [
+    {
+      "id": "c185d25544338577",
+      "added_at": "2026-12-09T11:45:42.864068+00:00",
+      "source_type": "band",
+      "name": "Senmuth",
+      "genres": [
+        "industrial"
+      ],
+      "city": "",
+      "country": "Russia",
+      "url": "https://senmuth.narod.ru/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (industrial)",
+      "notes": "Aktivt band inom industrial"
+    },
+    {
+      "id": "08db4edf1fb96edd",
+      "added_at": "2026-12-09T11:45:42.864068+00:00",
+      "source_type": "band",
+      "name": "Marilyn Manson",
+      "genres": [
+        "industrial"
+      ],
+      "city": "",
+      "country": "United States",
+      "url": "http://www.marilynmanson.com/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (industrial)",
+      "notes": "Aktivt band inom industrial"
+    },
+    {
+      "id": "d7a67da0092c1a41",
+      "added_at": "2026-12-09T11:45:42.864068+00:00",
+      "source_type": "band",
+      "name": "KMFDM",
+      "genres": [
+        "industrial"
+      ],
+      "city": "",
+      "country": "Hamburg",
+      "url": "https://kmfdm.net/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (industrial)",
+      "notes": "Aktivt band inom industrial"
+    },
+    {
+      "id": "4aea1b88eeb9fb72",
+      "added_at": "2026-12-09T11:45:42.864068+00:00",
+      "source_type": "band",
+      "name": "Guns N’ Roses",
+      "genres": [
+        "industrial"
+      ],
+      "city": "",
+      "country": "United States",
+      "url": "https://www.gunsnroses.com/",
+      "tour_url": "https://www.gunsnroses.com/pages/tour",
+      "discovered_from": "MusicBrainz (industrial)",
+      "notes": "Aktivt band inom industrial"
+    },
+    {
+      "id": "57f2a410123d22ea",
+      "added_at": "2026-12-09T11:45:42.864068+00:00",
+      "source_type": "band",
+      "name": "Front Line Assembly",
+      "genres": [
+        "industrial"
+      ],
+      "city": "",
+      "country": "Canada",
+      "url": "https://frontlineassemblyband.bandcamp.com/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (industrial)",
+      "notes": "Aktivt band inom industrial"
+    },
+    {
+      "id": "dec7128883e80f82",
+      "added_at": "2026-12-09T11:45:42.864068+00:00",
+      "source_type": "band",
+      "name": "Celldweller",
+      "genres": [
+        "industrial"
+      ],
+      "city": "",
+      "country": "United States",
+      "url": "http://www.celldweller.com/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (industrial)",
+      "notes": "Aktivt band inom industrial"
+    },
     {
       "id": "8e83651993103372",
       "added_at": "2026-12-09T08:58:27.033160+00:00",
