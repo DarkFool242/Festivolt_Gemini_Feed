@@ -2,17 +2,18 @@ name: Update Event Database
 
 on:
   schedule:
-    - cron: "37 2 * * *"
+    - cron: "23 22 * * *"
+    - cron: "11 7 * * *"
   workflow_dispatch:
     inputs:
       scan_mode:
         description: "Sökläge"
         required: true
-        default: "full_world"
+        default: "daily"
         type: choice
         options:
-          - full_world
           - daily
+          - full_world
 
 permissions:
   contents: write
