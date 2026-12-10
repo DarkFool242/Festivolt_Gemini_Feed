@@ -3336,5 +3336,277 @@
   "country": "Sweden",
   "url": null,
   "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "0bec844a-4190-4239-af30-274a1b38d0af",
+  "name": "moya",
+  "city": "Rostock",
+  "country": "Germany",
+  "url": "https://www.moya.ro/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "7ae9f8bf-bd86-41da-b801-04890d1b5dad",
+  "name": "LA COOPERATIVE DE MAI",
+  "city": "Clermont Ferrand",
+  "country": "France",
+  "url": "https://www.lacoope.org/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "f88550aa-10ab-43c0-a678-ecd903488174",
+  "name": "Göta Lejon",
+  "city": "Södermalm",
+  "country": "Sweden",
+  "url": "https://www.gotalejon.se/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "2bf66a6f-31bf-40d7-8cdb-e5b151513181",
+  "name": "Rockhal",
+  "city": "Esch-sur-Alzette",
+  "country": "Luxembourg",
+  "url": "https://rockhal.lu/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "3c6c153f-e97f-4f31-9968-5531aa0f732a",
+  "name": "Spillestedet Stengade",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "url": "https://www.stengade.dk/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "8d4ed65b-f5fe-4bf2-b83c-7765e4f9c895",
+  "name": "Pumpehuset",
+  "city": "København V",
+  "country": "Denmark",
+  "url": "https://pumpehuset.dk/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "7d162bd4-6544-42ad-a04e-3af47c9fbbbb",
+  "name": "Paramount Theatre",
+  "city": "Seattle",
+  "country": "United States",
+  "url": "https://middletownparamount.com/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "2fba4468-6f0d-4200-a708-57e948562a97",
+  "name": "Ziggo Dome",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "url": "https://www.ziggodome.nl/en/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "5c75e095-23cd-48da-95ec-a61e3d815cf0",
+  "name": "Sala El Tren",
+  "city": "Granada",
+  "country": "Spain",
+  "url": "https://salaeltren.com/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "8956ab21-5ed0-46ae-b361-ed60788a7d34",
+  "name": "Albert Hall",
+  "city": "Manchester",
+  "country": "United Kingdom",
+  "url": "https://www.alberthallnottingham.co.uk/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "b22635bb-5b82-43fe-8993-358706f0e894",
+  "name": "Kesselhaus",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://www.kesselhaus.net/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "b885e305-5ba6-4e6a-8cc9-f3d98e2150a6",
+  "name": "SAP Arena",
+  "city": "Mannheim",
+  "country": "Germany",
+  "url": "https://saparena.de/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "0a8a9f11-8250-4be7-b575-53eb4b0b6932",
+  "name": "SWT Arena",
+  "city": "Trier",
+  "country": "Germany",
+  "url": "https://swtarena-trier.de/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "500bebeb-f240-4e1d-b7ba-c820fc33c952",
+  "name": "LE TRIANON",
+  "city": "Paris",
+  "country": "France",
+  "url": "https://www.letrianon.fr/fr/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "6e45ba34-b342-4956-b78b-b4a720dec7d7",
+  "name": "Varbergs Teater",
+  "city": "Varberg",
+  "country": "Sweden",
+  "url": "https://varberg.se/kulturhuset-komedianten/varbergs-teater",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "d309d461-f1e4-4eb8-a6d1-0501d7c446f9",
+  "name": "Culture Room",
+  "city": "Ft Lauderdale",
+  "country": "United States",
+  "url": "https://cultureroom.net/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "fd7526a0-fdff-4d3b-a441-b779dad2b15b",
+  "name": "AFAS Dome",
+  "city": "Merksem (Antwerpen)",
+  "country": "Belgium",
+  "url": "https://www.afas-dome.be/",
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "ef035aac-d16c-43fb-9166-83e71a6b841e",
+  "name": "MAX Nachttheater",
+  "city": "Kiel",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "63c4bd9c-8b26-47de-98c5-9e54064870f4",
+  "name": "The Masonic",
+  "city": "San Francisco",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "0c59d0f2-c027-45ce-81cd-b426ac70b233",
+  "name": "Auditorio Telmex",
+  "city": "Zapopan",
+  "country": "Mexico",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "9f28b464-fa6c-489f-b221-1af2057184a1",
+  "name": "Alliant Energy PowerHouse",
+  "city": "Cedar Rapids",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "cdc12265-7344-43f3-a1a6-a54285e93ffb",
+  "name": "Princess Pavilion",
+  "city": "Falmouth",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "ce651061-fa98-4d94-b9aa-d61007048925",
+  "name": "Crescent Ballroom",
+  "city": "Phoenix",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "fe82ac92-15d2-41a6-8d3d-bc1da851dbce",
+  "name": "McMenamins Crystal Ballroom",
+  "city": "Portland",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "0fec4630-4f52-4926-82fd-f9cb69ab2b50",
+  "name": "The Academy",
+  "city": "Dublin",
+  "country": "Ireland",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "043c2100-ae5c-4e14-97f0-f1d11cd111aa",
+  "name": "B Side at House of Blues Las Vegas",
+  "city": "Las Vegas",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "6056b1d7-8a51-4012-a0e2-929198083dbd",
+  "name": "Passionskirche",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "7fb38512-8833-4781-aa22-8623bd94bedc",
+  "name": "Blind İstanbul",
+  "city": "İstanbul",
+  "country": "Türkiye",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "a467e0d8-118c-4499-9bae-e31dfaadb688",
+  "name": "The Colosseum at Caesars Palace",
+  "city": "Las Vegas",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "a68c2696-78fb-4602-93d4-aaf6a881fa58",
+  "name": "De Keldr.",
+  "city": "Mechelen",
+  "country": "Belgium",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "aabf6091-ffea-4bc3-be3c-9052047e0eba",
+  "name": "Allen County War Memorial Coliseum",
+  "city": "Fort Wayne",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "abbd1baa-4ed0-4fe9-b793-cbda8674de33",
+  "name": "Bryggeriet Tromsø",
+  "city": "Tromsø",
+  "country": "Norway",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "f9425af7-fe44-457d-bd20-7e32c2d9e5ac",
+  "name": "Ampere",
+  "city": "Munich",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "080227be-a28b-4b66-be1f-62c1c40c5ebe",
+  "name": "SICK-ARENA",
+  "city": "Freiburg",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
  }
 ]

@@ -350,5 +350,41 @@
   "url": "https://www.clubascension.com",
   "asked_at": "2026-12-10T02:47:27.761300+00:00",
   "_asked_for": "club:San Diego:United States"
+ },
+ {
+  "_asked_for": "club:Toronto:Canada",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "_asked_for": "club:Amsterdam:Netherlands",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "_asked_for": "club:Barcelona:Spain",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "_asked_for": "club:Vienna:Austria",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "_asked_for": "club:Cologne:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "_asked_for": "club:Liverpool:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T09:56:56.011034+00:00"
  }
 ]
