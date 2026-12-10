@@ -46,7 +46,8 @@
   "name": "Riverstage",
   "city": "Brisbane",
   "country": "Australia",
-  "url": "unknown"
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
  },
  {
   "id": "403bac4f-41ce-49bb-80a9-af2be723efbf",
@@ -3608,5 +3609,477 @@
   "country": "Germany",
   "url": null,
   "asked_at": "2026-12-10T09:56:56.011034+00:00"
+ },
+ {
+  "id": "8102f02b-b4c9-4bb1-a7e8-9b7eb411a971",
+  "name": "Ford Center",
+  "city": "Evansville",
+  "country": "United States",
+  "url": "https://www.paycomcenter.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "b6d78671-bcbd-4656-af61-2113f3be8d8f",
+  "name": "Werk 2",
+  "city": "Leipzig",
+  "country": "Germany",
+  "url": "https://www.werk-2.de/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "65201142-6725-4c55-96ab-35468348feb5",
+  "name": "Ozark Music Hall",
+  "city": "Fayetteville",
+  "country": "United States",
+  "url": "https://ozarkmusichall.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "b488966e-6257-4f1a-9664-a9049bd28aea",
+  "name": "Uptown Theater Minneapolis",
+  "city": "Minneapolis",
+  "country": "United States",
+  "url": "https://uptowntheater.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "bcf42e34-efce-42e3-8107-ab752b1b6878",
+  "name": "KFC Yum! Center",
+  "city": "Louisville",
+  "country": "United States",
+  "url": "https://www.kfcyumcenter.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "e043f1e8-8b32-45b3-be11-b837cdfd888a",
+  "name": "Iron City",
+  "city": "Birmingham",
+  "country": "United States",
+  "url": "https://www.pittsburghpa.gov/Home",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "37e3c416-56c4-4b3b-bf52-e97c84314381",
+  "name": "das Stadtwerk.Donau-Arena",
+  "city": "Regensburg",
+  "country": "Germany",
+  "url": "https://www.das-stadtwerk-regensburg.de/donau-arena",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "ba74f49c-bfb5-4364-8fb1-6d8b8337525a",
+  "name": "Cobb Energy Performing Arts Centre",
+  "city": "Atlanta",
+  "country": "United States",
+  "url": "https://www.cobbenergycentre.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "bb79f73b-5534-44d5-887f-7a4a27d1414b",
+  "name": "Nationwide Arena",
+  "city": "Columbus",
+  "country": "United States",
+  "url": "https://www.nationwidearena.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "78b1ca35-a887-45eb-9827-3909bb646376",
+  "name": "Neptune Theatre",
+  "city": "Seattle",
+  "country": "United States",
+  "url": "https://www.stgpresents.org/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "c13f9f63-3db7-4b70-b6d8-9a6443dcb766",
+  "name": "Auditorio BB",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "url": "https://auditoriobb.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "3a035ef8-8a36-4e0e-b080-75e7fe46c27c",
+  "name": "Rock n' Roll",
+  "city": "Milano",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "3eb6a168-ed2f-4755-a2a3-d5d5e437f9ff",
+  "name": "Attic Bar - Glasgow Garage",
+  "city": "Glasgow",
+  "country": "United Kingdom",
+  "url": "https://garageglasgow.co.uk/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "995a0bf3-e43c-4481-b10f-d2668fc6089e",
+  "name": "Teatro Vorterix",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "48f854ed-3c71-4cef-9d04-bf8d0d532511",
+  "name": "Freja",
+  "city": "Skövde",
+  "country": "Sweden",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "60625021-5d5d-45cf-874f-59b1c19017d3",
+  "name": "Fillmore Auditorium",
+  "city": "Denver",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "9b03e2bc-ac10-4d51-af05-7ed238407623",
+  "name": "Ulster Sports Club",
+  "city": "Belfast",
+  "country": "United Kingdom",
+  "url": "https://www.ulstersportsclub.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "b3ae94f3-e81f-47e5-ae25-89067de5faf1",
+  "name": "Teatrino Piazza Marsala",
+  "city": "Genova",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "c43e2d76-4618-4862-ab25-b5359b4d34c6",
+  "name": "Norwich Arts Centre",
+  "city": "Norwich",
+  "country": "United Kingdom",
+  "url": "https://norwichartscentre.co.uk/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "c499870d-65ac-425a-b6f0-8dae5fdb2de7",
+  "name": "The Castro Theatre",
+  "city": "San Francisco",
+  "country": "United States",
+  "url": "https://thecastro.com",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "d4fb5edc-cb56-456a-b025-92536dbb75a9",
+  "name": "Roxian Theatre Presented By Citizens",
+  "city": "McKees Rocks",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "db172b55-3561-42c6-9620-1371335ba536",
+  "name": "Peterskirche",
+  "city": "Leipzig",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "e453f111-48dd-4776-bb9f-51aa469d448a",
+  "name": "The Crocodile",
+  "city": "Seattle",
+  "country": "United States",
+  "url": "https://www.thecrocodile.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "ee1bfadf-c4a2-46b0-a58d-e589476bb88a",
+  "name": "Stadtgarten",
+  "city": "Erfurt",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "ef5e937e-65a7-482e-9b65-3cf1396bffa8",
+  "name": "The Parish at House of Blues Anaheim",
+  "city": "Anaheim",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "f835c3d5-9ecc-41f5-91e6-2450c8362087",
+  "name": "Kaminstube",
+  "city": "Tangermünde",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "06079770-b9c7-42cc-8c42-3e50eae3a3f8",
+  "name": "Cine Joia",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "8a70f07e-0114-45e5-b003-24f361bdb6af",
+  "name": "Aztec Theatre",
+  "city": "San Antonio",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "9519e57d-af42-4d00-a7d5-183240243a98",
+  "name": "The Senate",
+  "city": "Columbia",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "0e4e91fc-5cb4-4937-9034-4c09260448a5",
+  "name": "Asbury Hall at Babeville",
+  "city": "Buffalo",
+  "country": "United States",
+  "url": "https://babevillebuffalo.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "45abe8cc-87a1-4757-833f-bf6e5a8801af",
+  "name": "Band On The Wall.",
+  "city": "Manchester",
+  "country": "United Kingdom",
+  "url": "https://bandonthewall.org/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "cc30abcf-6882-4f11-9ee1-36b4a577acd1",
+  "name": "Schuba's",
+  "city": "Chicago",
+  "country": "Israel",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "f6e76c39-8f68-4a1a-9335-810e95863476",
+  "name": "Peoria Civic Center",
+  "city": "Peoria",
+  "country": "United States",
+  "url": "https://www.peoriaciviccenter.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "0410d93b-2cc0-418f-8159-8288d1da4dd3",
+  "name": "Capital Ballroom",
+  "city": "Victoria",
+  "country": "Canada",
+  "url": "https://capitalballroom.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "1e472da0-b495-4833-b7e4-4f6329c8bb72",
+  "name": "History Toronto",
+  "city": "Toronto",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "e10329a4-b785-4da0-a777-f611bb927469",
+  "name": "The Mohawk-Austin",
+  "city": "Austin",
+  "country": "United States",
+  "url": "https://mohawkaustin.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "2d2a2f80-4e6e-4688-82d4-4a96c1cbf556",
+  "name": "The Echo Lounge & Music Hall",
+  "city": "Dallas",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "61fc926e-49ac-474c-afac-535f27ce915f",
+  "name": "Conduit",
+  "city": "Winter Park",
+  "country": "United States",
+  "url": "https://www.conduitfl.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "835e19f5-439b-463e-a7ec-75d2266283b6",
+  "name": "WE",
+  "city": "Thessaloníki",
+  "country": "Greece",
+  "url": "https://weskg.gr/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "8b5febce-2b92-46fc-b249-71f955094b06",
+  "name": "Basel Venue",
+  "city": "Santiago",
+  "country": "Chile",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "adab2e56-64a2-48c7-8d66-c407803fcd52",
+  "name": "Landmark Credit Union Live",
+  "city": "Milwaukee",
+  "country": "United States",
+  "url": "https://www.landmarklive.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "3a1d26fb-18a9-4435-a38a-68b1fb6ae81d",
+  "name": "The Salt Shed Indoors",
+  "city": "Chicago",
+  "country": "United States",
+  "url": "https://www.saltshedchicago.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "540c68c4-1246-4cf4-803a-386decc1e017",
+  "name": "LokWerk",
+  "city": "Bielefeld",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "73a12d5c-680d-4454-8f98-9e1a01f5c9ce",
+  "name": "New World Music Hall",
+  "city": "Tampa",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "ae00833d-1eb7-4c7c-96d2-6518d56f501e",
+  "name": "Fuzz Live Music Club",
+  "city": "Athens",
+  "country": "Greece",
+  "url": "https://www.fuzzclub.gr/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "ba3aeb81-af9a-422c-9e1e-5029505f211d",
+  "name": "Sidney and Matilda",
+  "city": "Sheffield",
+  "country": "United Kingdom",
+  "url": "https://www.sidneyandmatilda.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "f67b14db-64e7-43ae-a95b-1ac6761ec84c",
+  "name": "Pabellón del Palacio de los Deportes",
+  "city": "México",
+  "country": "Mexico",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "05c2b5e5-c637-4f3c-8eda-300253a36646",
+  "name": "Tempe Beach Park",
+  "city": "Tempe",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "0cf7032a-d441-4b60-b2be-ae61fd87bf41",
+  "name": "Ovens Auditorium",
+  "city": "Charlotte",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "14f7449a-23e2-47b4-80a5-16cb1ce01efa",
+  "name": "KuFa",
+  "city": "Krefeld",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "29b11599-3762-4a41-ad60-6e44d511b747",
+  "name": "La Brugeoise",
+  "city": "Bruges",
+  "country": "Belgium",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "60c9e09e-0196-4bf2-a232-077e113c9e95",
+  "name": "Platform",
+  "city": "Morecambe",
+  "country": "United Kingdom",
+  "url": "https://www.lancaster.gov.uk/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "62acc548-7877-41eb-909a-d13cc0df93c7",
+  "name": "Täubchenthal",
+  "city": "Leipzig",
+  "country": "Germany",
+  "url": "https://www.taeubchenthal.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "6a5fa020-b485-4283-9771-360560f310ab",
+  "name": "Old National Centre",
+  "city": "Indianapolis",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "6ec58d23-8b95-4d1e-99d6-e3e378909e72",
+  "name": "Vasateatern",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "7a984779-27d0-45cf-a7e3-3038433c2b0b",
+  "name": "Klub CK Wiatrak",
+  "city": "Zabrze",
+  "country": "Poland",
+  "url": "https://wiatrak.art.pl/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "aec6c0d2-af1e-45e5-b353-4a143debf0c4",
+  "name": "The Old Church, Stoke Newington",
+  "city": "Stoke Newington",
+  "country": "United Kingdom",
+  "url": "https://www.theoldchurch.org.uk/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "b84fee34-7e15-485e-8469-d01e8af3c830",
+  "name": "Riverside Theater - WI",
+  "city": "Milwaukee",
+  "country": "United States",
+  "url": "https://www.pabsttheatergroup.com/",
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "d8bea806-48cb-4fb4-8029-1c054549fd91",
+  "name": "PPC",
+  "city": "Graz",
+  "country": "Austria",
+  "url": null,
+  "asked_at": "2026-12-10T23:00:40.793803+00:00"
  }
 ]

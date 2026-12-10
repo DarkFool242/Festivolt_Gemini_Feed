@@ -1,5 +1,65 @@
 [
  {
+  "run_id": "gh-20261210-230040",
+  "date": "2026-12-10",
+  "started_at": "2026-12-10T23:00:40.793803+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 251.0,
+  "checked_count": 84,
+  "verified_count": 37,
+  "resolved_free": 13,
+  "resolved_gemini": 21,
+  "still_null": 33,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 60,
+    "verified": 32,
+    "free": 11,
+    "gemini": 21
+   },
+   "artists": {
+    "checked": 7,
+    "verified": 2,
+    "free": 2,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Ford Center → https://www.paycomcenter.com/ (wikidata_free)",
+   "Werk 2 → https://www.werk-2.de/ (wikidata_free)",
+   "Ozark Music Hall → https://ozarkmusichall.com/ (musicbrainz_free)",
+   "Uptown Theater Minneapolis → https://uptowntheater.com/ (musicbrainz_free)",
+   "KFC Yum! Center → https://www.kfcyumcenter.com/ (wikidata_free)",
+   "Iron City → https://www.pittsburghpa.gov/Home (wikidata_free)",
+   "das Stadtwerk.Donau-Arena → https://www.das-stadtwerk-regensburg.de/donau-arena (wikidata_free)",
+   "Cobb Energy Performing Arts Centre → https://www.cobbenergycentre.com/ (wikidata_free)",
+   "Nationwide Arena → https://www.nationwidearena.com/ (wikidata_free)",
+   "Neptune Theatre → https://www.stgpresents.org/ (wikidata_free)",
+   "Auditorio BB → https://auditoriobb.com/ (musicbrainz_free)",
+   "Attic Bar - Glasgow Garage → https://garageglasgow.co.uk/ (gemini+http)",
+   "Ulster Sports Club → https://www.ulstersportsclub.com/ (gemini+http)",
+   "Norwich Arts Centre → https://norwichartscentre.co.uk/ (gemini+http)",
+   "The Castro Theatre → https://thecastro.com (gemini+http)",
+   "The Crocodile → https://www.thecrocodile.com/ (gemini+http)",
+   "Asbury Hall at Babeville → https://babevillebuffalo.com/ (gemini+http)",
+   "Band On The Wall. → https://bandonthewall.org/ (gemini+http)",
+   "Peoria Civic Center → https://www.peoriaciviccenter.com/ (gemini+http)",
+   "Capital Ballroom → https://capitalballroom.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261210-095656",
   "date": "2026-12-10",
   "started_at": "2026-12-10T09:56:56.011034+00:00",
