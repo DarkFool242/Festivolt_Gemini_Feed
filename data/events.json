@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T01:46:30.352154+00:00",
+  "updated_at": "2026-12-10T10:34:23.983798+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -76,6 +76,7 @@
     },
     {
       "id": "8ad75483e09b15de",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-10",
       "end_date": null,
       "name": "Lebanon Hanover",
@@ -84,33 +85,15 @@
         "coldwave",
         "darkwave",
         "goth",
+        "post-punk",
         "synth"
       ],
-      "venue": "B90",
-      "address": "B90, Gdansk, Poland",
+      "venue": "Klub B90",
+      "address": "Elektryków 4, Gdansk, Poland",
       "city": "Gdansk",
       "country": "Poland",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://kicket.com/wydarzenia/lebanon-hanover-27904?eventId=319118&fbclid=IwY2xjawM4vTlleHRuA2FlbQIxMABicmlkETBNS3M4cWR6Qmdzc1E4WW93AR5_OqfOd5zNcuysy5RRx1IwcBWZ6rvcvTUoLzwQ7nz7qx33xznAdfcb6I9P7w_aem_hoiqgeqfsPhyWCrIvk4fWg",
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
-    },
-    {
-      "id": "9b986295f3468775",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-10",
-      "end_date": null,
-      "name": "< PIG >",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Rebellion Manchester",
-      "address": "2B Whitworth St W, Manchester, UK",
-      "city": "Manchester",
-      "country": "UK",
-      "official_url": "https://pigindustries.com/home",
-      "ticket_url": "https://www.universe.com/events/pig-tickets-2DMX5V?ref=ticketmaster"
+      "official_url": "https://www.b90.pl/",
+      "ticket_url": "https://kicket.com/wydarzenia/lebanon-hanover-27904?eventId=319118&fbclid=IwY2xjawM4vTlleHRuA2FlbQIxMABicmlkETBNS3M4cWR6Qmdzc1E4WW93AR5_OqfOd5zNcuysy5RRx1IwcBWZ6rvcvTUoLzwQ7nz7qx33xznAdfcb6I9P7w_aem_hoiqgeqfsPhyWCrIvk4fWg"
     },
     {
       "id": "4193d2cf52a15467",
@@ -272,6 +255,25 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/virid-toadally-tikimen-of-berlin-blind-pig-tickets/14352304",
       "ticket_url": "https://www.ticketweb.com/event/virid-toadally-tikimen-of-berlin-blind-pig-tickets/14352304"
+    },
+    {
+      "id": "9b986295f3468775",
+      "added_at": "2026-12-10T01:46:30.352154+00:00",
+      "date": "2026-12-10",
+      "end_date": null,
+      "name": "PIG",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Rebellion Manchester",
+      "address": "2B Whitworth St W, Manchester, United Kingdom",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "official_url": "https://www.rebellion.club/event/pig/",
+      "ticket_url": "https://www.universe.com/events/pig-tickets-2DMX5V?ref=ticketmaster"
     },
     {
       "id": "98bcb13b52c6d3c7",
@@ -463,6 +465,61 @@
       "official_url": "https://www.side-line.com/oberer-totpunkt-glut-album/",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "f26816b2af7975df",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "The Last 80er / Synthpop Party 2026",
+      "event_type": "klubb",
+      "genres": [
+        "80s",
+        "synthpop"
+      ],
+      "venue": "Silver Event-Location",
+      "address": "Silver Event-Location, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-11-the-last-80er-synthpop-party-2026/",
+      "ticket_url": null
+    },
+    {
+      "id": "63015881bf80ac95",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "Time Machine",
+      "event_type": "klubb",
+      "genres": [
+        "80s",
+        "post-punk"
+      ],
+      "venue": "Dunckerclub",
+      "address": "Dunckerclub, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-11-time-machine/",
+      "ticket_url": null
+    },
+    {
+      "id": "36f6d3403042c42a",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "WAVING AROUND THE CHRISTMAS TREE",
+      "event_type": "klubb",
+      "genres": [
+        "post-punk",
+        "synth",
+        "wave"
+      ],
+      "venue": "OSTPOL",
+      "address": "Königsbrücker Str. 47, Dresden, Germany",
+      "city": "Dresden",
+      "country": "Germany",
+      "official_url": "https://www.ost-pol.de/",
+      "ticket_url": null
     },
     {
       "id": "90ff2d610d7997f9",
@@ -830,6 +887,63 @@
       "ticket_url": "https://www.ticketmaster.com/underoath-define-the-great-line-20th-raleigh-north-carolina-12-11-2026/event/2D0064C8BE598801"
     },
     {
+      "id": "4cb1d96e9b50ae8c",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "Blackout Club",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "The Underworld Camden",
+      "address": "The Underworld, London, United Kingdom",
+      "city": "London",
+      "country": "United Kingdom",
+      "official_url": "https://www.theunderworldcamden.co.uk/",
+      "ticket_url": "https://www.theunderworldcamden.co.uk/event/blackout-club-11th-dec-the-underworld-london-tickets/"
+    },
+    {
+      "id": "b4c69db455ee1175",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "THE BLACK QUEEN",
+      "event_type": "spelning",
+      "genres": [
+        "electronic",
+        "industrial",
+        "synth"
+      ],
+      "venue": "The Underworld Camden",
+      "address": "The Underworld, London, United Kingdom",
+      "city": "London",
+      "country": "United Kingdom",
+      "official_url": "https://www.theunderworldcamden.co.uk/",
+      "ticket_url": "https://www.theunderworldcamden.co.uk/event/the-black-queen-11th-dec-the-underworld-london-tickets/"
+    },
+    {
+      "id": "52de63809cd4c059",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2026-12-11",
+      "end_date": null,
+      "name": "She Wants Revenge",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "The Fox Theater-Pomona",
+      "address": "301 South Garey Avenue, Pomona, United States",
+      "city": "Pomona",
+      "country": "United States",
+      "official_url": "https://www.foxpomona.com/",
+      "ticket_url": "https://www.axs.com/events/1644695/she-wants-revenge-tickets?skin=foxpomona&src=AEGLIVE_WFOXPONT030115VEN001"
+    },
+    {
       "id": "0a954083a4e840f2",
       "date": "2026-12-11",
       "end_date": null,
@@ -960,6 +1074,25 @@
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2026-12-12",
       "ticket_url": "https://matrix.ticket.io/m7at8En2/"
+    },
+    {
+      "id": "da1b6b120f3e3b71",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "EISFABRIK – Jahresabschlusskonzert 2026",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Sumpfblume",
+      "address": "Mühlenstraße 9, Hameln, Germany",
+      "city": "Hameln",
+      "country": "Germany",
+      "official_url": "https://sumpfblume.de/",
+      "ticket_url": null
     },
     {
       "id": "b6781465240d85ae",
@@ -1094,6 +1227,61 @@
       "official_url": "https://www.side-line.com/oberer-totpunkt-glut-album/",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "ecae3636093923ab",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "The Foreign Resort + End of Transmission",
+      "event_type": "spelning",
+      "genres": [
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "OSTPOL",
+      "address": "Königsbrücker Str. 47, Dresden, Germany",
+      "city": "Dresden",
+      "country": "Germany",
+      "official_url": "https://www.ost-pol.de/",
+      "ticket_url": null
+    },
+    {
+      "id": "fec140a683259c55",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Lucy Dreams (AT), Larsovitch (FR), Olgha (IT/PL)",
+      "event_type": "spelning",
+      "genres": [
+        "pop",
+        "synthwave"
+      ],
+      "venue": "A38 Ship / A38 Hajó",
+      "address": "Petőfi híd, Budai hídfő, Budapest, Hungary",
+      "city": "Budapest",
+      "country": "Hungary",
+      "official_url": "https://www.a38.hu/",
+      "ticket_url": null
+    },
+    {
+      "id": "10c5ac399dc93396",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Chelsea Wolfe",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Live Club",
+      "address": "Live Club, Trezzo sull'Adda, Italy",
+      "city": "Trezzo sull'Adda",
+      "country": "Italy",
+      "official_url": "https://www.liveclub.it/",
+      "ticket_url": null
     },
     {
       "id": "4795af6b3a048dc9",
@@ -1244,24 +1432,6 @@
       "official_url": "https://www.monument031.com/event/kallsup-nara-doden-12-12/",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
-    },
-    {
-      "id": "d98f065bf73381b0",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-12",
-      "end_date": null,
-      "name": "< PIG >",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Ivory Blacks",
-      "address": "56 Oswald Street, Glasgow, UK",
-      "city": "Glasgow",
-      "country": "UK",
-      "official_url": "https://pigindustries.com/home",
-      "ticket_url": "https://www.universe.com/events/pig-tickets-HMJNP7?ref=ticketmaster"
     },
     {
       "id": "4bd089a51c2b6602",
@@ -1569,6 +1739,45 @@
       "country": "USA",
       "official_url": "http://www.underoath777.com/",
       "ticket_url": "https://www.ticketmaster.com/underoath-define-the-great-line-20th-north-myrtle-beach-south-carolina-12-12-2026/event/2D0064C2FAA58454"
+    },
+    {
+      "id": "d98f065bf73381b0",
+      "added_at": "2026-12-10T01:46:30.352154+00:00",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "PIG",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "56 Oswald Street, Glasgow, United Kingdom",
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "official_url": "https://ivoryblacks.com/",
+      "ticket_url": "https://www.universe.com/events/pig-tickets-HMJNP7?ref=ticketmaster"
+    },
+    {
+      "id": "403272bc9fac1665",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Stigmata",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "56 Oswald Street, Glasgow, United Kingdom",
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "official_url": "https://ivoryblacks.com/",
+      "ticket_url": null
     },
     {
       "id": "92de2c83180f06ff",
@@ -3046,6 +3255,25 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/vio-lence-the-kaotics-exterminate-whisky-a-go-go-tickets/14202464",
       "ticket_url": "https://www.ticketweb.com/event/vio-lence-the-kaotics-exterminate-whisky-a-go-go-tickets/14202464"
+    },
+    {
+      "id": "6fef4707d9ac9ddb",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "Blackout Club Xmas Bash",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "The Underworld Camden",
+      "address": "The Underworld, London, United Kingdom",
+      "city": "London",
+      "country": "United Kingdom",
+      "official_url": "https://www.theunderworldcamden.co.uk/",
+      "ticket_url": "https://www.theunderworldcamden.co.uk/event/blackout-club-11th-dec-the-underworld-london-tickets/"
     },
     {
       "id": "c54cf8a2731edb7c",
@@ -4992,6 +5220,25 @@
       "ticket_url": "https://www.ticketweb.com/event/slumlord-radio-the-holy-the-pyramid-scheme-tickets/14377024"
     },
     {
+      "id": "c74ce31250884fbf",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2027-01-08",
+      "end_date": null,
+      "name": "Blackout Club",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "The Underworld Camden",
+      "address": "The Underworld, London, United Kingdom",
+      "city": "London",
+      "country": "United Kingdom",
+      "official_url": "https://www.theunderworldcamden.co.uk/",
+      "ticket_url": "https://www.theunderworldcamden.co.uk/event/blackout-club-11th-dec-the-underworld-london-tickets/"
+    },
+    {
       "id": "4f6213bace2a9877",
       "date": "2027-01-09",
       "end_date": null,
@@ -5247,6 +5494,25 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzbO"
     },
     {
+      "id": "cebcecfc72069f0e",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2027-01-09",
+      "end_date": null,
+      "name": "Blitzed",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "56 Oswald Street, Glasgow, United Kingdom",
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "official_url": "https://ivoryblacks.com/",
+      "ticket_url": null
+    },
+    {
       "id": "96d9de57f986b483",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-11",
@@ -5493,6 +5759,25 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/the-iron-maidens-the-worlds-whisky-a-go-go-tickets/14221734",
       "ticket_url": "https://www.ticketweb.com/event/the-iron-maidens-the-worlds-whisky-a-go-go-tickets/14221734"
+    },
+    {
+      "id": "6c104aaaf7eb09d0",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "Blackout Club",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "The Underworld Camden",
+      "address": "The Underworld, London, United Kingdom",
+      "city": "London",
+      "country": "United Kingdom",
+      "official_url": "https://www.theunderworldcamden.co.uk/",
+      "ticket_url": "https://www.theunderworldcamden.co.uk/event/blackout-club-11th-dec-the-underworld-london-tickets/"
     },
     {
       "id": "0c835617294d3d7b",
@@ -5767,6 +6052,7 @@
     },
     {
       "id": "32e8fbb4f460a9a3",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-16",
       "end_date": null,
       "name": "Asylum | NIN & Industrial Special",
@@ -5774,15 +6060,15 @@
       "genres": [
         "ebm",
         "goth",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "Ivory Blacks",
       "address": "56 Oswald Street, Glasgow, United Kingdom",
       "city": "Glasgow",
       "country": "United Kingdom",
       "official_url": "https://ivoryblacks.com/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "820b9ad1ce3c075d",
@@ -6020,6 +6306,7 @@
     },
     {
       "id": "6779f3f16efa019e",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-21",
       "end_date": null,
       "name": "CHROM",
@@ -6027,15 +6314,15 @@
       "genres": [
         "ebm",
         "industrial",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Ivory Blacks",
       "address": "56 Oswald Street, Glasgow, United Kingdom",
       "city": "Glasgow",
       "country": "United Kingdom",
       "official_url": "https://ivoryblacks.com/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "f2eb7e4a84d882cb",
@@ -6162,6 +6449,25 @@
       "country": "USA",
       "official_url": "https://www.wonkywillaofficial.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x714"
+    },
+    {
+      "id": "9c81f7284cc673cc",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Blackout Club",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "The Underworld Camden",
+      "address": "The Underworld, London, United Kingdom",
+      "city": "London",
+      "country": "United Kingdom",
+      "official_url": "https://www.theunderworldcamden.co.uk/",
+      "ticket_url": "https://www.theunderworldcamden.co.uk/event/blackout-club-11th-dec-the-underworld-london-tickets/"
     },
     {
       "id": "2088f6e63160af17",
@@ -7017,6 +7323,44 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeaq3"
     },
     {
+      "id": "119c16e2750f90ba",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "Blackout Club",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "The Underworld Camden",
+      "address": "The Underworld, London, United Kingdom",
+      "city": "London",
+      "country": "United Kingdom",
+      "official_url": "https://www.theunderworldcamden.co.uk/",
+      "ticket_url": "https://www.theunderworldcamden.co.uk/event/blackout-club-11th-dec-the-underworld-london-tickets/"
+    },
+    {
+      "id": "3d0795d6487989cd",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "Dead of Winter Festival: Volume IV",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "56 Oswald Street, Glasgow, United Kingdom",
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "official_url": "https://ivoryblacks.com/",
+      "ticket_url": null
+    },
+    {
       "id": "1d386889a1da2578",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-30",
@@ -7301,6 +7645,25 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeaqK"
     },
     {
+      "id": "63e15e61f3e3ebf5",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Dead of Winter Festival: Volume IV",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "56 Oswald Street, Glasgow, United Kingdom",
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "official_url": "https://ivoryblacks.com/",
+      "ticket_url": null
+    },
+    {
       "id": "195ba6fe6f928e91",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-01-31",
@@ -7353,10 +7716,10 @@
         "synthpop"
       ],
       "venue": "Palladium",
-      "address": "Palladium, Warsaw, Poland",
+      "address": "ul. Złota 9, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
+      "official_url": "http://www.shewantsrevenge.com/",
       "ticket_url": "https://www.ticketmaster.pl/event/she-wants-revenge-tickets/1932724383?language=en-us"
     },
     {
@@ -8882,6 +9245,23 @@
       "ticket_url": null
     },
     {
+      "id": "68e6f6282abc0e39",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2027-02-16",
+      "end_date": null,
+      "name": "Tube Alloys",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Beta",
+      "address": "Beta, København S, Denmark",
+      "city": "København S",
+      "country": "Denmark",
+      "official_url": "https://amagerbio.dk/",
+      "ticket_url": "https://www.ticketmaster.dk/event/1817632992?language=da-dk&camefrom=amagerbio&brand=dk_beta"
+    },
+    {
       "id": "72c1bf3a06ce93c9",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-16",
@@ -8898,6 +9278,25 @@
       "country": "USA",
       "official_url": "http://breakingbenjamin.com/",
       "ticket_url": "https://www.ticketmaster.com/breaking-benjamin-cedar-rapids-iowa-02-16-2027/event/06006557CA84127C"
+    },
+    {
+      "id": "0fa0d8782a27eb0f",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2027-02-17",
+      "end_date": null,
+      "name": "SALLY DIGE",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Musik Loppen",
+      "address": "Sydområdet 4B, 1. sal 1440 København K.",
+      "city": "København K",
+      "country": "Denmark",
+      "official_url": "https://loppen.dk/",
+      "ticket_url": null
     },
     {
       "id": "78211005a5a64999",
@@ -10786,6 +11185,26 @@
       "ticket_url": "https://www.ticketmaster.ca/undercover-legends-of-rock-montreal-quebec-03-05-2027/event/310064D8D6F37782"
     },
     {
+      "id": "35ffac02305e2b04",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "BLAZE FESTIVAL: THE KVB, WINONA RYDERS, MAQUINA, CLUSTERSUN, GOLDEN HOURS",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "industrial",
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Musik Loppen",
+      "address": "Sydområdet 4B, 1. sal 1440 København K.",
+      "city": "København K",
+      "country": "Denmark",
+      "official_url": "https://loppen.dk/kalender/blaze-festival",
+      "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
+    },
+    {
       "id": "9d0dfb1ee7bedf92",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-03-05",
@@ -10818,26 +11237,6 @@
       "venue": "Musik Loppen",
       "address": "Sydområdet 4B, 1. sal 1440 København K.",
       "city": "København",
-      "country": "Denmark",
-      "official_url": "https://loppen.dk/kalender/blaze-festival",
-      "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935",
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
-    },
-    {
-      "id": "35ffac02305e2b04",
-      "date": "2027-03-05",
-      "end_date": null,
-      "name": "Blaze Festival: The Kvb, Winona Ryders, Maquina, Clustersun, Golden Hours",
-      "event_type": "festival",
-      "genres": [
-        "darkwave",
-        "industrial",
-        "post-punk",
-        "synth"
-      ],
-      "venue": "Musik Loppen",
-      "address": "Sydområdet 4B, 1. sal 1440 København K.",
-      "city": "København K",
       "country": "Denmark",
       "official_url": "https://loppen.dk/kalender/blaze-festival",
       "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935",
@@ -16106,6 +16505,24 @@
       "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
     },
     {
+      "id": "79e862c8af1fa89b",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest 2027",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "industrial"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd, Parsippany, NJ 07054, US",
+      "city": "Parsippany",
+      "country": "USA",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
+    },
+    {
       "id": "c4e6eb3d05b713b9",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-30",
@@ -18523,6 +18940,24 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
+      "id": "bf0ccfcc95f281c9",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2027-07-15",
+      "end_date": null,
+      "name": "Terminal V Croatia 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Garden Tisno",
+      "address": "UI. Petrica Glava 34, Croatia, UK",
+      "city": "Croatia",
+      "country": "UK",
+      "official_url": "https://www.facebook.com/benklock.official/",
+      "ticket_url": "https://www.universe.com/events/terminal-v-croatia-2027-tickets-GJFXZR?ref=ticketmaster"
+    },
+    {
       "id": "1481e62de05380ba",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-07-16",
@@ -18900,8 +19335,8 @@
         "post-punk",
         "synthpop"
       ],
-      "venue": "Manchester Academy, The University of Manchester Students' Union",
-      "address": "Oxford Road, Manchester, UK",
+      "venue": "Manchester Academy",
+      "address": "Oxford Road, Manchester, M13 9PR, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
@@ -19744,13 +20179,15 @@
       "name": "Peter Hook & The Light",
       "event_type": "spelning",
       "genres": [
-        "post-punk"
+        "goth",
+        "post-punk",
+        "synthpop"
       ],
       "venue": "KK's Steel Mill",
-      "address": "Frederick Street, Wolverhampton, UK",
+      "address": "Star Works, Frederick Street, Wolverhampton, WV2 4DU",
       "city": "Wolverhampton",
-      "country": "UK",
-      "official_url": "https://peterhookandthelight.live",
+      "country": "United Kingdom",
+      "official_url": "https://www.kkssteelmill.co.uk/",
       "ticket_url": "https://www.universe.com/events/peter-hook-the-light-tickets-SV9TXL?ref=ticketmaster"
     },
     {
@@ -20143,6 +20580,42 @@
       "country": "Sweden",
       "official_url": "https://pustervik.se/",
       "ticket_url": null
+    },
+    {
+      "id": "4bd009ac702e281c",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2027-12-10",
+      "end_date": null,
+      "name": "Lightning Seeds",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Great Hall - Cardiff University Students' Union",
+      "address": "The Great Hall, Cardiff, UK",
+      "city": "Cardiff",
+      "country": "UK",
+      "official_url": "http://www.lightningseeds.net/",
+      "ticket_url": "https://www.universe.com/events/lightning-seeds-tickets-J31QCN?ref=ticketmaster"
+    },
+    {
+      "id": "364d1f055a0e2a9f",
+      "added_at": "2026-12-10T10:34:23.983798+00:00",
+      "date": "2027-12-10",
+      "end_date": null,
+      "name": "The Lightning Seeds",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Cardiff University Students Union",
+      "address": "Place Park, City Centre, Cardiff, UK",
+      "city": "Cardiff",
+      "country": "UK",
+      "official_url": "http://www.lightningseeds.net/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-lightning-seeds-cardiff-10-12-2027/event/1F00655CAA913BD0"
     },
     {
       "id": "a19d4f85c014b94b",
