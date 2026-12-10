@@ -178,5 +178,81 @@
   "url": "https://houstonparty.net",
   "asked_at": "2026-12-09T14:59:01.209237+00:00",
   "_asked_for": "org::Spain"
+ },
+ {
+  "_asked_for": "org::Sweden",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "name": "Progress Productions",
+  "city": "Gothenburg",
+  "country": "Sweden",
+  "url": "https://progress-productions.com",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00",
+  "_asked_for": "org::Sweden"
+ },
+ {
+  "name": "Klubb Död",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "url": "https://klubbdod.se",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00",
+  "_asked_for": "org::Sweden"
+ },
+ {
+  "name": "Bodyfest",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "url": "https://bodyfest.se",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00",
+  "_asked_for": "org::Sweden"
+ },
+ {
+  "_asked_for": "org::Canada",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "name": "Artoffact Records",
+  "city": "Toronto",
+  "country": "Canada",
+  "url": "https://artoffact.com",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00",
+  "_asked_for": "org::Canada"
+ },
+ {
+  "name": "Dine Alone Records",
+  "city": "Toronto",
+  "country": "Canada",
+  "url": "https://dinealonerecords.com",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00",
+  "_asked_for": "org::Canada"
+ },
+ {
+  "name": "Paper Bag Records",
+  "city": "Toronto",
+  "country": "Canada",
+  "url": "https://paperbagrecords.com",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00",
+  "_asked_for": "org::Canada"
+ },
+ {
+  "name": "Flemish Eye",
+  "city": "Calgary",
+  "country": "Canada",
+  "url": "https://flemisheye.com",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00",
+  "_asked_for": "org::Canada"
+ },
+ {
+  "name": "Constellation Records",
+  "city": "Montreal",
+  "country": "Canada",
+  "url": "https://cstrecords.com",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00",
+  "_asked_for": "org::Canada"
  }
 ]

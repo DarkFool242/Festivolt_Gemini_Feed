@@ -1,5 +1,65 @@
 [
  {
+  "run_id": "gh-20261210-024727",
+  "date": "2026-12-10",
+  "started_at": "2026-12-10T02:47:27.761300+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 488.4,
+  "checked_count": 157,
+  "verified_count": 85,
+  "resolved_free": 51,
+  "resolved_gemini": 22,
+  "still_null": 61,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 59,
+    "verified": 39,
+    "free": 21,
+    "gemini": 18
+   },
+   "artists": {
+    "checked": 75,
+    "verified": 34,
+    "free": 30,
+    "gemini": 4
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Gullivers → https://gulliversnq.info/ (musicbrainz_free)",
+   "El Teatrito → https://www.passline.com/sitio/elteatrito (musicbrainz_free)",
+   "Schokoladen → https://schokoladen-mitte.de/ (musicbrainz_free)",
+   "Substage → https://substage.de/ (musicbrainz_free)",
+   "Fine Line Music Cafe → https://first-avenue.com/venue/fine-line/ (wikidata_free)",
+   "Klub Stodoła → https://www.stodola.pl/en (wikidata_free)",
+   "The Lower Third → https://thelowerthird.co.uk/ (musicbrainz_free)",
+   "FINLANDIA-KLUBI, Sibeliustalo → https://www.sibeliustalo.fi/finlandia-klubi/ (musicbrainz_free)",
+   "O2 Academy Bournemouth → https://www.academymusicgroup.com/o2academybournemouth (musicbrainz_free)",
+   "Vic Theatre → https://www.jamusa.com/venues/the-vic (wikidata_free)",
+   "LA RAYONNE → https://larayonne.org/ (musicbrainz_free)",
+   "Blondie → https://www.blondie.net/ (wikidata_free)",
+   "The Plaza Theatre Performing Arts Center → https://trustarts.org/pct_home/visit/facilities/benedum (musicbrainz_free)",
+   "Uckermärkische Bühnen → https://www.theater-schwedt.de/ (wikidata_free)",
+   "Grauzone Fest → https://www.grauzonefestival.nl/ (wikidata_free)",
+   "Gothic Theatre → https://www.gothictheatre.com/ (wikidata_free)",
+   "Feierwerk → https://www.feierwerk.de/ (musicbrainz_free)",
+   "Hanns-Martin-Schleyer-Halle → https://www.hallenduo.de/de/home (wikidata_free)",
+   "Fabrik → https://fabrik.so/ (wikidata_free)",
+   "Franklin Music Hall → https://franklinmusichall.com/ (musicbrainz_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261209-145901",
   "date": "2026-12-09",
   "started_at": "2026-12-09T14:59:01.209237+00:00",

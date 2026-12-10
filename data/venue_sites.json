@@ -2864,5 +2864,477 @@
   "country": "United States",
   "url": null,
   "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "id": "5fcd9f11-6511-4f6e-aae2-aa169cc675e7",
+  "name": "Gullivers",
+  "city": "Manchester",
+  "country": "United Kingdom",
+  "url": "https://gulliversnq.info/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "ab344710-be46-4518-ab2e-eef5d4fa6647",
+  "name": "El Teatrito",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "url": "https://www.passline.com/sitio/elteatrito",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "f7705821-503b-490b-9c52-1ae2393f6fa4",
+  "name": "Schokoladen",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://schokoladen-mitte.de/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "5289eca1-2e16-4b52-af75-3ec30c6c2df8",
+  "name": "Substage",
+  "city": "Karlsruhe",
+  "country": "Germany",
+  "url": "https://substage.de/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "f64ffd18-c11c-4f1f-b4f3-4c4ad392b80f",
+  "name": "Fine Line Music Cafe",
+  "city": "Minneapolis",
+  "country": "United States",
+  "url": "https://first-avenue.com/venue/fine-line/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "fc7eedfc-0293-4304-9579-c510f301b943",
+  "name": "Klub Stodoła",
+  "city": "Warszawa",
+  "country": "Poland",
+  "url": "https://www.stodola.pl/en",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "dea6b050-f50e-488a-bae5-48546d7fb17c",
+  "name": "The Lower Third",
+  "city": "London",
+  "country": "United Kingdom",
+  "url": "https://thelowerthird.co.uk/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "fa92610b-1d70-499a-8436-402153c008ff",
+  "name": "FINLANDIA-KLUBI, Sibeliustalo",
+  "city": "Lahti",
+  "country": "Finland",
+  "url": "https://www.sibeliustalo.fi/finlandia-klubi/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "0e75833f-31af-4007-a0f3-f8ecfa41fbe2",
+  "name": "O2 Academy Bournemouth",
+  "city": "Bournemouth",
+  "country": "United Kingdom",
+  "url": "https://www.academymusicgroup.com/o2academybournemouth",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "43583379-61a5-4762-8894-020532569a83",
+  "name": "Vic Theatre",
+  "city": "Chicago",
+  "country": "United States",
+  "url": "https://www.jamusa.com/venues/the-vic",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "4b720af7-9044-4d2c-843c-dbec7aacc1d8",
+  "name": "LA RAYONNE",
+  "city": "Villeurbanne",
+  "country": "France",
+  "url": "https://larayonne.org/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "6f4623d7-03ef-4c6b-9e11-635bf9557368",
+  "name": "Blondie",
+  "city": "Santiago",
+  "country": "Chile",
+  "url": "https://www.blondie.net/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "88bc1f36-22cc-4980-920d-3202c343d4cb",
+  "name": "The Plaza Theatre Performing Arts Center",
+  "city": "El Paso",
+  "country": "United States",
+  "url": "https://trustarts.org/pct_home/visit/facilities/benedum",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "a146a659-be85-4e42-85b2-4745d76d8aaf",
+  "name": "Uckermärkische Bühnen",
+  "city": "Schwedt/Oder",
+  "country": "Germany",
+  "url": "https://www.theater-schwedt.de/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "e3bb13d8-f664-4ade-aee8-12d89515c3d9",
+  "name": "Grauzone Fest",
+  "city": "The Hague",
+  "country": "Netherlands",
+  "url": "https://www.grauzonefestival.nl/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "e3dc1bca-9146-4908-a4f7-a913306cac71",
+  "name": "Gothic Theatre",
+  "city": "Englewood",
+  "country": "United States",
+  "url": "https://www.gothictheatre.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "109794fd-4980-4e9a-a82c-203fe77bd41f",
+  "name": "Feierwerk",
+  "city": "Munich",
+  "country": "Germany",
+  "url": "https://www.feierwerk.de/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "5c15781d-8042-4e84-b48b-24e83fdd5879",
+  "name": "Hanns-Martin-Schleyer-Halle",
+  "city": "Stuttgart",
+  "country": "Germany",
+  "url": "https://www.hallenduo.de/de/home",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "681ce30d-c2fb-4d13-aecc-78006668608d",
+  "name": "Fabrik",
+  "city": "Coesfeld",
+  "country": "Germany",
+  "url": "https://fabrik.so/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "902c3f61-6726-4705-b590-16c59580b6aa",
+  "name": "Franklin Music Hall",
+  "city": "Philadelphia",
+  "country": "United States",
+  "url": "https://franklinmusichall.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "c8f40421-fddb-4ab6-9349-8613430c737a",
+  "name": "Mikropol",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://mikropol-berlin.de/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "7285ce98-e077-4803-90fd-9bba47c710ea",
+  "name": "Glue",
+  "city": "Firenze",
+  "country": "Italy",
+  "url": "https://www.gluefirenze.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "5f6d4a1d-e917-402d-aa01-2da70392678e",
+  "name": "Meet Factory",
+  "city": "Prague",
+  "country": "Czechia",
+  "url": "https://www.meetfactory.cz/en/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "aa57a301-43a2-4a6f-9c12-4ca424414c70",
+  "name": "Centro de Convenciones (CC) Kantaro Teatro",
+  "city": "Lima",
+  "country": "Peru",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "de54c344-95ce-45ae-af5d-1eea3bcef775",
+  "name": "Raiffeisen Halle im Gasometer",
+  "city": "Vienna",
+  "country": "Austria",
+  "url": "https://gasometer.at/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "7208035e-1fe0-4c6a-99ab-85d4b5060aeb",
+  "name": "Strongroom",
+  "city": "London",
+  "country": "United Kingdom",
+  "url": "https://strongroom.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "0609c6e9-d577-4fc6-998a-8780c9aafb8f",
+  "name": "National Stadium",
+  "city": "Dublin",
+  "country": "Ireland",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "4067e8fb-34bb-49df-a008-a4266e1da24b",
+  "name": "The Basement, Bristol Exchange",
+  "city": "Bristol",
+  "country": "United Kingdom",
+  "url": "https://exchangebristol.com/whats-on/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "45196482-d827-411f-85af-71484c8795fc",
+  "name": "Galeriehaus",
+  "city": "Hof",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "63c9935d-da41-46d8-bb9f-2a6680914851",
+  "name": "London Music Hall",
+  "city": "London",
+  "country": "Canada",
+  "url": "https://londonmusichall.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "b5a66399-18f2-4bae-9948-4268556fd598",
+  "name": "Arci Bellezza",
+  "city": "Milan",
+  "country": "Italy",
+  "url": "https://arcibellezza.it/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "e00e930c-9c8f-413a-ae81-ea52ea011d7e",
+  "name": "Budvar Aréna",
+  "city": "České Budějovice",
+  "country": "Czechia",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "ef199145-5ccd-4146-b505-7d748598cd97",
+  "name": "Slagthuset Malmö",
+  "city": "Malmö",
+  "country": "Sweden",
+  "url": "https://slagthuset.se/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "01d8b602-54ff-4d45-86bb-b7da292aa983",
+  "name": "Technikum",
+  "city": "München",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "1d2672a6-cf8b-4798-90d5-99e1375b9ec5",
+  "name": "QG Oberkampf",
+  "city": "Paris",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "54062e98-afd9-4651-8ae1-59e1a9311aef",
+  "name": "Black Box",
+  "city": "Tijuana",
+  "country": "Mexico",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "917c18c8-9e34-4a0d-b906-67ce911242c0",
+  "name": "La Maraka",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "url": "https://lamaraka.com.mx/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "b7f6167a-b8dd-45da-86cc-c78dbcd00d21",
+  "name": "House of Blues Anaheim",
+  "city": "Anaheim",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "de139aaf-bd7c-483d-878d-d209b05c5ee4",
+  "name": "Monument 031",
+  "city": "Göteborg",
+  "country": "Sverige",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "1ef815c4-01dd-4d9d-ab12-04611f157f61",
+  "name": "EmslandArena",
+  "city": "Lingen",
+  "country": "Germany",
+  "url": "https://www.emslandarena.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "95f74000-1c38-4495-8c44-fe7de40927ed",
+  "name": "Den Grå Hal",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "97db5bef-23da-4841-8e91-8c3fcd243724",
+  "name": "Ventura Theater",
+  "city": "Ventura",
+  "country": "United States",
+  "url": "https://www.venturatheater.net/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "a139eaca-4900-49b8-adf7-5bca458fbb31",
+  "name": "New Century Hall",
+  "city": "Manchester",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "a5957047-32ba-4b15-b4af-1b47b61edb79",
+  "name": "C3 Rooftop",
+  "city": "Guadalajara",
+  "country": "Mexico",
+  "url": "https://c3stage.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "bf28ceba-2b56-4e10-8980-358c72942252",
+  "name": "LE KLUBB / LE TANGRAM - EVREUX",
+  "city": "Evreux",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "cfe249ca-7ced-4987-9ba9-96c7d0d9e15f",
+  "name": "Schlachthof",
+  "city": "Wiesbaden",
+  "country": "Germany",
+  "url": "https://schlachthof-wiesbaden.de/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "f389961d-1a56-48a6-a73c-b0b141bb0c7b",
+  "name": "The Albany Arcade",
+  "city": "Halifax",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "f8a875b4-7bef-4610-9418-fc9f0a5b5d58",
+  "name": "TV Studio SWG3",
+  "city": "Glasgow",
+  "country": "United Kingdom",
+  "url": "https://swg3.tv/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "089a7ac3-9acc-4f14-91e8-a3a543c034c3",
+  "name": "LE MOLOCO",
+  "city": "Audincourt",
+  "country": "France",
+  "url": "https://www.lemoloco.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "0eaf9583-5f55-4d7e-b9bb-ff4b1df02e41",
+  "name": "The Depot",
+  "city": "Salt Lake City",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "3cd3d9bb-c289-4c4b-9a14-6d76ce5eb248",
+  "name": "Multiforo Alicia",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "44cec101-fce2-4fb1-9a89-466b32953e9f",
+  "name": "VIP Station",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "45c63bf5-cfef-420a-ac89-89e65ffb259a",
+  "name": "Linda Ronstadt Music Hall",
+  "city": "Tucson",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "6b457559-c364-4c06-b480-21353471ba7a",
+  "name": "Mesones72",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "6fd94dfe-849a-4151-a891-1ece9d064c94",
+  "name": "HsD",
+  "city": "Erfurt",
+  "country": "Germany",
+  "url": "https://hsd-erfurt.de/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "7a2ee3a8-de0a-4337-b972-028f86a6b3a6",
+  "name": "der ANKER",
+  "city": "Leipzig",
+  "country": "Germany",
+  "url": "https://anker-leipzig.de/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "7b2d7616-239e-42c5-a838-fa8c9031c71e",
+  "name": "The Garage",
+  "city": "London",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "a3d9742f-a755-44cb-a404-99e65bf813be",
+  "name": "Uppsala Konsert och Kongress UKK",
+  "city": "Uppsala",
+  "country": "Sweden",
+  "url": "https://ukk.se/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "id": "b41beb30-2e46-4243-8aa8-e63f27a2c8c7",
+  "name": "Sad Robot Brewing",
+  "city": "Göteborg",
+  "country": "Sweden",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
  }
 ]

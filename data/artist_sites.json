@@ -1328,5 +1328,530 @@
   "country": "Sweden",
   "url": null,
   "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "slug": "easy-cure",
+  "name": "Easy cure",
+  "country": null,
+  "url": "https://www.thecure.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "fangoria",
+  "name": "Fangoria",
+  "country": "Spain",
+  "url": "https://www.fangoriaoficial.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "marc-almond",
+  "name": "Marc Almond",
+  "country": "GB",
+  "url": "http://www.marcalmond.co.uk/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "ekobrottsmyndigheten",
+  "name": "EkoBrottsMyndigheten",
+  "country": "Sweden",
+  "url": "https://www.ekobrottsmyndigheten.se/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "neon-indian",
+  "name": "Neon Indian",
+  "country": "United States",
+  "url": "https://neonindian.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "sandra",
+  "name": "Sandra",
+  "country": "DE",
+  "url": "https://web.archive.org/web/20200217000647/http://www.sandralauer.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "two-door-cinema-club",
+  "name": "Two Door Cinema Club",
+  "country": "GB",
+  "url": "http://twodoorcinemaclub.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "spandau-ballet",
+  "name": "Spandau Ballet",
+  "country": "GB",
+  "url": "http://www.spandauballet.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "editors",
+  "name": "Editors",
+  "country": "GB",
+  "url": "http://www.editorsofficial.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "author-och-punisher",
+  "name": "Author & Punisher",
+  "country": "United States",
+  "url": "https://authorandpunisher.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "carpenter-brut",
+  "name": "Carpenter Brut",
+  "country": "France",
+  "url": "https://carpenterbrut.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "the-human-league",
+  "name": "The Human League",
+  "country": "GB",
+  "url": "http://www.thehumanleague.co.uk/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "absolute-body-control",
+  "name": "Absolute Body Control",
+  "country": "BE",
+  "url": "https://www.dirkivens.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "angels-och-agony",
+  "name": "Angels & Agony",
+  "country": "Netherlands",
+  "url": "https://angelsandagony.com",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "beborn-beton",
+  "name": "Beborn Beton",
+  "country": "Germany",
+  "url": "https://www.bebornbeton.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "mgmt",
+  "name": "MGMT",
+  "country": "United States",
+  "url": "https://whoismgmt.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "bastille",
+  "name": "Bastille",
+  "country": "GB",
+  "url": "https://www.bastillebastille.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "kim-wilde",
+  "name": "Kim Wilde",
+  "country": "GB",
+  "url": "https://www.kimwilde.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "la-roux",
+  "name": "La Roux",
+  "country": "GB",
+  "url": "https://laroux.co.uk/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "the-rasmus",
+  "name": "The Rasmus",
+  "country": "FI",
+  "url": "https://therasmus.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "baccara",
+  "name": "Baccara",
+  "country": "ES",
+  "url": "https://www.baccara-oficial.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "eva",
+  "name": "EVA",
+  "country": "United States",
+  "url": "https://evacassidy.org/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "health",
+  "name": "HEALTH",
+  "country": "US",
+  "url": "https://www.youwillloveeachother.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "invisible-limits",
+  "name": "Invisible Limits",
+  "country": "Germany",
+  "url": "https://invisible-limits-official.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "ivana-spagna",
+  "name": "Ivana Spagna",
+  "country": "IT",
+  "url": "http://www.ivanaspagna.com",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "thomas-anders",
+  "name": "Thomas Anders",
+  "country": "DE",
+  "url": "https://thomas-anders.com/?von=www",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "iceage",
+  "name": "Iceage",
+  "country": "DK",
+  "url": "https://iceage.dk/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "kelly-moran",
+  "name": "Kelly Moran",
+  "country": "United States",
+  "url": "https://kellymoran.warp.net/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "mothermary",
+  "name": "Mothermary",
+  "country": "United States",
+  "url": "https://www.mothermary.band/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "and-also-the-trees",
+  "name": "And Also the Trees",
+  "country": "United Kingdom",
+  "url": "https://www.andalsothetrees.co.uk/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "peter-hook-and-the-light",
+  "name": "Peter Hook and the light",
+  "country": null,
+  "url": "https://peterhookandthelight.live/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "shit-and-shine",
+  "name": "Shit and Shine",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "cat-rapes-dog",
+  "name": "Cat Rapes Dog",
+  "country": "SE",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "altered-images",
+  "name": "Altered Images",
+  "country": "GB",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "alvar",
+  "name": "Alvar",
+  "country": "Sweden",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "diskopunk",
+  "name": "Diskopunk",
+  "country": "SE",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "electro-shock-therapy",
+  "name": "Electro Shock Therapy",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "some-days-are-darker",
+  "name": "Some Days Are Darker",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "traitrs",
+  "name": "TRAITRS",
+  "country": "CA",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "damascus-knives",
+  "name": "Damascus Knives",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "die-sexual",
+  "name": "Die Sexual",
+  "country": "US",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "k-ry-ann",
+  "name": "Kæry Ann",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "i-dont-know-how-but-they-found-me",
+  "name": "I DONT KNOW HOW BUT THEY FOUND ME",
+  "country": "United States",
+  "url": "https://idkhow.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "kurschatten",
+  "name": "Kurschatten",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "moyka",
+  "name": "Moyka",
+  "country": "Norway",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "factory-floor",
+  "name": "Factory Floor",
+  "country": "GB",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "dagny",
+  "name": "Dagny",
+  "country": "Norway",
+  "url": "https://dagnymusic.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "funker-vogt",
+  "name": "Funker Vogt",
+  "country": "DE",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "iris-stockholm",
+  "name": "Iris",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "ky",
+  "name": "Ky",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "mildreda",
+  "name": "Mildreda",
+  "country": "BE",
+  "url": "https://www.mildreda.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "signal-aout-42",
+  "name": "Signal Aout 42",
+  "country": "BE",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "sono",
+  "name": "Sono",
+  "country": "DE",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "compute",
+  "name": "Compute",
+  "country": "SE",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "johan-baeckstrom",
+  "name": "Johan Baeckström",
+  "country": "SE",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "kommission-z80",
+  "name": "Kommission Z80",
+  "country": "Sweden",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "sydney-valette",
+  "name": "Sydney Valette",
+  "country": "FR",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "dear-omen",
+  "name": "Dear Omen",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "idleyes",
+  "name": "IDLEYES",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "theo-vandenhoff",
+  "name": "Theo Vandenhoff",
+  "country": "CA",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "dalila-kayros",
+  "name": "Dalila Kayros",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "johnny-dynamite",
+  "name": "Johnny Dynamite",
+  "country": "US",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "laura-krieg",
+  "name": "Laura Krieg",
+  "country": "CA",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "pure-obsessions-och-red-nights",
+  "name": "Pure Obsessions & Red Nights",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "samantha-fox",
+  "name": "Samantha Fox",
+  "country": "GB",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "valley",
+  "name": "Valley",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "abu-nein",
+  "name": "Abu Nein",
+  "country": "SE",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "delegation",
+  "name": "Delegation",
+  "country": "GB",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "demonen",
+  "name": "Demonen",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "lone-assembly",
+  "name": "Lone Assembly",
+  "country": "CH",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "martin-dupont",
+  "name": "Martin Dupont",
+  "country": "FR",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "maskinpop",
+  "name": "Maskinpop",
+  "country": "SE",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "sekret-teknik",
+  "name": "Sekret Teknik",
+  "country": "FI",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "the-fixx",
+  "name": "The Fixx",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "slug": "flesh",
+  "name": "Flesh",
+  "country": "Japan",
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
  }
 ]

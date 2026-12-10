@@ -282,5 +282,73 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-09T14:59:01.209237+00:00"
+ },
+ {
+  "_asked_for": "club:Newcastle upon Tyne:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "_asked_for": "club:Sheffield:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "_asked_for": "club:Las Vegas:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "name": "Oddfellows Las Vegas",
+  "city": "Las Vegas",
+  "country": "United States",
+  "url": "https://www.oddfellowslv.com/",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00",
+  "_asked_for": "club:Las Vegas:United States"
+ },
+ {
+  "_asked_for": "club:Los Angeles:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "name": "Das Bunker",
+  "city": "Los Angeles",
+  "country": "United States",
+  "url": "https://dasbunker.org",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00",
+  "_asked_for": "club:Los Angeles:United States"
+ },
+ {
+  "name": "Bar Sinister",
+  "city": "Los Angeles",
+  "country": "United States",
+  "url": "https://barsinister.net",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00",
+  "_asked_for": "club:Los Angeles:United States"
+ },
+ {
+  "_asked_for": "club:Nottingham:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "_asked_for": "club:San Diego:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-10T02:47:27.761300+00:00"
+ },
+ {
+  "name": "Club Ascension",
+  "city": "San Diego",
+  "country": "United States",
+  "url": "https://www.clubascension.com",
+  "asked_at": "2026-12-10T02:47:27.761300+00:00",
+  "_asked_for": "club:San Diego:United States"
  }
 ]
