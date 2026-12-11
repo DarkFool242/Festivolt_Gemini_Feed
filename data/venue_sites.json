@@ -4553,5 +4553,149 @@
   "country": "Germany",
   "url": null,
   "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "7022e701-5b55-4cde-a60b-08eb769174a4",
+  "name": "Matrix Bochum – Christuskirche Bochum",
+  "city": "Bochum",
+  "country": "Germany",
+  "url": "https://christuskirche-bochum.de/",
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "e5a6971c-2753-48ba-8810-d3e21508a2e7",
+  "name": "House of Mana",
+  "city": "Orlando",
+  "country": "United States",
+  "url": "https://manxnationalheritage.im/",
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "300a9fcb-198b-4c89-a512-679abc1de6e4",
+  "name": "The Old Church",
+  "city": "Portland",
+  "country": "United States",
+  "url": "https://www.tocportland.org/",
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "1e3a2dea-2a40-4ae0-90cd-76298ecbcd7b",
+  "name": "Woodlawn Hall",
+  "city": "Seattle",
+  "country": "United States",
+  "url": "https://www.hallpadova.it/",
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "9bbf3470-a3b0-4e9a-99e3-b4e904ae69e9",
+  "name": "White Rabbit Cannery",
+  "city": "Venezia",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "c269bb4a-1193-4a6a-8b55-2444d5866a47",
+  "name": "Tanzen & Feiern wie üher",
+  "city": "Jugendliebe",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "c8aac103-5e15-49a9-ae37-45f23f92e043",
+  "name": "Orr stúdió",
+  "city": "Budapest",
+  "country": "Hungary",
+  "url": null,
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "0c54473d-cf09-407f-8726-82e0f11e498f",
+  "name": "Gold Diggers",
+  "city": "Los Angeles (LA)",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "0523e343-9638-4307-972a-87eea1a74862",
+  "name": "Moss Oak Commons",
+  "city": "Arcata",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "079842cc-ee99-4201-a01f-13aeb5f4b753",
+  "name": "Cafe Colonial",
+  "city": "Sacramento",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "21d46b09-fb11-47cc-8c91-0abbbfad63dc",
+  "name": "The Knockout",
+  "city": "San Francisco",
+  "country": "Canada",
+  "url": "https://theknockoutsf.com/",
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "7629b66e-3dcf-4e7d-832a-a80daa000472",
+  "name": "The Crepe Place",
+  "city": "Santa Cruz",
+  "country": "Canada",
+  "url": "https://www.thecrepeplace.com/",
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "2a7eb23b-c3a9-4175-a4d2-2dd528ec78d5",
+  "name": "Alas, No Quarter",
+  "city": "Atascadero",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "c0a7e727-cd28-45d2-989b-69ca61f374ee",
+  "name": "Die Trompete",
+  "city": "Bochum",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "5fce7c9e-5439-4546-b83f-63ccab54bd37",
+  "name": "Yuca Club",
+  "city": "Cologne",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "16959db3-1471-4776-b7c3-dbf3ba609114",
+  "name": "The Regency Ballroom",
+  "city": "San Francisco",
+  "country": "United States",
+  "url": "https://theregencyballroom.com/",
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "6dbad376-c1ef-4fc3-a3bb-7ead3dfb5d0d",
+  "name": "Monoton",
+  "city": "Mainz",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "8cbcce76-5697-4834-93ef-109fd6cab6fd",
+  "name": "Locomotiv",
+  "city": "Bologna",
+  "country": "Italy",
+  "url": "https://www.locomotivclub.it/",
+  "asked_at": "2026-12-11T23:41:48.544164+00:00"
  }
 ]

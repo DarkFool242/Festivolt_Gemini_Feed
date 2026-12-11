@@ -1,5 +1,54 @@
 [
  {
+  "run_id": "gh-20261211-234148",
+  "date": "2026-12-11",
+  "started_at": "2026-12-11T23:41:48.544164+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 85.8,
+  "checked_count": 29,
+  "verified_count": 9,
+  "resolved_free": 5,
+  "resolved_gemini": 4,
+  "still_null": 20,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 18,
+    "verified": 8,
+    "free": 4,
+    "gemini": 4
+   },
+   "artists": {
+    "checked": 11,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Matrix Bochum – Christuskirche Bochum → https://christuskirche-bochum.de/ (musicbrainz_free)",
+   "House of Mana → https://manxnationalheritage.im/ (wikidata_free)",
+   "The Old Church → https://www.tocportland.org/ (wikidata_free)",
+   "Woodlawn Hall → https://www.hallpadova.it/ (musicbrainz_free)",
+   "The Knockout → https://theknockoutsf.com/ (gemini+http)",
+   "The Crepe Place → https://www.thecrepeplace.com/ (gemini+http)",
+   "The Regency Ballroom → https://theregencyballroom.com/ (gemini+http)",
+   "Locomotiv → https://www.locomotivclub.it/ (gemini+http)",
+   "Mal di Luna → https://www.maldiluna.com/ (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261211-110900",
   "date": "2026-12-11",
   "started_at": "2026-12-11T11:09:00.384810+00:00",
