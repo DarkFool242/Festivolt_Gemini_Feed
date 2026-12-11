@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T00:01:00.533398+00:00",
+  "updated_at": "2026-12-11T01:46:24.176261+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -8348,6 +8348,7 @@
       "genres": [
         "coldwave",
         "minimal wave",
+        "post-punk",
         "synthpop"
       ],
       "venue": "Bal Chavaux",
@@ -8577,7 +8578,7 @@
       "city": "Lima",
       "country": "Peru",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://www.ticketmaster.pe/event/dark-minimal-love-fest-2027-venta-general"
+      "ticket_url": "https://www.passline.com/sitio-evento/lebanon-hanover"
     },
     {
       "id": "d520aa4741e7e11c",
@@ -8732,6 +8733,7 @@
       "name": "Lebanon Hanover",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "goth",
         "post-punk"
       ],
@@ -8740,7 +8742,7 @@
       "city": "Buoenos Aires",
       "country": "Argentina",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://www.passline.com/sitio-evento/lebanon-hanover"
+      "ticket_url": "https://eventr.id/0027yCSg"
     },
     {
       "id": "c8bcafe52d0ee6b3",
@@ -9088,7 +9090,7 @@
       "city": "Santiago",
       "country": "Chile",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://eventr.id/0027yCSg"
+      "ticket_url": "https://link.dice.fm/oc5b13800ead?fbclid=IwRlRTSAV1mqxleHRuA2FlbQIxMABwZG9mAWZkaWQWUS8r8uAlxltNAyZZ7j6DJRCo5i7dp3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9EdMNfsun43-LxySf7aEZrBWWd-iGDYJkKqR7lwZ7zDm3W7i0aUn0l3DEiqA_aem_m4VhdV19VhWPZNwjOIWN5A"
     },
     {
       "id": "3af6ecb379453865",
@@ -9546,8 +9548,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Den Haag",
-      "address": "Den Haag, Holland",
+      "venue": "Grauzone Festival",
+      "address": "Grauzone Festival, Den Haag, Holland",
       "city": "Den Haag",
       "country": "Holland",
       "official_url": "https://personagrataagency.com/events/",
@@ -10378,6 +10380,7 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "minimal wave",
         "post-punk",
         "synth",
         "synthwave"
@@ -11195,6 +11198,7 @@
       "genres": [
         "darkwave",
         "ebm",
+        "electronic",
         "goth",
         "industrial",
         "post-punk",
@@ -11492,8 +11496,8 @@
         "synth",
         "synthwave"
       ],
-      "venue": "De Donkerste Beurs",
-      "address": "De Donkerste Beurs, Brugge, Belgium",
+      "venue": "De Donkerste Beurs (The Darkerst Fair )",
+      "address": "De Donkerste Beurs (The Darkerst Fair ), Brugge, Belgium",
       "city": "Brugge",
       "country": "Belgium",
       "official_url": "https://personagrataagency.com/events/",
@@ -13262,6 +13266,24 @@
       "city": "Malmö",
       "country": "Sweden",
       "official_url": "https://babelmalmo.se/",
+      "ticket_url": null
+    },
+    {
+      "id": "278b0ba4df6d67ae",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-03-12",
+      "end_date": "2027-03-13",
+      "name": "No Tears & Fat Brain",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Monument",
+      "address": "Ringön, Gothenburg, Sweden",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "official_url": "https://www.monument031.com/event/no-tears-fat-brain-12-3/",
       "ticket_url": null
     },
     {
@@ -15101,6 +15123,7 @@
     },
     {
       "id": "8202efef050bcb66",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-26",
       "end_date": "2027-03-27",
       "name": "My Secret Garden Synthfest",
@@ -15117,8 +15140,7 @@
       "city": "Gothenburg",
       "country": "Sweden",
       "official_url": "https://www.monument031.com/event/my-secret-garden-synthfest-26-3/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "00860e9b9202aed7",
@@ -15458,6 +15480,24 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7q0ef"
+    },
+    {
+      "id": "2b310f4eb7bd30fd",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-03-30",
+      "end_date": null,
+      "name": "Dayseeker (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIx4"
     },
     {
       "id": "1b4ddd4d6f16aa9d",
@@ -16355,6 +16395,24 @@
       "ticket_url": null
     },
     {
+      "id": "5ff89b9d0edead4b",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-04-11",
+      "end_date": null,
+      "name": "Gothminister - We Are All Demons Tour",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
+        "industrial"
+      ],
+      "venue": "DVG",
+      "address": "DVG, Kortrijk, Belgium",
+      "city": "Kortrijk",
+      "country": "Belgium",
+      "official_url": "https://www.side-line.com/gothminister-evil-x-mas-ep/",
+      "ticket_url": null
+    },
+    {
       "id": "c33aed62ef080fa2",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-11",
@@ -16468,6 +16526,24 @@
       "ticket_url": null
     },
     {
+      "id": "33a7342dddeba3bf",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-04-12",
+      "end_date": null,
+      "name": "Gothminister - We Are All Demons Tour",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
+        "industrial"
+      ],
+      "venue": "Baroeg",
+      "address": "Baroeg, Rotterdam, Netherlands",
+      "city": "Rotterdam",
+      "country": "Netherlands",
+      "official_url": "https://www.side-line.com/gothminister-evil-x-mas-ep/",
+      "ticket_url": null
+    },
+    {
       "id": "fe79e493648af498",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-12",
@@ -16559,6 +16635,24 @@
       "ticket_url": null
     },
     {
+      "id": "b612804d91b2befe",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-04-14",
+      "end_date": null,
+      "name": "Gothminister - We Are All Demons Tour",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
+        "industrial"
+      ],
+      "venue": "Rock n’Eat",
+      "address": "Rock n’Eat, Lyon, France",
+      "city": "Lyon",
+      "country": "France",
+      "official_url": "https://www.side-line.com/gothminister-evil-x-mas-ep/",
+      "ticket_url": null
+    },
+    {
       "id": "7c25740064c86e5e",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-04-14",
@@ -16567,6 +16661,7 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "goth",
         "synth"
       ],
       "venue": "Yield Rock",
@@ -16693,6 +16788,24 @@
       "genres": [
         "electronic rock",
         "gothic metal",
+        "industrial"
+      ],
+      "venue": "Urban Rock Concept",
+      "address": "Urban Rock Concept, Vitoria, Spain",
+      "city": "Vitoria",
+      "country": "Spain",
+      "official_url": "https://www.side-line.com/gothminister-evil-x-mas-ep/",
+      "ticket_url": null
+    },
+    {
+      "id": "057bb67d999b1be5",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-04-15",
+      "end_date": null,
+      "name": "Gothminister - We Are All Demons Tour",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
         "industrial"
       ],
       "venue": "Urban Rock Concept",
@@ -16951,6 +17064,24 @@
       "ticket_url": null
     },
     {
+      "id": "d80e3c3433ccc508",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-04-16",
+      "end_date": null,
+      "name": "Gothminister - We Are All Demons Tour",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
+        "industrial"
+      ],
+      "venue": "Nazca",
+      "address": "Nazca, Madrid, Spain",
+      "city": "Madrid",
+      "country": "Spain",
+      "official_url": "https://www.side-line.com/gothminister-evil-x-mas-ep/",
+      "ticket_url": null
+    },
+    {
       "id": "cc41eaa8a4f95bc6",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-16",
@@ -17073,6 +17204,24 @@
       "genres": [
         "electronic rock",
         "gothic metal",
+        "industrial"
+      ],
+      "venue": "Bóveda",
+      "address": "Bóveda, Barcelona, Spain",
+      "city": "Barcelona",
+      "country": "Spain",
+      "official_url": "https://www.side-line.com/gothminister-evil-x-mas-ep/",
+      "ticket_url": null
+    },
+    {
+      "id": "714a249750434e09",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "Gothminister - We Are All Demons Tour",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
         "industrial"
       ],
       "venue": "Bóveda",
@@ -17215,6 +17364,24 @@
       "ticket_url": null
     },
     {
+      "id": "7c29af146fd97e61",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-04-20",
+      "end_date": null,
+      "name": "Gothminister - We Are All Demons Tour",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
+        "industrial"
+      ],
+      "venue": "Café Central",
+      "address": "Café Central, Weinheim, Germany",
+      "city": "Weinheim",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/gothminister-evil-x-mas-ep/",
+      "ticket_url": null
+    },
+    {
       "id": "99922c265845b0ed",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-20",
@@ -17270,6 +17437,24 @@
       "ticket_url": null
     },
     {
+      "id": "ca27d559b126e50b",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-04-21",
+      "end_date": null,
+      "name": "Gothminister - We Are All Demons Tour",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
+        "industrial"
+      ],
+      "venue": "Hellraiser",
+      "address": "Hellraiser, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/gothminister-evil-x-mas-ep/",
+      "ticket_url": null
+    },
+    {
       "id": "913be54210ded4a5",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-21",
@@ -17315,6 +17500,24 @@
       "genres": [
         "electronic rock",
         "gothic metal",
+        "industrial"
+      ],
+      "venue": "Kubana",
+      "address": "Kubana, Siegburg, Germany",
+      "city": "Siegburg",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/gothminister-evil-x-mas-ep/",
+      "ticket_url": null
+    },
+    {
+      "id": "2f39637f2785ba38",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-04-22",
+      "end_date": null,
+      "name": "Gothminister - We Are All Demons Tour",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
         "industrial"
       ],
       "venue": "Kubana",
@@ -17404,6 +17607,24 @@
       "genres": [
         "electronic rock",
         "gothic metal",
+        "industrial"
+      ],
+      "venue": "Zaścianek",
+      "address": "Zaścianek, Kraków, Poland",
+      "city": "Kraków",
+      "country": "Poland",
+      "official_url": "https://www.side-line.com/gothminister-evil-x-mas-ep/",
+      "ticket_url": null
+    },
+    {
+      "id": "da2dbba2433dde7e",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-04-23",
+      "end_date": null,
+      "name": "Gothminister - We Are All Demons Tour",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
         "industrial"
       ],
       "venue": "Zaścianek",
@@ -17559,6 +17780,24 @@
       "ticket_url": null
     },
     {
+      "id": "dfecf474858c34d6",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "Gothminister - We Are All Demons Tour",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
+        "industrial"
+      ],
+      "venue": "Beatpol",
+      "address": "Beatpol, Dresden, Germany",
+      "city": "Dresden",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/gothminister-evil-x-mas-ep/",
+      "ticket_url": null
+    },
+    {
       "id": "04898e15666782a8",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-24",
@@ -17655,6 +17894,24 @@
       "genres": [
         "electronic rock",
         "gothic metal",
+        "industrial"
+      ],
+      "venue": "Logo",
+      "address": "Logo, Hamburg, Germany",
+      "city": "Hamburg",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/gothminister-evil-x-mas-ep/",
+      "ticket_url": null
+    },
+    {
+      "id": "f3c97c0f701cf2e6",
+      "added_at": "2026-12-11T01:46:24.176261+00:00",
+      "date": "2027-04-25",
+      "end_date": null,
+      "name": "Gothminister - We Are All Demons Tour",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
         "industrial"
       ],
       "venue": "Logo",
@@ -20423,6 +20680,7 @@
     },
     {
       "id": "b513b52c86dcd8ba",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-07-15",
       "end_date": "2027-07-18",
       "name": "Castle Party Festival 2027",
@@ -20440,8 +20698,7 @@
       "city": "Bolków",
       "country": "Poland",
       "official_url": "https://castleparty.com/",
-      "ticket_url": "https://biletomat.pl/embedded/rezerwacja/355945?salesChannelId=01992883-b022-7b66-a893-8eeb842e3e96&language=en",
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": "https://castleparty.com/bilety.html"
     },
     {
       "id": "bf0ccfcc95f281c9",
