@@ -1,5 +1,59 @@
 [
  {
+  "run_id": "gh-20261211-110900",
+  "date": "2026-12-11",
+  "started_at": "2026-12-11T11:09:00.384810+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 84.4,
+  "checked_count": 34,
+  "verified_count": 14,
+  "resolved_free": 14,
+  "resolved_gemini": 0,
+  "still_null": 20,
+  "error_count": 2,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 25,
+    "verified": 10,
+    "free": 10,
+    "gemini": 0
+   },
+   "artists": {
+    "checked": 9,
+    "verified": 4,
+    "free": 4,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "O2 City Hall Newcastle → https://www.academymusicgroup.com/o2cityhallnewcastle (wikidata_free)",
+   "The Prospect Building → https://www.theprospectbuilding.com/ (musicbrainz_free)",
+   "MVP Arena → https://www.frankiesitalianga.com/ (wikidata_free)",
+   "Metropol → https://metropol-berlin.de/ (musicbrainz_free)",
+   "Paramount Theatre → https://elcapitantheatre.com/ (wikidata_free)",
+   "Kulturhuset i Bergen → https://www.kulturhusetibergen.no/ (musicbrainz_free)",
+   "Village Underground → https://villageunderground.co.uk/ (wikidata_free)",
+   "Löwensaal → https://www.loewensaal.com/ (musicbrainz_free)",
+   "O2 Apollo Manchester → https://www.academymusicgroup.com/o2apollomanchester (musicbrainz_free)",
+   "Vogue Theatre-BC → https://www.voguetheatre.com/ (musicbrainz_free)",
+   "Schandmaul → https://www.schandmaul.de/ (wikidata_free)",
+   "Trentemøller → https://www.trentemoller.com/ (wikidata_free)",
+   "Tove Lo → https://tove-lo.com/ (musicbrainz_free)",
+   "DeathbyRomy → https://www.deathbyromy.com/ (musicbrainz_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261211-024725",
   "date": "2026-12-11",
   "started_at": "2026-12-11T02:47:25.025423+00:00",

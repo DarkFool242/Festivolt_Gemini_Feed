@@ -4353,5 +4353,205 @@
   "country": "United States",
   "url": null,
   "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "dfbe5078-3dd7-4f0b-a67a-8e44f4bd3a86",
+  "name": "O2 City Hall Newcastle",
+  "city": "Newcastle Upon Tyne",
+  "country": "United Kingdom",
+  "url": "https://www.academymusicgroup.com/o2cityhallnewcastle",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "3d3ab086-427d-47db-855f-e8d0042c7a92",
+  "name": "The Prospect Building",
+  "city": "Bristol",
+  "country": "United Kingdom",
+  "url": "https://www.theprospectbuilding.com/",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "3fc70e7b-4115-4cd7-8e84-611a2be95f07",
+  "name": "MVP Arena",
+  "city": "Albany",
+  "country": "United States",
+  "url": "https://www.frankiesitalianga.com/",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "a6e6b415-53e6-405c-bc4d-2e85dbf07cd5",
+  "name": "Metropol",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://metropol-berlin.de/",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "239fc697-2e92-421f-8d5d-57cdc01bdac4",
+  "name": "Paramount Theatre",
+  "city": "Denver",
+  "country": "United States",
+  "url": "https://elcapitantheatre.com/",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "312686f9-8430-46b1-a6d1-aaa8e5bcb662",
+  "name": "Kulturhuset i Bergen",
+  "city": "Bergen",
+  "country": "Norway",
+  "url": "https://www.kulturhusetibergen.no/",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "665a997c-c839-4316-91d1-9f8f6d393286",
+  "name": "Village Underground",
+  "city": "London",
+  "country": "United Kingdom",
+  "url": "https://villageunderground.co.uk/",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "7196dc06-c410-441a-9389-24e79dbbd863",
+  "name": "Löwensaal",
+  "city": "Nürnberg",
+  "country": "Germany",
+  "url": "https://www.loewensaal.com/",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "5aa837ba-b174-4ca3-a432-7320c03b3214",
+  "name": "O2 Apollo Manchester",
+  "city": "Manchester",
+  "country": "United Kingdom",
+  "url": "https://www.academymusicgroup.com/o2apollomanchester",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "80e04da4-1ce2-41dd-a0c1-adb6db1c3a41",
+  "name": "Vogue Theatre-BC",
+  "city": "Vancouver",
+  "country": "Canada",
+  "url": "https://www.voguetheatre.com/",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "be30404c-a3b5-4c67-a8aa-e65c92e073b4",
+  "name": "Ace Hotel & Swim Club",
+  "city": "Palm Springs",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "364b3e45-b2d6-4cca-8831-ba7bb2d80f33",
+  "name": "Aviva Studios - Warehouse",
+  "city": "Manchester",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "de89ae48-c38d-4dfc-bb2d-e5231763f977",
+  "name": "Club Tante JU",
+  "city": "Dresden",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "41433b00-cfec-4265-a551-8d26da93f9af",
+  "name": "Flex",
+  "city": "Vienna",
+  "country": "Austria",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "9e2c1aae-7595-4167-a22c-68edb905ab2c",
+  "name": "Oriental Theatre-CO",
+  "city": "Denver",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "d0c083bb-ac9a-4ce1-b46e-0bfe13a8dc19",
+  "name": "ANN/Club Annie",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "7d1b0a5d-ba37-441b-8bd9-2f0748c4811a",
+  "name": "Konserthuset",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "ce5e82ae-062c-4ec9-8042-85c4ec3a999b",
+  "name": "The Underground",
+  "city": "Charlotte",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "048632ad-e978-43e0-8a9d-f279a3540dd1",
+  "name": "The Midland Theatre - MO",
+  "city": "Kansas City",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "0580ade3-9299-41bc-9a63-3671a0d69032",
+  "name": "The Workmans Club",
+  "city": "Dublin",
+  "country": "Ireland",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "4a160e57-2fea-4008-963d-d6e81f192e49",
+  "name": "The Fillmore Philadelphia",
+  "city": "Philadelphia",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "648c6f56-6780-4994-bdd3-1258d4676c9a",
+  "name": "Gashouder",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "7e6bddf8-99c6-49d9-ac6b-643aa93a1d29",
+  "name": "The Pavilion at Toyota Music Factory",
+  "city": "Irving",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "833e2dfe-22f0-447e-9a1f-e491d40ecfc9",
+  "name": "Auditorium Shores",
+  "city": "Austin",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "id": "8f3f1aff-f2ce-407c-b88f-47a46bf6d5b8",
+  "name": "Kulturhaus Break Out",
+  "city": "Asendorf",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
  }
 ]

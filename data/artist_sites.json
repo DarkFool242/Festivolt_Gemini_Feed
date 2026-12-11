@@ -2336,5 +2336,68 @@
   "country": "US",
   "url": null,
   "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "slug": "schandmaul",
+  "name": "Schandmaul",
+  "country": "Germany",
+  "url": "https://www.schandmaul.de/",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "slug": "trentem-ller",
+  "name": "Trentemøller",
+  "country": "DK",
+  "url": "https://www.trentemoller.com/",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "slug": "tove-lo",
+  "name": "Tove Lo",
+  "country": "SE",
+  "url": "https://tove-lo.com/",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "slug": "deathbyromy",
+  "name": "DeathbyRomy",
+  "country": "United States",
+  "url": "https://www.deathbyromy.com/",
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "slug": "dayseeker",
+  "name": "Dayseeker",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "slug": "desire",
+  "name": "Desire",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "slug": "daniel-myer",
+  "name": "Daniel Myer",
+  "country": "DE",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "slug": "creeper",
+  "name": "Creeper",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+ },
+ {
+  "slug": "hana",
+  "name": "HANA",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-11T11:09:00.384810+00:00"
  }
 ]
