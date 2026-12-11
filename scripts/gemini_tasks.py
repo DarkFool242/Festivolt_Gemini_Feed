@@ -43,11 +43,11 @@ NOW = datetime.now(timezone.utc)
 REASK_NULL_DAYS = 7
 REASK_VALID_DAYS = 90
 BATCH = 15  # Smaller focused batches yield much higher accuracy than 40-item prompts
-PER_DAY = {"venues": 4, "artists": 5, "festivals": 3}
-TOWNS_PER_DAY = 6
-COUNTRIES_PER_DAY = 2
-GOOGLE_NEWS_PER_DAY = 120
-QUEUE_GIGS_PER_DAY = 15
+PER_DAY = {"venues": 10, "artists": 12, "festivals": 6}
+TOWNS_PER_DAY = 12
+COUNTRIES_PER_DAY = 4
+GOOGLE_NEWS_PER_DAY = 250
+QUEUE_GIGS_PER_DAY = 50
 
 COMMON_RULES = (
     "Rules:\n"
