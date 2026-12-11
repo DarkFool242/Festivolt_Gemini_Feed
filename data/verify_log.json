@@ -1,5 +1,65 @@
 [
  {
+  "run_id": "gh-20261211-024725",
+  "date": "2026-12-11",
+  "started_at": "2026-12-11T02:47:25.025423+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 197.5,
+  "checked_count": 51,
+  "verified_count": 28,
+  "resolved_free": 13,
+  "resolved_gemini": 11,
+  "still_null": 16,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 34,
+    "verified": 21,
+    "free": 10,
+    "gemini": 11
+   },
+   "artists": {
+    "checked": 6,
+    "verified": 3,
+    "free": 3,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "L'Olympia → https://www.olympiamontreal.com/ (musicbrainz_free)",
+   "Théâtre Capitole → https://lecapitole.com/ (wikidata_free)",
+   "Revolution Live → https://www.jointherevolution.net/ (musicbrainz_free)",
+   "Olympiahalle → https://www.olympiaworld.at/arenen-angebote/die-arenen/olympiahalle/ (wikidata_free)",
+   "Monument → https://ent-nts.ca/fr/location-de-salle/#monument-national (wikidata_free)",
+   "Mohegan Sun Arena → https://mohegansun.com/poi/venues/mohegan-sun-arena.html (musicbrainz_free)",
+   "La Madeleine → https://www.ville-lamadeleine.fr/ (wikidata_free)",
+   "Kesselhaus → https://www.kesselhaus.net/ (musicbrainz_free)",
+   "Arena Guadalajara → https://www.udg.mx/ (musicbrainz_free)",
+   "Bierhübeli → https://bierhuebeli.ch/ (musicbrainz_free)",
+   "Stadthalle → https://www.stadthalle.com/en (gemini+http)",
+   "The Sylvee → https://thesylvee.com/ (gemini+http)",
+   "Martin Marietta Center for the Performing Arts → https://www.martinmariettacenter.com/ (gemini+http)",
+   "Vicar Street → https://www.vicarstreet.com/ (gemini+http)",
+   "Den Atelier → https://www.atelier.lu/ (gemini+http)",
+   "Stylus → https://www.luu.ac.uk/ (gemini+http)",
+   "Ulster Hall Belfast → https://www.ulsterhall.co.uk/ (gemini+http)",
+   "Northumbria Students Union → https://mynsu.co.uk/ (gemini+http)",
+   "Roxy → https://roxy.cz/ (gemini+http)",
+   "Snow Machine → https://snow-machine.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261210-230040",
   "date": "2026-12-10",
   "started_at": "2026-12-10T23:00:40.793803+00:00",

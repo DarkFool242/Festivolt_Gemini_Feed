@@ -4081,5 +4081,277 @@
   "country": "Austria",
   "url": null,
   "asked_at": "2026-12-10T23:00:40.793803+00:00"
+ },
+ {
+  "id": "8429a57d-c64d-40a5-9ba8-7ae1486ea267",
+  "name": "L'Olympia",
+  "city": "Montreal",
+  "country": "Canada",
+  "url": "https://www.olympiamontreal.com/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "d9c795eb-2eeb-40ba-9273-a0c47cb80b10",
+  "name": "Théâtre Capitole",
+  "city": "Quebec",
+  "country": "Canada",
+  "url": "https://lecapitole.com/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "126baadf-80f7-4d17-ad70-c657b84b5f83",
+  "name": "Revolution Live",
+  "city": "Ft Lauderdale",
+  "country": "United States",
+  "url": "https://www.jointherevolution.net/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "2f4bf7ef-4dfd-4e78-8842-df594551f0c7",
+  "name": "Olympiahalle",
+  "city": "Innsbruck",
+  "country": "Austria",
+  "url": "https://www.olympiaworld.at/arenen-angebote/die-arenen/olympiahalle/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "972655a7-de5a-4c67-8c85-4b1de06b1ba0",
+  "name": "Monument",
+  "city": "Gothenburg",
+  "country": "Sweden",
+  "url": "https://ent-nts.ca/fr/location-de-salle/#monument-national",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "24bb66ee-fa37-4c6d-945a-c9977147702e",
+  "name": "Mohegan Sun Arena",
+  "city": "Uncasville",
+  "country": "United States",
+  "url": "https://mohegansun.com/poi/venues/mohegan-sun-arena.html",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "b12b8bd9-4e3a-4d55-9b89-4e5a0f9f12fe",
+  "name": "La Madeleine",
+  "city": "Brussels",
+  "country": "Belgium",
+  "url": "https://www.ville-lamadeleine.fr/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "18b0f578-71f5-4423-b038-70545e120b68",
+  "name": "Kesselhaus",
+  "city": "München",
+  "country": "Germany",
+  "url": "https://www.kesselhaus.net/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "5dfc0098-3d8e-4758-88da-132c43bf1cc3",
+  "name": "Arena Guadalajara",
+  "city": "Guadalajara",
+  "country": "Mexico",
+  "url": "https://www.udg.mx/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "b605723a-778b-4ace-95c9-ce7bb0c5f20b",
+  "name": "Bierhübeli",
+  "city": "Bern",
+  "country": "Switzerland",
+  "url": "https://bierhuebeli.ch/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "e19f503c-33ae-42df-8c5d-94755b43a6e6",
+  "name": "Stadthalle",
+  "city": "Wien",
+  "country": "Austria",
+  "url": "https://www.stadthalle.com/en",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "fa5d3a7f-38dd-4915-a805-5d08cc1c18d6",
+  "name": "Bryce Jordan Center",
+  "city": "University Park",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "052f6a9f-aec4-40cb-930e-afde808a1861",
+  "name": "X-Bar",
+  "city": "Munich",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "1bd0d476-1b61-4c13-925a-8f405dbbab22",
+  "name": "The Sylvee",
+  "city": "Madison",
+  "country": "United States",
+  "url": "https://thesylvee.com/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "35cd97f8-2bbd-4574-9ab8-6c3aab7a33a9",
+  "name": "The Fillmore Detroit",
+  "city": "Detroit",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "7b3387ec-6cdd-40ae-9575-bd01dcc88320",
+  "name": "Winter Prague Gothic Festival",
+  "city": "Prague",
+  "country": "Czechia",
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "8082698a-c039-4504-8c9d-adbe3053685e",
+  "name": "Martin Marietta Center for the Performing Arts",
+  "city": "Raleigh",
+  "country": "United States",
+  "url": "https://www.martinmariettacenter.com/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "8bf9c033-cb30-47dc-b3cd-0a99f7dc5851",
+  "name": "Station live club",
+  "city": "Paderno Dugnano",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "b13edbdd-11ee-4189-a541-4ad493e58138",
+  "name": "Sala RBX",
+  "city": "Santiago",
+  "country": "Chile",
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "b36f9715-5a77-4569-97aa-4f61058adc1b",
+  "name": "Where Else?",
+  "city": "Margate",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "b95976b4-2d3b-4400-bc00-7cab1810ff36",
+  "name": "Vicar Street",
+  "city": "Dublin",
+  "country": "Ireland",
+  "url": "https://www.vicarstreet.com/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "cd5cff95-21e0-4da0-a520-534e5740780d",
+  "name": "The Abbey",
+  "city": "Manchester",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "23e9d56f-3e94-42b8-a810-c2f3da5ead17",
+  "name": "westand Event- und Kulturzentrum",
+  "city": "Braunschweig",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "3a15acb4-52fe-4a56-8a7c-063a356f02ab",
+  "name": "Den Atelier",
+  "city": "Luxembourg",
+  "country": "Luxembourg",
+  "url": "https://www.atelier.lu/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "6a8f7da1-72d8-46d4-95ec-bc69f8000265",
+  "name": "Stylus",
+  "city": "Leeds",
+  "country": "United Kingdom",
+  "url": "https://www.luu.ac.uk/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "3d168bb6-6d64-4eda-b1bc-626abe7d48a9",
+  "name": "Ulster Hall Belfast",
+  "city": "Belfast",
+  "country": "United Kingdom",
+  "url": "https://www.ulsterhall.co.uk/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "17196d3f-3f95-4843-9c02-20ff8ce47563",
+  "name": "Knitting Factory - Boise",
+  "city": "Boise",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "67c79179-3581-4d4d-bc5f-b2d8765adf93",
+  "name": "Northumbria Students Union",
+  "city": "Newcastle",
+  "country": "United Kingdom",
+  "url": "https://mynsu.co.uk/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "6ffa7051-8f20-4179-8028-690c7b0dd795",
+  "name": "Upstate Medical University Arena at The Oncenter War Memorial",
+  "city": "Syracuse",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "71b73405-697f-4b0c-8b32-21964fb7608b",
+  "name": "Roxy",
+  "city": "Praha",
+  "country": "Czechia",
+  "url": "https://roxy.cz/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "b7b4d712-1ae4-4854-abbc-cdde4069a31e",
+  "name": "Snow Machine",
+  "city": "Hakuba",
+  "country": "Japan",
+  "url": "https://snow-machine.com/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "d11c3b59-f7cd-468b-b907-196154dc01a0",
+  "name": "The Theatre at Great Canadian Toronto",
+  "city": "Toronto",
+  "country": "Canada",
+  "url": "https://greatcanadian.com/",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "241b851d-54a2-4f1d-875a-74069a05b34b",
+  "name": "Cirque Royal - Koninklijk Circus",
+  "city": "Brussels",
+  "country": "Belgium",
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "id": "355d051c-c40a-4a6a-b670-adeb52be87bc",
+  "name": "Knitting Factory - Spokane",
+  "city": "Spokane",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
  }
 ]

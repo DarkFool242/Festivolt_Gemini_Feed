@@ -446,5 +446,67 @@
   "url": "https://www.lka-longhorn.de",
   "asked_at": "2026-12-10T23:00:40.793803+00:00",
   "_asked_for": "club:Stuttgart:Germany"
+ },
+ {
+  "_asked_for": "club:Boston:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "_asked_for": "club:Bremen:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "name": "Gothic Night at Tower Musikclub",
+  "city": "Bremen",
+  "country": "Germany",
+  "url": "https://www.tower-bremen.de",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00",
+  "_asked_for": "club:Bremen:Germany"
+ },
+ {
+  "name": "Schlachthof Bremen Events",
+  "city": "Bremen",
+  "country": "Germany",
+  "url": "https://www.schlachthof-bremen.de",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00",
+  "_asked_for": "club:Bremen:Germany"
+ },
+ {
+  "_asked_for": "club:Cardiff:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "_asked_for": "club:Erfurt:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "name": "Presseklub Erfurt",
+  "city": "Erfurt",
+  "country": "Germany",
+  "url": "https://www.presseklub-erfurt.de",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00",
+  "_asked_for": "club:Erfurt:Germany"
+ },
+ {
+  "_asked_for": "club:Washington:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+ },
+ {
+  "name": "Highline",
+  "city": "Seattle",
+  "country": "United States",
+  "url": "https://highlineseattle.com",
+  "asked_at": "2026-12-11T02:47:25.025423+00:00",
+  "_asked_for": "club:Washington:United States"
  }
 ]
