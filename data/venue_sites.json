@@ -4761,5 +4761,109 @@
   "country": "France",
   "url": "https://www.lemem.fr/",
   "asked_at": "2026-12-12T02:47:26.073957+00:00"
+ },
+ {
+  "id": "efd20ae0-4314-4b6f-a2f0-d3dcc4ab3ffb",
+  "name": "Jammin Java",
+  "city": "Vienna",
+  "country": "United States",
+  "url": "https://www.unionstagepresents.com/jammin-java/shows",
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "id": "a19f7d4e-1fc8-473f-9f90-8bd524c18f6a",
+  "name": "indigo at The O2",
+  "city": "London",
+  "country": "United Kingdom",
+  "url": "https://www.theo2.co.uk/",
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "id": "fdb22d23-a098-4308-9f60-771973868d50",
+  "name": "Tabernacle Presented by iTHINK Financial",
+  "city": "Atlanta",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "id": "26e74360-8967-4451-b813-9ffd23250ee0",
+  "name": "Tucson Arena",
+  "city": "Tucson",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "id": "f1b845b4-9e93-45d1-8206-024f78b4c905",
+  "name": "Bright Box Theatre",
+  "city": "Winchester",
+  "country": "Vatican City",
+  "url": null,
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "id": "1f8311fd-b1cc-4923-88e8-729e3fbc1c35",
+  "name": "The Golden Lion",
+  "city": "Todmorden",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "id": "46cfb1f8-f83b-4288-9f4c-ae9cbe49a379",
+  "name": "Hangar 34",
+  "city": "Liverpool",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "id": "88cd2840-cdb5-4c52-a732-97d1a1b8e6dd",
+  "name": "Hull Welly Club",
+  "city": "Hull",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "id": "ac8600bc-7bb7-4a68-a18a-1b19478074e7",
+  "name": "LET'S DANCE TO JOY DIVISION",
+  "city": "The Early Days",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "id": "182fa386-78de-42fc-ad7f-ada7b639e377",
+  "name": "TRINITY CENTER",
+  "city": "Bristol",
+  "country": "United Kingdom",
+  "url": "https://www.trinitybristol.org.uk/",
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "id": "ced2f0df-5dfe-41ef-b2f1-48b39993cc2a",
+  "name": "GIANT Center",
+  "city": "Hershey",
+  "country": "United States",
+  "url": "https://www.hersheyentertainment.com/giant-center/",
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "id": "e5c42136-2dfe-4067-b2b1-5adb0b27e308",
+  "name": "Moody Center ATX",
+  "city": "Austin",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "id": "e62304b4-4702-4bc3-ac07-0afe26a7a63b",
+  "name": "The Old Hairdresser's",
+  "city": "Glasgow",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
  }
 ]

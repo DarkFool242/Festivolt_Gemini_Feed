@@ -1,5 +1,51 @@
 [
  {
+  "run_id": "gh-20261212-113007",
+  "date": "2026-12-12",
+  "started_at": "2026-12-12T11:30:07.290920+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 83.1,
+  "checked_count": 21,
+  "verified_count": 8,
+  "resolved_free": 4,
+  "resolved_gemini": 2,
+  "still_null": 12,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 13,
+    "verified": 4,
+    "free": 2,
+    "gemini": 2
+   },
+   "artists": {
+    "checked": 5,
+    "verified": 2,
+    "free": 2,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Jammin Java → https://www.unionstagepresents.com/jammin-java/shows (musicbrainz_free)",
+   "indigo at The O2 → https://www.theo2.co.uk/ (wikidata_free)",
+   "TRINITY CENTER → https://www.trinitybristol.org.uk/ (gemini+http)",
+   "GIANT Center → https://www.hersheyentertainment.com/giant-center/ (gemini+http)",
+   "The Orb → https://theorb.com/ (wikidata_free)",
+   "Glasperlenspiel → https://www.glasperlenspiel.com/ (musicbrainz_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261212-024726",
   "date": "2026-12-12",
   "started_at": "2026-12-12T02:47:26.073957+00:00",

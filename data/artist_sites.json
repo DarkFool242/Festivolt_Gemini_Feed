@@ -2483,5 +2483,40 @@
   "country": null,
   "url": null,
   "asked_at": "2026-12-12T02:47:26.073957+00:00"
+ },
+ {
+  "slug": "the-orb",
+  "name": "The Orb",
+  "country": null,
+  "url": "https://theorb.com/",
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "slug": "glasperlenspiel",
+  "name": "Glasperlenspiel",
+  "country": "Germany",
+  "url": "https://www.glasperlenspiel.com/",
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "slug": "dark-edm-night",
+  "name": "Dark EDM Night",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "slug": "tangerine-dream",
+  "name": "Tangerine Dream",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "slug": "joy-division",
+  "name": "Joy Division",
+  "country": "GB",
+  "url": null,
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
  }
 ]

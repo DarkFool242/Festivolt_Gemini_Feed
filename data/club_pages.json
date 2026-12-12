@@ -514,5 +514,27 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-12T02:47:26.073957+00:00"
+ },
+ {
+  "_asked_for": "club:Atlanta:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "name": "The Heretic (various events)",
+  "city": "Atlanta",
+  "country": "United States",
+  "url": "https://www.hereticatlanta.com",
+  "asked_at": "2026-12-12T11:30:07.290920+00:00",
+  "_asked_for": "club:Atlanta:United States"
+ },
+ {
+  "name": "The Masquerade (various events)",
+  "city": "Atlanta",
+  "country": "United States",
+  "url": "https://www.masq.com",
+  "asked_at": "2026-12-12T11:30:07.290920+00:00",
+  "_asked_for": "club:Atlanta:United States"
  }
 ]
