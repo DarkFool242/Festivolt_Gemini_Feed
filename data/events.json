@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T01:46:25.662301+00:00",
+  "updated_at": "2026-12-12T11:54:22.740392+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -63,6 +63,7 @@
       "name": "Play Dead Stay Pretty",
       "event_type": "klubb",
       "genres": [
+        "deathrock",
         "goth",
         "post-punk",
         "synth",
@@ -132,19 +133,19 @@
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2026-12-12",
       "end_date": null,
-      "name": "35 Years Return of the Living Dead",
+      "name": "35 YEARS RETURN OF THE LIVING DEAD",
       "event_type": "klubb",
       "genres": [
         "darkwave",
         "goth",
         "synth"
       ],
-      "venue": "Markthalle",
-      "address": "Klosterwall 11",
+      "venue": "Markthalle Hamburg",
+      "address": "Klosterwall 11, Hamburg, Germany",
       "city": "Hamburg",
       "country": "Germany",
       "official_url": "https://markthalle-hamburg.de/",
-      "ticket_url": null
+      "ticket_url": "https://www.livingdead.de/tickets.html"
     },
     {
       "id": "553383b766153af2",
@@ -297,7 +298,7 @@
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://darkflower.de/",
-      "ticket_url": null
+      "ticket_url": "https://darkflower.de/veranstaltung/12-12-2026"
     },
     {
       "id": "d5997d771bfc63d8",
@@ -569,6 +570,25 @@
       "ticket_url": "https://kicket.com/wydarzenia/lebanon-hanover-27904?locationId=0191b7ab-5fa6-7f21-a779-4ba43c7716d1&eventId=319121"
     },
     {
+      "id": "1ecb91ad2ffbd1c9",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Lebanon Hanover: December 2026 European Dates",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Zaklęte Rewiry",
+      "address": "Zaklęte Rewiry, Wrocław, Poland",
+      "city": "Wrocław",
+      "country": "Poland",
+      "official_url": "https://loveofgothic.com/events/lebanon-hanover-december-2026-european-dates/",
+      "ticket_url": null
+    },
+    {
       "id": "a91cd8d22cdcc233",
       "date": "2026-12-12",
       "end_date": "2026-12-13",
@@ -726,11 +746,11 @@
         "synth"
       ],
       "venue": "Electrowerkz",
-      "address": "7 Torrens Street Angel, Islington, London EC1V 1NQ",
+      "address": "7 Torrens Street Angel, Islington, London, UK",
       "city": "London",
       "country": "UK",
       "official_url": "https://www.electrowerkz.co.uk/",
-      "ticket_url": "https://dice.fm/promoters/roast-p9ky?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeoYWYZQIFzFFIYRZMBTBX4LRekxdgvOAIsSv4ft0cXhePIllw4kgeqPWVtwQ_aem_phSFSAzT_noXUKqstM-qpA&utm_content=link_in_bio&utm_medium=social&utm_source=ig&_branch_match_id=1366693410703982930&_branch_referrer=H4sIAAAAAAAAAx3OTU%2BDMBgA4H%2Bzm4MoJmpCTJliUMsYoHxcGigvUKEttGUsHPztxl2f09MbM%2BknyxqZGPYNo7BvuaVkpc1zW9ORNW6Eyry36y7sy8w%2B4PQV0bf4XHbvGxXxj8f9lfqPU4ke7vFW3OJ0uAtf8HZMAztMB4QqkEVWlKfA33w%2FKOISe6mXO58xDJemOx9RoJOz0xqb5j1EwTiuztDBHGXfZj2RCjiZ%2BsRP0JYSIfOvj1kbfDNPwLcYTqgUBoRx%2F%2FeECVIzeXUODVu4qyVl1XgVLRdFwWXd7ldBC0ox0ZFayVWDcg%2B9khz%2BAJEItbcLAQAA"
+      "ticket_url": "https://dice.fm/promoters/roast-p9ky?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeoYWYZQIFzFFIYRZMBTBX4LRekxdgvOAIsSv4ft0cXhePIllw4kgeqPWVtwQ_aem_phSFSAzT_noXUKqstM-qpA&utm_content=link_in_bio&utm_medium=social&utm_source=ig&_branch_match_id=1366693410703982930&_branch_referrer=H4sIAAAAAAAAAx3OTU%2BDMBgA4H%2Bzm4MoJmpCTJliUMsYoHxcGigvUKEttGUsHPztxl2f09MbM%2BknyxqZGPYNo7BvuaVkpc1zW9ORNW6Eyry36y7sy8w%2B4PQV0bf4XHbvGxXxj8f9lfqPU4ke7vFW3OJ0uAtf8HzMAztMB4QqkEVWlKfA33w%2FKOISe6mXO58xDJemOx9RoJOz0xqb5j1EwTiuztDBHGXfZj2RCjiZ%2BsRP0JYSIfOvj1kbfDNPaLcYTqgUBoRx%2F%2FeECVIzeXUODVu4qyVl1XgVLRdFwWXd7ldBC0ox0ZFayVWDcg%2B9khz%2BAJEItbcLAQAA"
     },
     {
       "id": "754ee0d81b32857c",
@@ -1080,7 +1100,7 @@
         "wave"
       ],
       "venue": "Franzis",
-      "address": "Franziskanerstraße 4–6, 35578 Wetzlar, Germany",
+      "address": "Franziskanerstraße 4–6, 35578 Wetzlar",
       "city": "Wetzlar",
       "country": "Germany",
       "official_url": "https://www.spontis.de/veranstaltungen/dunkeltanz/",
@@ -1291,6 +1311,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/10th-annual-midnight-wonderland-feat-whisky-a-go-go-tickets/14447324",
       "ticket_url": "https://www.ticketweb.com/event/10th-annual-midnight-wonderland-feat-whisky-a-go-go-tickets/14447324"
+    },
+    {
+      "id": "33c9de8e7f92e427",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "Architects of Beauty, the Vital Evolution, the Prime",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Reggies Music Joint",
+      "address": "2105 South State Street, Chicago, USA",
+      "city": "Chicago",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/architects-of-beauty-the-vital-reggies-music-joint-tickets/14371164?REFERRAL_ID=tmfeed",
+      "ticket_url": "https://www.ticketweb.com/event/architects-of-beauty-the-vital-reggies-music-joint-tickets/14371164?REFERRAL_ID=tmfeed"
     },
     {
       "id": "2b360cc0cd9142a3",
@@ -2351,6 +2389,25 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
+      "id": "06af4f87c1d56ff5",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "MELTDOWN",
+      "event_type": "klubb",
+      "genres": [
+        "aggrotech",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Darkflower",
+      "address": "Darkflower, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://darkflower.de/",
+      "ticket_url": "https://darkflower.de/veranstaltung/18-12-2026?floor=main"
+    },
+    {
       "id": "735dc2d23ea4efaa",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-18",
@@ -2507,10 +2564,10 @@
         "industrial"
       ],
       "venue": "Catch One",
-      "address": "4067 W Pico Blvd Los Angeles, CA",
+      "address": "4067 W Pico Blvd, Los Angeles, USA",
       "city": "Los Angeles",
       "country": "USA",
-      "official_url": "https://dasbunker.org/event/history-a23-2/",
+      "official_url": "https://dasbunker.org/",
       "ticket_url": "https://wl.eventim.us/event/das-bunker-history-of-industrial/708092?afflky=dasbunker"
     },
     {
@@ -2776,12 +2833,12 @@
         "industrial",
         "synth"
       ],
-      "venue": "BodyBeats",
-      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
+      "venue": "BodyBeats Venue",
+      "address": "Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/en/calendar/#event499",
-      "ticket_url": "http://www.bodybeats.be/en/tickets/"
+      "official_url": "http://www.bodybeats.be/",
+      "ticket_url": "http://www.bodybeats.be/en/calendar/#event499"
     },
     {
       "id": "2afe36c1c12c6fb4",
@@ -2854,6 +2911,25 @@
       "ticket_url": "https://www.ticketweb.ca/event/we-were-sharks-midlife-neon-the-27-club-tickets/14382584"
     },
     {
+      "id": "cebde0fd96549144",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "Adrenalin Rush Kicks",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "electro",
+        "minimal wave"
+      ],
+      "venue": "Darkflower",
+      "address": "Darkflower, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://darkflower.de/",
+      "ticket_url": "https://darkflower.de/veranstaltung/19-12-2026?floor=second"
+    },
+    {
       "id": "8fdafbc5872ee1ab",
       "date": "2026-12-19",
       "end_date": null,
@@ -2887,6 +2963,24 @@
       "country": "Germany",
       "official_url": "https://www.taeubchenthal.com/programm/leipzig-xxl-dezember-2026",
       "ticket_url": null
+    },
+    {
+      "id": "1e59c743328159ce",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "Nox Machinarum",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Darkflower",
+      "address": "Darkflower, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://darkflower.de/",
+      "ticket_url": "https://darkflower.de/veranstaltung/19-12-2026?floor=main"
     },
     {
       "id": "506b390e90704606",
@@ -3247,6 +3341,24 @@
       "country": "USA",
       "official_url": "http://www.lindseystirling.com/",
       "ticket_url": "https://travel.ticketmaster.com/tm-event/170064FDCC0A1DD9?_uid=0973bfce-689b-4977-b9ba-89e9792aca56&utm_source=Venetian_TM&utm_medium=TM_ADP_Lindsey-Stirling-1219"
+    },
+    {
+      "id": "cf42950a344df821",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "MJ The Evolution",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Aria Ballroom at MGM Springfield",
+      "address": "One MGM Way, Springfield, USA",
+      "city": "Springfield",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/mj-the-evolution-springfield-massachusetts-12-19-2026/event/0100651CF21BCAA6",
+      "ticket_url": "https://www.ticketmaster.com/mj-the-evolution-springfield-massachusetts-12-19-2026/event/0100651CF21BCAA6"
     },
     {
       "id": "9afcdf9802e436d6",
@@ -3740,7 +3852,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-25",
       "end_date": null,
-      "name": "Juldagsdeppen: Live Missiles + Principe Valiente",
+      "name": "Juldagsdeppen Live: Missiles + Principe Valiente",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -3883,12 +3995,12 @@
         "synth",
         "synthpop"
       ],
-      "venue": "BodyBeats",
-      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
+      "venue": "BodyBeats Venue",
+      "address": "Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/en/calendar/#event508",
-      "ticket_url": "http://www.bodybeats.be/en/tickets/"
+      "official_url": "http://www.bodybeats.be/",
+      "ticket_url": "http://www.bodybeats.be/en/calendar/#event508"
     },
     {
       "id": "d90eb3702df61750",
@@ -4593,8 +4705,8 @@
         "metal",
         "post-punk"
       ],
-      "venue": "MarX",
-      "address": "Markthalle, Hamburg, Germany",
+      "venue": "Markthalle Hamburg",
+      "address": "Klosterwall 11, Hamburg, Germany",
       "city": "Hamburg",
       "country": "Germany",
       "official_url": "https://markthalle-hamburg.de/",
@@ -4728,6 +4840,24 @@
       "country": "Turkey",
       "official_url": "https://www.biletix.com/performance/6SC05/001/TURKIYE/tr",
       "ticket_url": "https://www.biletix.com/performance/6SC05/001/TURKIYE/tr"
+    },
+    {
+      "id": "5afe200c03806b5f",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-08",
+      "end_date": null,
+      "name": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Washington, D.C.!",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Bethesda Theater",
+      "address": "7719 Wisconsin Ave, Bethesda, USA",
+      "city": "Bethesda",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/officialonewe/",
+      "ticket_url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-bethesda-theater-tickets/15094143"
     },
     {
       "id": "033aa9ae54776b92",
@@ -5167,6 +5297,24 @@
       "ticket_url": null
     },
     {
+      "id": "15e1058dafce22f4",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-10",
+      "end_date": null,
+      "name": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Philadelphia, PA!",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Temple Performing Arts Center",
+      "address": "1837 N Broad Street, Philadelphia, USA",
+      "city": "Philadelphia",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/officialonewe/",
+      "ticket_url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-temple-performing-arts-center-tickets/15094153"
+    },
+    {
       "id": "8147f60bf826621b",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-01-10",
@@ -5275,6 +5423,42 @@
       "ticket_url": "https://www.ticketmaster.co.uk/chris-hawkins-bbc-6-music-present-manchester-12-01-2027/event/1F006579C0534E58"
     },
     {
+      "id": "6916ed9bb80dac74",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-12",
+      "end_date": null,
+      "name": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Columbus, OH!",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The King of Clubs",
+      "address": "6252 Busch Blvd, Columbus, USA",
+      "city": "Columbus",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/officialonewe/",
+      "ticket_url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-the-king-of-clubs-tickets/15094163"
+    },
+    {
+      "id": "f7bd256d1f00c410",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-12",
+      "end_date": null,
+      "name": "WE DID IT ALL FOR THE GLIZZY TOUR FEATURING FILTH WITH RESISTOR AND THE SLAM BAND",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "West End Trading Company",
+      "address": "202 S Sanford Ave, Sanford, USA",
+      "city": "Sanford",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/we-did-it-all-for-west-end-trading-company-tickets/15085443",
+      "ticket_url": "https://www.ticketweb.com/event/we-did-it-all-for-west-end-trading-company-tickets/15085443"
+    },
+    {
       "id": "cfbca4a68e1e5b34",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-01-13",
@@ -5308,6 +5492,24 @@
       "country": "UK",
       "official_url": "https://www.universe.com/events/eyoe-recommends-13-january-tickets-Z8BT6Y?ref=ticketmaster",
       "ticket_url": "https://www.universe.com/events/eyoe-recommends-13-january-tickets-Z8BT6Y?ref=ticketmaster"
+    },
+    {
+      "id": "a64cb945e9c8b9ff",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-13",
+      "end_date": null,
+      "name": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Detroit, MI!",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Garden Theater at Midtown",
+      "address": "3919 Woodward Avenue, Detroit, USA",
+      "city": "Detroit",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/officialonewe/",
+      "ticket_url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-garden-theater-at-midtown-tickets/15094173"
     },
     {
       "id": "c0a79b7ba508f41d",
@@ -5438,7 +5640,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-15",
       "end_date": null,
-      "name": "Klubb Död Compilation Vol. 2 Releaseparty",
+      "name": "Klubb DÖD Compilation Vol. 2 Releaseparty",
       "event_type": "klubb",
       "genres": [
         "ebm",
@@ -5452,6 +5654,24 @@
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-klubb-dod-compilation-vol-2-releaseparty/",
       "ticket_url": null
+    },
+    {
+      "id": "35eb6be7c15a7a55",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Chicago, IL!",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Studebaker Theater",
+      "address": "410 South Michigan Avenue Fine Arts Building, Chicago, USA",
+      "city": "Chicago",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/officialonewe/",
+      "ticket_url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-studebaker-theater-tickets/15094183"
     },
     {
       "id": "e27f6bcfe48b871e",
@@ -5941,6 +6161,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/holly-humberstone-manchester-17-01-2027/event/1F006519D5B45CBD"
     },
     {
+      "id": "4c38c3dfe8c9be27",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-17",
+      "end_date": null,
+      "name": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Minneapolis, MN!",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Cowles Center",
+      "address": "528 Hennepin Ave, Minneapolis MN 55403, Minneapolis, USA",
+      "city": "Minneapolis",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/officialonewe/",
+      "ticket_url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-the-cowles-center-tickets/15094193"
+    },
+    {
       "id": "17e2536962e7383c",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-17",
@@ -5993,6 +6231,24 @@
       "country": "UK",
       "official_url": "https://www.hollyhumberstone.com/",
       "ticket_url": "https://www.ticketmaster.ie/holly-humberstone-belfast-19-01-2027/event/38006514A1B54001"
+    },
+    {
+      "id": "cef940d5918e6bf3",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-19",
+      "end_date": null,
+      "name": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Kansas City, MO!",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Gem Theater",
+      "address": "1615 E 18th St, Kansas City, USA",
+      "city": "Kansas City",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/officialonewe/",
+      "ticket_url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-gem-theater-tickets/15094203"
     },
     {
       "id": "3280078fc38a3c6c",
@@ -6194,6 +6450,24 @@
       "ticket_url": null
     },
     {
+      "id": "b07ee0d08dee161e",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-21",
+      "end_date": null,
+      "name": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Dallas, TX!",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Gilley's Dallas",
+      "address": "1135 S Lamar St, Dallas, USA",
+      "city": "Dallas",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/officialonewe/",
+      "ticket_url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-gilleys-dallas-tickets/15094213"
+    },
+    {
       "id": "12d6eff0fb89b228",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-01-21",
@@ -6282,6 +6556,25 @@
       "venue": "Spillestedet Stengade",
       "address": "18 Stengade, København, Denmark",
       "city": "København",
+      "country": "Denmark",
+      "official_url": "https://stengade.dk/show/2027/1/22/kryer-st-digue",
+      "ticket_url": "https://billetto.dk/e/e-2041594/select?color=%23459197"
+    },
+    {
+      "id": "3df2ec2f21500b75",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-22",
+      "end_date": "2027-01-23",
+      "name": "Krøyer + St. Digue",
+      "event_type": "spelning",
+      "genres": [
+        "blackwave",
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Spillestedet Stengade",
+      "address": "18 Stengade, København, 2200, Denmark",
+      "city": "Copenhagen",
       "country": "Denmark",
       "official_url": "https://stengade.dk/show/2027/1/22/kryer-st-digue",
       "ticket_url": "https://billetto.dk/e/e-2041594/select?color=%23459197"
@@ -7132,6 +7425,24 @@
       "ticket_url": "https://www.ticketmaster.ie/two-door-cinema-club-belfast-24-01-2027/event/380064B5E6921E15"
     },
     {
+      "id": "9e8168eca3c2973f",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-24",
+      "end_date": null,
+      "name": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in San Antonio, TX!",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Rock Box",
+      "address": "1223 E Houston St, San Antonio, USA",
+      "city": "San Antonio",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/officialonewe/",
+      "ticket_url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-the-rock-box-tickets/15094223"
+    },
+    {
       "id": "3b77ca87d6d90378",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-24",
@@ -7472,6 +7783,24 @@
       "country": "UK",
       "official_url": "http://twodoorcinemaclub.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/two-door-cinema-club-venue-premium-manchester-27-01-2027/event/1F0064D8E6CADFDE"
+    },
+    {
+      "id": "d56f64f04f10cbb8",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-27",
+      "end_date": null,
+      "name": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Phoenix, AZ!",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Nile Theater",
+      "address": "105 W. Main Street, Mesa, USA",
+      "city": "Mesa",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/officialonewe/",
+      "ticket_url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-the-nile-theater-tickets/15094233"
     },
     {
       "id": "c35f2565a5a590a2",
@@ -7878,6 +8207,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70PJo"
     },
     {
+      "id": "c978fe9d683ca794",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "Danz CM",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Mercury Lounge",
+      "address": "217 East Houston St., New York, USA",
+      "city": "New York",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/danz-cm-new-york-new-york-01-29-2027/event/00006537CCB71907",
+      "ticket_url": "https://www.ticketmaster.com/danz-cm-new-york-new-york-01-29-2027/event/00006537CCB71907"
+    },
+    {
       "id": "77a267d0bda24570",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-29",
@@ -8129,6 +8476,24 @@
       "official_url": "https://allevents.in/warsaw/post-punk",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "f4d0cd9c50bcc8d5",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Nicole Sabouné",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Torn1",
+      "address": "Tornbyvägen 1, Linköping, Sweden",
+      "city": "Linköping",
+      "country": "Sweden",
+      "official_url": "https://www.ticketmaster.se/event/nicole-saboune-tickets/792965527?language=en-us",
+      "ticket_url": "https://www.ticketmaster.se/event/nicole-saboune-tickets/792965527?language=en-us"
     },
     {
       "id": "36b911f2dda52b43",
@@ -8639,6 +9004,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/abbie-mccarthys-future-karma-london-02-02-2027/event/37006579EA4B909F"
     },
     {
+      "id": "59d25f538d9b0182",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-02-02",
+      "end_date": null,
+      "name": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in San Jose, CA!",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Hammer Theater Center",
+      "address": "101 Paseo de San Antonio, San Jose, USA",
+      "city": "San Jose",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/officialonewe/",
+      "ticket_url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-hammer-theater-center-tickets/15094263"
+    },
+    {
       "id": "52aae5b56c59c089",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-02",
@@ -8888,6 +9271,24 @@
       "country": "UK",
       "official_url": "https://www.ticketmaster.co.uk/rewired-culture-presents-glasgow-04-02-2027/event/36006579A4876425",
       "ticket_url": "https://www.ticketmaster.co.uk/rewired-culture-presents-glasgow-04-02-2027/event/36006579A4876425"
+    },
+    {
+      "id": "ba9b33b92357e9aa",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-02-04",
+      "end_date": null,
+      "name": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA Live in Seattle, WA!",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Substation",
+      "address": "645 NW 45th St, Seattle, USA",
+      "city": "Seattle",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/officialonewe/",
+      "ticket_url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-substation-tickets/15094273"
     },
     {
       "id": "e880ab1c1f8f2c8c",
@@ -9204,6 +9605,26 @@
       "ticket_url": "https://dice.fm/partner/tickets/event/wwnlpg-she-wants-revenge-6th-feb-trabendo-paris-tickets?dice_id=10764795&dice_channel=web&dice_tags=organic&dice_campaign=Persona+Grata&dice_feature=mio_marketing&_branch_match_id=1602943972600743683&utm_source=web&utm_campaign=Persona+Grata&utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc2S042sTQ2Tkk2T7WvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAVt81cOwAAAA%3D%3D"
     },
     {
+      "id": "5afb22099ae7d2d1",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "Demonen + Sekret Teknik + Maskinpop + DJ The Fixx Bday Bash",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electronic",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
+      "ticket_url": null
+    },
+    {
       "id": "ac5172b9edb5bc7a",
       "date": "2027-02-06",
       "end_date": null,
@@ -9220,26 +9641,6 @@
       "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
-    },
-    {
-      "id": "5afb22099ae7d2d1",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-06",
-      "end_date": null,
-      "name": "Demonen, Sekret Teknik, Maskinpop, DJ The Fixx Bday Bash",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "electronic",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
-      "ticket_url": null
     },
     {
       "id": "2e706192e789b83a",
@@ -10291,7 +10692,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Giftorm, Decibel, Blonde Deposit",
+      "name": "Giftorm + Decibel Blonde Deposit",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -10404,7 +10805,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Then Comes Silence, Canis Lupus",
+      "name": "Then Comes Silence + Canis Lupus",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -11473,6 +11874,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvSe_"
     },
     {
+      "id": "3124ac47b77ac90b",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-02-18",
+      "end_date": null,
+      "name": "Lennon Stella w/ Kate Stephenson",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Pappy and Harriets Pioneertown Palace",
+      "address": "53688 Pioneertown Road, Pioneertown, USA",
+      "city": "Pioneertown",
+      "country": "USA",
+      "official_url": "https://lennonstella.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAV4z"
+    },
+    {
       "id": "48b4bca463b90b78",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-02-18",
@@ -11898,12 +12317,12 @@
         "ebm",
         "industrial"
       ],
-      "venue": "BodyBeats",
-      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
+      "venue": "BodyBeats Venue",
+      "address": "Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/en/calendar/#event500",
-      "ticket_url": "http://www.bodybeats.be/en/tickets/"
+      "official_url": "http://www.bodybeats.be/",
+      "ticket_url": "http://www.bodybeats.be/en/calendar/#event500"
     },
     {
       "id": "6e202c1f5efaf711",
@@ -11988,7 +12407,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-20",
       "end_date": null,
-      "name": "White Birches, Sally Dige",
+      "name": "White Birches + Sally Dige",
       "event_type": "spelning",
       "genres": [
         "coldwave",
@@ -12434,6 +12853,24 @@
       "ticket_url": "https://www.ticketmaster.com/dancing-with-the-stars-live-2027-omaha-nebraska-02-23-2027/event/06006542DC3078FA"
     },
     {
+      "id": "7d65107daa32ffb0",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-02-23",
+      "end_date": null,
+      "name": "Lennon Stella w/ Kate Stephenson",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Revolution Hall - Portland",
+      "address": "1300 SE Stark Street #110, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "https://lennonstella.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAV4y"
+    },
+    {
       "id": "b75f29946032c5d9",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-23",
@@ -12632,6 +13069,24 @@
       "ticket_url": "https://www.ticketmaster.ca/blue-october-vancouver-british-columbia-02-25-2027/event/110064A5B5FEB876"
     },
     {
+      "id": "2ec5f5e393093daa",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-02-25",
+      "end_date": null,
+      "name": "Lennon Stella",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Vogue Theatre-BC",
+      "address": "918 Granville St, Vancouver, Canada",
+      "city": "Vancouver",
+      "country": "Canada",
+      "official_url": "https://lennonstella.com/",
+      "ticket_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAAVpZ"
+    },
+    {
       "id": "815f4c593e889457",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-25",
@@ -12782,7 +13237,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-26",
       "end_date": null,
-      "name": "Clock DVA, The Cassandra Complex, Rhys Fulber",
+      "name": "Clock DVA + The Cassandra Complex + Rhys Fulber",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -13519,6 +13974,24 @@
       "ticket_url": "https://www.ticketmaster.ie/editors-belfast-01-03-2027/event/3800649BE5782D8F"
     },
     {
+      "id": "091af154f9bf77b2",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-03-01",
+      "end_date": null,
+      "name": "Lennon Stella",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Complex - UT",
+      "address": "536 West 100 South, Salt Lake City, USA",
+      "city": "Salt Lake City",
+      "country": "USA",
+      "official_url": "https://lennonstella.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVpv"
+    },
+    {
       "id": "57752c6a9ffa6405",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-03-02",
@@ -13571,6 +14044,24 @@
       "country": "USA",
       "official_url": "http://breakingbenjamin.com/",
       "ticket_url": "https://www.ticketmaster.com/breaking-benjamin-syracuse-new-york-03-02-2027/event/00006556CCBACD92"
+    },
+    {
+      "id": "2dac8772b27fb237",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-03-02",
+      "end_date": null,
+      "name": "Lennon Stella (16 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Gothic Theatre",
+      "address": "3263 South Broadway, Englewood, USA",
+      "city": "Englewood",
+      "country": "USA",
+      "official_url": "https://lennonstella.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVpe"
     },
     {
       "id": "37e94609ae262106",
@@ -13816,8 +14307,8 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-04",
       "end_date": null,
-      "name": "Inåt Bakåt Klubb Död, Linear Movement, War Kinder Aus Asbest",
-      "event_type": "spelning",
+      "name": "Inåt Bakåt Klubb DÖD: Linear Movement + War Kinder Aus Asbest",
+      "event_type": "klubb",
       "genres": [
         "coldwave",
         "minimal wave",
@@ -14323,6 +14814,24 @@
       "country": "USA",
       "official_url": "http://coldcave.net/",
       "ticket_url": "https://www.ticketweb.com/event/cold-cave-international-museum-international-museum-of-surgical-science-tickets/15090383"
+    },
+    {
+      "id": "879c91f8c4a3e4ff",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Lennon Stella w/ Kate Stephenson",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Fine Line Music Cafe",
+      "address": "318 1st Ave N, Minneapolis, USA",
+      "city": "Minneapolis",
+      "country": "USA",
+      "official_url": "https://lennonstella.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVpd"
     },
     {
       "id": "3b2ad6dfb43ed2a7",
@@ -15043,8 +15552,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Stockholm Venue",
+      "address": "Stockholm Venue, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
@@ -15213,6 +15722,7 @@
     },
     {
       "id": "48b7fde33b078c42",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-11",
       "end_date": null,
       "name": "The Chameleons",
@@ -15221,13 +15731,12 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Gothenburg, Sweden",
+      "venue": "Göteborg Venue",
+      "address": "Göteborg Venue, Gothenburg, Sweden",
       "city": "Gothenburg",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "d7eef6f62d9693c3",
@@ -15553,8 +16062,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Malmö, Sweden",
+      "venue": "Malmö Venue",
+      "address": "Malmö Venue, Malmö, Sweden",
       "city": "Malmö",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
@@ -18024,7 +18533,7 @@
       "date": "2027-03-26",
       "end_date": null,
       "name": "Påskmörker 3",
-      "event_type": "festival",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "ebm",
@@ -20148,7 +20657,7 @@
         "synthpop"
       ],
       "venue": "Gianpula Main Room",
-      "address": "Zebbug, Malta",
+      "address": "L/O Zebbug, Zebbug, Malta",
       "city": "Zebbug",
       "country": "Malta",
       "official_url": "https://darkmaltafestival.com/",
@@ -20878,7 +21387,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-23",
       "end_date": null,
-      "name": "Black Doldrums, Aethereals",
+      "name": "Black Doldrums + Aethereals",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -23666,6 +24175,24 @@
       "ticket_url": "https://www.universe.com/events/wychwood-festival-tickets-CBY0XW?ref=ticketmaster"
     },
     {
+      "id": "8929370f51133564",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-06-04",
+      "end_date": null,
+      "name": "Danz CM",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Mercury Lounge",
+      "address": "217 East Houston St., New York, USA",
+      "city": "New York",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/danz-cm-new-york-new-york-06-04-2027/event/0000658BE9DB96B8",
+      "ticket_url": "https://www.ticketmaster.com/danz-cm-new-york-new-york-06-04-2027/event/0000658BE9DB96B8"
+    },
+    {
       "id": "e249d21353774189",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-06-05",
@@ -24266,6 +24793,24 @@
       "country": "UK",
       "official_url": "https://www.ticketmaster.co.uk/the-ultimate-classic-rock-show-bath-26-06-2027/event/370065694211D533",
       "ticket_url": "https://www.ticketmaster.co.uk/the-ultimate-classic-rock-show-bath-26-06-2027/event/370065694211D533"
+    },
+    {
+      "id": "979b205b6fea9d2d",
+      "added_at": "2026-12-12T11:54:22.740392+00:00",
+      "date": "2027-06-26",
+      "end_date": "2027-06-27",
+      "name": "Donnie Vie of Enuff Z' Nuff , Ted Poley of Danger Danger, Evolution Eden",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/donnie-vie-of-enuff-z-whisky-a-go-go-tickets/14991393",
+      "ticket_url": "https://www.ticketweb.com/event/donnie-vie-of-enuff-z-whisky-a-go-go-tickets/14991393"
     },
     {
       "id": "9b8ff87cf41829ff",
@@ -26026,7 +26571,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-10-22",
       "end_date": null,
-      "name": "Suicide Commando, Miseria Ultima, Breach Unit",
+      "name": "Suicide Commando + Miseria Ultima + Breach Unit",
       "event_type": "spelning",
       "genres": [
         "aggrotech",
