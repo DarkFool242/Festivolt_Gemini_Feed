@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:25:31.833190+00:00",
+  "updated_at": "2026-12-12T01:46:25.662301+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -132,7 +132,7 @@
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2026-12-12",
       "end_date": null,
-      "name": "35 YEARS RETURN OF THE LIVING DEAD",
+      "name": "35 Years Return of the Living Dead",
       "event_type": "klubb",
       "genres": [
         "darkwave",
@@ -281,6 +281,25 @@
       "ticket_url": "https://club-seilerstrasse.com/ticket-info"
     },
     {
+      "id": "413b81d3655c7492",
+      "added_at": "2026-12-12T01:46:25.662301+00:00",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Nachtschrift Party",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synth"
+      ],
+      "venue": "Darkflower",
+      "address": "Darkflower, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://darkflower.de/",
+      "ticket_url": null
+    },
+    {
       "id": "d5997d771bfc63d8",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-12",
@@ -290,6 +309,7 @@
       "genres": [
         "ebm",
         "electro",
+        "goth",
         "industrial",
         "synth",
         "synthpop"
@@ -354,7 +374,7 @@
         "shoegaze"
       ],
       "venue": "Schokoladen",
-      "address": "Aulander Str. 22, Berlin, Germany",
+      "address": "Ackerstraße 169, 10115 Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://schokoladen-mitte.de/",
@@ -710,7 +730,7 @@
       "city": "London",
       "country": "UK",
       "official_url": "https://www.electrowerkz.co.uk/",
-      "ticket_url": "https://dice.fm/promoters/roast-p9ky?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeoYWYZQIFzFFIYRZMBTBX4LRekxdgvOAIsSv4ft0cXhePIllw4kgeqPWVtwQ_aem_phSFSAzT_noXUKqstM-qpA&utm_content=link_in_bio&utm_medium=social&utm_source=ig&_branch_match_id=1366693410703982930&_branch_referrer=H4sIAAAAAAAAAx3OTU%2BDMBgA4H%2Bzm4MoJmpCTJliUMsYoHxcGigvUKEttGUsHPztxl2f09MbM%2BknyxqZGPYNo7BvuaVkpc1zW9ORNW6Eyry36y7sy8w%2B4PQV0bf4XHbvGxXxj8f9lfqPU4ke7vFW3OJ0uAtf8HZMAztMB4QqkEVWlKfA33w%2FKOISe6mXO58xDJemOx9RoJOz0xqb5j1EwTiuztDBHGXfZj2RCjiZ%2BsRP0JYSIfOvj1kbfDNPaLcYTqgUBoRx%2F%2FeECVIzeXUODVu4qyVl1XgVLRdFwWXd7ldBC0ox0ZFayVWDcg%2B9khz%2BAJEItbcLAQAA"
+      "ticket_url": "https://dice.fm/promoters/roast-p9ky?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeoYWYZQIFzFFIYRZMBTBX4LRekxdgvOAIsSv4ft0cXhePIllw4kgeqPWVtwQ_aem_phSFSAzT_noXUKqstM-qpA&utm_content=link_in_bio&utm_medium=social&utm_source=ig&_branch_match_id=1366693410703982930&_branch_referrer=H4sIAAAAAAAAAx3OTU%2BDMBgA4H%2Bzm4MoJmpCTJliUMsYoHxcGigvUKEttGUsHPztxl2f09MbM%2BknyxqZGPYNo7BvuaVkpc1zW9ORNW6Eyry36y7sy8w%2B4PQV0bf4XHbvGxXxj8f9lfqPU4ke7vFW3OJ0uAtf8HZMAztMB4QqkEVWlKfA33w%2FKOISe6mXO58xDJemOx9RoJOz0xqb5j1EwTiuztDBHGXfZj2RCjiZ%2BsRP0JYSIfOvj1kbfDNPwLcYTqgUBoRx%2F%2FeECVIzeXUODVu4qyVl1XgVLRdFwWXd7ldBC0ox0ZFayVWDcg%2B9khz%2BAJEItbcLAQAA"
     },
     {
       "id": "754ee0d81b32857c",
@@ -967,6 +987,25 @@
       "official_url": "https://ivoryblacks.com/",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "7b131ac00f78dbe3",
+      "added_at": "2026-12-12T01:46:25.662301+00:00",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "THE RED PARTY: Our Annual Holiday Party!",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mercury Lounge",
+      "address": "217 East Houston St., New York",
+      "city": "New York",
+      "country": "United States",
+      "official_url": "https://mercuryeastpresents.com/",
+      "ticket_url": null
     },
     {
       "id": "dae9e34873ce7c82",
@@ -2463,7 +2502,7 @@
       "date": "2026-12-18",
       "end_date": null,
       "name": "Das Bunker History of Industrial Part 3",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "industrial"
       ],
@@ -2471,7 +2510,7 @@
       "address": "4067 W Pico Blvd Los Angeles, CA",
       "city": "Los Angeles",
       "country": "USA",
-      "official_url": "https://dasbunker.org/",
+      "official_url": "https://dasbunker.org/event/history-a23-2/",
       "ticket_url": "https://wl.eventim.us/event/das-bunker-history-of-industrial/708092?afflky=dasbunker"
     },
     {
@@ -3717,6 +3756,25 @@
       "ticket_url": null
     },
     {
+      "id": "f6b22eadecb4b65e",
+      "added_at": "2026-12-12T01:46:25.662301+00:00",
+      "date": "2026-12-25",
+      "end_date": null,
+      "name": "Juldagsdeppen: Live Missiles, Príncipe Valiente",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2026-juldagsdeppen-live-missiles-principe-valiente/",
+      "ticket_url": null
+    },
+    {
       "id": "33a728c9d615bf6b",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-25",
@@ -4532,10 +4590,11 @@
       "event_type": "spelning",
       "genres": [
         "industrial",
+        "metal",
         "post-punk"
       ],
-      "venue": "Markthalle (MarX)",
-      "address": "Klosterwall 11",
+      "venue": "MarX",
+      "address": "Markthalle, Hamburg, Germany",
       "city": "Hamburg",
       "country": "Germany",
       "official_url": "https://markthalle-hamburg.de/",
@@ -4878,7 +4937,7 @@
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-01-09",
       "end_date": null,
-      "name": "Return of the Living dead Party",
+      "name": "Return of the Living Dead Party",
       "event_type": "klubb",
       "genres": [
         "darkwave",
@@ -6580,8 +6639,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "The Starlite Room",
-      "address": "The Starlite Room, Edmonton, Canada",
+      "venue": "The Starlite Room - Temple",
+      "address": "The Starlite Room - Temple, Edmonton, Canada",
       "city": "Edmonton",
       "country": "Canada",
       "official_url": "https://www.starliteroom.ca/",
@@ -7727,6 +7786,23 @@
       "country": "Ireland",
       "official_url": "https://www.ticketmaster.ie/good-health-good-wealth-dublin-29-01-2027/event/180064B3D457F446",
       "ticket_url": "https://www.ticketmaster.ie/good-health-good-wealth-dublin-29-01-2027/event/180064B3D457F446"
+    },
+    {
+      "id": "54bfeae353a28349",
+      "added_at": "2026-12-12T01:46:25.662301+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "Nicole Sabouné",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Söderport",
+      "address": "Söderport, Kalmar, Sweden",
+      "city": "Kalmar",
+      "country": "Sweden",
+      "official_url": "https://www.soderportkalmar.se",
+      "ticket_url": "https://www.nortic.se/ticket/event/86761"
     },
     {
       "id": "4b9c2914b6a386da",
@@ -9128,25 +9204,6 @@
       "ticket_url": "https://dice.fm/partner/tickets/event/wwnlpg-she-wants-revenge-6th-feb-trabendo-paris-tickets?dice_id=10764795&dice_channel=web&dice_tags=organic&dice_campaign=Persona+Grata&dice_feature=mio_marketing&_branch_match_id=1602943972600743683&utm_source=web&utm_campaign=Persona+Grata&utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc2S042sTQ2Tkk2T7WvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAVt81cOwAAAA%3D%3D"
     },
     {
-      "id": "5afb22099ae7d2d1",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-06",
-      "end_date": null,
-      "name": "Demonen + Sekret Teknik + Maskinpop + DJ The Fixx Bday Bash",
-      "event_type": "klubb",
-      "genres": [
-        "electronic",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
-      "ticket_url": null
-    },
-    {
       "id": "ac5172b9edb5bc7a",
       "date": "2027-02-06",
       "end_date": null,
@@ -9163,6 +9220,26 @@
       "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "5afb22099ae7d2d1",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "Demonen, Sekret Teknik, Maskinpop, DJ The Fixx Bday Bash",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electronic",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
+      "ticket_url": null
     },
     {
       "id": "2e706192e789b83a",
@@ -10214,7 +10291,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Giftorm + Decibel + Blonde Deposit",
+      "name": "Giftorm, Decibel, Blonde Deposit",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -10250,11 +10327,14 @@
     },
     {
       "id": "bab95dc3ae312a78",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
       "end_date": null,
       "name": "Slaktkyrkan 9 år",
-      "event_type": "spelning",
+      "event_type": "festival",
       "genres": [
+        "goth",
+        "industrial",
         "post-punk"
       ],
       "venue": "Slaktkyrkan",
@@ -10262,8 +10342,7 @@
       "city": "Johanneshov",
       "country": "Sweden",
       "official_url": "https://slakthusen.se/slaktkyrkan/",
-      "ticket_url": "https://billetto.se/e/slaktkyrkan-9-ar-biljetter-2105041",
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": "https://billetto.se/e/slaktkyrkan-9-ar-biljetter-2105041"
     },
     {
       "id": "1e4745b2d5bf81f6",
@@ -10325,9 +10404,10 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Then Comes Silence + Canis Lupus",
+      "name": "Then Comes Silence, Canis Lupus",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "goth",
         "post-punk"
       ],
@@ -11908,9 +11988,10 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-20",
       "end_date": null,
-      "name": "White Birches + Sally Dige",
+      "name": "White Birches, Sally Dige",
       "event_type": "spelning",
       "genres": [
+        "coldwave",
         "darkwave",
         "minimal wave",
         "post-punk"
@@ -12701,7 +12782,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-26",
       "end_date": null,
-      "name": "Clock DVA + The Cassandra Complex + Rhys Fulber",
+      "name": "Clock DVA, The Cassandra Complex, Rhys Fulber",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -13732,22 +13813,22 @@
     },
     {
       "id": "928674336246354c",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-04",
       "end_date": null,
-      "name": "Inåt Bakåt Klubb Död: Linear Movement & War Kinder Aus Asbest",
-      "event_type": "klubb",
+      "name": "Inåt Bakåt Klubb Död, Linear Movement, War Kinder Aus Asbest",
+      "event_type": "spelning",
       "genres": [
         "coldwave",
         "minimal wave",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-inat-bakat-klubb-dod-linear-movement-var-kinder-aus-asbest/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "aa3375ad9f3f7e45",
@@ -14974,7 +15055,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-10",
       "end_date": null,
-      "name": "The Chameleons - Stockholm",
+      "name": "The Chameleons Stockholm",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -15153,7 +15234,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-11",
       "end_date": null,
-      "name": "The Chameleons - Göteborg",
+      "name": "The Chameleons Göteborg",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -15405,6 +15486,25 @@
       "ticket_url": null
     },
     {
+      "id": "e3043c0bd86c7d10",
+      "added_at": "2026-12-12T01:46:25.662301+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "Klubb DÖD",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "goth",
+        "synth"
+      ],
+      "venue": "Babel",
+      "address": "Spångatan 38, 211 53 Malmö, Sweden",
+      "city": "Malmö",
+      "country": "Sweden",
+      "official_url": "https://babelmalmo.se/",
+      "ticket_url": null
+    },
+    {
       "id": "8306ac98c443c6b0",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-12",
@@ -15465,7 +15565,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-12",
       "end_date": null,
-      "name": "The Chameleons - Malmö",
+      "name": "The Chameleons Malmö",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -16988,6 +17088,25 @@
       "genres": [
         "ebm",
         "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-synthslaggan-2027-live-karin-park-menticide-comfort-module-nox-moderna/",
+      "ticket_url": null
+    },
+    {
+      "id": "a44dedf8db5868d9",
+      "added_at": "2026-12-12T01:46:25.662301+00:00",
+      "date": "2027-03-20",
+      "end_date": null,
+      "name": "Synthslaggan 2027: Live Karin Park, Menticide, Comfort Module, Nox Moderna",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
         "synth",
         "synthpop"
       ],
@@ -20029,7 +20148,7 @@
         "synthpop"
       ],
       "venue": "Gianpula Main Room",
-      "address": "Gianpula Main Room, Zebbug, Malta",
+      "address": "Zebbug, Malta",
       "city": "Zebbug",
       "country": "Malta",
       "official_url": "https://darkmaltafestival.com/",
@@ -20759,7 +20878,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-23",
       "end_date": null,
-      "name": "Black Doldrums + Aethereals",
+      "name": "Black Doldrums, Aethereals",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -25907,7 +26026,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-10-22",
       "end_date": null,
-      "name": "Suicide Commando + Miseria Ultima + Breach Unit",
+      "name": "Suicide Commando, Miseria Ultima, Breach Unit",
       "event_type": "spelning",
       "genres": [
         "aggrotech",
