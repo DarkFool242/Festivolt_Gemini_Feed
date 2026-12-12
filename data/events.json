@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:31:41.740827+00:00",
+  "updated_at": "2026-12-12T23:02:20.672049+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -109,6 +109,24 @@
       "country": "Canada",
       "official_url": "https://www.ticketweb.ca/event/closer-goth-x-industrial-x-hard-luck-bar-tickets/14428274",
       "ticket_url": "https://www.ticketweb.ca/event/closer-goth-x-industrial-x-hard-luck-bar-tickets/14428274"
+    },
+    {
+      "id": "abdf23da668ed73f",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Westridge with F!TH and Desire Path",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Garrison",
+      "address": "1197 Dundas Street West, Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/westridge-with-fth-and-desire-the-garrison-tickets/14280394",
+      "ticket_url": "https://www.ticketweb.ca/event/westridge-with-fth-and-desire-the-garrison-tickets/14280394"
     },
     {
       "id": "2db754b66fe2f460",
@@ -590,6 +608,23 @@
       "ticket_url": null
     },
     {
+      "id": "d50a2ecd023c417d",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2026-12-12",
+      "end_date": null,
+      "name": "Fangoria",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Navarra Arena",
+      "address": "Navarra Arena, Pamplona, Spain",
+      "city": "Pamplona",
+      "country": "Spain",
+      "official_url": "https://www.fangoriaoficial.com/",
+      "ticket_url": "https://www.navarrarena.com/es/agenda/2026-12-12/fangoria"
+    },
+    {
       "id": "a91cd8d22cdcc233",
       "date": "2026-12-12",
       "end_date": "2026-12-13",
@@ -800,12 +835,12 @@
         "goth",
         "synth"
       ],
-      "venue": "House of Mana",
-      "address": "401 S Orange Ave, Orlando, USA",
+      "venue": "Mood Lounge",
+      "address": "5649 E Colonial Drive, Orlando, USA",
       "city": "Orlando",
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/arson-screen-weak-and-days-house-of-mana-tickets/14348074",
-      "ticket_url": "https://www.ticketweb.com/event/arson-screen-weak-and-days-house-of-mana-tickets/14348074"
+      "ticket_url": "https://www.ticketweb.com/event/arson-screen-weak-and-days-mood-lounge-tickets/14348074"
     },
     {
       "id": "f1acee034f687734",
@@ -1127,6 +1162,24 @@
       "official_url": "https://www.spontis.de/veranstaltungen/dunkeltanz/",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "b28a45c136213981",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "Dayseeker - Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Berlin",
+      "address": "Hasenheide 107 - 113, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://northlaneband.com",
+      "ticket_url": "https://www.ticketmaster.de/event/dayseeker-creature-in-the-black-night-tour-tickets/438787713?language=en-us"
     },
     {
       "id": "1acf72d4ba9c1033",
@@ -1746,6 +1799,24 @@
       "country": "USA",
       "official_url": "http://www.underoath777.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P3__"
+    },
+    {
+      "id": "adf95a2dad2ad208",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2026-12-16",
+      "end_date": null,
+      "name": "Dayseeker - Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Munich",
+      "address": "Atelierstraße 24, Munich, Germany",
+      "city": "Munich",
+      "country": "Germany",
+      "official_url": "https://northlaneband.com",
+      "ticket_url": "https://www.ticketmaster.de/event/dayseeker-creature-in-the-black-night-tour-tickets/849559499?language=en-us"
     },
     {
       "id": "6543d5363f67fd1b",
@@ -2413,7 +2484,7 @@
       "added_at": "2026-12-12T11:54:22.740392+00:00",
       "date": "2026-12-18",
       "end_date": null,
-      "name": "Meltdown",
+      "name": "MELTDOWN",
       "event_type": "klubb",
       "genres": [
         "aggrotech",
@@ -2424,7 +2495,7 @@
         "noise"
       ],
       "venue": "Darkflower",
-      "address": "Leipzig, Germany",
+      "address": "Darkflower, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://darkflower.de/",
@@ -2468,6 +2539,24 @@
       "country": "Ireland",
       "official_url": "https://www.theblackqueen.com/",
       "ticket_url": "https://ma.to/event/the-black-queen-18-dec-2026"
+    },
+    {
+      "id": "2ac0f97f5e462efb",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "Dayseeker",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Melkweg",
+      "address": "Lijnbaansgracht 234 A, Amsterdam, Netherlands",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "official_url": "https://www.ticketmaster.nl/event/dayseeker-tickets/1473400165?language=en-us",
+      "ticket_url": "https://www.ticketmaster.nl/event/dayseeker-tickets/1473400165?language=en-us"
     },
     {
       "id": "fa92bd362e77783a",
@@ -2856,8 +2945,8 @@
         "industrial",
         "synth"
       ],
-      "venue": "Venue, Zwijndrecht, Belgium",
-      "address": "Venue, Zwijndrecht, Belgium",
+      "venue": "BodyBeats",
+      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
       "official_url": "http://www.bodybeats.be/",
@@ -2943,10 +3032,12 @@
       "genres": [
         "ebm",
         "electro",
-        "minimal wave"
+        "minimal",
+        "minimal wave",
+        "wave"
       ],
       "venue": "Darkflower",
-      "address": "Leipzig, Germany",
+      "address": "Darkflower, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://darkflower.de/",
@@ -2969,6 +3060,25 @@
       "official_url": "https://matrix-bochum.de/event/facettenreich-kinky-dance-n-play-party-2026-12-19",
       "ticket_url": "https://www.eventim-light.com/de/a/6492022db8b7c0699c7cfb99/e/6adb69ede83e64e66f39ec1f",
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "638f3cc8decf58be",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "In Strict Confidence + Wolfgang Flür",
+      "event_type": "spelning",
+      "genres": [
+        "dark electro",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Berlin Venue",
+      "address": "Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.instrictconfidence.com/",
+      "ticket_url": "https://www.eventim-light.com/de/a/58a4822aa5386904b2d2070a/e/69eccea67cbb6317691ff301"
     },
     {
       "id": "526945a1d0bff024",
@@ -2996,7 +3106,8 @@
       "event_type": "klubb",
       "genres": [
         "ebm",
-        "industrial"
+        "industrial",
+        "neue deutsche härte"
       ],
       "venue": "Darkflower",
       "address": "Darkflower, Leipzig, Germany",
@@ -3876,7 +3987,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-25",
       "end_date": null,
-      "name": "Juldagsdeppen Live: Missiles + Principe Valiente",
+      "name": "Juldagsdeppen: Live Missiles + Principe Valiente",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -4009,7 +4120,7 @@
       "date": "2026-12-27",
       "end_date": null,
       "name": "In Between Days featuring Collapsing New People",
-      "event_type": "spelning",
+      "event_type": "klubb",
       "genres": [
         "coldwave",
         "darkwave",
@@ -4019,8 +4130,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Venue, Zwijndrecht, Belgium",
-      "address": "Venue, Zwijndrecht, Belgium",
+      "venue": "BodyBeats",
+      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
       "official_url": "http://www.bodybeats.be/",
@@ -4594,6 +4705,25 @@
       "ticket_url": "https://www.moshtix.com.au/v2/event/nexus-cortex-present-sikoti/203549"
     },
     {
+      "id": "33e03dbc2a50f8f6",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-01-02",
+      "end_date": null,
+      "name": "Sonar Hands Label Night 2027",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electronic",
+        "industrial"
+      ],
+      "venue": "Urban Spree",
+      "address": "Revaler Str. 99, 10245 Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.urbanspree.com/program/concerts/hands-label-night-berlin-2027.html",
+      "ticket_url": null
+    },
+    {
       "id": "520e590d29b582ac",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-01-02",
@@ -4628,6 +4758,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/eden-fest-wipeout-living-ai-blind-pig-tickets/14437244",
       "ticket_url": "https://www.ticketweb.com/event/eden-fest-wipeout-living-ai-blind-pig-tickets/14437244"
+    },
+    {
+      "id": "8a8d02e6fda28c4c",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-01-02",
+      "end_date": null,
+      "name": "Hana Eid / Joiner / Hook of Moon / One Wheel Firework Show",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The East Room",
+      "address": "2412 Gallatin Ave, Nashville, USA",
+      "city": "Nashville",
+      "country": "USA",
+      "official_url": "https://www.instagram.com/hanaeeid/",
+      "ticket_url": "https://www.ticketweb.com/event/hana-eid-joiner-the-east-room-tickets/15092983"
     },
     {
       "id": "528968a6fdae42a0",
@@ -5690,8 +5838,8 @@
         "industrial",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-klubb-dod-compilation-vol-2-releaseparty/",
@@ -5859,6 +6007,25 @@
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/mixed-visions-23rd-electro-industrial-top-100-2027-01-16",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "44c279e667a0fc6a",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Grausame Töchter",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "venue": "Moritzbastei",
+      "address": "Moritzbastei, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.grausametoechter.de/",
+      "ticket_url": null
     },
     {
       "id": "37dec42e10fc3fe4",
@@ -6445,13 +6612,14 @@
       "event_type": "spelning",
       "genres": [
         "goth",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Auditorio Nacional",
-      "address": "Paseo de la Reforma # 50 Col Polanco V Sección, Ciudad de México, Mexico",
+      "address": "Auditorio Nacional, Ciudad de México, Mexico",
       "city": "Ciudad de México",
       "country": "Mexico",
-      "official_url": "http://www.fangoriaoficial.com/",
+      "official_url": "https://www.fangoriaoficial.com/",
       "ticket_url": "https://www.ticketmaster.com.mx/fangoria-ciudad-de-mexico-21-01-2027/event/3D0064A78CC4404A"
     },
     {
@@ -6638,6 +6806,23 @@
       "country": "Mexico",
       "official_url": "http://www.fangoriaoficial.com/",
       "ticket_url": "https://www.ticketmaster.com.mx/fangoria-monterrey-22-01-2027/event/140064F0D4F2DC05"
+    },
+    {
+      "id": "f75358815a85945e",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Fangoria + Nancys Rubias",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Escenario GNP Seguros",
+      "address": "Escenario GNP Seguros, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "https://www.fangoriaoficial.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/event/140064F0D4F2DC05"
     },
     {
       "id": "6d5761b31a836315",
@@ -7035,6 +7220,25 @@
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://billetterie.seetickets.fr/club-punk-boite-a-rythmes-kas-product-transbordeur-villeurbanne-23-janvier-2027-css5-transbordeur-pg101-ri12017731.html"
+    },
+    {
+      "id": "96da7e435ab5d277",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "Grausame Töchter",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "venue": "KitKatClub",
+      "address": "KitKatClub, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://kitkatclub.org/",
+      "ticket_url": null
     },
     {
       "id": "d2dcdfd445be421e",
@@ -8882,6 +9086,23 @@
       "ticket_url": "https://www.ticketweb.com/event/petty-rocks-tribute-to-tom-whisky-a-go-go-tickets/14273684"
     },
     {
+      "id": "fbc564f5b084a7b6",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-01-31",
+      "end_date": null,
+      "name": "Slipknot, AFI, Deftones Tributes + Nu Attraction - Mayhem Rock Night",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Garden Amphitheatre",
+      "address": "12762 Main Street, Garden Grove, USA",
+      "city": "Garden Grove",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/slipknot-afi-deftones-tributes-garden-amphitheatre-tickets/15110453",
+      "ticket_url": "https://www.ticketweb.com/event/slipknot-afi-deftones-tributes-garden-amphitheatre-tickets/15110453"
+    },
+    {
       "id": "1710a69333231f05",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-01-31",
@@ -9669,7 +9890,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-06",
       "end_date": null,
-      "name": "Demonen + Sekret Teknik + Maskinpop + DJ The Fixx Bday Bash",
+      "name": "Demonen + Sekret Teknik + Maskinpop (DJ The Fixx Bday Bash)",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -10063,6 +10284,24 @@
       "country": "Germany",
       "official_url": "http://twodoorcinemaclub.com/",
       "ticket_url": "https://www.ticketmaster.de/event/two-door-cinema-club-15th-anniversary-tour-tickets/77924115?language=en-us"
+    },
+    {
+      "id": "496b139af8f162e5",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-02-09",
+      "end_date": "2027-02-10",
+      "name": "Dayseeker 'Creature In The Black Night' Australian tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Hindley St Music Hall",
+      "address": "149 Hindley Street, Adelaide, Australia",
+      "city": "Adelaide",
+      "country": "Australia",
+      "official_url": "https://jutesmusic.com/",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/dayseeker-creature-in-the-black-night-australian-tour-2027/197363"
     },
     {
       "id": "42b84d19dc058bda",
@@ -10761,8 +11000,8 @@
         "post-punk",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-giftorm-decibel-blonde-deposit/",
@@ -10849,12 +11088,14 @@
       "name": "Slaktkyrkan 9 år: Agitator",
       "event_type": "spelning",
       "genres": [
+        "ebm",
         "electronic",
         "goth",
-        "industrial"
+        "industrial",
+        "post-punk"
       ],
       "venue": "Slaktkyrkan",
-      "address": "Styckmästargatan 10, Johanneshov, Sweden",
+      "address": "Styckmästargatan 10, Johanneshov",
       "city": "Johanneshov",
       "country": "Sweden",
       "official_url": "https://slakthusen.se/slaktkyrkan/",
@@ -10872,8 +11113,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-then-comes-silence-canis-lupus/",
@@ -11135,6 +11376,25 @@
       "ticket_url": "https://101tickets.com.br/events/details/Lebanon-Hanover-em-Sao-Paulo-13"
     },
     {
+      "id": "81b12745e7c2e808",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "Absolute Body Control 31 Jahre Bunker Strasse E",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electronic",
+        "synthpop"
+      ],
+      "venue": "Reithalle Strasse E",
+      "address": "Strasse E, Dresden, Germany",
+      "city": "Dresden",
+      "country": "Germany",
+      "official_url": "https://city-ticket.de/events/31-jahre-bunker-strasse-e-dresden-reithalle-strae-e-2027-02-13/",
+      "ticket_url": null
+    },
+    {
       "id": "a5d4990d469c4c0d",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-13",
@@ -11370,6 +11630,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/wreking-crue-the-emerald-theatre-tickets/15065793",
       "ticket_url": "https://www.ticketweb.com/event/wreking-crue-the-emerald-theatre-tickets/15065793"
+    },
+    {
+      "id": "4440610ebad9f84b",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-02-14",
+      "end_date": null,
+      "name": "Dayseeker 'Creatures In The Black Night' Australian tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Fortitude Music Hall",
+      "address": "312-318 Brunswick Street, Brisbane, Australia",
+      "city": "Brisbane",
+      "country": "Australia",
+      "official_url": "https://jutesmusic.com/",
+      "ticket_url": "https://www.ticketmaster.com.au/dayseeker-creatures-in-the-black-night-brisbane-14-02-2027/event/130064D8E4658FA9"
     },
     {
       "id": "7653a4aa9debab06",
@@ -12042,6 +12320,24 @@
       "ticket_url": "https://www.ticketmaster.be/event/editors-%7C-beat-premium-comfort-experience-tickets/78713223"
     },
     {
+      "id": "1e9164493ab25110",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Sonar",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Complexo DJ Club",
+      "address": "Complexo DJ Club, Sao Paulo, Brazil",
+      "city": "Sao Paulo",
+      "country": "Brazil",
+      "official_url": "https://lista.djclubbar.com.br/",
+      "ticket_url": null
+    },
+    {
       "id": "ac633b548a6057d2",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-19",
@@ -12377,12 +12673,30 @@
         "ebm",
         "industrial"
       ],
-      "venue": "Venue, Zwijndrecht, Belgium",
-      "address": "Venue, Zwijndrecht, Belgium",
+      "venue": "BodyBeats",
+      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
       "official_url": "http://www.bodybeats.be/",
       "ticket_url": "http://www.bodybeats.be/en/calendar/#event500"
+    },
+    {
+      "id": "d9fd5d1ba90127df",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "Absolute Body Control",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "synthpop"
+      ],
+      "venue": "Madame",
+      "address": "Madame, Sao Paulo, Brazil",
+      "city": "Sao Paulo",
+      "country": "Brazil",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": null
     },
     {
       "id": "6e202c1f5efaf711",
@@ -12472,11 +12786,12 @@
       "genres": [
         "coldwave",
         "darkwave",
+        "goth",
         "minimal wave",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-white-birches-sally-dige/",
@@ -13305,8 +13620,8 @@
         "industrial",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-clock-dva-the-cassandra-complex-rhys-fulber/",
@@ -14124,6 +14439,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVpe"
     },
     {
+      "id": "5e9c14c4c92d0cdf",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-02",
+      "end_date": null,
+      "name": "The Funeral Portrait -  A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Orange Peel",
+      "address": "101 Biltmore Avenue, Asheville, USA",
+      "city": "Asheville",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAkjw"
+    },
+    {
       "id": "37e94609ae262106",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-03",
@@ -14363,25 +14696,6 @@
       "ticket_url": "https://www.ticketmaster.co.nz/abc-auckland-04-03-2027/event/240064EF4D7E4851"
     },
     {
-      "id": "928674336246354c",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-04",
-      "end_date": null,
-      "name": "Inåt Bakåt Klubb DÖD: Linear Movement + War Kinder Aus Asbest",
-      "event_type": "klubb",
-      "genres": [
-        "coldwave",
-        "minimal wave",
-        "synth"
-      ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "official_url": "https://klubbdod.se/event/2027-inat-bakat-klubb-dod-linear-movement-var-kinder-aus-asbest/",
-      "ticket_url": null
-    },
-    {
       "id": "aa3375ad9f3f7e45",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-04",
@@ -14395,6 +14709,26 @@
       ],
       "venue": "Klubb Död",
       "address": "Klubb Död, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-inat-bakat-klubb-dod-linear-movement-var-kinder-aus-asbest/",
+      "ticket_url": null
+    },
+    {
+      "id": "928674336246354c",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-04",
+      "end_date": null,
+      "name": "Inåt Bakåt Klubb Död: Linear Movement + War Kinder Aus Asbest",
+      "event_type": "klubb",
+      "genres": [
+        "coldwave",
+        "minimal wave",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-inat-bakat-klubb-dod-linear-movement-var-kinder-aus-asbest/",
@@ -14491,6 +14825,24 @@
       "country": "UK",
       "official_url": "http://therasmus.com/",
       "ticket_url": "https://www.universe.com/events/the-rasmus-tickets-NGQTDZ?ref=ticketmaster"
+    },
+    {
+      "id": "44bf315368255861",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-04",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Underground",
+      "address": "820 Hamilton St, Charlotte, USA",
+      "city": "Charlotte",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-charlotte-north-carolina-03-04-2027/event/2D006562C457B48E"
     },
     {
       "id": "7b775823be4f2d7d",
@@ -14877,6 +15229,24 @@
       "ticket_url": "https://www.ticketweb.com/event/cold-cave-international-museum-international-museum-of-surgical-science-tickets/15090383"
     },
     {
+      "id": "d2ed9b0ddccb63ca",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Pavilion at Toyota Music Factory",
+      "address": "300 W Las Colinas Blvd, Irving, USA",
+      "city": "Irving",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-irving-texas-03-05-2027/event/0C006577E35864AB"
+    },
+    {
       "id": "879c91f8c4a3e4ff",
       "added_at": "2026-12-12T11:54:22.740392+00:00",
       "date": "2027-03-05",
@@ -14929,6 +15299,24 @@
       "country": "USA",
       "official_url": "https://www.rememberjones.com/",
       "ticket_url": "https://www.ticketmaster.com/songs-in-the-key-of-life-red-bank-new-jersey-03-05-2027/event/1D006497A1CE78B3"
+    },
+    {
+      "id": "4e67a84980f5bfc8",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Baltimore Soundstage",
+      "address": "124 Market Place, Baltimore, USA",
+      "city": "Baltimore",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-baltimore-maryland-03-05-2027/event/1500655EB82E9B63"
     },
     {
       "id": "0a081704836910a7",
@@ -15171,6 +15559,24 @@
       "ticket_url": "https://on.fgtix.com/trk/uKpEb"
     },
     {
+      "id": "e1fe77f95ad79c85",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "White Oak Music Hall Lawn",
+      "address": "2915 N Main Street, Houston, USA",
+      "city": "Houston",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-houston-texas-03-06-2027/event/3A0065799D4F567C"
+    },
+    {
       "id": "abe83a8ab74701d9",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-06",
@@ -15205,6 +15611,24 @@
       "country": "USA",
       "official_url": "https://lennonstella.com/",
       "ticket_url": "https://www.ticketmaster.com/lennon-stella-madison-wisconsin-03-06-2027/event/070065829FAE49BC"
+    },
+    {
+      "id": "a5fa8bdaa8ee4273",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Archer Music Hall",
+      "address": "939 Hamilton Street, Allentown, USA",
+      "city": "Allentown",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-allentown-pennsylvania-03-06-2027/event/300065624904FDC2"
     },
     {
       "id": "487027b3b0103898",
@@ -15349,6 +15773,24 @@
       "country": "USA",
       "official_url": "https://www.ticketmaster.com/the-legend-of-korra-in-concert-red-bank-new-jersey-03-07-2027/event/1D0064ECB9E69256",
       "ticket_url": "https://www.ticketmaster.com/the-legend-of-korra-in-concert-red-bank-new-jersey-03-07-2027/event/1D0064ECB9E69256"
+    },
+    {
+      "id": "477e12b2ff5cd17a",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-07",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Irving Plaza Powered By Verizon 5G",
+      "address": "17 Irving Place, New York, USA",
+      "city": "New York",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-new-york-new-york-03-07-2027/event/00006566232B30B2"
     },
     {
       "id": "7b713f854e6c17a8",
@@ -15513,6 +15955,24 @@
       "ticket_url": "https://www.ticketmaster.com/deathbyromy-fever-tour-detroit-michigan-03-09-2027/event/0800653DEDBBAD28"
     },
     {
+      "id": "63b486c486df8d0c",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-09",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Addition Financial Arena",
+      "address": "12777 Gemini Blvd, Orlando, USA",
+      "city": "Orlando",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-orlando-florida-03-09-2027/event/22006573B3396C8C"
+    },
+    {
       "id": "f56fe5214eeac898",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-03-09",
@@ -15547,6 +16007,24 @@
       "country": "USA",
       "official_url": "https://lennonstella.com/",
       "ticket_url": "https://www.thevogue.com/events/lennon-stella-03-09-2027-indianapolis"
+    },
+    {
+      "id": "feb281842f85c70e",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-09",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Toads Place - CT",
+      "address": "300 York Street, New Haven, USA",
+      "city": "New Haven",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAkjt"
     },
     {
       "id": "5cd85b97268d2429",
@@ -15613,8 +16091,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Stockholm, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
@@ -15637,6 +16115,24 @@
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
       "ticket_url": null
+    },
+    {
+      "id": "ff61e15552b35c67",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-10",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Coca-Cola Roxy",
+      "address": "800 Battery Ave SE #500, Atlanta, USA",
+      "city": "Atlanta",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-atlanta-georgia-03-10-2027/event/0E006574329CBC2D"
     },
     {
       "id": "946d0553419dfc98",
@@ -15673,6 +16169,24 @@
       "country": "USA",
       "official_url": "http://www.staind.com/",
       "ticket_url": "https://www.ticketmaster.com/staind-break-the-cycle-25th-anniversary-huntington-west-virginia-03-10-2027/event/160065428FA34508"
+    },
+    {
+      "id": "a76c5aeda2ccc1d4",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-10",
+      "end_date": null,
+      "name": "The Funeral Portrait -  A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Stone Pony",
+      "address": "913 Ocean Ave, Asbury Park, USA",
+      "city": "Asbury Park",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-asbury-park-new-jersey-03-10-2027/event/00006564EC8915BF"
     },
     {
       "id": "168192933bd97912",
@@ -15764,6 +16278,25 @@
       "ticket_url": "https://www.ticketmaster.de/event/bonobo-distance-in-static-live-%7C-gallery-seats-tickets/1052097212?language=en-us"
     },
     {
+      "id": "838a99f118e19100",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "Dirk Ivens best-of set",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electronic",
+        "industrial"
+      ],
+      "venue": "Plan B",
+      "address": "Plan B, Malmö, Sweden",
+      "city": "Malmö",
+      "country": "Sweden",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": null
+    },
+    {
       "id": "ad1978a4e6dc103f",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-11",
@@ -15795,6 +16328,24 @@
       "venue": "Göteborg Venue",
       "address": "Göteborg Venue, Gothenburg, Sweden",
       "city": "Gothenburg",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
+      "ticket_url": null
+    },
+    {
+      "id": "2f25f4e93255c096",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "The Chameleons",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Goteborg, Goteborg, Sweden",
+      "city": "Goteborg",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
       "ticket_url": null
@@ -15948,6 +16499,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_-s"
     },
     {
+      "id": "691e37fef83e8e37",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Paradise Rock Club presented by Citizens",
+      "address": "967 Commonwealth Avenue, Boston, USA",
+      "city": "Boston",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-boston-massachusetts-03-11-2027/event/01006562F3152BD9"
+    },
+    {
       "id": "9332e3b97708aff2",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-12",
@@ -16056,6 +16625,25 @@
       "ticket_url": null
     },
     {
+      "id": "44dcc731ece14a21",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "Dirk Ivens best-of set",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electronic",
+        "industrial"
+      ],
+      "venue": "Slaktkyrkan",
+      "address": "Slaktkyrkan, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": null
+    },
+    {
       "id": "e3043c0bd86c7d10",
       "added_at": "2026-12-12T01:46:25.662301+00:00",
       "date": "2027-03-12",
@@ -16126,6 +16714,24 @@
       "venue": "Klubb Död",
       "address": "Klubb Död, Malmö, Sweden",
       "city": "Malmö",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
+      "ticket_url": null
+    },
+    {
+      "id": "dc59d3d4cb1e19c2",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "The Chameleons",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Malmo, Malmo, Sweden",
+      "city": "Malmo",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
       "ticket_url": null
@@ -16278,6 +16884,24 @@
       "ticket_url": "https://www.ticketmaster.com/blue-october-foiled-20th-anniversary-world-des-moines-iowa-03-12-2027/event/060064A8A56ED838"
     },
     {
+      "id": "a17a11a20981c8d6",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Truth",
+      "address": "440 Chestnut Street, Nashville, USA",
+      "city": "Nashville",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-nashville-tennessee-03-12-2027/event/1B006577B8D6C035"
+    },
+    {
       "id": "4ebdb9cd10648931",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-03-12",
@@ -16350,6 +16974,24 @@
       "ticket_url": "https://www.ticketmaster.com/mercyme-ben-fuller-peter-burton-huntington-west-virginia-03-12-2027/event/1600654E9A7854D0"
     },
     {
+      "id": "e3fb37084b1d5906",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Aura",
+      "address": "121 Center Street, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-portland-maine-03-12-2027/event/01006562C70EC1D1"
+    },
+    {
       "id": "a7dbff804aa50cee",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-12",
@@ -16420,6 +17062,25 @@
       "country": "Netherlands",
       "official_url": "https://www.stella-lefty.com/",
       "ticket_url": "https://www.ticketmaster.nl/event/stella-lefty-tickets/1719962625?language=en-us"
+    },
+    {
+      "id": "6449d50f722a5511",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-13",
+      "end_date": null,
+      "name": "Dirk Ivens best-of set",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electronic",
+        "industrial"
+      ],
+      "venue": "Filmstudios",
+      "address": "Filmstudios, Göteborg, Sweden",
+      "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": null
     },
     {
       "id": "25c781bc71677425",
@@ -16588,6 +17249,24 @@
       "ticket_url": "https://www.ticketmaster.com/deathbyromy-fever-tour-new-york-new-york-03-13-2027/event/0000653E013940E2"
     },
     {
+      "id": "1c1c50664d447509",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-13",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Avondale Brewing Co.",
+      "address": "201 41st St S, Birmingham, USA",
+      "city": "Birmingham",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-birmingham-alabama-03-13-2027/event/20006573E22B8111"
+    },
+    {
       "id": "bbc9e830aeb700b4",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-03-13",
@@ -16677,6 +17356,24 @@
       "country": "USA",
       "official_url": "https://www.instagram.com/umru/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUQa"
+    },
+    {
+      "id": "303f587cce1a239b",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-14",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Théâtre Beanfield",
+      "address": "2490 Rue Notre-Dame Ouest, Montreal, Canada",
+      "city": "Montreal",
+      "country": "Canada",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.ca/the-funeral-portrait-a-hex-on-montreal-quebec-03-14-2027/event/310065659B7E3BDA"
     },
     {
       "id": "c2ab440ec74be08e",
@@ -16787,6 +17484,24 @@
       "ticket_url": "https://www.ticketmaster.com/celebrating-meat-loaf-bat-50-cerritos-california-03-14-2027/event/0B0064AF8A6333B7"
     },
     {
+      "id": "b0e1073245a0324b",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-14",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Greensboro Complex",
+      "address": "1921 West Gate City Blvd., Greensboro, USA",
+      "city": "Greensboro",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-greensboro-north-carolina-03-14-2027/event/2D00657809CB3670"
+    },
+    {
       "id": "13f6b5dfe5b36f3c",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-14",
@@ -16822,6 +17537,24 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JvOo"
+    },
+    {
+      "id": "0b641a6dcc30d9b4",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-15",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Opera House",
+      "address": "735 Queen St. E., Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.ca/the-funeral-portrait-a-hex-on-toronto-ontario-03-15-2027/event/1000655F4B9324FE"
     },
     {
       "id": "5cf84a4d16062a1d",
@@ -16932,6 +17665,24 @@
       "country": "UK",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": null
+    },
+    {
+      "id": "32d7f33b4d720ea6",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-16",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Chesapeake Employers Insurance Arena",
+      "address": "1000 Hilltop Circle, Baltimore, USA",
+      "city": "Baltimore",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-baltimore-maryland-03-16-2027/event/1500657998BF3694"
     },
     {
       "id": "8040e4d73c3e100a",
@@ -17117,6 +17868,24 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
+      "id": "7ef79acaf3fcdc84",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-17",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "UPMC Events Center",
+      "address": "6001 University Blvd, Moon Township, USA",
+      "city": "Moon Township",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-moon-township-pennsylvania-03-17-2027/event/160065778C0A2C39",
+      "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-moon-township-pennsylvania-03-17-2027/event/160065778C0A2C39"
+    },
+    {
       "id": "09b9b553f02fea2c",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-03-17",
@@ -17169,6 +17938,24 @@
       "country": "USA",
       "official_url": "http://www.michellebranch.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvkbw"
+    },
+    {
+      "id": "2a07461cac04d513",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-17",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Roxian Theatre Presented By Citizens",
+      "address": "425 Chartiers Ave, McKees Rocks, USA",
+      "city": "McKees Rocks",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-mckees-rocks-pennsylvania-03-17-2027/event/16006564E5E69F1F"
     },
     {
       "id": "7bf1ea74d1b69a4f",
@@ -17372,6 +18159,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7qp8U"
     },
     {
+      "id": "871d4477c10c1cb1",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-18",
+      "end_date": null,
+      "name": "WRIF Presents: The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Saint Andrew's Hall",
+      "address": "431 E Congress St, Detroit, USA",
+      "city": "Detroit",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/wrif-presents-the-funeral-portrait-a-detroit-michigan-03-18-2027/event/08006562A90C3BA7"
+    },
+    {
       "id": "c1e3b3b16dfbabd6",
       "date": "2027-03-19",
       "end_date": null,
@@ -17500,6 +18305,24 @@
       "ticket_url": "https://www.ticketmaster.com/best-of-the-eagles-red-bank-new-jersey-03-19-2027/event/1D006557D6794ED1"
     },
     {
+      "id": "066d4bf6f570f43d",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-19",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Fillmore Philadelphia",
+      "address": "29 E Allen Street, Philadelphia, USA",
+      "city": "Philadelphia",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-philadelphia-pennsylvania-03-19-2027/event/02006573967F9D85"
+    },
+    {
       "id": "c263b2393901ffb6",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-19",
@@ -17552,6 +18375,24 @@
       "country": "USA",
       "official_url": "http://www.skillet.com/",
       "ticket_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-mankato-minnesota-03-19-2027/event/06006582C328BAEC"
+    },
+    {
+      "id": "7cfb1e1fbdcb9b7e",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-19",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Bogart's",
+      "address": "2621 Short Vine Street, Cincinnati, USA",
+      "city": "Cincinnati",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-cincinnati-ohio-03-19-2027/event/1600656331E2E17A"
     },
     {
       "id": "04b12c47b9d5296c",
@@ -17820,6 +18661,24 @@
       "ticket_url": "https://www.ticketweb.com/event/beherit-pan-amerikan-native-front-reggies-rock-club-tickets/14339964?REFERRAL_ID=tmfeed"
     },
     {
+      "id": "f777c2748d3b3f05",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-20",
+      "end_date": null,
+      "name": "Dayseeker - The Creature In The Black Night Tour - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Terminal 5",
+      "address": "610 W. 56th Street, New York, USA",
+      "city": "New York",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAw_S"
+    },
+    {
       "id": "11882be0d2e4ce24",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-03-20",
@@ -18005,6 +18864,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/kim-wilde-the-singles-tour-london-21-03-2027/event/370064650666E856"
     },
     {
+      "id": "051ecb4c392dd049",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-21",
+      "end_date": null,
+      "name": "Dayseeker",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Roadrunner-Boston",
+      "address": "89 Guest St, Boston, USA",
+      "city": "Boston",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAYCf",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAYCf"
+    },
+    {
       "id": "2011c348dd1558ea",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-03-21",
@@ -18059,6 +18936,24 @@
       "ticket_url": "https://www.ticketmaster.com/new-order-miami-beach-florida-03-21-2027/event/0D006562EB12D0E0"
     },
     {
+      "id": "6a19111cd5e95f31",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-21",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Intersection",
+      "address": "133 Cesar E. Chavez Ave SW, Grand Rapids, USA",
+      "city": "Grand Rapids",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.etix.com/ticket/p/84123396/the-funeral-portrait-grand-rapids-the-intersection-elevation"
+    },
+    {
       "id": "ccc1e5e94e4b5fbb",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-21",
@@ -18094,6 +18989,24 @@
       "country": "USA",
       "official_url": "http://interpolnyc.com/",
       "ticket_url": "https://www.ticketmaster.com/interpol-north-america-tour-2027-memphis-tennessee-03-22-2027/event/1B0065524CDCC79E"
+    },
+    {
+      "id": "e94bf3df7290f6c2",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-23",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Theatre at Great Canadian Toronto",
+      "address": "1133 Queens Plate Dr, Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.ca/dayseeker-the-creature-in-the-black-toronto-ontario-03-23-2027/event/10006579E4BBD67B"
     },
     {
       "id": "f94977209978298c",
@@ -18148,6 +19061,24 @@
       "country": "USA",
       "official_url": "http://interpolnyc.com/",
       "ticket_url": "https://www.ticketmaster.com/interpol-north-america-tour-2027-asheville-north-carolina-03-23-2027/event/2D00655440543977"
+    },
+    {
+      "id": "c797df8dba332ce6",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-23",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "House of Blues Chicago",
+      "address": "329 N Dearborn St, Chicago, USA",
+      "city": "Chicago",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-chicago-illinois-03-23-2027/event/0400655C38EB44F0"
     },
     {
       "id": "5a68dde1e4b61b91",
@@ -18239,6 +19170,24 @@
       "ticket_url": "https://www.ticketmaster.com/interpol-washington-district-of-columbia-03-24-2027/event/15006553CB38890C"
     },
     {
+      "id": "b5e0195989df52cc",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-24",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Varsity Theater",
+      "address": "1308 SE 4th Street, Minneapolis, USA",
+      "city": "Minneapolis",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-minneapolis-minnesota-03-24-2027/event/06006564DA1D64F2"
+    },
+    {
       "id": "b35928f8947b29b9",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-24",
@@ -18274,6 +19223,24 @@
       "country": "USA",
       "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8fb",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8fb"
+    },
+    {
+      "id": "f457fbecf25d4704",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-25",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Turner Hall Ballroom",
+      "address": "1034 N 4th St., Milwaukee, USA",
+      "city": "Milwaukee",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.pabsttheatergroup.com/events/detail/the-funeral-portrait-2027"
     },
     {
       "id": "e9f16b562d62cb8c",
@@ -18595,7 +19562,7 @@
       "date": "2027-03-26",
       "end_date": null,
       "name": "Påskmörker 3",
-      "event_type": "klubb",
+      "event_type": "festival",
       "genres": [
         "darkwave",
         "ebm",
@@ -18604,8 +19571,8 @@
         "post-punk",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-paskmorker-3/",
@@ -18666,6 +19633,24 @@
       "ticket_url": "https://www.ticketweb.com/event/deathbyromy-fever-tour-crescent-ballroom-tickets/14360234"
     },
     {
+      "id": "ddd847ea644daa4c",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-26",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Salt Shed Indoors (Shed)",
+      "address": "1357 N Elston Ave, Chicago, USA",
+      "city": "Chicago",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-chicago-illinois-03-26-2027/event/04006579EE4C9FEC",
+      "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-chicago-illinois-03-26-2027/event/04006579EE4C9FEC"
+    },
+    {
       "id": "3507ebcd7a03ddf9",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-03-26",
@@ -18724,6 +19709,25 @@
       "ticket_url": null
     },
     {
+      "id": "615c287634df81ad",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-27",
+      "end_date": null,
+      "name": "Dirk Ivens best-of set",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electronic",
+        "industrial"
+      ],
+      "venue": "Club Volta",
+      "address": "Club Volta, Köln, Germany",
+      "city": "Köln",
+      "country": "Germany",
+      "official_url": "https://club-volta.com/event/2027-04-27-a-split-second-best-of-dirk-ivens-the-invincible-spirit",
+      "ticket_url": null
+    },
+    {
       "id": "79dd1faf096585ac",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-03-27",
@@ -18758,6 +19762,24 @@
       "country": "USA",
       "official_url": "https://www.instagram.com/body.img/",
       "ticket_url": "https://www.ticketmaster.com/deathbyromy-fever-tour-los-angeles-california-03-27-2027/event/0900653DBF83D75C"
+    },
+    {
+      "id": "3a28a09ff82df6e7",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-27",
+      "end_date": null,
+      "name": "Dayseeker w/ Fit for a King",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Rave-Eagles Club",
+      "address": "2401 W. Wisconsin Ave., Milwaukee, USA",
+      "city": "Milwaukee",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAt43"
     },
     {
       "id": "8dffa530d1b135a6",
@@ -18813,6 +19835,24 @@
       "ticket_url": "https://www.ticketmaster.com/strangelove-the-depeche-mode-experience-wheatland-california-03-27-2027/event/1C00656CEB415FB9"
     },
     {
+      "id": "b14e926b64c832e4",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-27",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Mercury Ballroom",
+      "address": "611 S 4th Street, Louisville, USA",
+      "city": "Louisville",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-louisville-kentucky-03-27-2027/event/160065622BE9CF8F"
+    },
+    {
       "id": "9a80339f0bc9e4bd",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-27",
@@ -18866,6 +19906,24 @@
       "country": "UK",
       "official_url": "http://www.kimwilde.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/kim-wilde-the-singles-tour-venue-york-28-03-2027/event/36006470EFF4809F"
+    },
+    {
+      "id": "deb6624c83bcaec0",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-03-28",
+      "end_date": null,
+      "name": "The Funeral Portrait - A Hex On The Nation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Brooklyn Bowl Nashville",
+      "address": "925 3rd Ave N, Nashville, USA",
+      "city": "Nashville",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/thefuneralportrait",
+      "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-nashville-tennessee-03-28-2027/event/1B006563FCF11A69"
     },
     {
       "id": "403e59b225e86df1",
@@ -19162,6 +20220,24 @@
       "ticket_url": "https://wl.seetickets.us/event/star-wars-night/647451?afflky=dasbunker"
     },
     {
+      "id": "89516d6d7e6f87fe",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-04-02",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Arizona Financial Theatre",
+      "address": "400 West Washington Street, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-phoenix-arizona-04-02-2027/event/1900657985D022AD"
+    },
+    {
       "id": "eeee519bfc9d31e9",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-02",
@@ -19234,6 +20310,24 @@
       "country": "UK",
       "official_url": "http://instagram.com/wolfgang_fluer/",
       "ticket_url": "https://www.universe.com/events/wolfgang-flur-tickets-F01LTX?ref=ticketmaster"
+    },
+    {
+      "id": "97de94ca9ce1dcd7",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-04-03",
+      "end_date": null,
+      "name": "Dayseeker: The Creature In The Black Night Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Hollywood Palladium",
+      "address": "6215 Sunset Blvd, Hollywood, USA",
+      "city": "Hollywood",
+      "country": "USA",
+      "official_url": "https://fitforakingband.com/",
+      "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-hollywood-california-04-03-2027/event/09006575C3028ADE"
     },
     {
       "id": "caff2642fd11b05a",
@@ -21083,6 +22177,26 @@
       "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
+      "id": "f7c43974f974c615",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-04-18",
+      "end_date": null,
+      "name": "Dark Malta Festival",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Dark Malta Festival",
+      "address": "Malta",
+      "city": "Malta",
+      "country": "Malta",
+      "official_url": "https://www.instrictconfidence.com/",
+      "ticket_url": "https://darkmaltafestival.com/"
+    },
+    {
       "id": "4ac690c8727f344c",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-18",
@@ -21426,6 +22540,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7sja"
     },
     {
+      "id": "d3a09169114dd532",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-04-23",
+      "end_date": null,
+      "name": "Sonar Forms Of Hands",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Bönen",
+      "address": "Bönen, Bönen, Germany",
+      "city": "Bönen",
+      "country": "Germany",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": null
+    },
+    {
       "id": "45033939a0e47f1e",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-04-23",
@@ -21474,8 +22606,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-black-doldrums-aethereals/",
@@ -22583,6 +23715,25 @@
       "ticket_url": "https://on.fgtix.com/trk/4zUoc"
     },
     {
+      "id": "fb3494e9af01bf26",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-05-07",
+      "end_date": null,
+      "name": "Absolute Body Control Out Of Line Weekender",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synthpop"
+      ],
+      "venue": "Berlin",
+      "address": "Berlin, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.outoflineshop.de/out-of-line-weekender-2027-06-05-08-05-2027-berlin-weekend-ticket.html",
+      "ticket_url": null
+    },
+    {
       "id": "11f6052cc95dec79",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-05-07",
@@ -23065,6 +24216,26 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/the-chameleons-rosegarden-funeral-party-pappy-harriets-tickets/14428194",
       "ticket_url": "https://www.ticketweb.com/event/the-chameleons-rosegarden-funeral-party-pappy-harriets-tickets/14428194"
+    },
+    {
+      "id": "6f2c6b20e531dc29",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-05-14",
+      "end_date": "2027-05-17",
+      "name": "Sonar Wave-Gotik Treffen",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "venue": "Leipzig",
+      "address": "Leipzig, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": null
     },
     {
       "id": "f74894ecefa5c116",
@@ -24310,6 +25481,25 @@
       "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
+      "id": "48eddc9b481ba40d",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-06-05",
+      "end_date": null,
+      "name": "This Pretty Summer Open Air",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synthpop"
+      ],
+      "venue": "Leipzig Open Air",
+      "address": "Leipzig Open Air, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://solarfake.com/products/this-pretty-summer-open-air-leipzig-05-06-2027",
+      "ticket_url": "https://solarfake.com/collections/tickets"
+    },
+    {
       "id": "c690a2359e949df6",
       "date": "2027-06-05",
       "end_date": null,
@@ -24513,6 +25703,25 @@
       "city": "Karlsruhe",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "8e33c000c3898545",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-06-12",
+      "end_date": null,
+      "name": "Absolute Body Control Dark City Fest",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Benidorm",
+      "address": "Benidorm, Benidorm, Spain",
+      "city": "Benidorm",
+      "country": "Spain",
+      "official_url": "https://mutick.com/e/entradas-dark-city-fest-benidorm-2026",
       "ticket_url": null
     },
     {
@@ -25465,6 +26674,23 @@
       "ticket_url": "https://www.ticketmaster.co.uk/discovery-festival-2027-80s-calling-dundee-24-07-2027/event/36006365B34D772E"
     },
     {
+      "id": "4a0c45c87eda220c",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-07-31",
+      "end_date": null,
+      "name": "Fangoria",
+      "event_type": "festival",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Bodegas Tío Pepe",
+      "address": "Bodegas Tío Pepe, Jerez de la Frontera, Spain",
+      "city": "Jerez de la Frontera",
+      "country": "Spain",
+      "official_url": "https://www.fangoriaoficial.com/",
+      "ticket_url": "https://www.veraneaenlabodega.com/espectaculo/2027/tio-pepe-festival/fangoria"
+    },
+    {
       "id": "773d19d1571b4e26",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-07-31",
@@ -26082,8 +27308,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-b-movie/",
@@ -26577,6 +27803,24 @@
       "ticket_url": "https://www.ticketmaster.com/fontaines-dc-inglewood-california-10-15-2027/event/090065370B94A9E9"
     },
     {
+      "id": "06915b763896f8f9",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-10-16",
+      "end_date": null,
+      "name": "Absolute Body Control",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "synthpop"
+      ],
+      "venue": "Essigfabrik",
+      "address": "Essigfabrik, Köln, Germany",
+      "city": "Köln",
+      "country": "Germany",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": null
+    },
+    {
       "id": "b7a09bd67772eabc",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-10-16",
@@ -26659,8 +27903,8 @@
         "ebm",
         "industrial"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-suicide-commando-miseria-ultima-breach-unit/",
