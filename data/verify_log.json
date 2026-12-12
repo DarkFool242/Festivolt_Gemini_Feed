@@ -1,5 +1,55 @@
 [
  {
+  "run_id": "gh-20261212-222532",
+  "date": "2026-12-12",
+  "started_at": "2026-12-12T22:25:32.856146+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 275.5,
+  "checked_count": 22,
+  "verified_count": 10,
+  "resolved_free": 3,
+  "resolved_gemini": 7,
+  "still_null": 10,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 10,
+    "verified": 7,
+    "free": 3,
+    "gemini": 4
+   },
+   "artists": {
+    "checked": 10,
+    "verified": 3,
+    "free": 0,
+    "gemini": 3
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Astro Club → https://www.astrosurf.com/alnitak/ (wikidata_free)",
+   "Covo → https://www.comune.covo.bg.it/ (wikidata_free)",
+   "Interzone → https://interzone.press/ (wikidata_free)",
+   "ICE BSD City → https://ice-indonesia.com/en (gemini+http)",
+   "Estragon → https://www.estragon.it/en/ (gemini+http)",
+   "C.I.Q. - Centro Internazionale di Quartiere → https://www.ciqmilano.it/ (gemini+http)",
+   "Electric Bristol → https://electricbristol.com/ (gemini+http)",
+   "Jungle → https://www.junglejunglejungle.com/ (gemini+http)",
+   "Sugababes → https://sugababes.com/ (gemini+http)",
+   "BigBang → https://bigbang.no/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261212-113007",
   "date": "2026-12-12",
   "started_at": "2026-12-12T11:30:07.290920+00:00",

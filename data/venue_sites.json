@@ -4865,5 +4865,85 @@
   "country": "United Kingdom",
   "url": null,
   "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "id": "008ac1af-6344-4acb-bb0e-e940a01414c1",
+  "name": "Astro Club",
+  "city": "Fontanafredda",
+  "country": "Italy",
+  "url": "https://www.astrosurf.com/alnitak/",
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "id": "871063f8-359d-4789-b12d-5d8f1e6d216c",
+  "name": "Covo",
+  "city": "Bologna",
+  "country": "Italy",
+  "url": "https://www.comune.covo.bg.it/",
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "id": "c966810e-7984-4e7c-95f6-73c50ad7f402",
+  "name": "Interzone",
+  "city": "Reggio Calabria",
+  "country": "Italy",
+  "url": "https://interzone.press/",
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "id": "b990ea43-96fc-4428-a3a4-ffb00aed1870",
+  "name": "ICE BSD City",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "url": "https://ice-indonesia.com/en",
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "id": "d90b785d-06bf-4390-926f-a39f7d00ae2a",
+  "name": "LaLaLa Bangkok",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "url": null,
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "id": "13dc1d15-b68b-4832-820c-4ca182f860f7",
+  "name": "Kindergarten",
+  "city": "Benevento",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "id": "7bd63d33-cfa2-424e-b291-a58b24f1073d",
+  "name": "Estragon",
+  "city": "Bologna",
+  "country": "Italy",
+  "url": "https://www.estragon.it/en/",
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "id": "a94ab077-8484-4ae1-ab48-f4db19b297cb",
+  "name": "C.I.Q. - Centro Internazionale di Quartiere",
+  "city": "Milano",
+  "country": "Italy",
+  "url": "https://www.ciqmilano.it/",
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "id": "aa5472de-0798-4b65-ad62-cf4c2ef26be0",
+  "name": "SMDC Festival Grounds",
+  "city": "Parañaque",
+  "country": "Philippines",
+  "url": null,
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "id": "0fce50ae-65fd-40c2-9931-ec4d2ce4dbf1",
+  "name": "Electric Bristol",
+  "city": "Bristol",
+  "country": "United Kingdom",
+  "url": "https://electricbristol.com/",
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
  }
 ]

@@ -2518,5 +2518,75 @@
   "country": "GB",
   "url": null,
   "asked_at": "2026-12-12T11:30:07.290920+00:00"
+ },
+ {
+  "slug": "donamorte",
+  "name": "Donamorte",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "slug": "gaznevada",
+  "name": "Gaznevada",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "slug": "jungle",
+  "name": "Jungle",
+  "country": "GB",
+  "url": "https://www.junglejunglejungle.com/",
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "slug": "makeshift-art-bar",
+  "name": "Makeshift Art Bar",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "slug": "surge",
+  "name": "Surge",
+  "country": "Sweden",
+  "url": null,
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "slug": "sugababes",
+  "name": "Sugababes",
+  "country": "United Kingdom",
+  "url": "https://sugababes.com/",
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "slug": "no-tears",
+  "name": "No Tears",
+  "country": "FR",
+  "url": null,
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "slug": "the-creatures",
+  "name": "The Creatures",
+  "country": "GB",
+  "url": null,
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "slug": "years-of-denial",
+  "name": "Years Of Denial",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "slug": "bigbang",
+  "name": "BigBang",
+  "country": null,
+  "url": "https://bigbang.no/",
+  "asked_at": "2026-12-12T22:25:32.856146+00:00"
  }
 ]
