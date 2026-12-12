@@ -4697,5 +4697,69 @@
   "country": "Italy",
   "url": "https://www.locomotivclub.it/",
   "asked_at": "2026-12-11T23:41:48.544164+00:00"
+ },
+ {
+  "id": "34015d38-5b51-4132-825d-b342201815b7",
+  "name": "International Museum of Surgical Science",
+  "city": "Chicago",
+  "country": "United States",
+  "url": "https://imss.org/",
+  "asked_at": "2026-12-12T02:47:26.073957+00:00"
+ },
+ {
+  "id": "f65f3220-5ace-461b-89f5-ceec45417b6f",
+  "name": "Hangar 48",
+  "city": "Madrid",
+  "country": "Spain",
+  "url": null,
+  "asked_at": "2026-12-12T02:47:26.073957+00:00"
+ },
+ {
+  "id": "610706df-a1e3-415f-91a9-7fded2263ab8",
+  "name": "Kulturhaus Insel Berlin",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-12T02:47:26.073957+00:00"
+ },
+ {
+  "id": "91e356a8-0f84-4647-b6b3-1e329720b8b0",
+  "name": "YES Basement",
+  "city": "Manchester",
+  "country": "United Kingdom",
+  "url": "https://www.yes-manchester.com/",
+  "asked_at": "2026-12-12T02:47:26.073957+00:00"
+ },
+ {
+  "id": "cc904f36-3073-4e3b-b933-0fda71ea5df8",
+  "name": "Hootananny",
+  "city": "Brixton",
+  "country": "United Kingdom",
+  "url": "https://hootanannybrixton.co.uk/",
+  "asked_at": "2026-12-12T02:47:26.073957+00:00"
+ },
+ {
+  "id": "8ed47874-60cb-4278-9d7a-e4c7fceab941",
+  "name": "The New Adelphi Club",
+  "city": "Hull",
+  "country": "United Kingdom",
+  "url": "https://www.theadelphi.com/",
+  "asked_at": "2026-12-12T02:47:26.073957+00:00"
+ },
+ {
+  "id": "a7361f61-290e-485d-a619-7ca64333778b",
+  "name": "Niebo",
+  "city": "Warsaw",
+  "country": "Poland",
+  "url": null,
+  "asked_at": "2026-12-12T02:47:26.073957+00:00"
+ },
+ {
+  "id": "b378f002-17c4-4dfe-a027-ab415822b96a",
+  "name": "LE MeM - RENNES",
+  "city": "Rennes",
+  "country": "France",
+  "url": "https://www.lemem.fr/",
+  "asked_at": "2026-12-12T02:47:26.073957+00:00"
  }
 ]

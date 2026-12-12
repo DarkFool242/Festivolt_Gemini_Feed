@@ -1,5 +1,50 @@
 [
  {
+  "run_id": "gh-20261212-024726",
+  "date": "2026-12-12",
+  "started_at": "2026-12-12T02:47:26.073957+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 109.4,
+  "checked_count": 16,
+  "verified_count": 8,
+  "resolved_free": 1,
+  "resolved_gemini": 4,
+  "still_null": 4,
+  "error_count": 1,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 8,
+    "verified": 5,
+    "free": 1,
+    "gemini": 4
+   },
+   "artists": {
+    "checked": 1,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "International Museum of Surgical Science → https://imss.org/ (wikidata_free)",
+   "YES Basement → https://www.yes-manchester.com/ (gemini+http)",
+   "Hootananny → https://hootanannybrixton.co.uk/ (gemini+http)",
+   "The New Adelphi Club → https://www.theadelphi.com/ (gemini+http)",
+   "LE MeM - RENNES → https://www.lemem.fr/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261211-234148",
   "date": "2026-12-11",
   "started_at": "2026-12-11T23:41:48.544164+00:00",
