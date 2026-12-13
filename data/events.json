@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:43:37.416056+00:00",
+  "updated_at": "2026-12-13T22:47:37.626931+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -93,6 +93,24 @@
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/dark-sunday-2026-12-13",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "4fb11fbcaffea9f9",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "The Pineapple Thief",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Hollywood Theatre",
+      "address": "3123 W Broadway, Vancouver, Canada",
+      "city": "Vancouver",
+      "country": "Canada",
+      "official_url": "http://pineapplethief.com/",
+      "ticket_url": "https://www.ticketmaster.ca/the-pineapple-thief-vancouver-british-columbia-12-13-2026/event/11006487C2F697B0"
     },
     {
       "id": "80461b80a9b64c8d",
@@ -340,6 +358,24 @@
       "ticket_url": "https://www.alttickets.com/the-black-queen-tickets/nottingham-the-bodega/2026-12-13-19-00"
     },
     {
+      "id": "1bb7ec7a543078ff",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "WEDNESDAY 13 / THE BIRTHDAY MASSACRE with opener KILLUS",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "KK's Steel Mill",
+      "address": "Frederick Street, Wolverhampton, UK",
+      "city": "Wolverhampton",
+      "country": "UK",
+      "official_url": "http://www.thebirthdaymassacre.com/",
+      "ticket_url": "https://www.universe.com/events/wednesday-13-the-birthday-massacre-with-opener-killus-tickets-0X6NHZ?ref=ticketmaster"
+    },
+    {
       "id": "06aeb4116c747bf3",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-13",
@@ -465,6 +501,24 @@
       "ticket_url": "https://www.ticketmaster.com/kiss-108s-jingle-ball-presented-by-boston-massachusetts-12-13-2026/event/01006514E073E53F"
     },
     {
+      "id": "3f4f428f13fa27c8",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "Rick Springfield \"Stripped Down\"",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Northfield Park Racino - Center Stage",
+      "address": "10777 Northfield Rd, Northfield, USA",
+      "city": "Northfield",
+      "country": "USA",
+      "official_url": "http://rickspringfield.com/",
+      "ticket_url": "https://www.ticketmaster.com/rick-springfield-stripped-down-northfield-ohio-12-13-2026/event/05006548D207C58F"
+    },
+    {
       "id": "e8847d6e3bf07899",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-13",
@@ -480,6 +534,24 @@
       "country": "USA",
       "official_url": "https://www.thebobbylees.com/",
       "ticket_url": "https://www.ticketweb.com/event/the-bobby-lees-muttlee-doc-belly-up-tickets/14907153"
+    },
+    {
+      "id": "822a229c8dce19b8",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2026-12-13",
+      "end_date": null,
+      "name": "Thievery Corporation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Orange Peel",
+      "address": "101 Biltmore Avenue, Asheville, USA",
+      "city": "Asheville",
+      "country": "USA",
+      "official_url": "http://thieverycorporation.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe8bw"
     },
     {
       "id": "d9dfa02984aace50",
@@ -552,6 +624,27 @@
       "country": "Australia",
       "official_url": "https://www.instagram.com/underscoresplus/",
       "ticket_url": "https://www.moshtix.com.au/v2/event/underscores-galleria-australian-chapter/199482"
+    },
+    {
+      "id": "6f3cf9dfbc608103",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2026-12-14",
+      "end_date": null,
+      "name": "The Dark Mønday",
+      "event_type": "klubb",
+      "genres": [
+        "dark wave",
+        "ebm",
+        "goth",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Dunckerclub",
+      "address": "Dunckerstraße 64, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/the-dark-monday-duncker/",
+      "ticket_url": null
     },
     {
       "id": "71005d72c4ab898f",
@@ -663,6 +756,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/oof-tatata-featuring-jason-momoa-whisky-a-go-go-tickets/14427224",
       "ticket_url": "https://www.ticketweb.com/event/oof-tatata-featuring-jason-momoa-whisky-a-go-go-tickets/14427224"
+    },
+    {
+      "id": "529ea971ea9f3691",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2026-12-14",
+      "end_date": null,
+      "name": "Thievery Corporation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Orange Peel",
+      "address": "101 Biltmore Avenue, Asheville, USA",
+      "city": "Asheville",
+      "country": "USA",
+      "official_url": "http://thieverycorporation.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe8_Z"
     },
     {
       "id": "6766e0dd7148b34f",
@@ -1082,6 +1193,24 @@
       "ticket_url": "https://www.ticketmaster.com/pink-martini-allstars-present-a-season-red-bank-new-jersey-12-16-2026/event/1D0064C8E949C14D"
     },
     {
+      "id": "8659d49ea811fab7",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2026-12-16",
+      "end_date": null,
+      "name": "Thievery Corporation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Jefferson Theater",
+      "address": "110 E. Main St., Charlottesville, USA",
+      "city": "Charlottesville",
+      "country": "USA",
+      "official_url": "http://thieverycorporation.com/",
+      "ticket_url": "https://www.ticketmaster.com/thievery-corporation-charlottesville-virginia-12-16-2026/event/01006530AF405A10"
+    },
+    {
       "id": "2d50c819b2e5c228",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2026-12-16",
@@ -1463,6 +1592,27 @@
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://link.dice.fm/Q7279d63895c",
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "d0f5d5c289fe3476",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "Dance Dance Revolution",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "gothicrock",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Privatclub Berlin",
+      "address": "Skalitzer Straße 85-86, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://privatclub-berlin.de/event/dance-dance-revolution-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+      "ticket_url": null
     },
     {
       "id": "7631739b9c29e4aa",
@@ -1941,6 +2091,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/the-warped-tour-band-mulcahys-tickets/14390024",
       "ticket_url": "https://www.ticketweb.com/event/the-warped-tour-band-mulcahys-tickets/14390024"
+    },
+    {
+      "id": "af9f278477eea58f",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "Thievery Corporation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The National",
+      "address": "708 East Broad, Richmond, USA",
+      "city": "Richmond",
+      "country": "USA",
+      "official_url": "http://thieverycorporation.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzQA"
     },
     {
       "id": "0d51b2dcc0ec745c",
@@ -2687,6 +2855,24 @@
       "ticket_url": "https://www.ticketweb.com/event/the-handsome-devilz-holiday-tribute-reggies-rock-club-tickets/14363094?REFERRAL_ID=tmfeed"
     },
     {
+      "id": "64fed80405a6a3ba",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "Thievery Corporation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "9:30 CLUB",
+      "address": "815 V Street N.W., Washington, USA",
+      "city": "Washington",
+      "country": "USA",
+      "official_url": "http://thieverycorporation.com/",
+      "ticket_url": "https://www.ticketmaster.com/thievery-corporation-washington-district-of-columbia-12-19-2026/event/1500652FC23EA281"
+    },
+    {
       "id": "5f1df43711971df0",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-19",
@@ -2869,6 +3055,24 @@
       "ticket_url": "https://www.ticketmaster.com/monmouth-civic-chorus-sing-hallelujah-red-bank-new-jersey-12-20-2026/event/1D00655EF468628A"
     },
     {
+      "id": "c867b32652e9ef6f",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2026-12-20",
+      "end_date": null,
+      "name": "Thievery Corporation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "9:30 CLUB",
+      "address": "815 V Street N.W., Washington, USA",
+      "city": "Washington",
+      "country": "USA",
+      "official_url": "http://thieverycorporation.com/",
+      "ticket_url": "https://www.ticketmaster.com/thievery-corporation-washington-district-of-columbia-12-20-2026/event/150065426BD13221"
+    },
+    {
       "id": "efefa7dc9deac3f4",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-20",
@@ -2938,6 +3142,24 @@
       "country": "USA",
       "official_url": "http://www.lindseystirling.com/",
       "ticket_url": "https://www.ticketmaster.com/lindsey-stirling-the-snow-waltz-tour-tucson-arizona-12-21-2026/event/19006514F084AAEB"
+    },
+    {
+      "id": "52d1b0f2cf911c78",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2026-12-21",
+      "end_date": null,
+      "name": "Thievery Corporation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "9:30 CLUB",
+      "address": "815 V Street N.W., Washington, USA",
+      "city": "Washington",
+      "country": "USA",
+      "official_url": "http://thieverycorporation.com/",
+      "ticket_url": "https://www.ticketmaster.com/thievery-corporation-washington-district-of-columbia-12-21-2026/event/15006578AB344999"
     },
     {
       "id": "ddafd488d8666b81",
@@ -3291,6 +3513,27 @@
       "ticket_url": null
     },
     {
+      "id": "e1eb620742a10daa",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "Tropo Heats XXL Christmas",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Reithalle Strasse E",
+      "address": "Reithalle Strasse E, Dresden, Germany",
+      "city": "Dresden",
+      "country": "Germany",
+      "official_url": "http://www.strasse-e.de/",
+      "ticket_url": null
+    },
+    {
       "id": "cf641a7527b9ffbe",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-26",
@@ -3400,8 +3643,8 @@
         "ebm",
         "goth"
       ],
-      "venue": "Rockpalast",
-      "address": "Rockpalast, Bochum, Germany",
+      "venue": "Matrix",
+      "address": "Matrix, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/dark-sunday-der-sunday-club-2026-12-27",
@@ -3917,6 +4160,24 @@
       "ticket_url": "https://www.ticketweb.com/event/tropical-latin-goth-club-nye-showdown-saloon-tickets/14429074"
     },
     {
+      "id": "8d70315018c0f469",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-01",
+      "end_date": null,
+      "name": "Thievery Corporation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Commodore Ballroom",
+      "address": "868 Granville St., Vancouver, Canada",
+      "city": "Vancouver",
+      "country": "Canada",
+      "official_url": "http://thieverycorporation.com/",
+      "ticket_url": "https://www.ticketmaster.ca/thievery-corporation-vancouver-british-columbia-01-01-2027/event/1100655CC8369AFE"
+    },
+    {
       "id": "56c1056d53b9f68d",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-01",
@@ -3969,6 +4230,24 @@
       "country": "Australia",
       "official_url": "https://www.moshtix.com.au/v2/event/nexus-cortex-present-sikoti/203549",
       "ticket_url": "https://www.moshtix.com.au/v2/event/nexus-cortex-present-sikoti/203549"
+    },
+    {
+      "id": "342664f99312422c",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-02",
+      "end_date": null,
+      "name": "Thievery Corporation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Commodore Ballroom",
+      "address": "868 Granville St., Vancouver, Canada",
+      "city": "Vancouver",
+      "country": "Canada",
+      "official_url": "http://thieverycorporation.com/",
+      "ticket_url": "https://www.ticketmaster.ca/thievery-corporation-vancouver-british-columbia-01-02-2027/event/11006566A5786991"
     },
     {
       "id": "33e03dbc2a50f8f6",
@@ -4150,6 +4429,24 @@
       "country": "Germany",
       "official_url": "https://markthalle-hamburg.de/",
       "ticket_url": null
+    },
+    {
+      "id": "e642f549bd72bd82",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-04",
+      "end_date": null,
+      "name": "Blind Pig Comedy",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Blind Pig",
+      "address": "208 South 1st St, Ann Arbor, USA",
+      "city": "Ann Arbor",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/blind-pig-comedy-blind-pig-tickets/15110973",
+      "ticket_url": "https://www.ticketweb.com/event/blind-pig-comedy-blind-pig-tickets/15110973"
     },
     {
       "id": "97b92667dfde8b51",
@@ -4495,8 +4792,8 @@
         "gothic",
         "industrial"
       ],
-      "venue": "Gesamte Matrix",
-      "address": "Gesamte Matrix, Bochum, Germany",
+      "venue": "Matrix",
+      "address": "Matrix, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2027-01-09",
@@ -5186,6 +5483,24 @@
       "ticket_url": "https://www.ticketweb.com/event/house-of-heavy-blind-pig-tickets/14454964"
     },
     {
+      "id": "193b6cd7948bd616",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "Jefferson Starship and John Waite",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Treasure Island Resort & Casino",
+      "address": "5734 Sturgeon Lake Road, Welch, USA",
+      "city": "Welch",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://www.ticketmaster.com/jefferson-starship-and-john-waite-welch-minnesota-01-15-2027/event/06006535C34C0DB3"
+    },
+    {
       "id": "e07a0f9f11e2c21b",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-15",
@@ -5762,6 +6077,24 @@
       "country": "USA",
       "official_url": "https://www.stella-lefty.com/",
       "ticket_url": "https://www.ticketmaster.com/stella-lefty-long-way-home-tour-boston-massachusetts-01-17-2027/event/010065139846C5C8"
+    },
+    {
+      "id": "47e7985b39647020",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-18",
+      "end_date": null,
+      "name": "Blind Pig Comedy",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Blind Pig",
+      "address": "208 South 1st St, Ann Arbor, USA",
+      "city": "Ann Arbor",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/blind-pig-comedy-blind-pig-tickets/15110993",
+      "ticket_url": "https://www.ticketweb.com/event/blind-pig-comedy-blind-pig-tickets/15110993"
     },
     {
       "id": "c60eaa55fc0c8395",
@@ -6377,6 +6710,24 @@
       "country": "USA",
       "official_url": "https://www.stella-lefty.com/",
       "ticket_url": "https://www.ticketmaster.com/stella-lefty-long-way-home-tour-philadelphia-pennsylvania-01-22-2027/event/02006513C3FB3BD3"
+    },
+    {
+      "id": "2a2e67001699a90e",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "THIEF, SNAKES OF RUSSIA, ORAISON",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Crepe Place",
+      "address": "1134 Soquel Ave., Santa Cruz, USA",
+      "city": "Santa Cruz",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/thief-snakes-of-russia-oraison-the-crepe-place-tickets/14403144",
+      "ticket_url": "https://www.ticketweb.com/event/thief-snakes-of-russia-oraison-the-crepe-place-tickets/14403144"
     },
     {
       "id": "e051af15c3f6dcd3",
@@ -7166,8 +7517,8 @@
         "spoken word",
         "synthpop"
       ],
-      "venue": "Lichtburg Essen",
-      "address": "Lichtburg Essen, Essen, Germany",
+      "venue": "Lichtburg",
+      "address": "Lichtburg, Essen, Germany",
       "city": "Essen",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/anne-clark-und-band-edge-of-silence-tour-2027-2027-01-25",
@@ -7189,6 +7540,24 @@
       "country": "UK",
       "official_url": "https://www.instagram.com/endure2003",
       "ticket_url": "https://www.universe.com/events/endure-tickets-41MNFR?ref=ticketmaster"
+    },
+    {
+      "id": "a429bdf40cd5a8b0",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-25",
+      "end_date": null,
+      "name": "TV PRIEST",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Louisiana",
+      "address": "Wapping Road, Bristol, UK",
+      "city": "Bristol",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/tv-priest-tickets-G0BN78?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/tv-priest-tickets-G0BN78?ref=ticketmaster"
     },
     {
       "id": "aca9783c7b6f8b7d",
@@ -7389,6 +7758,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/chris-hawkins-bbc-6-music-present-manchester-27-01-2027/event/1F00657AE21A8043"
     },
     {
+      "id": "6f0caab581b7af38",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-27",
+      "end_date": null,
+      "name": "TV Priest",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The George Tavern",
+      "address": "373 Commercial Road, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.ticketweb.uk/event/tv-priest-the-george-tavern-tickets/14292374?REFERRAL_ID=tmfeed",
+      "ticket_url": "https://www.ticketweb.uk/event/tv-priest-the-george-tavern-tickets/14292374?REFERRAL_ID=tmfeed"
+    },
+    {
       "id": "b70e8cb38cfcaddf",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-01-27",
@@ -7531,6 +7918,24 @@
       "country": "UK",
       "official_url": "https://www.ticketmaster.co.uk/abbie-mccarthys-future-karma-london-28-01-2027/event/370065782E62B99C",
       "ticket_url": "https://www.ticketmaster.co.uk/abbie-mccarthys-future-karma-london-28-01-2027/event/370065782E62B99C"
+    },
+    {
+      "id": "ff5f5f69af81f9cb",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-28",
+      "end_date": null,
+      "name": "TV PRIEST",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Green Door Store",
+      "address": "2,3,4 Trafalgar Arches, Brighton, UK",
+      "city": "Brighton",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/tv-priest-tickets-VF01Z2?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/tv-priest-tickets-VF01Z2?ref=ticketmaster"
     },
     {
       "id": "9ca2b576398c31b6",
@@ -7882,6 +8287,24 @@
       "ticket_url": "https://www.ticketweb.com/event/florida-dungeon-fest-iii-night-wills-pub-tickets/14363144"
     },
     {
+      "id": "9e8f1cfb2df50dd1",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "Jefferson Starship Runaway Again Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Show at Agua Caliente Casino Rancho Mirage",
+      "address": "32250 Bob Hope Dr, Rancho Mirage, USA",
+      "city": "Rancho Mirage",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://www.ticketmaster.com/jefferson-starship-runaway-again-tour-2027-rancho-mirage-california-01-29-2027/event/0900650834470F84"
+    },
+    {
       "id": "6491ca99c08ebf92",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-29",
@@ -7992,6 +8415,25 @@
       "ticket_url": "https://www.ticketmaster.ca/men-without-hats-with-guest-spoons-winnipeg-manitoba-01-30-2027/event/1100652ABCBE92A1"
     },
     {
+      "id": "57bbd1990b3a4de5",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Hörsturz",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Bunker",
+      "address": "Neptunallee 9 A, 18057 Rostock, Germany",
+      "city": "Rostock",
+      "country": "Germany",
+      "official_url": "http://www.bunker-rostock.de/",
+      "ticket_url": null
+    },
+    {
       "id": "4d9ef01645c5832b",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-30",
@@ -8027,6 +8469,23 @@
       "country": "New Zealand",
       "official_url": "http://www.seal.com/",
       "ticket_url": "https://www.moshtix.co.nz/v2/event/w-naka-summer-concert-2027/199578"
+    },
+    {
+      "id": "2ab06a9fdd3e3293",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Gilla Band",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Hydrozagadka",
+      "address": "Hydrozagadka, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://allevents.in/warsaw/post-punk",
+      "ticket_url": null
     },
     {
       "id": "7f730119269d520a",
@@ -8155,6 +8614,24 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
+      "id": "43c00472f1255aba",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Fat Dog",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Academy Oxford",
+      "address": "190 Cowley Road, Oxford, UK",
+      "city": "Oxford",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/fat-dog-oxford-30-01-2027/event/3E006529C2EF44E9",
+      "ticket_url": "https://www.ticketmaster.co.uk/fat-dog-oxford-30-01-2027/event/3E006529C2EF44E9"
+    },
+    {
       "id": "b3c4b3abcdf9f9cc",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-01-30",
@@ -8171,6 +8648,24 @@
       "country": "UK",
       "official_url": "https://www.ticketmaster.ie/good-health-good-wealth-belfast-30-01-2027/event/380064B4E57A1F16",
       "ticket_url": "https://www.ticketmaster.ie/good-health-good-wealth-belfast-30-01-2027/event/380064B4E57A1F16"
+    },
+    {
+      "id": "a226005e9e4781e1",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "TV Priest",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Abbey",
+      "address": "Guildhall Cl, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/tv-priest-tickets-756V8H?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/tv-priest-tickets-756V8H?ref=ticketmaster"
     },
     {
       "id": "dc3694527e9c35ac",
@@ -8259,6 +8754,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/florida-dungeon-fest-iii-night-wills-pub-tickets/14363184",
       "ticket_url": "https://www.ticketweb.com/event/florida-dungeon-fest-iii-night-wills-pub-tickets/14363184"
+    },
+    {
+      "id": "763b0b8a3affbbdc",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Jefferson Starship Runaway Again Tour 2026",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Cerritos Center for the Performing Arts",
+      "address": "18000 Park Plaza Drive, Cerritos, USA",
+      "city": "Cerritos",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://www.ticketmaster.com/jefferson-starship-runaway-again-tour-2026-cerritos-california-01-30-2027/event/0B0064FDA5143770"
     },
     {
       "id": "5d899e383485a90d",
@@ -8439,10 +8952,10 @@
         "synthpop"
       ],
       "venue": "Palladium",
-      "address": "ul. Złota 9, Warsaw, Poland",
+      "address": "Palladium, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "http://www.shewantsrevenge.com/",
+      "official_url": "https://allevents.in/warsaw/post-punk",
       "ticket_url": "https://www.ticketmaster.pl/event/she-wants-revenge-tickets/1932724383?language=en-us"
     },
     {
@@ -8968,6 +9481,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/bonobo-distance-in-static-live-manchester-04-02-2027/event/3500652F0D167A8F"
     },
     {
+      "id": "5a1462bec700fd3e",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-04",
+      "end_date": null,
+      "name": "Futuresound Events present FAT DOG",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Newcastle University Student Union",
+      "address": "Kings Walk, Newcastle Upon Tyne, UK",
+      "city": "Newcastle Upon Tyne",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/futuresound-events-present-fat-dog-tickets-6K07RS?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/futuresound-events-present-fat-dog-tickets-6K07RS?ref=ticketmaster"
+    },
+    {
       "id": "d632bccfc19814cd",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-02-04",
@@ -9112,6 +9643,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/bonobo-distance-in-static-live-manchester-05-02-2027/event/35006523D98FDB93"
     },
     {
+      "id": "ef44cc88d124d85a",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-05",
+      "end_date": null,
+      "name": "FAT DOG",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Electric Studios",
+      "address": "6 Leadmill Rd, Sheffield, UK",
+      "city": "Sheffield",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/fat-dog-tickets-MZK6F7?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/fat-dog-tickets-MZK6F7?ref=ticketmaster"
+    },
+    {
       "id": "b20b720bae907f17",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-02-05",
@@ -9220,6 +9769,24 @@
       "ticket_url": "https://www.ticketweb.com/event/hvdes-w-special-guest-johnny-exchange-la-tickets/14380004"
     },
     {
+      "id": "0843c4e66a8987f6",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-05",
+      "end_date": null,
+      "name": "Jefferson Starship",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Showroom at the Golden Nugget",
+      "address": "129 E Fremont St, Las Vegas, USA",
+      "city": "Las Vegas",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://www.ticketmaster.com/jefferson-starship-las-vegas-nevada-02-05-2027/event/170065620CA82B14"
+    },
+    {
       "id": "995ae4528c169bbe",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-02-05",
@@ -9326,6 +9893,24 @@
       "country": "Canada",
       "official_url": "https://www.ticketmaster.ca/alizee-quebec-quebec-02-06-2027/event/310064FB4A6D102C",
       "ticket_url": "https://www.ticketmaster.ca/alizee-quebec-quebec-02-06-2027/event/310064FB4A6D102C"
+    },
+    {
+      "id": "b16aaf608f48c588",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "Judas Rising / Tribute to Judas Priest, Black ZZabbath Sozziety, 6661 - A Tribute To Classic Metal",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Rockpile Rock Bar",
+      "address": "5555A Dundas St. West, Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/judas-rising-tribute-to-rockpile-rock-bar-tickets/15107663",
+      "ticket_url": "https://www.ticketweb.ca/event/judas-rising-tribute-to-rockpile-rock-bar-tickets/15107663"
     },
     {
       "id": "92fd6618674e5a2f",
@@ -10210,6 +10795,24 @@
       "ticket_url": null
     },
     {
+      "id": "fa90d86a3c5f5be9",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-11",
+      "end_date": null,
+      "name": "Starship featuring Mickey Thomas",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "La Maraka",
+      "address": "Mitla #410 esq. Eje 5 Sur Eugenia, Col. Narvarte, México, Mexico",
+      "city": "México",
+      "country": "Mexico",
+      "official_url": "http://www.starshipcontrol.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/starship-featuring-mickey-thomas-mexico-11-02-2027/event/3D00656B9C034C6E"
+    },
+    {
       "id": "36638eabebe996ce",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-02-11",
@@ -10578,6 +11181,24 @@
       "ticket_url": "https://www.ticketmaster.it/biglietti/materazi-future-club-rende-12-02-2027/event/g10dkfwxpq1c"
     },
     {
+      "id": "ddbdb7fbd54460aa",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Fat Dog",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Melkweg",
+      "address": "Lijnbaansgracht 234 A, Amsterdam, Netherlands",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "official_url": "https://www.ticketmaster.nl/event/fat-dog-tickets/1731398050?language=en-us",
+      "ticket_url": "https://www.ticketmaster.nl/event/fat-dog-tickets/1731398050?language=en-us"
+    },
+    {
       "id": "7b32f5f4ab1ff6f8",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-02-12",
@@ -10839,6 +11460,42 @@
       "ticket_url": "https://www.ticketweb.com/event/crimewave-a-post-punk-the-pyramid-scheme-tickets/14403384"
     },
     {
+      "id": "3def19776c30afc0",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Jefferson Starship Runaway Again Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Pantheon at Caesars Virginia",
+      "address": "1100 W Main St, Danville, USA",
+      "city": "Danville",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://www.ticketmaster.com/jefferson-starship-runaway-again-tour-2027-danville-virginia-02-12-2027/event/0100655DF35FF89B"
+    },
+    {
+      "id": "01851d78385daed1",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Jefferson Starship | Official Caesars Ticket + Hotel Packages",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Pantheon at Caesars Virginia",
+      "address": "1100 W Main St, Danville, USA",
+      "city": "Danville",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://travel.ticketmaster.com/en-US/event/219252490/pf?_uid=01e06df2-8b31-4246-b25c-04d738f89509&utm_source=Caesars_TM&utm_medium=TM_ADP_JeffersonStarshipRunawayAgainTour0212"
+    },
+    {
       "id": "730632a9c6794f07",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
@@ -11022,6 +11679,24 @@
       "ticket_url": "https://101tickets.com.br/events/details/Lebanon-Hanover-em-Sao-Paulo-13"
     },
     {
+      "id": "dab10e5c102d1746",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "Maggots - The Unholy Classics",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Le Studio TD",
+      "address": "305, rue Ste-Catherine Ouest, Montreal, Canada",
+      "city": "Montreal",
+      "country": "Canada",
+      "official_url": "https://www.ticketmaster.ca/maggots-the-unholy-classics-montreal-quebec-02-13-2027/event/3100653ECE187DA6",
+      "ticket_url": "https://www.ticketmaster.ca/maggots-the-unholy-classics-montreal-quebec-02-13-2027/event/3100653ECE187DA6"
+    },
+    {
       "id": "81b12745e7c2e808",
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-02-13",
@@ -11185,6 +11860,42 @@
       "country": "USA",
       "official_url": "http://gretavanfleet.com/",
       "ticket_url": "https://www.ticketmaster.com/greta-van-fleet-into-the-beginning-omaha-nebraska-02-13-2027/event/0600653DCC02D8E5"
+    },
+    {
+      "id": "7d6bc71acab22795",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "Jefferson Starship and John Waite",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Caesars Event Center at Caesars Southern Indiana",
+      "address": "11999 Casino Center Drive SE, Elizabeth, USA",
+      "city": "Elizabeth",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://www.ticketmaster.com/jefferson-starship-and-john-waite-elizabeth-indiana-02-13-2027/event/16006539E533C13E"
+    },
+    {
+      "id": "2d144cf298f26f39",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "Jefferson Starship | Official Caesars Ticket + Hotel Packages",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Caesars Event Center at Caesars Southern Indiana",
+      "address": "11999 Casino Center Drive SE, Elizabeth, USA",
+      "city": "Elizabeth",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://travel.ticketmaster.com/en-US/event/191689760/pf?_uid=01e06df2-8b31-4246-b25c-04d738f89509&utm_source=Caesars_TM&utm_medium=TM_ADP_JeffersonStarshipandJohnWaite0213"
     },
     {
       "id": "db2c015c6a5c457c",
@@ -12358,6 +13069,24 @@
       "ticket_url": "https://www.ticketmaster.com/breaking-benjamin-fort-wayne-indiana-02-19-2027/event/05006556E7550FB8"
     },
     {
+      "id": "8a9839f1095fcc82",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Jefferson Starship & John Waite",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Hard Rock Live Bristol",
+      "address": "500 Gate City Hwy, Bristol, USA",
+      "city": "Bristol",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://www.ticketmaster.com/jefferson-starship-john-waite-bristol-virginia-02-19-2027/event/1B00653294999D93"
+    },
+    {
       "id": "7611af9f64ac0b2e",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-02-19",
@@ -12410,6 +13139,24 @@
       "country": "USA",
       "official_url": "http://www.thecure.com/",
       "ticket_url": "https://www.ticketweb.com/event/lovesong-the-cure-tribute-drom-tickets/15062663"
+    },
+    {
+      "id": "0850bd9c16ff08d2",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Steve Conte Nyc, Keith Roth, Full Steen Ahead, Jigs & the Pigs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Dingbatz",
+      "address": "620 Van Houten Avenue, Clifton, USA",
+      "city": "Clifton",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/steve-conte-nyc-keith-roth-dingbatz-tickets/15104853?REFERRAL_ID=tmfeed",
+      "ticket_url": "https://www.ticketweb.com/event/steve-conte-nyc-keith-roth-dingbatz-tickets/15104853?REFERRAL_ID=tmfeed"
     },
     {
       "id": "7d9822d8a4c72da3",
@@ -12781,6 +13528,24 @@
       "ticket_url": "https://www.ticketweb.com/event/haywire-with-special-guests-dark-williams-center-black-tickets/15053643"
     },
     {
+      "id": "d25123e7f9c6b0df",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "Jefferson Starship w/ John Waite",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Wilson Center-NC",
+      "address": "703 N. 3rd Street, Wilmington, USA",
+      "city": "Wilmington",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe81a"
+    },
+    {
       "id": "2b9a2998d3b7a749",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-02-20",
@@ -12833,6 +13598,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/the-strawberry-alarm-clock-plastic-whisky-a-go-go-tickets/14286804",
       "ticket_url": "https://www.ticketweb.com/event/the-strawberry-alarm-clock-plastic-whisky-a-go-go-tickets/14286804"
+    },
+    {
+      "id": "fdf1a6d6a1e29332",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-02-21",
+      "end_date": null,
+      "name": "Luluc—Sweet Thief Australian Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Altar Bar",
+      "address": "112 Murray Street, Hobart, Australia",
+      "city": "Hobart",
+      "country": "Australia",
+      "official_url": "https://www.moshtix.com.au/v2/event/luluc-sweet-thief-australian-tour/202884",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/luluc-sweet-thief-australian-tour/202884"
     },
     {
       "id": "c48b216706a27c1f",
@@ -14806,6 +15589,24 @@
       "ticket_url": null
     },
     {
+      "id": "c0e9137edcff85a1",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-04",
+      "end_date": null,
+      "name": "An Evening with The Pineapple Thief | Far and Wide - European Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Glasgow Garage",
+      "address": "490 Sauchiehall Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "http://pineapplethief.com/",
+      "ticket_url": "https://www.universe.com/events/an-evening-with-the-pineapple-thief-far-and-wide-european-tour-2027-tickets-KF68P5?ref=ticketmaster"
+    },
+    {
       "id": "324eab536d4db8d0",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-03-04",
@@ -14911,7 +15712,7 @@
       "address": "Sydområdet 4B, 1. sal 1440 København K.",
       "city": "København K",
       "country": "Denmark",
-      "official_url": "https://loppen.dk/kalender/blaze-festival",
+      "official_url": "https://loppen.dk/",
       "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
     },
     {
@@ -15138,6 +15939,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/editors-manchester-05-03-2027/event/3600649BBEDE4D7B"
     },
     {
+      "id": "32a5bb515e8777c9",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Holy Priest",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Edinburgh Corn Exchange",
+      "address": "11 Newmarket Road, Edinburgh, UK",
+      "city": "Edinburgh",
+      "country": "UK",
+      "official_url": "https://www.instagram.com/holypriest_music/",
+      "ticket_url": "https://www.ticketmaster.co.uk/holy-priest-edinburgh-05-03-2027/event/3E006588E42D6AAE"
+    },
+    {
       "id": "183bdf71faa64c83",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-05",
@@ -15172,6 +15991,24 @@
       "country": "UK",
       "official_url": "https://www.ticketmaster.co.uk/not-pet-shop-boys-actually-liverpool-05-03-2027/event/3E0064A6BEEA3274",
       "ticket_url": "https://www.ticketmaster.co.uk/not-pet-shop-boys-actually-liverpool-05-03-2027/event/3E0064A6BEEA3274"
+    },
+    {
+      "id": "9ea1ec8e46020eda",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "The Pineapple Thief: Far and Wide - European Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Shepherds Bush Empire",
+      "address": "Shepherds Bush Green, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "http://pineapplethief.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-pineapple-thief-far-and-wide-london-05-03-2027/event/3E006523BB7C305B"
     },
     {
       "id": "4312e942f28e7a80",
@@ -15541,6 +16378,24 @@
       "ticket_url": "https://www.universe.com/events/nouvelle-vague-a-date-with-depeche-mode-tickets-K6DHYV?ref=ticketmaster"
     },
     {
+      "id": "96530349e860d652",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "The Pineapple Thief presents Far and Wide - European Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Academy Sheffield",
+      "address": "37 - 43 Arundel Gate, Sheffield, UK",
+      "city": "Sheffield",
+      "country": "UK",
+      "official_url": "http://pineapplethief.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-pineapple-thief-presents-far-and-sheffield-06-03-2027/event/3E00652608466617"
+    },
+    {
       "id": "da3ad5b2657b1e0d",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-03-06",
@@ -15684,6 +16539,24 @@
       "ticket_url": "https://www.ticketmaster.com/lennon-stella-madison-wisconsin-03-06-2027/event/070065829FAE49BC"
     },
     {
+      "id": "e8f6695d8449f702",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "Rick Springfield",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Ameristar Casino and Hotel",
+      "address": "3200 Ameristar Dr, Kansas City, USA",
+      "city": "Kansas City",
+      "country": "USA",
+      "official_url": "http://rickspringfield.com/",
+      "ticket_url": "https://www.ticketmaster.com/rick-springfield-kansas-city-missouri-03-06-2027/event/0600654EBAF3A415"
+    },
+    {
       "id": "a5fa8bdaa8ee4273",
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-03-06",
@@ -15754,6 +16627,24 @@
       "country": "UK",
       "official_url": "http://www.editorsofficial.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/editors-leeds-07-03-2027/event/3E00649BB2D6250A"
+    },
+    {
+      "id": "8129163102140b13",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-07",
+      "end_date": null,
+      "name": "The Pineapple Thief",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Southampton 1865",
+      "address": "Brunswick Square, Southampton, UK",
+      "city": "Southampton",
+      "country": "UK",
+      "official_url": "http://pineapplethief.com/",
+      "ticket_url": "https://www.universe.com/events/the-pineapple-thief-tickets-BSWX57?ref=ticketmaster"
     },
     {
       "id": "5e0c47fedffc96e6",
@@ -16186,6 +17077,24 @@
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://letetris.fr/agenda/tramhaus",
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "500c08bf528051ba",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-10",
+      "end_date": null,
+      "name": "LA Priest",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Kantine am Berghain",
+      "address": "Am Wriezener Bahnhof, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://earthwindow.org/",
+      "ticket_url": "https://www.ticketmaster.de/event/la-priest-tickets/567020539?language=en-us"
     },
     {
       "id": "19caa36cab4b58bc",
@@ -17099,6 +18008,24 @@
       "ticket_url": "https://www.ticketweb.com/event/double-duran-the-ultimate-duran-tally-ho-theater-tickets/14447394"
     },
     {
+      "id": "1cac4d94a367d23d",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "HOLY PRIEST w/ Lil Texas + More",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Echostage",
+      "address": "2135 Queens Chapel Road NE, Washington, USA",
+      "city": "Washington",
+      "country": "USA",
+      "official_url": "https://www.instagram.com/holypriest_music/",
+      "ticket_url": "https://www.ticketmaster.com/holy-priest-w-lil-texas-more-washington-district-of-columbia-03-12-2027/event/150065889AA340B8"
+    },
+    {
       "id": "f5ed8b965eb1c49e",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-03-12",
@@ -17115,6 +18042,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/haywire-dark-thoughts-gvllow-strummers-tickets/15052853",
       "ticket_url": "https://www.ticketweb.com/event/haywire-dark-thoughts-gvllow-strummers-tickets/15052853"
+    },
+    {
+      "id": "6d42bfd16e5b6b30",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-12",
+      "end_date": "2027-03-13",
+      "name": "Leatherwolf, High Priest (Tribute to Judas Priest), Prima Donna Rising, Rolling Blackout, Elijah Spencer",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/leatherwolf-high-priest-tribute-to-whisky-a-go-go-tickets/15022573",
+      "ticket_url": "https://www.ticketweb.com/event/leatherwolf-high-priest-tribute-to-whisky-a-go-go-tickets/15022573"
     },
     {
       "id": "8c186a43c5aab7f8",
@@ -17500,6 +18445,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZzat"
     },
     {
+      "id": "a0a5d6eaeba6c831",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-13",
+      "end_date": null,
+      "name": "Jefferson Starship",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Emerson Center",
+      "address": "1590 27th Ave, Vero Beach, USA",
+      "city": "Vero Beach",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe81o"
+    },
+    {
       "id": "6818d4c51c2eb51c",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-13",
@@ -17516,6 +18479,24 @@
       "country": "USA",
       "official_url": "http://www.neworder.com/",
       "ticket_url": "https://www.ticketmaster.com/new-order-new-orleans-louisiana-03-13-2027/event/1B006562CD42E3A7"
+    },
+    {
+      "id": "1fff54baab940b1a",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-13",
+      "end_date": null,
+      "name": "Paul Van Dyk + Aly & Fila - Ages 18+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "DUCTWORK - Houston",
+      "address": "813 St Emanuel St, Houston, USA",
+      "city": "Houston",
+      "country": "USA",
+      "official_url": "https://www.paulvandyk.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZe6"
     },
     {
       "id": "0b991eb543fead03",
@@ -18316,6 +19297,24 @@
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
       "ticket_url": "https://secure.tickster.com/sv/lf2rkyxuxnfwr5y/products"
+    },
+    {
+      "id": "480de5857df3645d",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-18",
+      "end_date": null,
+      "name": "LA Priest",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "ICA",
+      "address": "The Mall St. James's, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://earthwindow.org/",
+      "ticket_url": "https://www.universe.com/events/la-priest-tickets-ZYQRFD?ref=ticketmaster"
     },
     {
       "id": "0dae6d1fba01be87",
@@ -20155,6 +21154,42 @@
       "ticket_url": "https://www.ticketmaster.com/interpol-north-america-tour-2027-philadelphia-pennsylvania-03-26-2027/event/02006554B460962C"
     },
     {
+      "id": "457d4fd0c490f157",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-26",
+      "end_date": null,
+      "name": "Jefferson Starship w/ John Waite",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Blue Gate Performing Arts Center",
+      "address": "760 S Van Buren St, Shipshewana, USA",
+      "city": "Shipshewana",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe818"
+    },
+    {
+      "id": "1d27cca4d6eafabd",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-26",
+      "end_date": null,
+      "name": "Ultra Music Festival",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "FPL Solar Amphitheater at Bayfront Park",
+      "address": "301 N Biscayne Blvd, Miami, USA",
+      "city": "Miami",
+      "country": "USA",
+      "official_url": "https://ultramusicfestival.com",
+      "ticket_url": "https://on.fgtix.com/trk/DDCK"
+    },
+    {
       "id": "8c5c4b1b81787ce6",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-26",
@@ -20321,6 +21356,42 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA70_y"
     },
     {
+      "id": "445f5222dce47c91",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-27",
+      "end_date": null,
+      "name": "Jefferson Starship and John Waite",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Silver Creek Event Center at Four Winds New Buffalo",
+      "address": "11111 Wilson Road, New Buffalo, USA",
+      "city": "New Buffalo",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://www.ticketmaster.com/jefferson-starship-and-john-waite-new-buffalo-michigan-03-27-2027/event/04006530987EEE65"
+    },
+    {
+      "id": "05e2cdb21497974b",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-27",
+      "end_date": null,
+      "name": "Starship Ft Mickey Thomas",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Suquamish Clearwater Casino Event Center",
+      "address": "15347 Suquamish Way NE, Suquamish, USA",
+      "city": "Suquamish",
+      "country": "USA",
+      "official_url": "http://www.starshipcontrol.com/",
+      "ticket_url": "https://www.ticketmaster.com/starship-ft-mickey-thomas-suquamish-washington-03-27-2027/event/0F00655480462FE1"
+    },
+    {
       "id": "e7026814ab9604d3",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-27",
@@ -20355,6 +21426,24 @@
       "country": "USA",
       "official_url": "https://www.facebook.com/thefuneralportrait",
       "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-louisville-kentucky-03-27-2027/event/160065622BE9CF8F"
+    },
+    {
+      "id": "083ad21262fbf60f",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-27",
+      "end_date": null,
+      "name": "Ultra Music Festival",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "FPL Solar Amphitheater at Bayfront Park",
+      "address": "301 N Biscayne Blvd, Miami, USA",
+      "city": "Miami",
+      "country": "USA",
+      "official_url": "https://ultramusicfestival.com",
+      "ticket_url": "https://on.fgtix.com/trk/DDCK"
     },
     {
       "id": "9a80339f0bc9e4bd",
@@ -20428,6 +21517,24 @@
       "country": "USA",
       "official_url": "https://www.facebook.com/thefuneralportrait",
       "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-nashville-tennessee-03-28-2027/event/1B006563FCF11A69"
+    },
+    {
+      "id": "552fa2e47d10f6f5",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-03-28",
+      "end_date": null,
+      "name": "Ultra Music Festival",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "FPL Solar Amphitheater at Bayfront Park",
+      "address": "301 N Biscayne Blvd, Miami, USA",
+      "city": "Miami",
+      "country": "USA",
+      "official_url": "https://ultramusicfestival.com",
+      "ticket_url": "https://on.fgtix.com/trk/DDCK"
     },
     {
       "id": "403e59b225e86df1",
@@ -20742,6 +21849,24 @@
       "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-phoenix-arizona-04-02-2027/event/1900657985D022AD"
     },
     {
+      "id": "8c5cb0adada01aab",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-04-02",
+      "end_date": null,
+      "name": "Jefferson Starship and John Waite",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Premier Theater at Foxwoods Resort Casino",
+      "address": "39 Norwich Westerly Road, Mashantucket, USA",
+      "city": "Mashantucket",
+      "country": "USA",
+      "official_url": "http://www.jeffersonstarship.net/",
+      "ticket_url": "https://www.ticketmaster.com/jefferson-starship-and-john-waite-mashantucket-connecticut-04-02-2027/event/1D00653317A47779"
+    },
+    {
       "id": "eeee519bfc9d31e9",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-02",
@@ -20759,6 +21884,24 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-detroit-michigan-04-02-2027/event/08006349A26A1BA2"
+    },
+    {
+      "id": "6062cb057b11cbe5",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-04-03",
+      "end_date": "2027-04-04",
+      "name": "Ministry of Sound: Testament, Sydney - Show 2",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "White Bay Power Station",
+      "address": "Robert St, Rozelle, Australia",
+      "city": "Rozelle",
+      "country": "Australia",
+      "official_url": "https://toddterry.com/",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/ministry-of-sound-testament-sydney-show-2/202512"
     },
     {
       "id": "2b98cbb548c801cb",
@@ -20887,6 +22030,24 @@
       "country": "Australia",
       "official_url": "https://toddterry.com/",
       "ticket_url": "https://www.moshtix.com.au/v2/event/ministry-of-sound-testament-perth/202515"
+    },
+    {
+      "id": "477fa617b72268e7",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-04-04",
+      "end_date": null,
+      "name": "Fat Dog",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Fortune Sound Club",
+      "address": "147 E Pender Street, Vancouver, Canada",
+      "city": "Vancouver",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/fat-dog-fortune-sound-club-tickets/15080823",
+      "ticket_url": "https://www.ticketweb.ca/event/fat-dog-fortune-sound-club-tickets/15080823"
     },
     {
       "id": "cec2c3e2472aedc4",
@@ -21019,6 +22180,24 @@
       "ticket_url": "https://www.ticketmaster.ca/vnv-nation-montreal-quebec-04-06-2027/event/3100634ADE4D87A9"
     },
     {
+      "id": "fac6e3199e0bc33e",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-04-06",
+      "end_date": null,
+      "name": "The Pineapple Thief: Far and Wide - European Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Stary Maneż Club",
+      "address": "ul. Słowackiego 23, Gdansk, Poland",
+      "city": "Gdansk",
+      "country": "Poland",
+      "official_url": "http://pineapplethief.com/",
+      "ticket_url": "https://www.ticketmaster.pl/event/the-pineapple-thief-far-and-wide-european-tour-2027-tickets/1185348863?language=en-us"
+    },
+    {
       "id": "013cdb9155317401",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-06",
@@ -21125,6 +22304,24 @@
       "country": "Ireland",
       "official_url": "https://ministryband.com/",
       "ticket_url": "https://www.ticketmaster.ie/ministry-hate-to-go-goodbye-europe-dublin-07-04-2027/event/180064EFA6E212C0"
+    },
+    {
+      "id": "c2567113f562c2e5",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-04-07",
+      "end_date": null,
+      "name": "The Pineapple Thief: Far and Wide - European Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Klub Palladium",
+      "address": "ul. Złota 9, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "http://pineapplethief.com/",
+      "ticket_url": "https://www.ticketmaster.pl/event/the-pineapple-thief-far-and-wide-european-tour-2027-tickets/219381319?language=en-us"
     },
     {
       "id": "3a96550a84f2a162",
@@ -21273,6 +22470,24 @@
       "ticket_url": "https://www.ticketmaster.co.nz/ministry-of-sound-testament-auckland-09-04-2027/event/240065649A5425A6"
     },
     {
+      "id": "5cb173c326b7656a",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-04-09",
+      "end_date": null,
+      "name": "The Pineapple Thief: Far and Wide - European Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Klub Studio",
+      "address": "ul. Budryka 4, Krakow, Poland",
+      "city": "Krakow",
+      "country": "Poland",
+      "official_url": "http://pineapplethief.com/",
+      "ticket_url": "https://www.ticketmaster.pl/event/the-pineapple-thief-far-and-wide-european-tour-2027-tickets/1734860075?language=en-us"
+    },
+    {
       "id": "64b69e82e19873b4",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-04-09",
@@ -21325,6 +22540,24 @@
       "country": "USA",
       "official_url": "https://www.nbthieves.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70g46"
+    },
+    {
+      "id": "165e2d9b0ab676d5",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-04-09",
+      "end_date": null,
+      "name": "Thievery Corporation with the Colorado Symphony",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Boettcher Hall",
+      "address": "1000 14th Street, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "http://thieverycorporation.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe7fx"
     },
     {
       "id": "5b12cb8e43a500c7",
@@ -21636,6 +22869,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/strange-boutique-cemetery-sex-nikki-lopez-philly-tickets/15089433",
       "ticket_url": "https://www.ticketweb.com/event/strange-boutique-cemetery-sex-nikki-lopez-philly-tickets/15089433"
+    },
+    {
+      "id": "cdce582175e45699",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-04-10",
+      "end_date": null,
+      "name": "Thievery Corporation with the Colorado Symphony",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Boettcher Hall",
+      "address": "1000 14th Street, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "http://thieverycorporation.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe7fN"
     },
     {
       "id": "48b61c680e42712c",
@@ -22077,6 +23328,7 @@
     },
     {
       "id": "4b65d16000698438",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-15",
       "end_date": null,
       "name": "Black Marble",
@@ -22092,8 +23344,7 @@
       "city": "Warsaw",
       "country": "Poland",
       "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "8fb8cf0459851392",
@@ -23354,6 +24605,25 @@
       "ticket_url": null
     },
     {
+      "id": "815db0201f365ac2",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "Hörsturz",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Bunker",
+      "address": "Neptunallee 9 A, 18057 Rostock, Germany",
+      "city": "Rostock",
+      "country": "Germany",
+      "official_url": "http://www.bunker-rostock.de/",
+      "ticket_url": null
+    },
+    {
       "id": "04898e15666782a8",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-24",
@@ -23424,6 +24694,24 @@
       "ticket_url": "https://www.universe.com/events/slate-tickets-29WJ8N?ref=ticketmaster"
     },
     {
+      "id": "4967a3aee9c1cf55",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "Fat Dog",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Grog Shop",
+      "address": "2785 Euclid Heights Boulevard, Cleveland Heights, USA",
+      "city": "Cleveland Heights",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/fat-dog-grog-shop-tickets/15080513",
+      "ticket_url": "https://www.ticketweb.com/event/fat-dog-grog-shop-tickets/15080513"
+    },
+    {
       "id": "c8ce1d64be610372",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-24",
@@ -23457,6 +24745,24 @@
       "country": "USA",
       "official_url": "http://www.tove-lo.com/",
       "ticket_url": "https://www.ticketmaster.com/tove-lo-estrus-tour-washington-district-of-columbia-04-24-2027/event/1500655D9F7678D7"
+    },
+    {
+      "id": "fdefc1a736078013",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-04-25",
+      "end_date": null,
+      "name": "Fat Dog with Special Guests",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Lee's Palace",
+      "address": "529 Bloor Street West, Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/fat-dog-with-special-guests-lees-palace-tickets/14428654",
+      "ticket_url": "https://www.ticketweb.ca/event/fat-dog-with-special-guests-lees-palace-tickets/14428654"
     },
     {
       "id": "33e4ba0aab936e2c",
@@ -23512,6 +24818,24 @@
       "country": "UK",
       "official_url": "http://www.erasureinfo.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-cardiff-25-04-2027/event/36006538AD53678B"
+    },
+    {
+      "id": "0a79e73a6b85b898",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-04-26",
+      "end_date": null,
+      "name": "Fat Dog with Special Guests",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Foufounes Electriques",
+      "address": "87 rue Sainte-Catherine Est, Montreal, Canada",
+      "city": "Montreal",
+      "country": "Canada",
+      "official_url": "https://www.ticketmaster.ca/fat-dog-with-special-guests-montreal-quebec-04-26-2027/event/3100656C85882E42",
+      "ticket_url": "https://www.ticketmaster.ca/fat-dog-with-special-guests-montreal-quebec-04-26-2027/event/3100656C85882E42"
     },
     {
       "id": "14d93583a3613c75",
@@ -23783,26 +25107,6 @@
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-silver-spring-maryland-04-30-2027/event/1500657BE9C2C49E"
     },
     {
-      "id": "537499fb2a127fb5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-30",
-      "end_date": "2027-05-02",
-      "name": "Dark Force Fest",
-      "event_type": "festival",
-      "genres": [
-        "dark alternative",
-        "goth",
-        "industrial",
-        "metal"
-      ],
-      "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, US",
-      "city": "Parsippany",
-      "country": "USA",
-      "official_url": "https://darkforcefest.com/",
-      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
-    },
-    {
       "id": "79e862c8af1fa89b",
       "added_at": "2026-12-10T10:34:23.983798+00:00",
       "date": "2027-04-30",
@@ -23874,6 +25178,27 @@
       "country": "USA",
       "official_url": "http://www.tove-lo.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UO-"
+    },
+    {
+      "id": "537499fb2a127fb5",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest",
+      "event_type": "festival",
+      "genres": [
+        "dark alternative",
+        "darkwave",
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd, Parsippany, United States",
+      "city": "Parsippany",
+      "country": "United States",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
     },
     {
       "id": "ec98121797178842",
@@ -23965,6 +25290,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/erasure-venue-premium-tickets-manchester-01-05-2027/event/1F006539098EA3D8"
     },
     {
+      "id": "74fc7e3f81135cf6",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-05-01",
+      "end_date": null,
+      "name": "HELLBENT FOREVER - The Ultimate Judas Priest Tribute",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Cart & Horses",
+      "address": "1 Maryland Point, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/hellbent-forever-the-ultimate-judas-priest-tribute-tickets-HSPM5Y?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/hellbent-forever-the-ultimate-judas-priest-tribute-tickets-HSPM5Y?ref=ticketmaster"
+    },
+    {
       "id": "4ccb53e530c3f39e",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-05-01",
@@ -24001,6 +25344,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAyrv"
     },
     {
+      "id": "d67d68e546e59c5e",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-05-01",
+      "end_date": null,
+      "name": "mike watt + the missingmen",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Blind Pig",
+      "address": "208 South 1st St, Ann Arbor, USA",
+      "city": "Ann Arbor",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/mike-watt-the-missingmen-blind-pig-tickets/15091283",
+      "ticket_url": "https://www.ticketweb.com/event/mike-watt-the-missingmen-blind-pig-tickets/15091283"
+    },
+    {
       "id": "089b45caa72e2bdd",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-05-02",
@@ -24035,6 +25396,24 @@
       "country": "USA",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-brooklyn-new-york-05-02-2027/event/00006581BD90ABB8"
+    },
+    {
+      "id": "28403cf1072ef002",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-05-02",
+      "end_date": null,
+      "name": "Fat Dog",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Atlantis",
+      "address": "2047 9th St NW, Washington, USA",
+      "city": "Washington",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/fat-dog-washington-district-of-columbia-05-02-2027/event/1500657EC41778ED",
+      "ticket_url": "https://www.ticketmaster.com/fat-dog-washington-district-of-columbia-05-02-2027/event/1500657EC41778ED"
     },
     {
       "id": "5304d2846dccf9a7",
@@ -24256,6 +25635,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-london-06-05-2027/event/3500652292F75B9E"
     },
     {
+      "id": "859011e77aa051f5",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-05-06",
+      "end_date": null,
+      "name": "Fat Dog",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Masquerade - Hell",
+      "address": "92 Pryor Street SW, Atlanta, USA",
+      "city": "Atlanta",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/fat-dog-atlanta-georgia-05-06-2027/event/0E00657EDBD49BD6",
+      "ticket_url": "https://www.ticketmaster.com/fat-dog-atlanta-georgia-05-06-2027/event/0E00657EDBD49BD6"
+    },
+    {
       "id": "7481b0af819e5789",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-05-06",
@@ -24363,6 +25760,24 @@
       "country": "USA",
       "official_url": "http://www.tove-lo.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UOx"
+    },
+    {
+      "id": "dc1cf8688ae86d82",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-05-07",
+      "end_date": null,
+      "name": "Welcome to Rockville",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Daytona International Speedway",
+      "address": "1801 W International Blvd, Daytona Beach, USA",
+      "city": "Daytona Beach",
+      "country": "USA",
+      "official_url": "https://welcometorockville.com/",
+      "ticket_url": "https://on.fgtix.com/trk/4zUoc"
     },
     {
       "id": "d7c08656327ec181",
@@ -24982,6 +26397,24 @@
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-chicago-illinois-05-14-2027/event/04006579CEE072F1"
     },
     {
+      "id": "43f89ec4ac4a1005",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-05-14",
+      "end_date": null,
+      "name": "Hyryder",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Blind Pig",
+      "address": "208 South 1st St, Ann Arbor, USA",
+      "city": "Ann Arbor",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/hyryder-blind-pig-tickets/15086993",
+      "ticket_url": "https://www.ticketweb.com/event/hyryder-blind-pig-tickets/15086993"
+    },
+    {
       "id": "af8fd00cbf512bf9",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-05-14",
@@ -25232,6 +26665,24 @@
       "country": "Poland",
       "official_url": "http://www.tangerinedream.org/",
       "ticket_url": "https://www.ticketmaster.pl/event/tangerine-dream-level-tour-2027-tickets/1958511110?language=en-us"
+    },
+    {
+      "id": "aef6b360406b716f",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-05-16",
+      "end_date": null,
+      "name": "Boardwalk Rock",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Ocean City Inlet",
+      "address": "809 South Atlantic Ave., Ocean City, USA",
+      "city": "Ocean City",
+      "country": "USA",
+      "official_url": "http://www.ironmaiden.com/",
+      "ticket_url": "https://on.fgtix.com/trk/sDh0b"
     },
     {
       "id": "72f9326f5a63af38",
@@ -25537,6 +26988,24 @@
       "country": "Canada",
       "official_url": "https://www.ticketweb.ca/event/knives-the-sound-garage-tickets/14443314",
       "ticket_url": "https://www.ticketweb.ca/event/knives-the-sound-garage-tickets/14443314"
+    },
+    {
+      "id": "32ec58b90950b251",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-05-22",
+      "end_date": null,
+      "name": "The Pineapple Thief - Far and Wide - European Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "København S",
+      "address": "Øresundsvej 6, København S, Denmark",
+      "city": "København S",
+      "country": "Denmark",
+      "official_url": "http://pineapplethief.com/",
+      "ticket_url": "https://www.ticketmaster.dk/event/the-pineapple-thief-far-and-wide-european-tour-2027-tickets/1743315404?language=en-us"
     },
     {
       "id": "328dd567aa7b782e",
@@ -26625,6 +28094,24 @@
       "ticket_url": "https://www.ticketmaster.com/she-past-away-mizantrop-tour-2027-los-angeles-california-06-12-2027/event/0900654DBD3FADC1"
     },
     {
+      "id": "2d37f0514431ca7f",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-06-16",
+      "end_date": null,
+      "name": "Big Thief",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Thompson's Point",
+      "address": "1 Thompson’s Point, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "http://www.bigthief.net/",
+      "ticket_url": "https://www.ticketmaster.com/big-thief-portland-maine-06-16-2027/event/0100656AD082F354"
+    },
+    {
       "id": "a16cbab9e63fa932",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-06-17",
@@ -26840,6 +28327,24 @@
       "ticket_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-vip-combi-17--20-june-tickets/1911832391"
     },
     {
+      "id": "75477e4227c9ad44",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-06-22",
+      "end_date": null,
+      "name": "Judas Priest – Only The Strong Survive",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Martiniplaza",
+      "address": "Leonard Springerlaan 2, Groningen, Netherlands",
+      "city": "Groningen",
+      "country": "Netherlands",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.nl/event/judas-priest--only-the-strong-survive-tickets/331625289?language=en-us"
+    },
+    {
       "id": "de55d1a68af5eadd",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-06-22",
@@ -26856,6 +28361,24 @@
       "country": "UK",
       "official_url": "http://www.bastillebastille.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/bristol-sounds-bastille-bristol-22-06-2027/event/1F00656CF5498FDE"
+    },
+    {
+      "id": "4e7276ba4eba4127",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-06-22",
+      "end_date": null,
+      "name": "Big Thief",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Stage AE",
+      "address": "400 North Shore Drive, Pittsburgh, USA",
+      "city": "Pittsburgh",
+      "country": "USA",
+      "official_url": "http://www.bigthief.net/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxvw"
     },
     {
       "id": "e5078346de521456",
@@ -26876,6 +28399,24 @@
       "ticket_url": "https://www.ticketmaster.no/event/festivalpass-4-days-tons-of-rock-2027-tickets/283910284?language=en-us"
     },
     {
+      "id": "2fda5760e163e5f0",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-06-23",
+      "end_date": null,
+      "name": "Big Thief: Somersault Slide 360 Horsepower Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Brown's Island",
+      "address": "500 Tredegar St, Richmond, USA",
+      "city": "Richmond",
+      "country": "USA",
+      "official_url": "http://www.bigthief.net/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_vZ"
+    },
+    {
       "id": "2867bcd919a6e8a9",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-06-24",
@@ -26894,6 +28435,42 @@
       "ticket_url": "https://www.ticketmaster.ie/the-human-league-generations-2027-cork-24-06-2027/event/1800656AEC0EC175"
     },
     {
+      "id": "cf8a76d10ec26bc4",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-06-24",
+      "end_date": null,
+      "name": "Cobra Starship: ¡Viva La Intelligentsia!",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Wellmont Theater",
+      "address": "5 Seymour Street, Montclair, USA",
+      "city": "Montclair",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/cobra-starship-viva-la-intelligentsia-montclair-new-jersey-06-24-2027/event/0200657AD7177CEA",
+      "ticket_url": "https://www.ticketmaster.com/cobra-starship-viva-la-intelligentsia-montclair-new-jersey-06-24-2027/event/0200657AD7177CEA"
+    },
+    {
+      "id": "561aa044d93eafe7",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-06-25",
+      "end_date": null,
+      "name": "FOO FIGHTERS, QUEENS OF THE STONE AGE, FAT DOG + TBA | FIRENZE ROCKS 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Ippodromo del Visarno",
+      "address": "Viale del Visarno, 14, Firenze, Italy",
+      "city": "Firenze",
+      "country": "Italy",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.it/biglietti/foo-fighters-firenze-25-06-2027/event/ty41ht4bgck7"
+    },
+    {
       "id": "bda798e8130624c1",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-06-25",
@@ -26910,6 +28487,24 @@
       "country": "Norway",
       "official_url": "https://www.tonsofrock.no",
       "ticket_url": "https://www.ticketmaster.no/event/day-pass-friday-tons-of-rock-2027-tickets/635842794?language=en-us"
+    },
+    {
+      "id": "ae0593465652967a",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-06-25",
+      "end_date": null,
+      "name": "Big Thief",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Hellbenders by The Orange Peel",
+      "address": "101 Biltmore Avenue, Asheville, USA",
+      "city": "Asheville",
+      "country": "USA",
+      "official_url": "http://www.bigthief.net/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA317"
     },
     {
       "id": "ae7b801d80b437b6",
@@ -26966,6 +28561,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/the-ultimate-classic-rock-show-bath-26-06-2027/event/370065694211D533"
     },
     {
+      "id": "f61480cb3b0af0c5",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-06-26",
+      "end_date": null,
+      "name": "Big Thief - Somersault Slide 360 Horsepower Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Everwise Amphitheater at White River State Park",
+      "address": "801 W. Washington St., Indianapolis, USA",
+      "city": "Indianapolis",
+      "country": "USA",
+      "official_url": "http://www.bigthief.net/",
+      "ticket_url": "https://www.ticketmaster.com/big-thief-somersault-slide-360-horsepower-indianapolis-indiana-06-26-2027/event/0500656BCEA6D6D8"
+    },
+    {
       "id": "979b205b6fea9d2d",
       "added_at": "2026-12-12T11:54:22.740392+00:00",
       "date": "2027-06-26",
@@ -27018,6 +28631,42 @@
       "country": "UK",
       "official_url": "http://www.mariahcarey.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/mariah-carey-exeter-27-06-2027/event/1F00654997372142"
+    },
+    {
+      "id": "a531ff2dbe2c5087",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-06-27",
+      "end_date": null,
+      "name": "Big Thief",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "KEMBA Live!",
+      "address": "405 Neil Avenue, Columbus, USA",
+      "city": "Columbus",
+      "country": "USA",
+      "official_url": "http://www.bigthief.net/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAApfA"
+    },
+    {
+      "id": "82a6eb4d7f75ce53",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-06-30",
+      "end_date": null,
+      "name": "Göteborg Brinner",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Frihamnen",
+      "address": "Frihamnen, Göteborg, Sweden",
+      "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.se/event/goteborg-brinner-tickets/92651873?language=en-us"
     },
     {
       "id": "c6a7c08bacfe63ec",
@@ -27142,13 +28791,14 @@
         "goth",
         "industrial",
         "punk",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Folkets Park",
       "address": "Folkets Park, Trollhättan, Sweden",
       "city": "Trollhättan",
       "country": "Sweden",
-      "official_url": "https://subkultfestivalen.se",
+      "official_url": "https://subkultfestivalen.se/",
       "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
@@ -27259,6 +28909,24 @@
       "ticket_url": "https://www.ticketmaster.it/biglietti/interpol-sesto-san-giovanni-07-07-2027/event/kn7oqdofy6ft"
     },
     {
+      "id": "5f69607a5cdbcf3e",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-07-08",
+      "end_date": null,
+      "name": "Judas Priest: Only The Strong Survive",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "PreZero Arena Gliwice",
+      "address": "ul. Akademicka 50, Gliwice, Poland",
+      "city": "Gliwice",
+      "country": "Poland",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.pl/event/judas-priest-only-the-strong-survive-tickets/1029698203?language=en-us"
+    },
+    {
       "id": "341104b1e0904914",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-07-09",
@@ -27275,6 +28943,24 @@
       "country": "UK",
       "official_url": "http://www.petshopboys.co.uk/",
       "ticket_url": "https://www.ticketmaster.co.uk/pet-shop-boys-london-09-07-2027/event/35006563A35E4889"
+    },
+    {
+      "id": "c6c33a7a74beab7a",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-07-09",
+      "end_date": "2027-07-10",
+      "name": "Orgy",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/orgy-whisky-a-go-go-tickets/15104263",
+      "ticket_url": "https://www.ticketweb.com/event/orgy-whisky-a-go-go-tickets/15104263"
     },
     {
       "id": "f523d588228a1c70",
@@ -27448,6 +29134,24 @@
       "country": "Italy",
       "official_url": "http://www.editorsofficial.com/",
       "ticket_url": "https://www.ticketmaster.it/biglietti/locus-2027-editors-bari-17-07-2027/event/8k39m7bglxfl"
+    },
+    {
+      "id": "b98ba2534c648043",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-07-17",
+      "end_date": null,
+      "name": "Judas Priest",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "KüçükÇiftlik Park",
+      "address": "Harbiye, Kadırgalar Cd. No:4, 34367, İstanbul, Turkey",
+      "city": "İstanbul",
+      "country": "Turkey",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.biletix.com/performance/6EP05/001/TURKIYE/tr"
     },
     {
       "id": "cdf7f49ca3e0a89a",
@@ -27625,6 +29329,24 @@
       "country": "UK",
       "official_url": "https://www.summerliveseries.co.uk/",
       "ticket_url": "https://www.ticketmaster.co.uk/summer-live-series-worcester-sugababes-jls-worcester-24-07-2027/event/35006584AC4FA3A4"
+    },
+    {
+      "id": "8fa471ce7261a653",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-07-30",
+      "end_date": null,
+      "name": "LCD Soundsystem",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Platt Fields Park",
+      "address": "Wilmslow Road, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "http://www.lcdsoundsystem.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/lcd-soundsystem-manchester-30-07-2027/event/1F00655A790D125A"
     },
     {
       "id": "4a0c45c87eda220c",
@@ -28120,6 +29842,24 @@
       "country": "USA",
       "official_url": "http://www.mana.com.mx/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7NG-"
+    },
+    {
+      "id": "2bed3b309eef6547",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-09-04",
+      "end_date": null,
+      "name": "Manchester Psych Fest 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Ritz Manchester",
+      "address": "Whitworth Street West, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "http://www.juliajacklin.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/manchester-psych-fest-2027-manchester-04-09-2027/event/3E00652AAD80371A"
     },
     {
       "id": "329ebbae6268b862",
@@ -28665,6 +30405,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/abc-the-lexicon-of-love-manchester-09-10-2027/event/36006581DD4E94AB"
     },
     {
+      "id": "73a87c0052572133",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-10-11",
+      "end_date": null,
+      "name": "ABC",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Liverpool Philharmonic Hall",
+      "address": "Hope Street, Liverpool, UK",
+      "city": "Liverpool",
+      "country": "UK",
+      "official_url": "https://www.abcmartinfry.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/abc-liverpool-11-10-2027/event/1F006583B904587E"
+    },
+    {
       "id": "d5e1d20a36b76f52",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-10-11",
@@ -28683,6 +30441,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/abc-the-lexicon-of-love-the-liverpool-11-10-2027/event/1F006583B904587E"
     },
     {
+      "id": "d75d3e409961d0d7",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-10-12",
+      "end_date": null,
+      "name": "ABC",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Usher Hall",
+      "address": "Lothian RD, Edinburgh, UK",
+      "city": "Edinburgh",
+      "country": "UK",
+      "official_url": "https://www.abcmartinfry.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/abc-edinburgh-12-10-2027/event/36006583B8D762C6"
+    },
+    {
       "id": "6392bd0a18b9edd6",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-10-12",
@@ -28699,6 +30475,24 @@
       "country": "UK",
       "official_url": "https://www.abcmartinfry.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/abc-the-lexicon-of-love-the-edinburgh-12-10-2027/event/36006583B8D762C6"
+    },
+    {
+      "id": "f49a8a04c68beff2",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-10-13",
+      "end_date": null,
+      "name": "ABC",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Glasgow Royal Concert Hall",
+      "address": "2 Sauchiehall Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.abcmartinfry.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/abc-glasgow-13-10-2027/event/36006583B8876263"
     },
     {
       "id": "76be273603095fb4",
@@ -28844,6 +30638,24 @@
       "ticket_url": "https://www.ticketmaster.nl/event/till-lindemann-%7C-premium-seats-tickets/583473767?language=en-us"
     },
     {
+      "id": "a71fb19d3aada7fe",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-10-17",
+      "end_date": null,
+      "name": "ABC",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Bournemouth International Centre",
+      "address": "Exeter Road, Bournemouth, UK",
+      "city": "Bournemouth",
+      "country": "UK",
+      "official_url": "https://www.abcmartinfry.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/abc-bournemouth-17-10-2027/event/36006583B83C6216"
+    },
+    {
       "id": "5c079023978fddc3",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-10-17",
@@ -28935,6 +30747,60 @@
       "ticket_url": "https://www.ticketmaster.be/event/mind2mode-a-tribute-to-simple-minds-depeche-mode-and-u2-tickets/1286432789"
     },
     {
+      "id": "aecea2c292e8053f",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-11-01",
+      "end_date": null,
+      "name": "W.A.S.P. - 1984 to Headless",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Octagon",
+      "address": "Western Bank, Sheffield, UK",
+      "city": "Sheffield",
+      "country": "UK",
+      "official_url": "http://www.waspnation.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/wasp-1984-to-headless-sheffield-01-11-2027/event/1F00657BEAED97A3"
+    },
+    {
+      "id": "e15c836d48b1330f",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-11-02",
+      "end_date": null,
+      "name": "W.A.S.P.",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Academy Glasgow",
+      "address": "121 Eglinton Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "http://www.waspnation.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/wasp-glasgow-02-11-2027/event/3E00657B136FC2B5"
+    },
+    {
+      "id": "7639ab5c9d935de2",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-11-04",
+      "end_date": null,
+      "name": "W.A.S.P. - 1984 to Headless",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Apollo Manchester",
+      "address": "Stockport Road, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "http://www.waspnation.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/wasp-1984-to-headless-manchester-04-11-2027/event/3600657999234D97"
+    },
+    {
       "id": "97ff845d0193c440",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-11-05",
@@ -28953,6 +30819,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/lightning-seeds-greatest-hits-tour-cambridge-05-11-2027/event/1F006557BD57694C"
     },
     {
+      "id": "895b473e7b3eddce",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-11-05",
+      "end_date": null,
+      "name": "W.A.S.P.",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "KK's Steel Mill",
+      "address": "Frederick Street, Wolverhampton, UK",
+      "city": "Wolverhampton",
+      "country": "UK",
+      "official_url": "http://www.waspnation.com/",
+      "ticket_url": "https://www.universe.com/events/w-a-s-p-tickets-L9PRVN?ref=ticketmaster"
+    },
+    {
       "id": "13b612b59f23c3cd",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-11-06",
@@ -28969,6 +30853,42 @@
       "country": "UK",
       "official_url": "http://www.lightningseeds.net/",
       "ticket_url": "https://www.ticketmaster.co.uk/lightning-seeds-greatest-hits-tour-southampton-06-11-2027/event/36006557BD8A6BC3"
+    },
+    {
+      "id": "21b994af8bb2067f",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-11-06",
+      "end_date": null,
+      "name": "W.A.S.P. - 1984 to Headless",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Eventim Apollo",
+      "address": "45 Queen Caroline Street, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "http://www.waspnation.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/wasp-1984-to-headless-london-06-11-2027/event/3600657E9C653BC6"
+    },
+    {
+      "id": "2ad9271d4b3f61ad",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-11-07",
+      "end_date": null,
+      "name": "W.A.S.P. - 1984 to Headless",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Prospect Building",
+      "address": "45 Feeder Road, Bristol, UK",
+      "city": "Bristol",
+      "country": "UK",
+      "official_url": "http://www.waspnation.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/wasp-1984-to-headless-bristol-07-11-2027/event/3500657B00FEF996"
     },
     {
       "id": "4cb52bea4fc6e039",
@@ -29434,6 +31354,24 @@
       "country": "UK",
       "official_url": "http://www.lightningseeds.net/",
       "ticket_url": "https://www.ticketmaster.co.uk/lightning-seeds-sheffield-26-11-2027/event/3E00655AE85F6A4F"
+    },
+    {
+      "id": "7a28a51b06c9ca3a",
+      "added_at": "2026-12-13T22:47:37.626931+00:00",
+      "date": "2027-11-27",
+      "end_date": null,
+      "name": "Ed Force One + Priest Unleashed",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Southampton 1865",
+      "address": "Brunswick Square, Southampton, UK",
+      "city": "Southampton",
+      "country": "UK",
+      "official_url": "https://www.facebook.com/EdForceOneuptheirons/",
+      "ticket_url": "https://www.universe.com/events/ed-force-one-priest-unleashed-tickets-ZC7HX4?ref=ticketmaster"
     },
     {
       "id": "1b731293a84fd6a1",
