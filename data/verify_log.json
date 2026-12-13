@@ -1,5 +1,58 @@
 [
  {
+  "run_id": "gh-20261213-091720",
+  "date": "2026-12-13",
+  "started_at": "2026-12-13T09:17:20.110957+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 88.1,
+  "checked_count": 28,
+  "verified_count": 13,
+  "resolved_free": 9,
+  "resolved_gemini": 4,
+  "still_null": 12,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 17,
+    "verified": 11,
+    "free": 7,
+    "gemini": 4
+   },
+   "artists": {
+    "checked": 8,
+    "verified": 2,
+    "free": 2,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "SaskTel Centre → https://www.sasktelcentre.com/ (wikidata_free)",
+   "ARKEA ARENA → https://www.arkeaarena.com/ (wikidata_free)",
+   "Canada Life Centre → https://www.canadalifecentre.ca/ (wikidata_free)",
+   "ZENITH NANTES METROPOLE → https://www.zenith-nantesmetropole.com/ (wikidata_free)",
+   "Canadian Tire Centre → https://www.canadiantirecentre.com/ (musicbrainz_free)",
+   "Centre Bell → https://centrebell.ca/fr (wikidata_free)",
+   "Scotiabank Centre → https://www.scotiabank-centre.com/ (musicbrainz_free)",
+   "Stadthallen-Saal, Stadthalle Chemnitz → https://www.c3-chemnitz.de/unsere-haeuser/stadthalle-chemnitz (gemini+http)",
+   "Kaufleuten Klubsaal → https://kaufleuten.ch/ (gemini+http)",
+   "Ramova Loft → https://ramovachicago.com/ (gemini+http)",
+   "Parque Natural Las Estacas → https://lasestacas.com/ (gemini+http)",
+   "Peek-A-Boo → https://www.commodore.inc/ (wikidata_free)",
+   "Geese → https://geeseband.com/ (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261213-024721",
   "date": "2026-12-13",
   "started_at": "2026-12-13T02:47:21.340679+00:00",

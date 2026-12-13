@@ -5017,5 +5017,141 @@
   "country": "Germany",
   "url": null,
   "asked_at": "2026-12-13T02:47:21.340679+00:00"
+ },
+ {
+  "id": "6ec739c6-9e57-4c48-ba10-8ca47b17af1b",
+  "name": "SaskTel Centre",
+  "city": "Saskatoon",
+  "country": "Canada",
+  "url": "https://www.sasktelcentre.com/",
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "31b1d558-a946-46f6-835e-f6d06816f3a1",
+  "name": "ARKEA ARENA",
+  "city": "Floirac",
+  "country": "France",
+  "url": "https://www.arkeaarena.com/",
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "e206dafb-c620-4ed0-9aeb-cd95fb2abf18",
+  "name": "Canada Life Centre",
+  "city": "Winnipeg",
+  "country": "Canada",
+  "url": "https://www.canadalifecentre.ca/",
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "ef841331-f898-484c-b848-d81956d66638",
+  "name": "ZENITH NANTES METROPOLE",
+  "city": "St Herblain",
+  "country": "France",
+  "url": "https://www.zenith-nantesmetropole.com/",
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "118127d4-5176-4fe1-9df6-7bb023d69074",
+  "name": "Canadian Tire Centre",
+  "city": "Kanata",
+  "country": "Canada",
+  "url": "https://www.canadiantirecentre.com/",
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "62868acf-8fb3-43a6-a588-c24e9ee3719d",
+  "name": "Centre Bell",
+  "city": "Montreal",
+  "country": "Canada",
+  "url": "https://centrebell.ca/fr",
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "f4bed5f6-818b-4d60-bd90-1bae32f6891b",
+  "name": "Scotiabank Centre",
+  "city": "Halifax",
+  "country": "Canada",
+  "url": "https://www.scotiabank-centre.com/",
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "77c688dc-9658-42f5-984f-6cabb4652348",
+  "name": "Canyon View Credit Union Stage at Maverik Center",
+  "city": "West Valley City",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "36a111c8-3a66-47d2-aaba-0a0640ae2f32",
+  "name": "Stadthallen-Saal, Stadthalle Chemnitz",
+  "city": "Chemnitz",
+  "country": "Germany",
+  "url": "https://www.c3-chemnitz.de/unsere-haeuser/stadthalle-chemnitz",
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "25595c57-1fda-4d8e-8cb1-136578fd3805",
+  "name": "Kaufleuten Klubsaal",
+  "city": "Zürich",
+  "country": "Switzerland",
+  "url": "https://kaufleuten.ch/",
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "7ef9d496-b6c3-4a9d-b583-24c5f3d33940",
+  "name": "On the Record",
+  "city": "Las Vegas",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "629d05d2-2e7d-44ca-b601-2326ab179f6e",
+  "name": "Ramova Loft",
+  "city": "Chicago",
+  "country": "Israel",
+  "url": "https://ramovachicago.com/",
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "a5552c4b-848a-41a1-b4ad-06402e9c5cc0",
+  "name": "ZENITH TOULOUSE METROPOLE",
+  "city": "Toulouse",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "2757a684-95df-4790-945d-5a7e45b82154",
+  "name": "TD Coliseum",
+  "city": "Hamilton",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "bb4d2c78-0f73-43a0-8977-3d279ccc3d0d",
+  "name": "Hidden",
+  "city": "Manchester",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "97bc0b2b-bc78-4164-8b0c-ffa406320cf7",
+  "name": "Parque Natural Las Estacas",
+  "city": "Cuautla",
+  "country": "Mexico",
+  "url": "https://lasestacas.com/",
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "138dd699-9848-415d-91e7-875577ab9538",
+  "name": "Te Paepae Theatre",
+  "city": "Auckland",
+  "country": "New Zealand",
+  "url": null,
+  "asked_at": "2026-12-13T09:17:20.110957+00:00"
  }
 ]
