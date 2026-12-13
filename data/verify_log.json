@@ -1,5 +1,58 @@
 [
  {
+  "run_id": "gh-20261213-024721",
+  "date": "2026-12-13",
+  "started_at": "2026-12-13T02:47:21.340679+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 96.6,
+  "checked_count": 28,
+  "verified_count": 13,
+  "resolved_free": 7,
+  "resolved_gemini": 6,
+  "still_null": 15,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 9,
+    "verified": 6,
+    "free": 2,
+    "gemini": 4
+   },
+   "artists": {
+    "checked": 19,
+    "verified": 7,
+    "free": 5,
+    "gemini": 2
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Theatre Royal → https://norwichtheatre.org/ (musicbrainz_free)",
+   "Western Springs Park → https://www.aucklandcouncil.govt.nz/en/parks-recreation/find-park-beach/park-detail/146.html (wikidata_free)",
+   "Gleneagle Arena → https://www.gleneaglekillarney.ie/ (gemini+http)",
+   "Gleneagle Arena → https://www.gleneaglekillarney.ie/ (gemini+http)",
+   "Daikanyama UNIT → https://www.unit-tokyo.com/ (gemini+http)",
+   "Exeter Phoenix → https://exeterphoenix.org.uk/ (gemini+http)",
+   "Rachel Chinouriri → https://www.rachelchinouriri.com/ (wikidata_free)",
+   "Gurriers → https://gurriers.net/ (wikidata_free)",
+   "APHACA → https://aphaca.dk/ (musicbrainz_free)",
+   "System → https://www.ferrycorsten.com/ (wikidata_free)",
+   "The Rose of Avalanche → https://roseofavalanche.com/ (wikidata_free)",
+   "ELECTRIC CALLBOY → https://www.electriccallboy.com/ (gemini+http)",
+   "Current 93 → https://www.davidtibet.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261212-222532",
   "date": "2026-12-12",
   "started_at": "2026-12-12T22:25:32.856146+00:00",

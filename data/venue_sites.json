@@ -4945,5 +4945,77 @@
   "country": "United Kingdom",
   "url": "https://electricbristol.com/",
   "asked_at": "2026-12-12T22:25:32.856146+00:00"
+ },
+ {
+  "id": "013ab4f7-43e6-4931-9b6b-c4a6276c8a43",
+  "name": "Theatre Royal",
+  "city": "Limerick",
+  "country": "Ireland",
+  "url": "https://norwichtheatre.org/",
+  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+ },
+ {
+  "id": "cd20accb-a3fb-4f02-b77a-a08fd66f953b",
+  "name": "Western Springs Park",
+  "city": "Western Springs",
+  "country": "New Zealand",
+  "url": "https://www.aucklandcouncil.govt.nz/en/parks-recreation/find-park-beach/park-detail/146.html",
+  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+ },
+ {
+  "id": "3e3ee43a-beff-4f82-9191-a7e8729eed8f",
+  "name": "Gleneagle Arena",
+  "city": "County Kerry",
+  "country": "Ireland",
+  "url": "https://www.gleneaglekillarney.ie/",
+  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+ },
+ {
+  "id": "a94f1129-f68e-4c68-94ed-ebbc8dc01326",
+  "name": "Gleneagle Arena",
+  "city": "Co. Kerry",
+  "country": "Ireland",
+  "url": "https://www.gleneaglekillarney.ie/",
+  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+ },
+ {
+  "id": "68b3f0c1-db53-428e-9230-60215d8170fb",
+  "name": "Colours",
+  "city": "London",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+ },
+ {
+  "id": "1ec1bf06-d0fe-485e-80f6-3a218f5a0a11",
+  "name": "Daikanyama UNIT",
+  "city": "Shibuya",
+  "country": "Japan",
+  "url": "https://www.unit-tokyo.com/",
+  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+ },
+ {
+  "id": "a91f1435-178b-445e-8948-84942e09ee29",
+  "name": "Exeter Phoenix",
+  "city": "Exeter",
+  "country": "United Kingdom",
+  "url": "https://exeterphoenix.org.uk/",
+  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+ },
+ {
+  "id": "089b7d5d-2cea-45dd-b440-5be8c2fe9131",
+  "name": "Archer Music Hall",
+  "city": "Allentown",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+ },
+ {
+  "id": "11b30cb2-4e40-4765-a3ec-9da6cc94cec3",
+  "name": "Salierhalle",
+  "city": "Winterbach",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-13T02:47:21.340679+00:00"
  }
 ]
