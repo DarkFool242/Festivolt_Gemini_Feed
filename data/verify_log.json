@@ -1,5 +1,52 @@
 [
  {
+  "run_id": "gh-20261213-215257",
+  "date": "2026-12-13",
+  "started_at": "2026-12-13T21:52:57.537391+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 62.1,
+  "checked_count": 13,
+  "verified_count": 7,
+  "resolved_free": 3,
+  "resolved_gemini": 4,
+  "still_null": 6,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 7,
+    "verified": 4,
+    "free": 0,
+    "gemini": 4
+   },
+   "artists": {
+    "checked": 6,
+    "verified": 3,
+    "free": 3,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "The Beach Hotel → https://www.beachhotel.com.au/ (gemini+http)",
+   "Kantine, Berghain → https://www.berghain.berlin/en/ (gemini+http)",
+   "GEBÄUDE 9 → https://www.gebaeude9.de/ (gemini+http)",
+   "HsD (Gewerkschaftshaus) Erfurt → https://hsd-erfurt.de/ (gemini+http)",
+   "Violent Femmes → https://vfemmes.com/ (wikidata_free)",
+   "Diplo → https://diplo.com/ (wikidata_free)",
+   "The Chainsmokers → https://www.thechainsmokers.com/ (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261213-091720",
   "date": "2026-12-13",
   "started_at": "2026-12-13T09:17:20.110957+00:00",

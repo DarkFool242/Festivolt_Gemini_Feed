@@ -2777,5 +2777,47 @@
   "country": "Switzerland",
   "url": null,
   "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "slug": "violent-femmes",
+  "name": "Violent Femmes",
+  "country": "US",
+  "url": "https://vfemmes.com/",
+  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+ },
+ {
+  "slug": "diplo",
+  "name": "Diplo",
+  "country": "US",
+  "url": "https://diplo.com/",
+  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+ },
+ {
+  "slug": "the-chainsmokers",
+  "name": "The Chainsmokers",
+  "country": null,
+  "url": "https://www.thechainsmokers.com/",
+  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+ },
+ {
+  "slug": "lust-for-youth",
+  "name": "Lust for Youth",
+  "country": "Denmark",
+  "url": null,
+  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+ },
+ {
+  "slug": "heimberg",
+  "name": "Heimberg",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+ },
+ {
+  "slug": "brighter-death-now",
+  "name": "Brighter Death Now",
+  "country": "SE",
+  "url": null,
+  "asked_at": "2026-12-13T21:52:57.537391+00:00"
  }
 ]

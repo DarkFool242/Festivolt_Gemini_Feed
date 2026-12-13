@@ -5153,5 +5153,61 @@
   "country": "New Zealand",
   "url": null,
   "asked_at": "2026-12-13T09:17:20.110957+00:00"
+ },
+ {
+  "id": "c4b4826f-6246-40bf-938e-6409241fe456",
+  "name": "Brooklyn Bowl Las Vegas",
+  "city": "Las Vegas",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+ },
+ {
+  "id": "86c8e0c9-afe0-4a9a-b3fd-0afcaf6f60fe",
+  "name": "The Beach Hotel",
+  "city": "Byron Bay",
+  "country": "Australia",
+  "url": "https://www.beachhotel.com.au/",
+  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+ },
+ {
+  "id": "f9e34895-b0d1-495d-ba3e-2c3eca027c01",
+  "name": "Autodromo Hnos. Rodriguez",
+  "city": "México",
+  "country": "Mexico",
+  "url": null,
+  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+ },
+ {
+  "id": "4d3fe145-cb1e-473f-bf85-322f9aeee1a7",
+  "name": "Kantine, Berghain",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://www.berghain.berlin/en/",
+  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+ },
+ {
+  "id": "7bdb3b97-3c2e-4113-bf86-dbe782286503",
+  "name": "Rio Grande Park",
+  "city": "Aspen",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+ },
+ {
+  "id": "ef2444f3-202b-4c45-b154-55985a009f57",
+  "name": "GEBÄUDE 9",
+  "city": "Köln",
+  "country": "Germany",
+  "url": "https://www.gebaeude9.de/",
+  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+ },
+ {
+  "id": "29282559-ac6b-44b6-a381-312fb1ae8d10",
+  "name": "HsD (Gewerkschaftshaus) Erfurt",
+  "city": "Erfurt",
+  "country": "Germany",
+  "url": "https://hsd-erfurt.de/",
+  "asked_at": "2026-12-13T21:52:57.537391+00:00"
  }
 ]
