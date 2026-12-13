@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T01:46:22.786845+00:00",
+  "updated_at": "2026-12-13T09:43:37.416056+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -5992,10 +5992,10 @@
         "synthpop"
       ],
       "venue": "Auditorio Nacional",
-      "address": "Auditorio Nacional, Ciudad de México, Mexico",
+      "address": "Paseo de la Reforma # 50 Col Polanco V Sección, Ciudad de México, Mexico",
       "city": "Ciudad de México",
       "country": "Mexico",
-      "official_url": "https://www.fangoriaoficial.com/",
+      "official_url": "http://www.fangoriaoficial.com/",
       "ticket_url": "https://www.ticketmaster.com.mx/fangoria-ciudad-de-mexico-21-01-2027/event/3D0064A78CC4404A"
     },
     {
@@ -11605,11 +11605,12 @@
       "added_at": "2026-12-10T10:34:23.983798+00:00",
       "date": "2027-02-17",
       "end_date": null,
-      "name": "SALLY DIGE",
+      "name": "Sally Dige",
       "event_type": "spelning",
       "genres": [
         "darkwave",
         "goth",
+        "synth",
         "synthpop"
       ],
       "venue": "Musik Loppen",
@@ -11617,7 +11618,7 @@
       "city": "København K",
       "country": "Denmark",
       "official_url": "https://loppen.dk/",
-      "ticket_url": null
+      "ticket_url": "https://www.eventim-light.com/dk/a/62a9b86d97f9043b34af80a7/e/6a86f05e3985f75f20d7545b"
     },
     {
       "id": "71a4d988968d53f5",
@@ -11798,6 +11799,24 @@
       "country": "Netherlands",
       "official_url": "http://www.editorsofficial.com/",
       "ticket_url": "https://www.ticketmaster.nl/event/editors-europe-tour-2027-tickets/1968551772?language=en-us"
+    },
+    {
+      "id": "440e65d7b084fedd",
+      "added_at": "2026-12-13T09:43:37.416056+00:00",
+      "date": "2027-02-18",
+      "end_date": null,
+      "name": "Editors | Venue Premium Experiences",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Ziggo Dome Club",
+      "address": "De Passage 100, Amsterdam, Netherlands",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "official_url": "http://www.editorsofficial.com/",
+      "ticket_url": "https://www.ticketmaster.nl/event/editors-%7C-venue-premium-experiences-tickets/822082196?language=en-us"
     },
     {
       "id": "b09f28263b828423",
@@ -14930,6 +14949,25 @@
       "venue": "Musik Loppen",
       "address": "Sydområdet 4B, 1. sal 1440 København K., Copenhagen, Denmark",
       "city": "Copenhagen",
+      "country": "Denmark",
+      "official_url": "https://loppen.dk/kalender/blaze-festival",
+      "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
+    },
+    {
+      "id": "d422cac88ab3ba8b",
+      "added_at": "2026-12-13T09:43:37.416056+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Blaze Festival",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Musik Loppen",
+      "address": "Sydområdet 4B, 1. sal 1440 København K.",
+      "city": "København K",
       "country": "Denmark",
       "official_url": "https://loppen.dk/kalender/blaze-festival",
       "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
@@ -23758,7 +23796,7 @@
         "metal"
       ],
       "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd",
+      "address": "199 Smith Rd, Parsippany, US",
       "city": "Parsippany",
       "country": "USA",
       "official_url": "https://darkforcefest.com/",
@@ -29915,6 +29953,24 @@
       "country": "Spain",
       "official_url": "https://www.pilofficial.com/",
       "ticket_url": "https://www.ticketmaster.es/event/public-image-ltd-pil-actual-intelligence-tour-2027-tickets/637204063?language=en-us"
+    },
+    {
+      "id": "cbce652a8d461ec9",
+      "added_at": "2026-12-13T09:43:37.416056+00:00",
+      "date": "2027-12-13",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Brighton Centre",
+      "address": "Kings Road, Brighton, UK",
+      "city": "Brighton",
+      "country": "UK",
+      "official_url": "https://www.thehumanleague.co.uk/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-human-league-brighton-13-12-2027/event/3E00656CE1BC8D9E"
     },
     {
       "id": "a19d4f85c014b94b",
