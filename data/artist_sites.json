@@ -2819,5 +2819,40 @@
   "country": "SE",
   "url": null,
   "asked_at": "2026-12-13T21:52:57.537391+00:00"
+ },
+ {
+  "slug": "pain",
+  "name": "Pain",
+  "country": "SE",
+  "url": "https://www.painworldwide.com/",
+  "asked_at": "2026-12-14T02:47:20.263456+00:00"
+ },
+ {
+  "slug": "chapelier-fou",
+  "name": "Chapelier Fou",
+  "country": "FR",
+  "url": "https://chapelierfou.com/",
+  "asked_at": "2026-12-14T02:47:20.263456+00:00"
+ },
+ {
+  "slug": "gang-of-four",
+  "name": "Gang of Four",
+  "country": "United Kingdom",
+  "url": "https://www.gangoffour7781.com/",
+  "asked_at": "2026-12-14T02:47:20.263456+00:00"
+ },
+ {
+  "slug": "brunhilde",
+  "name": "Brünhilde",
+  "country": "US",
+  "url": "https://www.brunhilde.de/",
+  "asked_at": "2026-12-14T02:47:20.263456+00:00"
+ },
+ {
+  "slug": "d-a-d",
+  "name": "D/A/D",
+  "country": "US",
+  "url": null,
+  "asked_at": "2026-12-14T02:47:20.263456+00:00"
  }
 ]

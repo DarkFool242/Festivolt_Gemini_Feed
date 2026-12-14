@@ -5209,5 +5209,53 @@
   "country": "Germany",
   "url": "https://hsd-erfurt.de/",
   "asked_at": "2026-12-13T21:52:57.537391+00:00"
+ },
+ {
+  "id": "e4f32f4a-00f4-4279-a67e-0f33de38af4d",
+  "name": "Royal Botanic Gardens Melbourne",
+  "city": "South Yarra",
+  "country": "Australia",
+  "url": "https://www.rbg.vic.gov.au/",
+  "asked_at": "2026-12-14T02:47:20.263456+00:00"
+ },
+ {
+  "id": "7ffd4675-2598-4e96-ac0c-6884de4281f3",
+  "name": "Christmas Metal Meeting",
+  "city": "Meppen",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-14T02:47:20.263456+00:00"
+ },
+ {
+  "id": "6d683e84-1226-4dd1-9d11-ce9f02415bc2",
+  "name": "BIG BOY",
+  "city": "Pain Of Truth",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-14T02:47:20.263456+00:00"
+ },
+ {
+  "id": "b0f35696-4b2b-4420-bcc2-7e4dde88eed2",
+  "name": "Gebäude 9",
+  "city": "Cologne",
+  "country": "Germany",
+  "url": "https://gebaeude9.de/",
+  "asked_at": "2026-12-14T02:47:20.263456+00:00"
+ },
+ {
+  "id": "41e6186d-09dc-4c63-a2de-89cb465f54b5",
+  "name": "SIMM City",
+  "city": "Wien",
+  "country": "Austria",
+  "url": "https://simmcity.at/",
+  "asked_at": "2026-12-14T02:47:20.263456+00:00"
+ },
+ {
+  "id": "472cf899-2e50-4009-af46-6cbc75464deb",
+  "name": "PICA",
+  "city": "Port Melbourne",
+  "country": "Australia",
+  "url": "https://pica.org.au/",
+  "asked_at": "2026-12-14T02:47:20.263456+00:00"
  }
 ]

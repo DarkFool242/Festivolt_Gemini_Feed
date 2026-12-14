@@ -1,5 +1,53 @@
 [
  {
+  "run_id": "gh-20261214-024720",
+  "date": "2026-12-14",
+  "started_at": "2026-12-14T02:47:20.263456+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 51.5,
+  "checked_count": 13,
+  "verified_count": 9,
+  "resolved_free": 4,
+  "resolved_gemini": 4,
+  "still_null": 3,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 6,
+    "verified": 4,
+    "free": 1,
+    "gemini": 3
+   },
+   "artists": {
+    "checked": 5,
+    "verified": 4,
+    "free": 3,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Royal Botanic Gardens Melbourne → https://www.rbg.vic.gov.au/ (wikidata_free)",
+   "Gebäude 9 → https://gebaeude9.de/ (gemini+http)",
+   "SIMM City → https://simmcity.at/ (gemini+http)",
+   "PICA → https://pica.org.au/ (gemini+http)",
+   "Pain → https://www.painworldwide.com/ (musicbrainz_free)",
+   "Chapelier Fou → https://chapelierfou.com/ (musicbrainz_free)",
+   "Gang of Four → https://www.gangoffour7781.com/ (wikidata_free)",
+   "Brünhilde → https://www.brunhilde.de/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261213-215257",
   "date": "2026-12-13",
   "started_at": "2026-12-13T21:52:57.537391+00:00",
