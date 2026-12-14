@@ -5257,5 +5257,45 @@
   "country": "Australia",
   "url": "https://pica.org.au/",
   "asked_at": "2026-12-14T02:47:20.263456+00:00"
+ },
+ {
+  "id": "39c3f506-57b6-4bb1-8a57-1ade0667dc8b",
+  "name": "Alchemy",
+  "city": "Providence",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-14T09:41:24.122254+00:00"
+ },
+ {
+  "id": "ed3ddd53-6132-4b1a-a6f3-1c85db4f5d49",
+  "name": "In Den Räumlichkeiten Des Ritter Butzke",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://club.ritterbutzke.com",
+  "asked_at": "2026-12-14T09:41:24.122254+00:00"
+ },
+ {
+  "id": "046c0e34-977f-4105-946a-c13d63b8a84d",
+  "name": "Helen DeVitt Jones Theater at The Buddy Holly Hall",
+  "city": "Lubbock",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-14T09:41:24.122254+00:00"
+ },
+ {
+  "id": "5db22189-ad82-4dfb-ad48-0f6d4b43a7e5",
+  "name": "Rebel Rebel / El Club del Rock & Roll",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "url": null,
+  "asked_at": "2026-12-14T09:41:24.122254+00:00"
+ },
+ {
+  "id": "4f6606a2-0d8c-48a0-9f01-2a979e683947",
+  "name": "Old Bus Depot at Fisher Gate Point",
+  "city": "Nottingham",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-14T09:41:24.122254+00:00"
  }
 ]

@@ -1,5 +1,46 @@
 [
  {
+  "run_id": "gh-20261214-094124",
+  "date": "2026-12-14",
+  "started_at": "2026-12-14T09:41:24.122254+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 28.7,
+  "checked_count": 7,
+  "verified_count": 1,
+  "resolved_free": 0,
+  "resolved_gemini": 1,
+  "still_null": 6,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 5,
+    "verified": 1,
+    "free": 0,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 2,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "In Den Räumlichkeiten Des Ritter Butzke → https://club.ritterbutzke.com (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261214-024720",
   "date": "2026-12-14",
   "started_at": "2026-12-14T02:47:20.263456+00:00",
