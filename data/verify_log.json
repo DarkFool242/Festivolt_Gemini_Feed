@@ -1,5 +1,56 @@
 [
  {
+  "run_id": "gh-20261215-154159",
+  "date": "2026-12-15",
+  "started_at": "2026-12-15T15:41:59.359212+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 287.8,
+  "checked_count": 109,
+  "verified_count": 28,
+  "resolved_free": 9,
+  "resolved_gemini": 2,
+  "still_null": 65,
+  "error_count": 1,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 12,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   },
+   "artists": {
+    "checked": 31,
+    "verified": 6,
+    "free": 5,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 33,
+    "verified": 4,
+    "free": 3,
+    "gemini": 1
+   }
+  },
+  "highlights": [
+   "La Perla Nera → http://perla-audio.net/ (musicbrainz_free)",
+   "Mana → https://www.mana.com.mx/ (wikidata_free)",
+   "Lejonhjärta → http://www.leijonasydanleffa.fi/ (wikidata_free)",
+   "Placebo Effect → http://placeboeffectgame.com/ (wikidata_free)",
+   "Earl Sweatshirt → https://earlsweatshirt.com/ (wikidata_free)",
+   "Tim Hecker → https://www.sunblind.net/ (wikidata_free)",
+   "Christine Plays Viola → https://www.christineplaysviola.com/ (gemini+http)",
+   "Undergoth Festival → https://peng-festival.de/ (musicbrainz_free)",
+   "Darker Days Festival → https://www.beautifuldays.org/2015-line-up-theme-announced/ (musicbrainz_free)",
+   "Dark Decay Festival → https://darkascension-festival.de/ (musicbrainz_free)",
+   "New Mexico Goth Fest → https://nmgothfest.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261215-024722",
   "date": "2026-12-15",
   "started_at": "2026-12-15T02:47:22.683336+00:00",

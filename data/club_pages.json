@@ -568,5 +568,121 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-15T02:02:58.835119+00:00"
+ },
+ {
+  "_asked_for": "club:London:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "_asked_for": "club:Berlin:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "name": "Staub at Tresor",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://tresorberlin.com",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "club:Berlin:Germany"
+ },
+ {
+  "name": "Return to the Primitive at Urban Spree",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://urbanspree.com",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "club:Berlin:Germany"
+ },
+ {
+  "name": "Death # Disco at Badehaus",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://badehaus-berlin.com",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "club:Berlin:Germany"
+ },
+ {
+  "name": "Gothic Pogo Party at Werk 9",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://www.gothicpogo.de",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "club:Berlin:Germany"
+ },
+ {
+  "name": "Schwarzes Berlin at various venues",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://www.schwarzes-berlin.de",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "club:Berlin:Germany"
+ },
+ {
+  "_asked_for": "club:Paris:France",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "name": "Gibus Club",
+  "city": "Paris",
+  "country": "France",
+  "url": "https://gibus.fr",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "club:Paris:France"
+ },
+ {
+  "name": "La Machine du Moulin Rouge",
+  "city": "Paris",
+  "country": "France",
+  "url": "https://www.lamachinedumoulinrouge.com",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "club:Paris:France"
+ },
+ {
+  "name": "Le Glazart",
+  "city": "Paris",
+  "country": "France",
+  "url": "https://glazart.com",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "club:Paris:France"
+ },
+ {
+  "_asked_for": "club:Manchester:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "_asked_for": "club:Glasgow:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "_asked_for": "club:Hamburg:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "name": "Gothic Night at Logo",
+  "city": "Hamburg",
+  "country": "Germany",
+  "url": "https://logohamburg.de",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "club:Hamburg:Germany"
+ },
+ {
+  "name": "Dark Dance Treff at Markthalle",
+  "city": "Hamburg",
+  "country": "Germany",
+  "url": "https://markthalle-hamburg.de",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "club:Hamburg:Germany"
  }
 ]

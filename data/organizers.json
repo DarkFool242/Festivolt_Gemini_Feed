@@ -302,5 +302,73 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-15T02:02:58.835119+00:00"
+ },
+ {
+  "_asked_for": "org::United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "name": "Primary Talent International",
+  "city": "London",
+  "country": "United Kingdom",
+  "url": "https://www.primarytalent.com",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "org::United Kingdom"
+ },
+ {
+  "name": "X-ray Touring",
+  "city": "London",
+  "country": "United Kingdom",
+  "url": "https://xraytouring.com",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "org::United Kingdom"
+ },
+ {
+  "name": "The MJR Group",
+  "city": "Bristol",
+  "country": "United Kingdom",
+  "url": "https://themjrgroup.com",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "org::United Kingdom"
+ },
+ {
+  "name": "Kilimanjaro Live",
+  "city": "London",
+  "country": "United Kingdom",
+  "url": "https://www.kilimanjarolive.co.uk",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "org::United Kingdom"
+ },
+ {
+  "name": "Academy Music Group",
+  "city": "London",
+  "country": "United Kingdom",
+  "url": "https://academymusicgroup.com",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "org::United Kingdom"
+ },
+ {
+  "_asked_for": "org::Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "name": "Pluswelt Promotion",
+  "city": "Bochum",
+  "country": "Germany",
+  "url": "https://www.pluswelt.com",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "org::Germany"
+ },
+ {
+  "name": "Blackfield Festival / Protain",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://www.protain.de",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00",
+  "_asked_for": "org::Germany"
  }
 ]

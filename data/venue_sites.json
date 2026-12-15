@@ -1568,7 +1568,7 @@
   "city": "Darby",
   "country": "Panama",
   "url": null,
-  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
  },
  {
   "id": "565b2393-f11c-4eaa-83e1-b0de9da48700",
@@ -1895,7 +1895,7 @@
   "city": "Orlando",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
  },
  {
   "id": "ae076dc6-02c3-4767-83f9-83555575e2e6",
@@ -1918,7 +1918,7 @@
   "city": "Peckham",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
  },
  {
   "id": "1a140adc-1b4a-43f0-95ff-f8bd7d48f74f",
@@ -2056,7 +2056,7 @@
   "city": "Hildesheim",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
  },
  {
   "id": "890f8fa9-90e5-4bdc-88b4-51e86c373c26",
@@ -2152,7 +2152,7 @@
   "city": "Berlin",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-08T11:32:34.988967+00:00"
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
  },
  {
   "id": "b5ab9588-280a-4f45-9fc4-f75e85695aa5",
@@ -5353,5 +5353,61 @@
   "country": "Germany",
   "url": "https://www.spectrum-club.de/",
   "asked_at": "2026-12-15T02:47:22.683336+00:00"
+ },
+ {
+  "id": "f44443ba-6322-4e59-b117-0e0f42ed3604",
+  "name": "La Perla Nera",
+  "city": "Frosinone",
+  "country": "Italy",
+  "url": "http://perla-audio.net/",
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "id": "33fbbdf8-c964-42c0-ae96-2011a089513d",
+  "name": "360",
+  "city": "Rennes",
+  "country": "France",
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "id": "a30999a4-2501-483d-bb09-2996363a7cef",
+  "name": "mOtown Concerts",
+  "city": "Brussels",
+  "country": "Belgium",
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "id": "efa0c6fc-ab71-4e79-9ab6-45a9bf5c9826",
+  "name": "DNA Lounge",
+  "city": "San Francisco",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "id": "230a7a34-fff8-4ac6-8d61-981b9666cfc3",
+  "name": "Garage 7/9",
+  "city": "Teramo",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "id": "bad1687a-14db-43bd-ae46-faa9e42c1238",
+  "name": "Monsters A-Live Club",
+  "city": "Prato",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "id": "13f124d2-12ca-458f-9fa6-b85970d4bba7",
+  "name": "Werk 68",
+  "city": "Nürnberg",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-15T15:41:59.359212+00:00"
  }
 ]
