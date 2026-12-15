@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:46:30.515264+00:00",
+  "updated_at": "2026-12-15T03:31:50.243510+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -237,6 +237,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P3__"
     },
     {
+      "id": "34814ecaea821c9b",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2026-12-15",
+      "end_date": null,
+      "name": "Ruby Haunt: December 2026 Tour",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Rickshaw Stop",
+      "address": "Rickshaw Stop, San Francisco, United States",
+      "city": "San Francisco",
+      "country": "United States",
+      "official_url": "https://loveofgothic.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "adf95a2dad2ad208",
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2026-12-16",
@@ -286,7 +304,7 @@
         "synthpop"
       ],
       "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2026-elektropub-dj-dini/",
@@ -418,23 +436,6 @@
       "country": "USA",
       "official_url": "https://www.facebook.com/eyessettokill",
       "ticket_url": "https://www.ticketweb.com/event/eyes-set-to-kill-sicksense-whisky-a-go-go-tickets/14995633"
-    },
-    {
-      "id": "02bd1ca2a3737d8e",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-16",
-      "end_date": null,
-      "name": "Goth Night hosted by Gotica Nouveau",
-      "event_type": "spelning",
-      "genres": [
-        "goth"
-      ],
-      "venue": "Vultures",
-      "address": "2100 E Platte Ave, Colorado Springs, USA",
-      "city": "Colorado Springs",
-      "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/goth-night-hosted-by-gotica-vultures-tickets/14885023",
-      "ticket_url": "https://www.ticketweb.com/event/goth-night-hosted-by-gotica-vultures-tickets/14885023"
     },
     {
       "id": "b143f729e3216e14",
@@ -598,6 +599,23 @@
       "ticket_url": "https://www.ticketmaster.com/winter-enchanted-a-west-end-christmas-reading-pennsylvania-12-16-2026/event/020064EAE3984D6F"
     },
     {
+      "id": "02bd1ca2a3737d8e",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2026-12-16",
+      "end_date": null,
+      "name": "Goth Night hosted by Gotica Nouveau",
+      "event_type": "klubb",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Vultures",
+      "address": "Vultures, Colorado Springs, United States",
+      "city": "Colorado Springs",
+      "country": "United States",
+      "official_url": "https://loveofgothic.com/events/",
+      "ticket_url": "https://www.ticketweb.com/event/goth-night-hosted-by-gotica-vultures-tickets/14885023"
+    },
+    {
       "id": "b9e43290ce699ad1",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-17",
@@ -700,8 +718,10 @@
       "name": "Unheilig @ Lanxess Arena, Köln",
       "event_type": "spelning",
       "genres": [
+        "gothic",
         "industrial",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Lanxess Arena",
       "address": "Lanxess Arena, Köln, Germany",
@@ -1168,7 +1188,7 @@
         "noise"
       ],
       "venue": "Darkflower",
-      "address": "Leipzig, Germany",
+      "address": "Darkflower, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://darkflower.de/",
@@ -1240,8 +1260,10 @@
       "name": "Unheilig @ ZAG Arena, Hannover",
       "event_type": "spelning",
       "genres": [
+        "gothic",
         "industrial",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "ZAG Arena",
       "address": "ZAG Arena, Hannover, Germany",
@@ -1872,8 +1894,8 @@
         "industrial",
         "synth"
       ],
-      "venue": "Venue, City, Country",
-      "address": "Venue, Zwijndrecht, Belgium",
+      "venue": "BodyBeats",
+      "address": "BodyBeats, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
       "official_url": "http://www.bodybeats.be/",
@@ -1982,7 +2004,7 @@
         "wave"
       ],
       "venue": "Darkflower",
-      "address": "Leipzig, Germany",
+      "address": "Darkflower, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://darkflower.de/",
@@ -2079,11 +2101,32 @@
         "neue deutsche härte"
       ],
       "venue": "Darkflower",
-      "address": "Leipzig, Germany",
+      "address": "Darkflower, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://darkflower.de/",
       "ticket_url": "https://darkflower.de/veranstaltung/19-12-2026?floor=main"
+    },
+    {
+      "id": "e025c2c1b4993f85",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "Party Leipzig XXL – 5 Partys in einer Nacht",
+      "event_type": "klubb",
+      "genres": [
+        "2000er",
+        "2010er",
+        "70er",
+        "80er",
+        "90er"
+      ],
+      "venue": "Täubchental",
+      "address": "Wachsmuthstrasse 1, 04229 Leipzig",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.taeubchenthal.com/programm/leipzig-xxl-dezember-2026",
+      "ticket_url": null
     },
     {
       "id": "9e0e7b27398bd560",
@@ -2093,8 +2136,10 @@
       "name": "Unheilig @ StadtHalle, Rostock",
       "event_type": "spelning",
       "genres": [
+        "gothic",
         "industrial",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "StadtHalle",
       "address": "StadtHalle, Rostock, Germany",
@@ -3329,6 +3374,25 @@
       "ticket_url": "https://www.ticketweb.com/event/the-blind-pig-naughty-list-blind-pig-tickets/15064693"
     },
     {
+      "id": "e71255a8260ba9c9",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2026-12-25",
+      "end_date": null,
+      "name": "Dark Control",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "electro",
+        "industrial"
+      ],
+      "venue": "Darkflower",
+      "address": "Darkflower, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://darkflower.de/",
+      "ticket_url": null
+    },
+    {
       "id": "cb334d52f5f49bb6",
       "date": "2026-12-25",
       "end_date": null,
@@ -3419,7 +3483,7 @@
         "synthpop"
       ],
       "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2026-juldagsdeppen-live-missiles-principe-valiente/",
@@ -3594,8 +3658,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Venue, City, Country",
-      "address": "Venue, Zwijndrecht, Belgium",
+      "venue": "BodyBeats",
+      "address": "BodyBeats, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
       "official_url": "http://www.bodybeats.be/",
@@ -3803,6 +3867,25 @@
       "official_url": "https://www.peek-a-boo-magazine.be/en/events/in-between-days-tribute-night-with-fad-gadget-by-collapsing-new-people-ideal-by-schone-frau-mit-geld",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "281514049544dd5c",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2026-12-28",
+      "end_date": null,
+      "name": "Unheilig @ Westfalenhalle 1, Dortmund",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Westfalenhalle 1",
+      "address": "Westfalenhalle 1, Dortmund, Germany",
+      "city": "Dortmund",
+      "country": "Germany",
+      "official_url": "https://www.unheilig.com/dates/unheilig-dates-28122026-de-dortmund--1--65-.html",
+      "ticket_url": null
     },
     {
       "id": "d5f2a265fb9ae04d",
@@ -4106,6 +4189,7 @@
       "name": "ROAST NYE",
       "event_type": "klubb",
       "genres": [
+        "alternative",
         "industrial",
         "synth"
       ],
@@ -4257,6 +4341,23 @@
       "country": "Canada",
       "official_url": "http://thieverycorporation.com/",
       "ticket_url": "https://www.ticketmaster.ca/thievery-corporation-vancouver-british-columbia-01-01-2027/event/1100655CC8369AFE"
+    },
+    {
+      "id": "0fe7ee3bd5aa91da",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-01-01",
+      "end_date": null,
+      "name": "honey honey",
+      "event_type": "klubb",
+      "genres": [
+        "alternative"
+      ],
+      "venue": "Electrowerkz",
+      "address": "7 Torrens Street Angel, Islington",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.electrowerkz.co.uk/",
+      "ticket_url": "https://dice.fm/promoters/roast-p9ky?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadGlXXrMmC7yWdcl57A4WtozX9KlHZHAXdXKmRKSEK2WPGadDhz9lMHbkOZHA_aem_TmiFXtbAc8DVDvM3btNbWg&utm_content=link_in_bio&utm_medium=social&utm_source=ig&_branch_match_id=1366693410703982930&_branch_referrer=H4sIAAAAAAAAAx3OzW6CMAAA4LfxqERnlCVk6UBgI0XDyOh6aegP0NEfU4pmHPbsy7x%2Bp2%2Fw%2Fjo9bzZKmnHNJRPrTm%2BcbSf%2F0lGmJI8uAKMhoH054CaIYX0CLKtuuH9fmKm%2BX3V6Z2l4xeC4h8vXFtbjrkzgcq7fgrIeAWh5phByUMeHn4YztT%2BAp8bbBYWFynEOEEeFroqPU7FtLlnLk2EJFczpeMY5IK3QpNYyRZ4Cdkw%2BkxvcUV%2FSpl%2FNXhNmjRfGR%2F97Ig2h0j5cCy5nHU2WyVY9ZLKzYyKS%2FerXiU44J01PqLP3SbgoHpzV4g%2Bbfg3wCwEAAA%3D%3D"
     },
     {
       "id": "56c1056d53b9f68d",
@@ -5755,7 +5856,7 @@
         "synth"
       ],
       "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-klubb-dod-compilation-vol-2-releaseparty/",
@@ -6871,9 +6972,11 @@
       "name": "Krøyer + St. Digue",
       "event_type": "spelning",
       "genres": [
+        "blackwave",
         "coldwave",
         "darkwave",
         "industrial",
+        "post-punk",
         "synth",
         "synthpop"
       ],
@@ -9774,6 +9877,24 @@
       "ticket_url": "https://www.ticketmaster.de/event/she-wants-revenge-europe-2027-tickets/120078064?language=en-us"
     },
     {
+      "id": "9ba234f57ac5b9a5",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-02-01",
+      "end_date": null,
+      "name": "She Wants Revenge Live",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Kesselhaus",
+      "address": "Kesselhaus, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.shewantsrevenge.com/",
+      "ticket_url": "https://www.livenation.de/she-wants-revenge-tickets-adp295666"
+    },
+    {
       "id": "78f07f81bf1ed850",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-01",
@@ -10807,6 +10928,24 @@
       "ticket_url": "https://dice.fm/partner/tickets/event/wwnlpg-she-wants-revenge-6th-feb-trabendo-paris-tickets?dice_id=10764795&dice_channel=web&dice_tags=organic&dice_campaign=Persona+Grata&dice_feature=mio_marketing&_branch_match_id=1602943972600743683&utm_source=web&utm_campaign=Persona+Grata&utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc2S042sTQ2Tkk2T7WvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAVt81cOwAAAA%3D%3D"
     },
     {
+      "id": "a44cdbad84105d19",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "She Wants Revenge Live",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Trabendo",
+      "address": "Trabendo, Paris, France",
+      "city": "Paris",
+      "country": "France",
+      "official_url": "https://www.shewantsrevenge.com/",
+      "ticket_url": "https://dice.fm/partner/tickets/event/wwnlpg-she-wants-revenge-6th-feb-trabendo-paris-tickets?dice_id=10764795&dice_channel=web&dice_tags=organic&dice_campaign=Persona+Grata&dice_feature=mio_marketing&_branch_match_id=1602943972600743683&utm_source=web&utm_campaign=Persona+Grata&utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc2S042sTQ2Tkk2T7WvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAVt81cOw=="
+    },
+    {
       "id": "8d2f9d7753eba1cb",
       "added_at": "2026-12-12T17:31:41.740827+00:00",
       "date": "2027-02-06",
@@ -10819,26 +10958,6 @@
       ],
       "venue": "Klubb Död",
       "address": "Klubb Död, Stockholm, Sweden",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
-      "ticket_url": null
-    },
-    {
-      "id": "5afb22099ae7d2d1",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-06",
-      "end_date": null,
-      "name": "Demonen + Sekret Teknik + Maskinpop + DJ The Fixx Bday Bash",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "electronic",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
@@ -10861,6 +10980,26 @@
       "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "5afb22099ae7d2d1",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "Demonen: Sekret Teknik + Maskinpop + DJ The Fixx Bday Bash",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "electronic",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
+      "ticket_url": null
     },
     {
       "id": "2e706192e789b83a",
@@ -11298,6 +11437,24 @@
       "ticket_url": "https://myticket.co.uk/artists/she-wants-revenge"
     },
     {
+      "id": "bf5c9cc457127612",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-02-07",
+      "end_date": null,
+      "name": "She Wants Revenge Live",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Concorde 2",
+      "address": "Concorde 2, Brighton, United Kingdom",
+      "city": "Brighton",
+      "country": "United Kingdom",
+      "official_url": "https://www.shewantsrevenge.com/",
+      "ticket_url": "https://myticket.co.uk/artists/she-wants-revenge"
+    },
+    {
       "id": "9ed287ef60e2a19a",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-08",
@@ -11503,6 +11660,24 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Electric Ballroom",
+      "address": "Electric Ballroom, London, United Kingdom",
+      "city": "London",
+      "country": "United Kingdom",
+      "official_url": "https://www.shewantsrevenge.com/",
+      "ticket_url": "https://myticket.co.uk/artists/she-wants-revenge"
+    },
+    {
+      "id": "7f7fbe4268220c78",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-02-09",
+      "end_date": null,
+      "name": "She Wants Revenge Live",
+      "event_type": "spelning",
+      "genres": [
         "goth",
         "post-punk"
       ],
@@ -12262,8 +12437,8 @@
       "address": "Salamandra, Barcelona, Spain",
       "city": "Barcelona",
       "country": "Spain",
-      "official_url": "https://www.blutengel.de/blutengel/post/blutengel-schattenwelt-tour-2027-tourdates/69f444d989b6c1f70f3d8e42",
-      "ticket_url": "https://de.getnext.to/blutengel/shop"
+      "official_url": "https://www.blutengel.de",
+      "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
       "id": "5a68ac7dfd8b5007",
@@ -12298,7 +12473,7 @@
         "synth"
       ],
       "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-giftorm-decibel-blonde-deposit/",
@@ -12412,7 +12587,7 @@
         "post-punk"
       ],
       "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-then-comes-silence-canis-lupus/",
@@ -12906,8 +13081,8 @@
       "address": "Mon, Madrid, Spain",
       "city": "Madrid",
       "country": "Spain",
-      "official_url": "https://www.blutengel.de/blutengel/post/blutengel-schattenwelt-tour-2027-tourdates/69f444d989b6c1f70f3d8e42",
-      "ticket_url": "https://de.getnext.to/blutengel/shop"
+      "official_url": "https://www.blutengel.de",
+      "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
       "id": "deb8c6ce2a07b120",
@@ -13241,6 +13416,24 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Whelan's",
+      "address": "Whelan's, Dublin, Ireland",
+      "city": "Dublin",
+      "country": "Ireland",
+      "official_url": "https://www.shewantsrevenge.com/",
+      "ticket_url": "https://selectivememory.ie/she-wants-revenge-27/"
+    },
+    {
+      "id": "67ecea94dcead59b",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-02-14",
+      "end_date": null,
+      "name": "She Wants Revenge Live",
+      "event_type": "spelning",
+      "genres": [
         "goth",
         "post-punk"
       ],
@@ -14767,18 +14960,18 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-20",
       "end_date": null,
-      "name": "International EBM Day 2027",
+      "name": "International EBM day 2027",
       "event_type": "festival",
       "genres": [
         "ebm",
         "industrial"
       ],
-      "venue": "Venue, City, Country",
-      "address": "Venue, Zwijndrecht, Belgium",
+      "venue": "BodyBeats",
+      "address": "BodyBeats, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
       "official_url": "http://www.bodybeats.be/",
-      "ticket_url": "http://www.bodybeats.be/en/calendar/#event500"
+      "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
       "id": "d9fd5d1ba90127df",
@@ -14909,7 +15102,7 @@
         "post-punk"
       ],
       "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-white-birches-sally-dige/",
@@ -16274,7 +16467,7 @@
         "synth"
       ],
       "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-clock-dva-the-cassandra-complex-rhys-fulber/",
@@ -17598,7 +17791,7 @@
         "synthpop"
       ],
       "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-inat-bakat-klubb-dod-linear-movement-var-kinder-aus-asbest/",
@@ -18425,6 +18618,24 @@
       "country": "USA",
       "official_url": "https://www.instagram.com/umru/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAU_U"
+    },
+    {
+      "id": "6349529bc21913f9",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "Jkyl & Hyde At System Saturdays",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Rum Runners",
+      "address": "178 Dundas St, London, Canada",
+      "city": "London",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/jkyl-hyde-at-system-rum-runners-tickets/15111173?REFERRAL_ID=tmfeed",
+      "ticket_url": "https://www.ticketweb.ca/event/jkyl-hyde-at-system-rum-runners-tickets/15111173?REFERRAL_ID=tmfeed"
     },
     {
       "id": "2744b3b1f10856ba",
@@ -19416,7 +19627,7 @@
         "post-punk"
       ],
       "venue": "Klubb DÖD",
-      "address": "Stockholm, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
@@ -19740,8 +19951,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Göteborg, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
@@ -20185,8 +20396,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Malmö, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Malmö, Sweden",
       "city": "Malmö",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
@@ -22415,7 +22626,7 @@
         "synthpop"
       ],
       "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-synthslaggan-2027-live-karin-park-menticide-comfort-module-nox-moderna/",
@@ -23654,7 +23865,7 @@
       "date": "2027-03-26",
       "end_date": null,
       "name": "Påskmörker 3",
-      "event_type": "festival",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "ebm",
@@ -23664,7 +23875,7 @@
         "synth"
       ],
       "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-paskmorker-3/",
@@ -24474,8 +24685,8 @@
       "address": "Gewerkschaftshaus, Erfurt, Germany",
       "city": "Erfurt",
       "country": "Germany",
-      "official_url": "https://www.blutengel.de/blutengel/post/blutengel-schattenwelt-tour-2027-tourdates/69f444d989b6c1f70f3d8e42",
-      "ticket_url": "https://de.getnext.to/blutengel/shop"
+      "official_url": "https://www.blutengel.de",
+      "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
       "id": "94b891acc2cd82c2",
@@ -24568,6 +24779,24 @@
       "ticket_url": "https://www.ticketmaster.com/jefferson-starship-and-john-waite-mashantucket-connecticut-04-02-2027/event/1D00653317A47779"
     },
     {
+      "id": "1e143cd70ba42731",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-04-02",
+      "end_date": null,
+      "name": "Star Wars Night",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "industrial"
+      ],
+      "venue": "Catch One",
+      "address": "4067 W Pico Blvd, Los Angeles, USA",
+      "city": "Los Angeles",
+      "country": "USA",
+      "official_url": "https://dasbunker.org/",
+      "ticket_url": "https://wl.seetickets.us/event/star-wars-night/647451?afflky=dasbunker"
+    },
+    {
       "id": "eeee519bfc9d31e9",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-02",
@@ -24655,8 +24884,8 @@
       "address": "Nachtwerk, München, Germany",
       "city": "München",
       "country": "Germany",
-      "official_url": "https://www.blutengel.de/blutengel/post/blutengel-schattenwelt-tour-2027-tourdates/69f444d989b6c1f70f3d8e42",
-      "ticket_url": "https://de.getnext.to/blutengel/shop"
+      "official_url": "https://www.blutengel.de",
+      "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
       "id": "fed3fbdca4441b06",
@@ -24856,8 +25085,8 @@
       "address": "Zoom (Saal), Frankfurt, Germany",
       "city": "Frankfurt",
       "country": "Germany",
-      "official_url": "https://www.blutengel.de/blutengel/post/blutengel-schattenwelt-tour-2027-tourdates/69f444d989b6c1f70f3d8e42",
-      "ticket_url": "https://de.getnext.to/blutengel/shop"
+      "official_url": "https://www.blutengel.de",
+      "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
       "id": "b7f09aadf89ea546",
@@ -25169,8 +25398,8 @@
       "address": "Turbinenhalle 2, Oberhausen, Germany",
       "city": "Oberhausen",
       "country": "Germany",
-      "official_url": "https://www.blutengel.de/blutengel/post/blutengel-schattenwelt-tour-2027-tourdates/69f444d989b6c1f70f3d8e42",
-      "ticket_url": "https://de.getnext.to/blutengel/shop"
+      "official_url": "https://www.blutengel.de",
+      "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
       "id": "037e94fa0256cb21",
@@ -25295,8 +25524,8 @@
       "address": "Gruenspan, Hamburg, Germany",
       "city": "Hamburg",
       "country": "Germany",
-      "official_url": "https://www.blutengel.de/blutengel/post/blutengel-schattenwelt-tour-2027-tourdates/69f444d989b6c1f70f3d8e42",
-      "ticket_url": "https://de.getnext.to/blutengel/shop"
+      "official_url": "https://www.blutengel.de",
+      "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
       "id": "b92d2c0aeaa8cc98",
@@ -25496,8 +25725,8 @@
       "address": "Factory, Magdeburg, Germany",
       "city": "Magdeburg",
       "country": "Germany",
-      "official_url": "https://www.blutengel.de/blutengel/post/blutengel-schattenwelt-tour-2027-tourdates/69f444d989b6c1f70f3d8e42",
-      "ticket_url": "https://de.getnext.to/blutengel/shop"
+      "official_url": "https://www.blutengel.de",
+      "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
       "id": "2a8a5a346d2e8157",
@@ -26511,6 +26740,23 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
+      "id": "74c3ba5a8914cb1d",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-04-16",
+      "end_date": null,
+      "name": "In Extremo & Feuerschwanz - Heute wird der Himmel brennen - Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Swiss Life Hall",
+      "address": "Swiss Life Hall, Hannover, Germany",
+      "city": "Hannover",
+      "country": "Germany",
+      "official_url": "https://www.inextremo.de/events/2027-04-16-inextremo-swiss-life-hall-1169166",
+      "ticket_url": "https://inextremo-tickets.de/produkt/in-extremo-hannover2027/"
+    },
+    {
       "id": "fcd24c050f6bd7a7",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-04-16",
@@ -26545,7 +26791,7 @@
         "synthpop"
       ],
       "venue": "Gianpula Main Room",
-      "address": "Gianpula Main Room, Zebbug, Malta",
+      "address": "Zebbug, Malta",
       "city": "Zebbug",
       "country": "Malta",
       "official_url": "https://darkmaltafestival.com/",
@@ -26686,6 +26932,23 @@
       "ticket_url": null
     },
     {
+      "id": "9b1f6c627b80f4fe",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "In Extremo & Feuerschwanz - Heute wird der Himmel brennen - Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Velodrom",
+      "address": "Velodrom, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.inextremo.de/events/2027-04-17-inextremo-velodrom-1169167",
+      "ticket_url": "https://inextremo-tickets.de/produkt/in-extremo-berlin-2027/"
+    },
+    {
       "id": "f6fdfc46d2c9dcda",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-17",
@@ -26792,8 +27055,8 @@
       "address": "Z7, Pratteln, Switzerland",
       "city": "Pratteln",
       "country": "Switzerland",
-      "official_url": "https://www.blutengel.de/blutengel/post/blutengel-schattenwelt-tour-2027-tourdates/69f444d989b6c1f70f3d8e42",
-      "ticket_url": "https://de.getnext.to/blutengel/shop"
+      "official_url": "https://www.blutengel.de",
+      "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
       "id": "bd5cc103cbb9fb02",
@@ -26888,8 +27151,8 @@
       "address": "Im Wizemann, Stuttgart, Germany",
       "city": "Stuttgart",
       "country": "Germany",
-      "official_url": "https://www.blutengel.de/blutengel/post/blutengel-schattenwelt-tour-2027-tourdates/69f444d989b6c1f70f3d8e42",
-      "ticket_url": "https://de.getnext.to/blutengel/shop"
+      "official_url": "https://www.blutengel.de",
+      "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
       "id": "f7c43974f974c615",
@@ -27203,6 +27466,23 @@
       "ticket_url": null
     },
     {
+      "id": "f628f10e5ac29abf",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-04-22",
+      "end_date": null,
+      "name": "In Extremo & Feuerschwanz - Heute wird der Himmel brennen - Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Porsche-Arena",
+      "address": "Porsche-Arena, Stuttgart, Germany",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "official_url": "https://www.inextremo.de/events/2027-04-22-inextremo-porsche-arena-1169168",
+      "ticket_url": "https://inextremo-tickets.de/produkt/in-extremo-stuttgart-2027/"
+    },
+    {
       "id": "6788ca35addc2b4e",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-22",
@@ -27291,6 +27571,23 @@
       "ticket_url": "https://www.ticketmaster.com/nightrain-the-ultimate-guns-n-roses-virginia-beach-virginia-04-22-2027/event/0100658B9F3CD02F"
     },
     {
+      "id": "b5761da6da1a2273",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-04-23",
+      "end_date": null,
+      "name": "In Extremo & Feuerschwanz - Heute wird der Himmel brennen - Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Kia Metropol Arena",
+      "address": "Kia Metropol Arena, Nürnberg, Germany",
+      "city": "Nürnberg",
+      "country": "Germany",
+      "official_url": "https://www.inextremo.de/events/2027-04-23-inextremo-kia-metropol-arena-1169169",
+      "ticket_url": "https://inextremo-tickets.de/produkt/in-extremo-nuernberg-2027/"
+    },
+    {
       "id": "08036711b80b5034",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-04-23",
@@ -27376,7 +27673,7 @@
         "post-punk"
       ],
       "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-black-doldrums-aethereals/",
@@ -27523,8 +27820,8 @@
       "address": "Alter Schlachthof, Dresden, Germany",
       "city": "Dresden",
       "country": "Germany",
-      "official_url": "https://www.blutengel.de/blutengel/post/blutengel-schattenwelt-tour-2027-tourdates/69f444d989b6c1f70f3d8e42",
-      "ticket_url": "https://de.getnext.to/blutengel/shop"
+      "official_url": "https://www.blutengel.de",
+      "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
       "id": "32a1b29ccc0afccd",
@@ -27581,6 +27878,23 @@
       "country": "Germany",
       "official_url": "http://www.bunker-rostock.de/",
       "ticket_url": null
+    },
+    {
+      "id": "829f59bd555fca56",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "Kitchen Ticket - In Extremo & Feuerschwanz - Heute wird der Himmel brennen",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Mitsubishi Electric HALLE",
+      "address": "Mitsubishi Electric HALLE, Düsseldorf, Germany",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "official_url": "https://www.inextremo.de/events/2027-04-24-inextremo-mitsubishi-electric-halle-1169170",
+      "ticket_url": "https://inextremo-tickets.de/produkt/in-extremo-duesseldorf-2027/"
     },
     {
       "id": "04898e15666782a8",
@@ -27937,6 +28251,23 @@
       "country": "USA",
       "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-caster-the-foundry-tickets/15092903"
+    },
+    {
+      "id": "3d092505eacce9da",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-04-29",
+      "end_date": null,
+      "name": "In Extremo & Feuerschwanz - Heute wird der Himmel brennen - Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Sporthalle Hamburg",
+      "address": "Sporthalle Hamburg, Hamburg, Germany",
+      "city": "Hamburg",
+      "country": "Germany",
+      "official_url": "https://www.inextremo.de/events/2027-04-29-inextremo-sporthalle-hamburg-1169171",
+      "ticket_url": null
     },
     {
       "id": "11d7c4545432543d",
@@ -31187,8 +31518,8 @@
       "address": "Astra Kulturhaus, Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
-      "official_url": "https://www.blutengel.de/blutengel/post/blutengel-schattenwelt-tour-2027-tourdates/69f444d989b6c1f70f3d8e42",
-      "ticket_url": "https://de.getnext.to/blutengel/shop"
+      "official_url": "https://www.blutengel.de",
+      "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
       "id": "48eddc9b481ba40d",
@@ -34801,11 +35132,11 @@
         "synth"
       ],
       "venue": "3Olympia Theatre",
-      "address": "Dublin, Ireland",
+      "address": "73 Dame Street, Dublin, Ireland",
       "city": "Dublin",
       "country": "Ireland",
-      "official_url": "https://peterhookandthelight.live/",
-      "ticket_url": "https://www.ticketmaster.ie/artist/1783912?venueId=198239"
+      "official_url": "https://peterhookandthelight.live",
+      "ticket_url": "https://www.ticketmaster.ie/peter-hook-and-the-light-dublin-11-11-2027/event/1800652EE1E25671"
     },
     {
       "id": "416f0fe67467ede5",
@@ -36219,10 +36550,11 @@
       "genres": [
         "ebm",
         "industrial",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Catch One",
-      "address": "4067 W Pico Blvd, Los Angeles, CA, USA",
+      "address": "4067 W Pico Blvd, Los Angeles, USA",
       "city": "Los Angeles",
       "country": "USA",
       "official_url": "https://dasbunker.org/",
