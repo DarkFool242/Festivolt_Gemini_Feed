@@ -1,5 +1,47 @@
 [
  {
+  "run_id": "gh-20261215-020258",
+  "date": "2026-12-15",
+  "started_at": "2026-12-15T02:02:58.835119+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 34.5,
+  "checked_count": 11,
+  "verified_count": 2,
+  "resolved_free": 2,
+  "resolved_gemini": 0,
+  "still_null": 2,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 3,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   },
+   "artists": {
+    "checked": 1,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Ottakringer Brauerei → https://www.ottakringerbrauerei.at/en/ (musicbrainz_free)",
+   "Corpus Delicti → https://corpusdelicti0.wixsite.com/band (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261214-094124",
   "date": "2026-12-14",
   "started_at": "2026-12-14T09:41:24.122254+00:00",

@@ -562,5 +562,11 @@
   "url": "https://numbersnightclub.com",
   "asked_at": "2026-12-14T02:47:20.263456+00:00",
   "_asked_for": "club:Houston:United States"
+ },
+ {
+  "_asked_for": "club:Mexico City:Mexico",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-15T02:02:58.835119+00:00"
  }
 ]
