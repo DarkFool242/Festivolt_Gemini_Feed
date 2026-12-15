@@ -5321,5 +5321,37 @@
   "country": "United States",
   "url": null,
   "asked_at": "2026-12-15T02:02:58.835119+00:00"
+ },
+ {
+  "id": "0420d40b-1a5a-4265-86e3-f635f32c4016",
+  "name": "Musiktheater Rex - Kulturdenkmal Güterhalle",
+  "city": "Bensheim",
+  "country": "Germany",
+  "url": "https://www.musiktheater-rex.de/",
+  "asked_at": "2026-12-15T02:47:22.683336+00:00"
+ },
+ {
+  "id": "887393be-2bd0-483c-b473-14f6c868d614",
+  "name": "Haus Der Jugend Barmen",
+  "city": "Wuppertal",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-15T02:47:22.683336+00:00"
+ },
+ {
+  "id": "2ad62a25-f3eb-4df6-9b28-0e89d32c6e84",
+  "name": "Mergener Hof",
+  "city": "Trier",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-15T02:47:22.683336+00:00"
+ },
+ {
+  "id": "23279f24-a73b-4337-a094-ec214b3f5adc",
+  "name": "The Spectrum",
+  "city": "Augsburg",
+  "country": "Germany",
+  "url": "https://www.spectrum-club.de/",
+  "asked_at": "2026-12-15T02:47:22.683336+00:00"
  }
 ]

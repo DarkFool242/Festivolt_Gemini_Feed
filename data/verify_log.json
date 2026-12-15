@@ -1,5 +1,47 @@
 [
  {
+  "run_id": "gh-20261215-024722",
+  "date": "2026-12-15",
+  "started_at": "2026-12-15T02:47:22.683336+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 20.0,
+  "checked_count": 4,
+  "verified_count": 2,
+  "resolved_free": 1,
+  "resolved_gemini": 1,
+  "still_null": 2,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 4,
+    "verified": 2,
+    "free": 1,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Musiktheater Rex - Kulturdenkmal Güterhalle → https://www.musiktheater-rex.de/ (musicbrainz_free)",
+   "The Spectrum → https://www.spectrum-club.de/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261215-020258",
   "date": "2026-12-15",
   "started_at": "2026-12-15T02:02:58.835119+00:00",
