@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:46:27.395793+00:00",
+  "updated_at": "2026-12-16T02:54:50.820388+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -2816,6 +2816,24 @@
       "ticket_url": "https://www.ticketweb.com/event/cowboy-sweetheart-eileen-carey-whisky-a-go-go-tickets/14267174"
     },
     {
+      "id": "e5ed9bc97fd97057",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2026-12-20",
+      "end_date": null,
+      "name": "Cowboy Sweetheart, Rick Fisher, Eileen Carey , The Rod Hussey Revue",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/cowboy-sweetheart-rick-fisher-eileen-whisky-a-go-go-tickets/14267174",
+      "ticket_url": "https://www.ticketweb.com/event/cowboy-sweetheart-rick-fisher-eileen-whisky-a-go-go-tickets/14267174"
+    },
+    {
       "id": "e7a294ba030ab4c5",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-20",
@@ -3425,6 +3443,24 @@
       "ticket_url": null
     },
     {
+      "id": "af07ae674b08efab",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "The  Atomic Punks - Van Halen Tribute, After9, Re-Fuse, Out-Law, Morgan Emslie, Tanamaru",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/the-atomic-punks-whisky-a-go-go-tickets/14265364",
+      "ticket_url": "https://www.ticketweb.com/event/the-atomic-punks-whisky-a-go-go-tickets/14265364"
+    },
+    {
       "id": "cf641a7527b9ffbe",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-26",
@@ -3552,8 +3588,8 @@
         "ebm",
         "goth"
       ],
-      "venue": "Matrix",
-      "address": "Matrix, Bochum, Germany",
+      "venue": "Matrix Bochum",
+      "address": "Matrix Bochum, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/dark-sunday-der-sunday-club-2026-12-27",
@@ -3782,7 +3818,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-28",
       "end_date": "2026-12-29",
-      "name": "Enuff Z'Nuff, Pretty Boy Floyd, The Throbs, Red the Rose, The Finz",
+      "name": "Enuff Z'Nuff, Pretty Boy Floyd, The Throbs, Red the Rose, The Finz, Dead Center",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -4262,12 +4298,12 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Agua Caliente Resort Casino Spa",
-      "address": "Agua Caliente Resort Casino Spa, Rancho Mirage, United States",
+      "venue": "The Show at Agua Caliente Casino Rancho Mirage",
+      "address": "32250 Bob Hope Dr, Rancho Mirage, USA",
       "city": "Rancho Mirage",
-      "country": "United States",
-      "official_url": "https://www.totallytubularfestival.com",
-      "ticket_url": "https://www.ticketmaster.com/event/0900652A153D27DB"
+      "country": "USA",
+      "official_url": "https://www.aflockofseagulls.org",
+      "ticket_url": "https://www.ticketmaster.com/totally-tubular-festival-rancho-mirage-california-01-01-2027/event/0900652A153D27DB"
     },
     {
       "id": "7c3042234d7b1ed2",
@@ -5084,8 +5120,8 @@
         "gothic",
         "industrial"
       ],
-      "venue": "Matrix",
-      "address": "Matrix, Bochum, Germany",
+      "venue": "Matrix Bochum",
+      "address": "Matrix Bochum, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2027-01-09",
@@ -5808,6 +5844,24 @@
       "ticket_url": "https://www.ticketweb.com/event/kick-in-the-eye-goth-wills-pub-tickets/15109133"
     },
     {
+      "id": "3444b800dd196f72",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-14",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Ridgefield Playhouse",
+      "address": "Ridgefield Playhouse, Ridgefield, United Kingdom",
+      "city": "Ridgefield",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": null
+    },
+    {
       "id": "b30fb63fffcc8e82",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-01-15",
@@ -5974,7 +6028,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-15",
       "end_date": "2027-01-16",
-      "name": "THE IRON MAIDENS-The World's Only All Female Tribute to Iron Maiden, Murdërone (The Ultimate Motörhead Experience), Ultimate Sin (Ozzy Tribute), Wither, Madzilla, Ninefinger, Invator, Revenge Of The Radio",
+      "name": "THE IRON MAIDENS-The World's Only All Female Tribute to Iron Maiden, Murdërone (The Ultimate Motörhead Experience), Ultimate Sin (Ozzy Tribute), Madzilla, Wither, Ninefinger, Invator, Revenge Of The Radio",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -6005,6 +6059,24 @@
       "country": "United Kingdom",
       "official_url": "https://www.theunderworldcamden.co.uk/",
       "ticket_url": "https://www.theunderworldcamden.co.uk/event/blackout-club-11th-dec-the-underworld-london-tickets/"
+    },
+    {
+      "id": "6d22292095999ab5",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Ridgefield Playhouse",
+      "address": "Ridgefield Playhouse, Ridgefield, United Kingdom",
+      "city": "Ridgefield",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": null
     },
     {
       "id": "0c835617294d3d7b",
@@ -6072,10 +6144,11 @@
       "event_type": "klubb",
       "genres": [
         "goth",
-        "post-punk"
+        "post-punk",
+        "shoegaze"
       ],
-      "venue": "Hydrozagadka",
-      "address": "Hydrozagadka, Warsaw, Poland",
+      "venue": "Hydrozagadka + Chmury",
+      "address": "Hydrozagadka + Chmury, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
       "official_url": "https://allevents.in/warsaw/post-punk",
@@ -6604,6 +6677,23 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7sOU"
     },
     {
+      "id": "5b47c5b85a728708",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-19",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "02 Academy",
+      "address": "02 Academy, Leeds, United Kingdom",
+      "city": "Leeds",
+      "country": "United Kingdom",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": null
+    },
+    {
       "id": "98c787feecf8f638",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-01-20",
@@ -6728,6 +6818,23 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/building-a-death-ray-thumb-blind-pig-tickets/15080123",
       "ticket_url": "https://www.ticketweb.com/event/building-a-death-ray-thumb-blind-pig-tickets/15080123"
+    },
+    {
+      "id": "f45dd747345205d3",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-20",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Usher Hall",
+      "address": "Usher Hall, Edinburgh, United Kingdom",
+      "city": "Edinburgh",
+      "country": "United Kingdom",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": null
     },
     {
       "id": "b5bce9c7b89dc188",
@@ -7115,6 +7222,42 @@
       "ticket_url": "https://www.ticketweb.com/event/bonfire-tribute-to-acdc-wolves-whisky-a-go-go-tickets/14976183"
     },
     {
+      "id": "874139d33bcc04d4",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "BONFIRE (Tribute to AC/DC), Wolves of Tomorrow, The CAJAS, This House We Built, Giselle, Cutt",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.giselle.us/",
+      "ticket_url": "https://www.ticketweb.com/event/bonfire-tribute-to-acdc-wolves-whisky-a-go-go-tickets/14976183"
+    },
+    {
+      "id": "470b20f0603d49e9",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Camino Kid, Hemmingway Lane, Clipboards, Trading Vices",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Blind Pig",
+      "address": "208 South 1st St, Ann Arbor, USA",
+      "city": "Ann Arbor",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/camino-kid-hemmingway-lane-clipboards-blind-pig-tickets/15116873",
+      "ticket_url": "https://www.ticketweb.com/event/camino-kid-hemmingway-lane-clipboards-blind-pig-tickets/15116873"
+    },
+    {
       "id": "f969aa9013554056",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-22",
@@ -7292,6 +7435,23 @@
       "country": "United Kingdom",
       "official_url": "https://www.theunderworldcamden.co.uk/",
       "ticket_url": "https://www.theunderworldcamden.co.uk/event/blackout-club-11th-dec-the-underworld-london-tickets/"
+    },
+    {
+      "id": "392745c3c740d199",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "O2 Academy",
+      "address": "O2 Academy, Glasgow, United Kingdom",
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": null
     },
     {
       "id": "bc2f795788732f3d",
@@ -7961,6 +8121,23 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAf39"
     },
     {
+      "id": "7bb641d326c397bb",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Academy",
+      "address": "Academy, Manchester, United Kingdom",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": null
+    },
+    {
       "id": "38d893603815f0da",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-24",
@@ -8123,6 +8300,24 @@
       "ticket_url": "https://www.ticketweb.com/event/nu-skool-sophia-mengrosso-electric-whisky-a-go-go-tickets/14422034"
     },
     {
+      "id": "e8b5b0fa512ed3f0",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-24",
+      "end_date": null,
+      "name": "Nu Skool, Sophia Mengrosso, Electric Moonshine, Rosewood",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/nu-skool-sophia-mengrosso-electric-whisky-a-go-go-tickets/14422034",
+      "ticket_url": "https://www.ticketweb.com/event/nu-skool-sophia-mengrosso-electric-whisky-a-go-go-tickets/14422034"
+    },
+    {
       "id": "80706dbe84c8354f",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-01-24",
@@ -8249,6 +8444,23 @@
       "ticket_url": "https://www.ticketweb.com/event/west-bound-featuring-chas-west-whisky-a-go-go-tickets/15086583"
     },
     {
+      "id": "88d98dbbaf91bf2d",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-25",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Beacon",
+      "address": "Beacon, Bristol, United Kingdom",
+      "city": "Bristol",
+      "country": "United Kingdom",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": null
+    },
+    {
       "id": "753582d203791651",
       "added_at": "2026-12-14T10:04:14.519962+00:00",
       "date": "2027-01-26",
@@ -8355,6 +8567,23 @@
       "country": "USA",
       "official_url": "https://www.stella-lefty.com/",
       "ticket_url": "https://www.ticketmaster.com/stella-lefty-long-way-home-tour-atlanta-georgia-01-26-2027/event/0E00651ACC552F70"
+    },
+    {
+      "id": "ea2a44a90e9e51c2",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-26",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "O2 Academy",
+      "address": "O2 Academy, Birmingham, United Kingdom",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": null
     },
     {
       "id": "02ccf2224e7f0461",
@@ -8680,6 +8909,24 @@
       "ticket_url": "https://www.ticketmaster.com/elvis-birthday-bash-red-bank-new-jersey-01-28-2027/event/1D00654FE5643FB8"
     },
     {
+      "id": "201dfc8eb3cc6924",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-28",
+      "end_date": "2027-01-29",
+      "name": "Red Hot (All Female Motley Crue Tribute) , Briegade, Elsewhere, Federica Fade Mapelli, Punked Out Pretty",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/red-hot-all-female-motley-whisky-a-go-go-tickets/14405444",
+      "ticket_url": "https://www.ticketweb.com/event/red-hot-all-female-motley-whisky-a-go-go-tickets/14405444"
+    },
+    {
       "id": "999e06bb1c6e4e50",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-28",
@@ -8749,6 +8996,23 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/the-back-alley-six-foot-blind-pig-tickets/14393754",
       "ticket_url": "https://www.ticketweb.com/event/the-back-alley-six-foot-blind-pig-tickets/14393754"
+    },
+    {
+      "id": "15d089b7f168cb9e",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-28",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Dome",
+      "address": "Dome, Brighton, United Kingdom",
+      "city": "Brighton",
+      "country": "United Kingdom",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": null
     },
     {
       "id": "dbc44592ac2f20c0",
@@ -8866,6 +9130,24 @@
       "country": "Ireland",
       "official_url": "https://www.ticketmaster.ie/good-health-good-wealth-dublin-29-01-2027/event/180064B3D457F446",
       "ticket_url": "https://www.ticketmaster.ie/good-health-good-wealth-dublin-29-01-2027/event/180064B3D457F446"
+    },
+    {
+      "id": "428968d20fefdd4f",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "MASTER BOOT RECORD",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "LEGEND_CLUB",
+      "address": "LEGEND_CLUB, Milano, Italy",
+      "city": "Milano",
+      "country": "Italy",
+      "official_url": "https://mbrserver.com/",
+      "ticket_url": "https://mc2live.it/artista/master-boot-record/"
     },
     {
       "id": "54bfeae353a28349",
@@ -9085,6 +9367,23 @@
       "ticket_url": null
     },
     {
+      "id": "11cdbd723ab2fca9",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "BA ARC",
+      "address": "BA ARC, London, United Kingdom",
+      "city": "London",
+      "country": "United Kingdom",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": null
+    },
+    {
       "id": "9447d21cd8933ad2",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-01-30",
@@ -9192,6 +9491,24 @@
       "country": "Ireland",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.ie/vnv-nation-limerick-city-30-01-2027/event/1800636A9D4FC64B"
+    },
+    {
+      "id": "413eb2430a624535",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "MASTER BOOT RECORD",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "AUDIODROME",
+      "address": "AUDIODROME, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://mbrserver.com/",
+      "ticket_url": "https://link.dice.fm/De12ab799002"
     },
     {
       "id": "f16b002b1bd28f5d",
@@ -9550,6 +9867,24 @@
       "ticket_url": "https://www.ticketweb.com/event/puzzle-in-orlando-the-abbey-tickets/14381794"
     },
     {
+      "id": "5c0da9ec722f874f",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Raising The Dead",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Blind Pig",
+      "address": "208 South 1st St, Ann Arbor, USA",
+      "city": "Ann Arbor",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/raising-the-dead-blind-pig-tickets/15117703",
+      "ticket_url": "https://www.ticketweb.com/event/raising-the-dead-blind-pig-tickets/15117703"
+    },
+    {
       "id": "6be8e37b1e632597",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-30",
@@ -9656,6 +9991,24 @@
       "country": "Canada",
       "official_url": "https://www.safetydance.com/",
       "ticket_url": "https://www.ticketmaster.ca/men-without-hats-w-spoons-the-thunder-bay-ontario-01-31-2027/event/1000650EA577B8E9"
+    },
+    {
+      "id": "965011eee6865a37",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-01-31",
+      "end_date": null,
+      "name": "MASTER BOOT RECORD",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "DAMAGE_INC",
+      "address": "DAMAGE_INC, Verona, Italy",
+      "city": "Verona",
+      "country": "Italy",
+      "official_url": "https://mbrserver.com/",
+      "ticket_url": "https://www.vivaticket.com/it/ticket/master-boot-record/327181"
     },
     {
       "id": "168fe4c7f23c1e5e",
@@ -9885,6 +10238,7 @@
       "name": "She Wants Revenge Live",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "goth",
         "post-punk"
       ],
@@ -10439,7 +10793,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-04",
       "end_date": null,
-      "name": "Heal The Hurt , Cultist, Small Voice, Threat Level Midnight, Floodlit, Classic Disaster",
+      "name": "Heal The Hurt , Cultist, Small Voice, Threat Level Midnight, Floodlit, Enola Reven, Classic Disaster",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -10451,6 +10805,23 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/heal-the-hurt-cultist-whisky-a-go-go-tickets/14298714",
       "ticket_url": "https://www.ticketweb.com/event/heal-the-hurt-cultist-whisky-a-go-go-tickets/14298714"
+    },
+    {
+      "id": "bcc557fa8dd2d6c4",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-02-04",
+      "end_date": "2027-02-06",
+      "name": "Something In The Way",
+      "event_type": "festival",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Roadrunner",
+      "address": "The Roadrunner, Boston, United States",
+      "city": "Boston",
+      "country": "United States",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": null
     },
     {
       "id": "a8a892162e6d38f4",
@@ -10954,6 +11325,7 @@
       "name": "She Wants Revenge Live",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "goth",
         "post-punk"
       ],
@@ -10962,7 +11334,7 @@
       "city": "Paris",
       "country": "France",
       "official_url": "https://www.shewantsrevenge.com/",
-      "ticket_url": "https://dice.fm/partner/tickets/event/wwnlpg-she-wants-revenge-6th-feb-trabendo-paris-tickets?dice_id=10764795&dice_channel=web&dice_tags=organic&dice_campaign=Persona+Grata&dice_feature=mio_marketing&_branch_match_id=1602943972600743683&utm_source=web&utm_campaign=Persona+Grata&utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc2S042sTQ2Tkk2T7WvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAVt81cOw=="
+      "ticket_url": "https://dice.fm/partner/tickets/event/wwnlpg-she-wants-revenge-6th-feb-trabendo-paris-tickets?dice_id=10764795&dice_channel=web&dice_tags=organic&dice_campaign=Persona+Grata&dice_feature=mio_marketing&_branch_match_id=1602943972600743683&utm_source=web&utm_campaign=Persona+Grata&utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc2S042sTQ2Tkk2T7WvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAVt81cOwAAAA%3D%3D"
     },
     {
       "id": "8d2f9d7753eba1cb",
@@ -11366,6 +11738,25 @@
       "ticket_url": "https://www.ticketmaster.pe/event/dark-minimal-love-fest-2027-venta-general"
     },
     {
+      "id": "bf5c9cc457127612",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-02-07",
+      "end_date": null,
+      "name": "She Wants Revenge Live",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Concorde 2",
+      "address": "Concorde 2, Brighton, UK",
+      "city": "Brighton",
+      "country": "UK",
+      "official_url": "https://www.shewantsrevenge.com/",
+      "ticket_url": "https://myticket.co.uk/artists/she-wants-revenge"
+    },
+    {
       "id": "930580a9bbae5cec",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-02-07",
@@ -11419,6 +11810,23 @@
       "ticket_url": "https://www.ticketweb.com/event/dropkick-murphys-st-the-sound-tickets/14339974"
     },
     {
+      "id": "7cafd457a54bf213",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-02-07",
+      "end_date": null,
+      "name": "HAUNT ME with Midi Memory & Stare Away",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Star Theater",
+      "address": "13 NW Sixth Avenue, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/haunt-me-with-midi-memory-star-theater-tickets/15118763",
+      "ticket_url": "https://www.ticketweb.com/event/haunt-me-with-midi-memory-star-theater-tickets/15118763"
+    },
+    {
       "id": "7be057c1222530b1",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-02-07",
@@ -11445,24 +11853,6 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
-        "goth",
-        "post-punk"
-      ],
-      "venue": "Concorde 2",
-      "address": "Concorde 2, Brighton, United Kingdom",
-      "city": "Brighton",
-      "country": "United Kingdom",
-      "official_url": "https://www.shewantsrevenge.com/",
-      "ticket_url": "https://myticket.co.uk/artists/she-wants-revenge"
-    },
-    {
-      "id": "bf5c9cc457127612",
-      "added_at": "2026-12-15T03:31:50.243510+00:00",
-      "date": "2027-02-07",
-      "end_date": null,
-      "name": "She Wants Revenge Live",
-      "event_type": "spelning",
-      "genres": [
         "goth",
         "post-punk"
       ],
@@ -11599,6 +11989,25 @@
       "ticket_url": "https://www.ticketmaster.co.uk/morgana-glasgow-09-02-2027/event/360064DAD2D4C254"
     },
     {
+      "id": "7f7fbe4268220c78",
+      "added_at": "2026-12-15T03:31:50.243510+00:00",
+      "date": "2027-02-09",
+      "end_date": null,
+      "name": "She Wants Revenge Live",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Electric Ballroom",
+      "address": "Electric Ballroom, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.shewantsrevenge.com/",
+      "ticket_url": "https://myticket.co.uk/artists/she-wants-revenge"
+    },
+    {
       "id": "ce6de2c3057b048b",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-02-09",
@@ -11679,24 +12088,6 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
-        "goth",
-        "post-punk"
-      ],
-      "venue": "Electric Ballroom",
-      "address": "Electric Ballroom, London, United Kingdom",
-      "city": "London",
-      "country": "United Kingdom",
-      "official_url": "https://www.shewantsrevenge.com/",
-      "ticket_url": "https://myticket.co.uk/artists/she-wants-revenge"
-    },
-    {
-      "id": "7f7fbe4268220c78",
-      "added_at": "2026-12-15T03:31:50.243510+00:00",
-      "date": "2027-02-09",
-      "end_date": null,
-      "name": "She Wants Revenge Live",
-      "event_type": "spelning",
-      "genres": [
         "goth",
         "post-punk"
       ],
@@ -11870,6 +12261,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/joey-belladonnas-classic-rock-show-whisky-a-go-go-tickets/15073193",
       "ticket_url": "https://www.ticketweb.com/event/joey-belladonnas-classic-rock-show-whisky-a-go-go-tickets/15073193"
+    },
+    {
+      "id": "12fdd6373d7b88cb",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-02-10",
+      "end_date": null,
+      "name": "KOI POND | HALFWAY TO YESTERDAY | TJ SLOAN | THE HEADLESS",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Blind Pig",
+      "address": "208 South 1st St, Ann Arbor, USA",
+      "city": "Ann Arbor",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/koi-pond-halfway-to-blind-pig-tickets/15117773",
+      "ticket_url": "https://www.ticketweb.com/event/koi-pond-halfway-to-blind-pig-tickets/15117773"
     },
     {
       "id": "35c66e57a208615f",
@@ -13489,6 +13898,7 @@
       "name": "She Wants Revenge Live",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "goth",
         "post-punk"
       ],
@@ -14387,7 +14797,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-18",
       "end_date": "2027-02-19",
-      "name": "Angry Samoans, Radolescents (Original members of The Adolescents), Naked Aggression, Hunki-Dori, The Victor Charlies, Baylies Band",
+      "name": "Angry Samoans, Radolescents (Original members of The Adolescents), Naked Aggression, Hunky-Dori, The Victor Charlies, Baylies Band",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -17185,6 +17595,24 @@
       "ticket_url": "https://www.ticketweb.com/event/ventana-deadly-apples-the-fox-den-tickets/15010043"
     },
     {
+      "id": "3da5b85a8915e799",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-02-27",
+      "end_date": null,
+      "name": "Wakrat, World Wide Panic, Speak of the Devil, Neon Veil, Hip Hop Mecanix, DadCorps",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/wakrat-world-wide-panic-speak-whisky-a-go-go-tickets/14343304",
+      "ticket_url": "https://www.ticketweb.com/event/wakrat-world-wide-panic-speak-whisky-a-go-go-tickets/14343304"
+    },
+    {
       "id": "822e0522aa82dfb2",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-28",
@@ -18072,6 +18500,24 @@
       "ticket_url": "https://www.ticketweb.com/event/cold-cave-international-museum-international-museum-of-surgical-science-tickets/15111963"
     },
     {
+      "id": "69328141377f73d1",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-03-04",
+      "end_date": "2027-03-05",
+      "name": "HYSTERIA (Def Leppard Tribute)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/hysteria-def-leppard-tribute-whisky-a-go-go-tickets/14371074",
+      "ticket_url": "https://www.ticketweb.com/event/hysteria-def-leppard-tribute-whisky-a-go-go-tickets/14371074"
+    },
+    {
       "id": "44bf315368255861",
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-03-04",
@@ -18144,6 +18590,26 @@
       "ticket_url": "https://www.ticketmaster.ca/undercover-legends-of-rock-montreal-quebec-03-05-2027/event/310064D8D6F37782"
     },
     {
+      "id": "d422cac88ab3ba8b",
+      "added_at": "2026-12-13T09:43:37.416056+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "BLAZE FESTIVAL",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Musik Loppen",
+      "address": "Sydområdet 4B, 1. sal 1440 København K.",
+      "city": "København K",
+      "country": "Denmark",
+      "official_url": "https://loppen.dk/kalender/blaze-festival",
+      "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
+    },
+    {
       "id": "35ffac02305e2b04",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-05",
@@ -18199,25 +18665,6 @@
       "venue": "Musik Loppen",
       "address": "Sydområdet 4B, 1. sal 1440 København K., Copenhagen, Denmark",
       "city": "Copenhagen",
-      "country": "Denmark",
-      "official_url": "https://loppen.dk/kalender/blaze-festival",
-      "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
-    },
-    {
-      "id": "d422cac88ab3ba8b",
-      "added_at": "2026-12-13T09:43:37.416056+00:00",
-      "date": "2027-03-05",
-      "end_date": null,
-      "name": "Blaze Festival",
-      "event_type": "festival",
-      "genres": [
-        "darkwave",
-        "post-punk",
-        "synth"
-      ],
-      "venue": "Musik Loppen",
-      "address": "Sydområdet 4B, 1. sal 1440 København K.",
-      "city": "København K",
       "country": "Denmark",
       "official_url": "https://loppen.dk/kalender/blaze-festival",
       "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
@@ -18531,6 +18978,24 @@
       "country": "USA",
       "official_url": "http://coldcave.net/",
       "ticket_url": "https://www.ticketweb.com/event/sold-out-cold-cave-international-museum-of-surgical-science-tickets/15090383"
+    },
+    {
+      "id": "b2ca64c4e9da8379",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "As I Lay Dying, Immortal Disfigurement",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/as-i-lay-dying-immortal-whisky-a-go-go-tickets/14312464",
+      "ticket_url": "https://www.ticketweb.com/event/as-i-lay-dying-immortal-whisky-a-go-go-tickets/14312464"
     },
     {
       "id": "02f4832c830942ab",
@@ -19007,6 +19472,24 @@
       "country": "UK",
       "official_url": "http://therasmus.com/",
       "ticket_url": "https://www.universe.com/events/the-rasmus-tickets-YK24QT?ref=ticketmaster"
+    },
+    {
+      "id": "2bf6e6cf13e05101",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "BOHEMIAN QUEEN, Fast Times, Paulie Z",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/bohemian-queen-fast-times-paulie-whisky-a-go-go-tickets/15095713",
+      "ticket_url": "https://www.ticketweb.com/event/bohemian-queen-fast-times-paulie-whisky-a-go-go-tickets/15095713"
     },
     {
       "id": "8eccb04ea95849e6",
@@ -25149,13 +25632,15 @@
       "name": "Samhain Festival",
       "event_type": "festival",
       "genres": [
+        "darkwave",
+        "goth",
         "industrial",
         "synth"
       ],
-      "venue": "Samhain Festival Venue",
+      "venue": "Antwerp Venue",
       "address": "Antwerp, Belgium",
       "city": "Antwerp",
-      "country": "Belgium",
+      "country": "BE",
       "official_url": "https://perturbator.com/",
       "ticket_url": "https://go-out.co/event/1770637917505?ref=2g92121999"
     },
@@ -25415,6 +25900,24 @@
       "country": "USA",
       "official_url": "https://www.instagram.com/vincentlimamusic/",
       "ticket_url": "https://www.ticketweb.com/event/vincent-lima-blind-pig-tickets/14382794"
+    },
+    {
+      "id": "49556996465b5765",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-04-04",
+      "end_date": null,
+      "name": "Vincent Lima, mor",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Blind Pig",
+      "address": "208 South 1st St, Ann Arbor, USA",
+      "city": "Ann Arbor",
+      "country": "USA",
+      "official_url": "https://www.instagram.com/vincentlimamusic/",
+      "ticket_url": "https://www.ticketweb.com/event/vincent-lima-mor-blind-pig-tickets/14382794"
     },
     {
       "id": "b697f5649567d21a",
@@ -26222,6 +26725,24 @@
       "ticket_url": "https://www.ticketweb.com/event/magenta-wave-blind-pig-tickets/14454944"
     },
     {
+      "id": "8071ddf205a6a14a",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-04-10",
+      "end_date": null,
+      "name": "Magenta Wave, Junkyard Cat",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Blind Pig",
+      "address": "208 South 1st St, Ann Arbor, USA",
+      "city": "Ann Arbor",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/magenta-wave-junkyard-cat-blind-pig-tickets/14454944",
+      "ticket_url": "https://www.ticketweb.com/event/magenta-wave-junkyard-cat-blind-pig-tickets/14454944"
+    },
+    {
       "id": "de27548c49df2075",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-10",
@@ -26843,6 +27364,24 @@
       "ticket_url": "https://www.universe.com/events/eastside-present-the-undercover-hippy-tickets-J86RK7?ref=ticketmaster"
     },
     {
+      "id": "1ca87ba42a4a6172",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-04-15",
+      "end_date": null,
+      "name": "A Flock Of Seagulls - Men Without Hats - Jay Aston's Gene Loves Jezebe",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Penn's Peak",
+      "address": "325 Maury Road, Jim Thorpe, USA",
+      "city": "Jim Thorpe",
+      "country": "USA",
+      "official_url": "https://www.aflockofseagulls.org",
+      "ticket_url": "https://www.ticketmaster.com/a-flock-of-seagulls-men-without-jim-thorpe-pennsylvania-04-15-2027/event/0200658EE117B1C9"
+    },
+    {
       "id": "61033855ab637854",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-04-15",
@@ -27454,12 +27993,13 @@
       "event_type": "festival",
       "genres": [
         "darkwave",
+        "ebm",
         "goth",
         "industrial",
         "synth"
       ],
       "venue": "Dark Malta Festival",
-      "address": "Malta",
+      "address": "Dark Malta Festival, Malta, Malta",
       "city": "Malta",
       "country": "Malta",
       "official_url": "https://www.instrictconfidence.com/",
@@ -28798,6 +29338,27 @@
       "ticket_url": "https://www.universe.com/events/china-crisis-leicester-the-international-tickets-PKWCV5?ref=ticketmaster"
     },
     {
+      "id": "537499fb2a127fb5",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest",
+      "event_type": "festival",
+      "genres": [
+        "dark alternative",
+        "darkwave",
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd, Parsippany, US",
+      "city": "Parsippany",
+      "country": "US",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
+    },
+    {
       "id": "05b30869486526b3",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-04-30",
@@ -28814,27 +29375,6 @@
       "country": "USA",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-silver-spring-maryland-04-30-2027/event/1500657BE9C2C49E"
-    },
-    {
-      "id": "537499fb2a127fb5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-30",
-      "end_date": "2027-05-02",
-      "name": "Dark Force Fest",
-      "event_type": "festival",
-      "genres": [
-        "dark alternative",
-        "darkwave",
-        "goth",
-        "industrial",
-        "metal"
-      ],
-      "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, USA",
-      "city": "Parsippany",
-      "country": "USA",
-      "official_url": "https://darkforcefest.com/",
-      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
     },
     {
       "id": "79e862c8af1fa89b",
@@ -29742,6 +30282,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-birmingham-08-05-2027/event/2300652293155BA2"
     },
     {
+      "id": "2058b6f4e2718ff0",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-05-08",
+      "end_date": null,
+      "name": "Interpol",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The 5th Avenue Theatre",
+      "address": "1308 5th Ave, Seattle, USA",
+      "city": "Seattle",
+      "country": "USA",
+      "official_url": "http://interpolnyc.com/",
+      "ticket_url": "https://www.ticketmaster.com/interpol-seattle-washington-05-08-2027/event/0F00658A32367A08"
+    },
+    {
       "id": "b7deb25b4bdff879",
       "date": "2027-05-08",
       "end_date": null,
@@ -29884,6 +30442,24 @@
       "country": "USA",
       "official_url": "http://twodoorcinemaclub.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7P8o"
+    },
+    {
+      "id": "4f4c0b2048386691",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-05-10",
+      "end_date": null,
+      "name": "Interpol - North America Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Orpheum Theatre",
+      "address": "601 Smithe Street, Vancouver, Canada",
+      "city": "Vancouver",
+      "country": "Canada",
+      "official_url": "http://interpolnyc.com/",
+      "ticket_url": "https://www.ticketmaster.ca/interpol-north-america-tour-2027-vancouver-british-columbia-05-10-2027/event/11006589882545BA"
     },
     {
       "id": "db3c8a35211f29ff",
@@ -30048,6 +30624,24 @@
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-mckees-rocks-pennsylvania-05-12-2027/event/16006582F226CB17"
     },
     {
+      "id": "ebe4fc7ce94bd483",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-05-12",
+      "end_date": null,
+      "name": "Interpol",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Grand Sierra Resort and Casino",
+      "address": "2500 East Second Street, Reno, USA",
+      "city": "Reno",
+      "country": "USA",
+      "official_url": "http://interpolnyc.com/",
+      "ticket_url": "https://www.ticketmaster.com/interpol-reno-nevada-05-12-2027/event/170065899458B20D"
+    },
+    {
       "id": "3c75a5fd68a13748",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-05-13",
@@ -30173,8 +30767,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Agra-Messegelände",
-      "address": "Bornaische Str. 210, Leipzig, Germany",
+      "venue": "Leipzig",
+      "address": "Leipzig, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://post-punk.com/montreals-the-city-gates-disappear-into-the-night-in-video-for-johatsu-new-album-uchronie-announced/",
@@ -32687,6 +33281,23 @@
       "ticket_url": "https://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-vip-saturday-tickets/1020850127"
     },
     {
+      "id": "b0ac7161728b4cf7",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-06-19",
+      "end_date": null,
+      "name": "Hellfest",
+      "event_type": "festival",
+      "genres": [
+        "metal"
+      ],
+      "venue": "Hellfest Grounds",
+      "address": "Clisson, France",
+      "city": "Clisson",
+      "country": "FR",
+      "official_url": "https://perturbator.com/",
+      "ticket_url": null
+    },
+    {
       "id": "47f99d39415abc08",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-06-19",
@@ -33277,6 +33888,23 @@
       "ticket_url": null
     },
     {
+      "id": "677e4a628114435e",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-07-01",
+      "end_date": "2027-07-03",
+      "name": "Vida Festival",
+      "event_type": "festival",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Estrella Damn Stage",
+      "address": "Estrella Damn Stage, Barcelona, Spain",
+      "city": "Barcelona",
+      "country": "Spain",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": null
+    },
+    {
       "id": "3322d0eb27cf73bb",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-07-01",
@@ -33460,6 +34088,24 @@
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://www.petshopboys.co.uk/tour",
+      "ticket_url": null
+    },
+    {
+      "id": "61a3de88e2e35138",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-07-07",
+      "end_date": null,
+      "name": "Madcool Festival",
+      "event_type": "festival",
+      "genres": [
+        "alternative",
+        "rock"
+      ],
+      "venue": "Madrid Venue",
+      "address": "Madrid, Spain",
+      "city": "Madrid",
+      "country": "ES",
+      "official_url": "https://perturbator.com/",
       "ticket_url": null
     },
     {
@@ -34047,6 +34693,23 @@
       "ticket_url": null
     },
     {
+      "id": "20909a5fbb393828",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-08-06",
+      "end_date": null,
+      "name": "Helsinki Metal Festival",
+      "event_type": "festival",
+      "genres": [
+        "metal"
+      ],
+      "venue": "Helsinki Venue",
+      "address": "Helsinki, Finland",
+      "city": "Helsinki",
+      "country": "FI",
+      "official_url": "https://perturbator.com/",
+      "ticket_url": null
+    },
+    {
       "id": "17a723308d5695b1",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-08-06",
@@ -34429,7 +35092,7 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, Manchester, UK",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
@@ -35001,6 +35664,42 @@
       "country": "UK",
       "official_url": "https://www.abcmartinfry.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/abc-bath-06-10-2027/event/37006583B96C7C0E"
+    },
+    {
+      "id": "b15a37da4be29faf",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-10-06",
+      "end_date": null,
+      "name": "Deacon Blue - Raintown 40th Anniversary Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The O2 Belfast",
+      "address": "2 Queens Quay, Belfast, UK",
+      "city": "Belfast",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.ie/deacon-blue-raintown-40th-anniversary-tour-belfast-06-10-2027/event/3800651AAA401A43",
+      "ticket_url": "https://www.ticketmaster.ie/deacon-blue-raintown-40th-anniversary-tour-belfast-06-10-2027/event/3800651AAA401A43"
+    },
+    {
+      "id": "3bad31c53486a354",
+      "added_at": "2026-12-16T02:54:50.820388+00:00",
+      "date": "2027-10-06",
+      "end_date": null,
+      "name": "Heiniken Lounge - Deacon Blue",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The O2 Belfast",
+      "address": "2 Queens Quay, Belfast, UK",
+      "city": "Belfast",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.ie/heiniken-lounge-deacon-blue-belfast-06-10-2027/event/3800655EC94C2F14",
+      "ticket_url": "https://www.ticketmaster.ie/heiniken-lounge-deacon-blue-belfast-06-10-2027/event/3800655EC94C2F14"
     },
     {
       "id": "5989dd5762c2ba95",
