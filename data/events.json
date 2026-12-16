@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:54:55.057436+00:00",
+  "updated_at": "2026-12-16T17:54:50.459630+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -518,6 +518,23 @@
       "date": "2026-12-17",
       "end_date": null,
       "name": "Indieground",
+      "event_type": "klubb",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Monarch Bar",
+      "address": "Monarch Bar, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-17-indieground/",
+      "ticket_url": null
+    },
+    {
+      "id": "251f5f6add914f43",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2026-12-17",
+      "end_date": null,
+      "name": "Indieground 180-Minuten-Party",
       "event_type": "klubb",
       "genres": [
         "post-punk"
@@ -1361,6 +1378,24 @@
       "ticket_url": "https://www.ticketweb.com/event/christmas-chaos-2026-hamshackle-heat-blind-pig-tickets/14375044"
     },
     {
+      "id": "f2dae17add0475f0",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "DIVORCED DAD ROCK NIGHT Holiday Edition",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Strummer's",
+      "address": "833 E Fern Ave, Fresno, USA",
+      "city": "Fresno",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/divorced-dad-rock-night-holiday-strummers-tickets/14449704",
+      "ticket_url": "https://www.ticketweb.com/event/divorced-dad-rock-night-holiday-strummers-tickets/14449704"
+    },
+    {
       "id": "46c6797e4765956b",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-18",
@@ -1376,6 +1411,24 @@
       "country": "USA",
       "official_url": "https://dasbunker.org/",
       "ticket_url": "https://wl.eventim.us/event/das-bunker-history-of-industrial/708092?afflky=dasbunker"
+    },
+    {
+      "id": "4c8a2d20a3921ce4",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "Decay / Outpost / Reptiallian / Usvara",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The East Room",
+      "address": "2412 Gallatin Ave, Nashville, USA",
+      "city": "Nashville",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/decay-outpost-reptiallian-the-east-room-tickets/14410784",
+      "ticket_url": "https://www.ticketweb.com/event/decay-outpost-reptiallian-the-east-room-tickets/14410784"
     },
     {
       "id": "c0406abd68d49e6f",
@@ -2398,6 +2451,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/disintegration-a-goth-dark-thunderbird-lounge-tickets/14876443?REFERRAL_ID=tmfeed",
       "ticket_url": "https://www.ticketweb.com/event/disintegration-a-goth-dark-thunderbird-lounge-tickets/14876443?REFERRAL_ID=tmfeed"
+    },
+    {
+      "id": "a663a20c0fc1e669",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "Divorced Dad Rock Night",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Ritz",
+      "address": "400 S 1st St, San Jose, USA",
+      "city": "San Jose",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/divorced-dad-rock-night-the-ritz-tickets/14454464",
+      "ticket_url": "https://www.ticketweb.com/event/divorced-dad-rock-night-the-ritz-tickets/14454464"
     },
     {
       "id": "3a7c5cef710df68d",
@@ -3490,6 +3561,24 @@
       "ticket_url": null
     },
     {
+      "id": "8ae5f941cc60cea6",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "Michael White & the White - Tribute To Led Zeppelin, Dad Sabbath, Reishi Maylen",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Rockpile Rock Bar",
+      "address": "5555A Dundas St. West, Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/michael-white-the-white-rockpile-rock-bar-tickets/14436994",
+      "ticket_url": "https://www.ticketweb.ca/event/michael-white-the-white-rockpile-rock-bar-tickets/14436994"
+    },
+    {
       "id": "2f40532c3155a4cd",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2026-12-26",
@@ -3564,6 +3653,24 @@
       "country": "Germany",
       "official_url": "http://www.strasse-e.de/",
       "ticket_url": null
+    },
+    {
+      "id": "435359c1eb2140ad",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "DIVORCED DAD ROCK NIGHT Holiday Edition",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Temblor Brewing Company",
+      "address": "3200 Buck Owens Blvd., Bakersfield, USA",
+      "city": "Bakersfield",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/divorced-dad-rock-night-holiday-temblor-brewing-company-tickets/14453644",
+      "ticket_url": "https://www.ticketweb.com/event/divorced-dad-rock-night-holiday-temblor-brewing-company-tickets/14453644"
     },
     {
       "id": "af07ae674b08efab",
@@ -4808,6 +4915,24 @@
       "ticket_url": "https://www.ticketweb.com/event/blind-pig-comedy-blind-pig-tickets/15110973"
     },
     {
+      "id": "759657f4c5a91ec4",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-01-06",
+      "end_date": null,
+      "name": "Met After Dark + Bite the Bullet +  Dead Dama + Conclave",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "King Tuts Wah Wah Hut",
+      "address": "272a ST Vincent Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.instagram.com/metafterdarkband/",
+      "ticket_url": "https://www.universe.com/events/met-after-dark-bite-the-bullet-dead-dama-conclave-tickets-TZ92CX?ref=ticketmaster"
+    },
+    {
       "id": "97b92667dfde8b51",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-01-06",
@@ -5007,6 +5132,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/fuzz-for-food-a-benefit-blind-pig-tickets/15101373",
       "ticket_url": "https://www.ticketweb.com/event/fuzz-for-food-a-benefit-blind-pig-tickets/15101373"
+    },
+    {
+      "id": "51675c46d29e0537",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-01-08",
+      "end_date": null,
+      "name": "Hunger Games – Capitol Afterdark",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Bourbon Theatre",
+      "address": "1415 O Street, Lincoln, USA",
+      "city": "Lincoln",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/hunger-games-capitol-afterdark-bourbon-theatre-tickets/14435524",
+      "ticket_url": "https://www.ticketweb.com/event/hunger-games-capitol-afterdark-bourbon-theatre-tickets/14435524"
     },
     {
       "id": "74b14ab7a114df9d",
@@ -5378,6 +5521,24 @@
       "ticket_url": "https://www.ticketweb.com/event/catherine-elicson-perfect-100-fashn-night-club-101-tickets/15097443"
     },
     {
+      "id": "19361228e677dc2a",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-01-09",
+      "end_date": null,
+      "name": "Divorced Dad Rock - The Soundtrack of Separation",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Winchester",
+      "address": "12112 Madison Ave, Lakewood, USA",
+      "city": "Lakewood",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/divorced-dad-rock-the-winchester-tickets/14404134",
+      "ticket_url": "https://www.ticketweb.com/event/divorced-dad-rock-the-winchester-tickets/14404134"
+    },
+    {
       "id": "1f6dce006ee16aae",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-01-09",
@@ -5411,6 +5572,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/goth-night-tsdmaac-tickets/15059893",
       "ticket_url": "https://www.ticketweb.com/event/goth-night-tsdmaac-tickets/15059893"
+    },
+    {
+      "id": "63049950c9850656",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-01-09",
+      "end_date": null,
+      "name": "HUNGER GAMES RAVE: The Capitol After Dark | 18+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Masquerade - Heaven",
+      "address": "Kenny's Alley @ Underground Atlanta, Atlanta, USA",
+      "city": "Atlanta",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/hunger-games-rave-the-capitol-after-atlanta-georgia-01-09-2027/event/0E006569D6834716",
+      "ticket_url": "https://www.ticketmaster.com/hunger-games-rave-the-capitol-after-atlanta-georgia-01-09-2027/event/0E006569D6834716"
     },
     {
       "id": "5f8ecdb70c765360",
@@ -6763,6 +6942,24 @@
       "ticket_url": "https://www.ticketmaster.ie/holly-humberstone-belfast-19-01-2027/event/38006514A1B54001"
     },
     {
+      "id": "9e32ff71635d4c4c",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-01-19",
+      "end_date": null,
+      "name": "Lucia & the Best Boys",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Band On The Wall.",
+      "address": "25 Swan Street, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://frightyearsband.com/",
+      "ticket_url": "https://www.universe.com/events/lucia-the-best-boys-tickets-5RCY0Z?ref=ticketmaster"
+    },
+    {
       "id": "cef940d5918e6bf3",
       "added_at": "2026-12-12T11:54:22.740392+00:00",
       "date": "2027-01-19",
@@ -6904,6 +7101,24 @@
       "country": "Turkey",
       "official_url": "https://www.biletix.com/performance/64T06/001/TURKIYE/tr",
       "ticket_url": "https://www.biletix.com/performance/64T06/001/TURKIYE/tr"
+    },
+    {
+      "id": "9d8bef8bcd4cfb13",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-01-20",
+      "end_date": null,
+      "name": "Lucia & the Best Boys",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Islington Assembly Hall",
+      "address": "Upper Street, Islington, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://frightyearsband.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/lucia-the-best-boys-london-20-01-2027/event/1F0063740C6BB438"
     },
     {
       "id": "d47b9ee963f6ba84",
@@ -7195,6 +7410,24 @@
       "ticket_url": null
     },
     {
+      "id": "f0cdb53e860d85d3",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Knocked Loose Australian tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Fortitude Music Hall",
+      "address": "312-318 Brunswick Street, Brisbane, Australia",
+      "city": "Brisbane",
+      "country": "Australia",
+      "official_url": "http://www.knockedloosehc.com/",
+      "ticket_url": "https://www.ticketmaster.com.au/knocked-loose-australian-tour-2027-brisbane-22-01-2027/event/1300652EA9172A66"
+    },
+    {
       "id": "35247f19857b0474",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-01-22",
@@ -7211,6 +7444,24 @@
       "country": "Australia",
       "official_url": "https://www.pilofficial.com/",
       "ticket_url": "https://www.ticketmaster.com.au/public-image-ltd-brisbane-22-01-2027/event/130064A4A1522EBE"
+    },
+    {
+      "id": "c7c246d3a9b9aaa2",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Nadja w/ The Nausea & Old Mound - Winterruption YEG 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Starlite Room - Temple",
+      "address": "10030 – 102 Street, Edmonton, Canada",
+      "city": "Edmonton",
+      "country": "Canada",
+      "official_url": "https://www.ticketweb.ca/event/nadja-w-the-nausea-the-starlite-room-tickets/14372034",
+      "ticket_url": "https://www.ticketweb.ca/event/nadja-w-the-nausea-the-starlite-room-tickets/14372034"
     },
     {
       "id": "f2eb7e4a84d882cb",
@@ -7731,8 +7982,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "The Starlite Room - Temple",
-      "address": "The Starlite Room - Temple, Edmonton, Canada",
+      "venue": "The Starlite Room",
+      "address": "10030 102 St NW, Edmonton, AB T5J 0V6, Canada",
       "city": "Edmonton",
       "country": "Canada",
       "official_url": "https://www.starliteroom.ca/",
@@ -8045,6 +8296,24 @@
       "country": "USA",
       "official_url": "http://blackflagofficial.com/",
       "ticket_url": "https://www.ticketweb.com/event/black-flag-whisky-a-go-go-tickets/14264894"
+    },
+    {
+      "id": "c18f79c937b66550",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "Breakdowns After Dark: CROOKED SOULS, THE FRST, HOLLOW WAKE, BEAST",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Hop Springs",
+      "address": "6790 John Bragg Highway, Murfreesboro, USA",
+      "city": "Murfreesboro",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/breakdowns-after-dark-crooked-souls-hop-springs-tickets/15105283",
+      "ticket_url": "https://www.ticketweb.com/event/breakdowns-after-dark-crooked-souls-hop-springs-tickets/15105283"
     },
     {
       "id": "d5526cfca6c816ee",
@@ -8726,6 +8995,24 @@
       "ticket_url": null
     },
     {
+      "id": "8e59487da1cd6de9",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-01-27",
+      "end_date": null,
+      "name": "Carpenter Brut",
+      "event_type": "spelning",
+      "genres": [
+        "darksynth",
+        "industrial"
+      ],
+      "venue": "The Princess Theatre",
+      "address": "8 Annerley Rd, Woolloongabba QLD 4102",
+      "city": "Brisbane",
+      "country": "Australia",
+      "official_url": "https://theprincesstheatre.com.au/events/carpenter-brut",
+      "ticket_url": null
+    },
+    {
       "id": "02ccf2224e7f0461",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-27",
@@ -9303,8 +9590,8 @@
       "address": "Söderport, Kalmar, Sweden",
       "city": "Kalmar",
       "country": "Sweden",
-      "official_url": "https://www.soderportkalmar.se",
-      "ticket_url": "https://www.nortic.se/ticket/event/86761"
+      "official_url": "https://www.soderportkalmar.se/events",
+      "ticket_url": "https://www.nortic.se/ticket/show/365167"
     },
     {
       "id": "4b9c2914b6a386da",
@@ -9360,6 +9647,24 @@
       "country": "UK",
       "official_url": "http://instagram.com/wolfgang_fluer/",
       "ticket_url": "https://www.universe.com/events/wolfgang-flur-tickets-F06BTL?ref=ticketmaster"
+    },
+    {
+      "id": "9701b62b0fe1af7d",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "Baby Jane — Winter Forever Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Brick and Mortar Music Hall",
+      "address": "1710 Mission Street, San Francisco, USA",
+      "city": "San Francisco",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/baby-jane-winter-forever-brick-and-mortar-music-hall-tickets/14433424",
+      "ticket_url": "https://www.ticketweb.com/event/baby-jane-winter-forever-brick-and-mortar-music-hall-tickets/14433424"
     },
     {
       "id": "8f6b92501438e095",
@@ -9902,6 +10207,24 @@
       "ticket_url": "https://www.universe.com/events/wolfgang-flur-tickets-JVC41R?ref=ticketmaster"
     },
     {
+      "id": "080c40198b80451e",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Baby Jane's Winter Forever Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Bronze Peacock at House of Blues Houston",
+      "address": "1204 Caroline Street, Houston, USA",
+      "city": "Houston",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/baby-janes-winter-forever-tour-houston-texas-01-30-2027/event/3A00655CA4D37D49",
+      "ticket_url": "https://www.ticketmaster.com/baby-janes-winter-forever-tour-houston-texas-01-30-2027/event/3A00655CA4D37D49"
+    },
+    {
       "id": "a3f9f2788ac976d9",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-01-30",
@@ -10203,10 +10526,10 @@
         "synthpop"
       ],
       "venue": "Palladium",
-      "address": "Palladium, Warsaw, Poland",
+      "address": "ul. Złota 9, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
+      "official_url": "http://www.shewantsrevenge.com/",
       "ticket_url": "https://www.ticketmaster.pl/event/she-wants-revenge-tickets/1932724383?language=en-us"
     },
     {
@@ -11233,6 +11556,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea0M"
     },
     {
+      "id": "3ffeba63114347a3",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-05",
+      "end_date": null,
+      "name": "Lumasi & Chmura - Ages 16+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Mission Ballroom",
+      "address": "4242 Wynkoop St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeA7p",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeA7p"
+    },
+    {
       "id": "ed864e643e131302",
       "added_at": "2026-12-14T01:46:24.173772+00:00",
       "date": "2027-02-05",
@@ -11551,6 +11892,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/bonobo-distance-in-static-live-brighton-06-02-2027/event/3E006521F0426993"
     },
     {
+      "id": "2373c641f81de005",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "Fright Years - Traverse Theatre",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Traverse Theatre",
+      "address": "10 Cambridge St, Edinburgh, UK",
+      "city": "Edinburgh",
+      "country": "UK",
+      "official_url": "https://frightyearsband.com/",
+      "ticket_url": "https://www.universe.com/events/fright-years-traverse-theatre-tickets-XZTBH8?ref=ticketmaster"
+    },
+    {
       "id": "08e57ec9276314f4",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-02-06",
@@ -11603,6 +11962,24 @@
       "country": "UK",
       "official_url": "https://www.depechemodetribute.co.uk/",
       "ticket_url": "https://www.universe.com/events/the-devout-uk-depeche-mode-tribute-tickets-PRD3LG?ref=ticketmaster"
+    },
+    {
+      "id": "a1f7313593246067",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "AFTER DARK Featuring Angie Pontani & Brian Newman",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Birchmere",
+      "address": "3701 Mt. Vernon Ave, Alexandria, USA",
+      "city": "Alexandria",
+      "country": "USA",
+      "official_url": "https://www.briannewman.com/",
+      "ticket_url": "https://www.ticketmaster.com/after-dark-featuring-angie-pontani-brian-alexandria-virginia-02-06-2027/event/1500655ABF317644"
     },
     {
       "id": "24971cd2bbbf8946",
@@ -12767,6 +13144,24 @@
       "ticket_url": "https://www.ticketweb.com/event/toque-whisky-a-go-go-tickets/14386504"
     },
     {
+      "id": "13f7bce9081f4ba5",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Battlesnake | The 'Bogpocalypse and The Annihilation of Lucifer' Album Tour w/ Dad Fight & special guests",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "La La La's",
+      "address": "3 Globe Lane, Wollongong, Australia",
+      "city": "Wollongong",
+      "country": "Australia",
+      "official_url": "https://www.moshtix.com.au/v2/event/battlesnake-the-bogpocalypse-and-the-annihilation-of-lucifer-album-tour-w-dad-fight-special-guests/200802",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/battlesnake-the-bogpocalypse-and-the-annihilation-of-lucifer-album-tour-w-dad-fight-special-guests/200802"
+    },
+    {
       "id": "b81a586ed1a60f00",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
@@ -13253,6 +13648,24 @@
       "ticket_url": "https://www.universe.com/events/suicide-commando-tickets-8CWFP3?ref=ticketmaster"
     },
     {
+      "id": "62dc482827f5d1c1",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "2027 Coors Light Birds Nest Friday",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Coors Light Birds Nest at TPC Scottsdale",
+      "address": "8199 East Bell Road, Scottsdale, USA",
+      "city": "Scottsdale",
+      "country": "USA",
+      "official_url": "http://snoopdogg.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvx0O"
+    },
+    {
       "id": "2b34ea22d8168e25",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-02-12",
@@ -13286,6 +13699,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/crimewave-a-post-punk-the-pyramid-scheme-tickets/14403384",
       "ticket_url": "https://www.ticketweb.com/event/crimewave-a-post-punk-the-pyramid-scheme-tickets/14403384"
+    },
+    {
+      "id": "6d20a966db8fbb3b",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Emo After Dark",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "House of Blues Anaheim",
+      "address": "400 W Disney Way, #337, Anaheim, USA",
+      "city": "Anaheim",
+      "country": "USA",
+      "official_url": "http://www.aarongillespie.com/",
+      "ticket_url": "https://www.ticketmaster.com/emo-after-dark-anaheim-california-02-12-2027/event/09006554847351D9"
     },
     {
       "id": "3def19776c30afc0",
@@ -15077,6 +15508,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAoO7"
     },
     {
+      "id": "3dd2d513713709bc",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Hockey Dad - 10 Years of Boronia",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Triffid",
+      "address": "7-9 Stratton Street, Newstead, Australia",
+      "city": "Newstead",
+      "country": "Australia",
+      "official_url": "https://www.hockeydadband.com/",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/hockey-dad-10-years-of-boronia/202613"
+    },
+    {
       "id": "571b10fcf880e3c4",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-02-19",
@@ -15365,6 +15814,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/katzeye-the-tribute-experience-bath-19-02-2027/event/370064F604DF7602"
     },
     {
+      "id": "83823fb0f71adf2e",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Pain Of Truth",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "XOYO Birmingham",
+      "address": "29 Lower Trinity Street, Birmingham, UK",
+      "city": "Birmingham",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/pain-of-truth-tickets-7K91XT?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/pain-of-truth-tickets-7K91XT?ref=ticketmaster"
+    },
+    {
       "id": "3a1be507c037cf14",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-19",
@@ -15417,6 +15884,24 @@
       "country": "USA",
       "official_url": "http://breakingbenjamin.com/",
       "ticket_url": "https://www.ticketmaster.com/breaking-benjamin-fort-wayne-indiana-02-19-2027/event/05006556E7550FB8"
+    },
+    {
+      "id": "4f73647285fb7b62",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Dad Rock Night @ Rialto Theatre",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Rialto Theatre-Tucson",
+      "address": "318 Congress St, Tucson, USA",
+      "city": "Tucson",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/CouncilHIll/",
+      "ticket_url": "https://www.ticketmaster.com/dad-rock-night-rialto-theatre-tucson-arizona-02-19-2027/event/190064DDA06D571D"
     },
     {
       "id": "8a9839f1095fcc82",
@@ -15561,6 +16046,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/steve-conte-nyc-keith-roth-dingbatz-tickets/15104853?REFERRAL_ID=tmfeed",
       "ticket_url": "https://www.ticketweb.com/event/steve-conte-nyc-keith-roth-dingbatz-tickets/15104853?REFERRAL_ID=tmfeed"
+    },
+    {
+      "id": "f7f216139e62c392",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "HOCKEY DAD - 10 YEARS OF BORONIA",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Factory Theatre",
+      "address": "105 Victoria Road, Marrickville, Australia",
+      "city": "Marrickville",
+      "country": "Australia",
+      "official_url": "https://www.hockeydadband.com/",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/hockey-dad-10-years-of-boronia/202679"
     },
     {
       "id": "7d9822d8a4c72da3",
@@ -15824,6 +16327,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/obskur-presents-the-system-glasgow-glasgow-20-02-2027/event/3600655DE19FAB0A"
     },
     {
+      "id": "32128d8a7c8f4cc6",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "Pain of Truth",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "EartH",
+      "address": "11-17 Stoke Newington Road, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.instagram.com/impunityhc/",
+      "ticket_url": "https://www.ticketmaster.co.uk/pain-of-truth-london-20-02-2027/event/3500652BB9FE4AA2"
+    },
+    {
       "id": "016ac107bc4e98b0",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-20",
@@ -16076,6 +16597,24 @@
       "ticket_url": "https://www.ticketweb.com/event/the-strawberry-alarm-clock-plastic-whisky-a-go-go-tickets/14286804"
     },
     {
+      "id": "aa574a0c74a79853",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-21",
+      "end_date": null,
+      "name": "Hockey Dad - 10 Years of Boronia w/ DYGL + Trophy Wyfe",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Waves",
+      "address": "170 Pioneer Rd, Towradgi, Australia",
+      "city": "Towradgi",
+      "country": "Australia",
+      "official_url": "https://www.hockeydadband.com/",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/hockey-dad-10-years-of-boronia-w-dygl-trophy-wyfe/202530"
+    },
+    {
       "id": "fdf1a6d6a1e29332",
       "added_at": "2026-12-13T22:47:37.626931+00:00",
       "date": "2027-02-21",
@@ -16289,6 +16828,24 @@
       "ticket_url": "https://www.ticketmaster.com/public-image-ltd-this-is-not-san-antonio-texas-02-21-2027/event/3A00646ABCBEB0D7"
     },
     {
+      "id": "946b3b52b01e6cc4",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-22",
+      "end_date": null,
+      "name": "BRIGHTER DEATH NOW, TREPANERINGSRITUALEN, ARCANA",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "SUBZERO",
+      "address": "Nádražní 3, Praha 5, Czech Republic",
+      "city": "Praha 5",
+      "country": "Czech Republic",
+      "official_url": "https://www.ticketmaster.cz/event/brighter-death-now-trepaneringsritualen-arcana-tickets/864230902?language=en-us",
+      "ticket_url": "https://www.ticketmaster.cz/event/brighter-death-now-trepaneringsritualen-arcana-tickets/864230902?language=en-us"
+    },
+    {
       "id": "64add514eba037f8",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-02-22",
@@ -16323,6 +16880,24 @@
       "country": "USA",
       "official_url": "http://breakingbenjamin.com/",
       "ticket_url": "https://www.ticketmaster.com/breaking-benjamin-peoria-illinois-02-22-2027/event/070065579F5E59C0"
+    },
+    {
+      "id": "495176dfa74362e9",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-02-23",
+      "end_date": null,
+      "name": "Brighter Death Now, Trepaneringsritualen, Arcana",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Vienna",
+      "address": "Landstraßer Hauptstraße 38, Vienna, Austria",
+      "city": "Vienna",
+      "country": "Austria",
+      "official_url": "https://www.ticketmaster.at/event/brighter-death-now-trepaneringsritualen-arcana-tickets/1077208213?language=en-us",
+      "ticket_url": "https://www.ticketmaster.at/event/brighter-death-now-trepaneringsritualen-arcana-tickets/1077208213?language=en-us"
     },
     {
       "id": "611345971f681fd4",
@@ -18181,6 +18756,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAkjw"
     },
     {
+      "id": "3274d242d566e38d",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-03-03",
+      "end_date": null,
+      "name": "Tim Hecker",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Hindley St Music Hall",
+      "address": "149 Hindley Street, Adelaide, Australia",
+      "city": "Adelaide",
+      "country": "Australia",
+      "official_url": "http://www.sunblind.net/",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/tim-hecker/200785"
+    },
+    {
       "id": "37e94609ae262106",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-03",
@@ -18818,6 +19411,7 @@
       "genres": [
         "coldwave",
         "darkwave",
+        "goth",
         "industrial",
         "post-punk",
         "synth"
@@ -19299,6 +19893,24 @@
       "country": "USA",
       "official_url": "http://www.neworder.com/tour",
       "ticket_url": "https://www.ticketmaster.com/event/3A006564CC3F9F9F"
+    },
+    {
+      "id": "106dc18f936ace3c",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Pain is Inevitable, Suffering is Optional Album Release Show",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Foundry",
+      "address": "4256 Pearl Road, Cleveland, USA",
+      "city": "Cleveland",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/pain-is-inevitable-suffering-is-the-foundry-tickets/15113453",
+      "ticket_url": "https://www.ticketweb.com/event/pain-is-inevitable-suffering-is-the-foundry-tickets/15113453"
     },
     {
       "id": "cb066aa9b14faf31",
@@ -20208,6 +20820,24 @@
       "ticket_url": "https://www.ticketmaster.de/event/bonobo-distance-in-static-live-tickets/146066004?language=en-us"
     },
     {
+      "id": "666a9bfabe0bc16c",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-03-09",
+      "end_date": "2027-03-10",
+      "name": "D-A-D (Denmark) The Very Best Of Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Tuning Fork, Spark Arena",
+      "address": "42 - 80 Mahuhu Crescent, Auckland, New Zealand",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "official_url": "http://www.d-a-d.com/",
+      "ticket_url": "https://www.moshtix.co.nz/v2/event/d-a-d-denmark-the-very-best-of-tour/199061"
+    },
+    {
       "id": "3004ff70daffd242",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-09",
@@ -20513,6 +21143,24 @@
       "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-atlanta-georgia-03-10-2027/event/0E006574329CBC2D"
     },
     {
+      "id": "3544cc6a90a742f7",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-03-10",
+      "end_date": null,
+      "name": "Gang of Four w/ Noun",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Sinclair Music Hall",
+      "address": "50 Church Street, Cambridge, USA",
+      "city": "Cambridge",
+      "country": "USA",
+      "official_url": "https://www.facebook.com/gangoffourofficial",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAK3A"
+    },
+    {
       "id": "946d0553419dfc98",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-10",
@@ -20691,6 +21339,24 @@
       "country": "Australia",
       "official_url": "https://www.abcmartinfry.com/",
       "ticket_url": "https://www.ticketmaster.com.au/abc-the-lexicon-of-love-tour-st-kilda-11-03-2027/event/130064F7A4674207"
+    },
+    {
+      "id": "e764c0858d8a09a4",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "D-A-D (Denmark) The Very Best Of Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Triffid",
+      "address": "7-9 Stratton Street, Newstead, Australia",
+      "city": "Newstead",
+      "country": "Australia",
+      "official_url": "http://www.d-a-d.com/",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/d-a-d-denmark-the-very-best-of-tour/199009"
     },
     {
       "id": "e170097e62c2052e",
@@ -21360,6 +22026,24 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
+      "id": "b8fd9b2cbf1c4092",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "Fright Years - Dundee Music Hall",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Music Hall, Dundee",
+      "address": "15 Ward Road, Dundee, UK",
+      "city": "Dundee",
+      "country": "UK",
+      "official_url": "https://frightyearsband.com/",
+      "ticket_url": "https://www.universe.com/events/fright-years-dundee-music-hall-tickets-K7DPY4?ref=ticketmaster"
+    },
+    {
       "id": "2066a11788ad7bb8",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-12",
@@ -21646,6 +22330,24 @@
       "country": "Australia",
       "official_url": "https://www.abcmartinfry.com/",
       "ticket_url": "https://www.ticketmaster.com.au/abc-the-lexicon-of-life-tour-brisbane-13-03-2027/event/130064F8C59F84DC"
+    },
+    {
+      "id": "7b420b99a02fe1cb",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-03-13",
+      "end_date": "2027-03-14",
+      "name": "D-A-D (DNK) - The Very Best Of Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Northcote Theatre",
+      "address": "216 High Street, Northcote, Australia",
+      "city": "Northcote",
+      "country": "Australia",
+      "official_url": "http://www.d-a-d.com/",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/d-a-d-dnk-the-very-best-of-tour/198932"
     },
     {
       "id": "2484dfc06304b689",
@@ -24887,6 +25589,24 @@
       "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-chicago-illinois-03-26-2027/event/04006579EE4C9FEC"
     },
     {
+      "id": "7d1080c25cb46be6",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-03-26",
+      "end_date": null,
+      "name": "Divorced Dad Rock Night",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Tally Ho Theater",
+      "address": "19 West Market St SW, Leesburg, USA",
+      "city": "Leesburg",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/divorced-dad-rock-night-tally-ho-theater-tickets/14449914",
+      "ticket_url": "https://www.ticketweb.com/event/divorced-dad-rock-night-tally-ho-theater-tickets/14449914"
+    },
+    {
       "id": "3507ebcd7a03ddf9",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-03-26",
@@ -26014,6 +26734,7 @@
       "event_type": "spelning",
       "genres": [
         "goth",
+        "new wave",
         "post-punk",
         "synthpop"
       ],
@@ -28473,6 +29194,24 @@
       "ticket_url": "https://inextremo-tickets.de/produkt/in-extremo-stuttgart-2027/"
     },
     {
+      "id": "e442a352698e085c",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-04-22",
+      "end_date": null,
+      "name": "Dad Harmony",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Union Chapel",
+      "address": "Compton Terrace, Off Upper ST, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/dad-harmony-london-22-04-2027/event/1F006588EFCF6775",
+      "ticket_url": "https://www.ticketmaster.co.uk/dad-harmony-london-22-04-2027/event/1F006588EFCF6775"
+    },
+    {
       "id": "6788ca35addc2b4e",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-22",
@@ -29011,6 +29750,24 @@
       "ticket_url": "https://www.universe.com/events/an-afternoon-of-goth-brighton-indie-for-the-over-30s-3pm-7pm-tickets-G3WJL2?ref=ticketmaster"
     },
     {
+      "id": "309f467ed69a8a25",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "Dad Harmony",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "RNCM Theatre",
+      "address": "Royal Northern College of Music, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://www.ticketmaster.co.uk/dad-harmony-manchester-24-04-2027/event/1F006584A2DC3FDF",
+      "ticket_url": "https://www.ticketmaster.co.uk/dad-harmony-manchester-24-04-2027/event/1F006584A2DC3FDF"
+    },
+    {
       "id": "17df4d79dacac58d",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-24",
@@ -29497,6 +30254,27 @@
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-silver-spring-maryland-04-30-2027/event/1500657BE9C2C49E"
     },
     {
+      "id": "537499fb2a127fb5",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest",
+      "event_type": "festival",
+      "genres": [
+        "dark alternative",
+        "darkwave",
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd, Parsippany, United States",
+      "city": "Parsippany",
+      "country": "USA",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
+    },
+    {
       "id": "79e862c8af1fa89b",
       "added_at": "2026-12-10T10:34:23.983798+00:00",
       "date": "2027-04-30",
@@ -29589,27 +30367,6 @@
       "ticket_url": "http://myticket.co.uk/artists/erasure"
     },
     {
-      "id": "537499fb2a127fb5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-30",
-      "end_date": "2027-05-02",
-      "name": "Dark Force Fest",
-      "event_type": "festival",
-      "genres": [
-        "dark alternative",
-        "darkwave",
-        "goth",
-        "industrial",
-        "metal"
-      ],
-      "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, United States",
-      "city": "Parsippany",
-      "country": "United States",
-      "official_url": "https://darkforcefest.com/",
-      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
-    },
-    {
       "id": "ec98121797178842",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-05-01",
@@ -29644,6 +30401,24 @@
       "country": "Ireland",
       "official_url": "https://www.ticketmaster.ie/erasured-the-ultimate-erasure-tribute-dublin-01-05-2027/event/180064E9DD9CA8DC",
       "ticket_url": "https://www.ticketmaster.ie/erasured-the-ultimate-erasure-tribute-dublin-01-05-2027/event/180064E9DD9CA8DC"
+    },
+    {
+      "id": "3cb8d6423dfcffae",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-05-01",
+      "end_date": null,
+      "name": "The Greenfields Festival 2027",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Ballykilcavan Brewery",
+      "address": "Kylebeg, Stradbally, Co. Laois, R32 Y0PK, Laois, Ireland",
+      "city": "Laois",
+      "country": "Ireland",
+      "official_url": "http://www.vengaboys.com/",
+      "ticket_url": "https://www.universe.com/events/the-greenfields-festival-2027-tickets-S5HZT3?ref=ticketmaster"
     },
     {
       "id": "ba68d4f0a692af6b",
@@ -29715,6 +30490,24 @@
       "country": "USA",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-boston-massachusetts-05-01-2027/event/01006579C0859DA9"
+    },
+    {
+      "id": "45efab7fdd0bff95",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-05-01",
+      "end_date": null,
+      "name": "Level Up - CELESTIAL CAVERNS - ages 18+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Caverns",
+      "address": "555 Charlie Roberts Road, Pelham, USA",
+      "city": "Pelham",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAP_b",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAP_b"
     },
     {
       "id": "f39afdaf9e634d59",
@@ -30169,6 +30962,24 @@
       "country": "USA",
       "official_url": "https://welcometorockville.com/",
       "ticket_url": "https://on.fgtix.com/trk/4zUoc"
+    },
+    {
+      "id": "45eea6ace98b5017",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-05-07",
+      "end_date": null,
+      "name": "Full Flower Moon Band 'After Dark' Australian Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Lion Arts Factory",
+      "address": "68 North Terrace, Adelaide, Australia",
+      "city": "Adelaide",
+      "country": "Australia",
+      "official_url": "https://www.moshtix.com.au/v2/event/full-flower-moon-band-after-dark-australian-tour/202780",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/full-flower-moon-band-after-dark-australian-tour/202780"
     },
     {
       "id": "26b0918d8e5805fa",
@@ -30837,6 +31648,24 @@
       "ticket_url": "https://www.ticketmaster.com/gurriers-washington-district-of-columbia-05-13-2027/event/15006557983F64AB"
     },
     {
+      "id": "8ceef18497d00024",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-05-13",
+      "end_date": null,
+      "name": "Sonic Temple Art + Music Festival",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Historic Crew Stadium",
+      "address": "One Black & Gold Boulevard, Columbus, USA",
+      "city": "Columbus",
+      "country": "USA",
+      "official_url": "http://www.blink182.com/",
+      "ticket_url": "https://on.fgtix.com/trk/cAUoc"
+    },
+    {
       "id": "1442e35bc8748653",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-05-13",
@@ -31095,6 +31924,24 @@
       "country": "USA",
       "official_url": "http://www.qotsa.com/",
       "ticket_url": "https://seatgeek.com/queens-of-the-stone-age-tickets/saint-paul-minnesota-grand-casino-arena-2027-05-14-6-30-pm/concert/18701766"
+    },
+    {
+      "id": "608afcd5ef83eb74",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-05-15",
+      "end_date": null,
+      "name": "Full Flower Moon Band - After Dark Australian Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Triffid",
+      "address": "7-9 Stratton Street, Newstead, Australia",
+      "city": "Newstead",
+      "country": "Australia",
+      "official_url": "https://www.moshtix.com.au/v2/event/full-flower-moon-band-after-dark-australian-tour/202966",
+      "ticket_url": "https://www.moshtix.com.au/v2/event/full-flower-moon-band-after-dark-australian-tour/202966"
     },
     {
       "id": "0d94c75fe262b4cb",
@@ -33493,6 +34340,24 @@
       "ticket_url": "https://www.universe.com/events/china-crisis-peterborough-the-met-lounge-tickets-2HQJK1?ref=ticketmaster"
     },
     {
+      "id": "489d7ba5218ee404",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-06-19",
+      "end_date": null,
+      "name": "Dad Rock Night (2000s Rock Tribute) presented by Council Hill",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Mulcahy's",
+      "address": "3232 Railroad Avenue, Wantagh, USA",
+      "city": "Wantagh",
+      "country": "USA",
+      "official_url": "https://www.ticketmaster.com/dad-rock-night-2000s-rock-tribute-wantagh-new-york-06-19-2027/event/00006501C7F38AB8",
+      "ticket_url": "https://www.ticketweb.com/event/dad-rock-night-2000s-rock-mulcahys-tickets/14196414"
+    },
+    {
       "id": "5599b75d5fdac6bf",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-06-20",
@@ -33779,6 +34644,24 @@
       "ticket_url": "https://www.ticketmaster.no/event/day-pass-saturday-tons-of-rock-2027-tickets/1057062414?language=en-us"
     },
     {
+      "id": "2732b2db20049734",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-06-26",
+      "end_date": null,
+      "name": "The 30+ Club Festival: Vengaboys",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Custom House Square Belfast",
+      "address": "Belfast, Belfast, UK",
+      "city": "Belfast",
+      "country": "UK",
+      "official_url": "https://the30plus.club/",
+      "ticket_url": "https://www.ticketmaster.ie/the-30-club-festival-vengaboys-belfast-26-06-2027/event/38006566BE332859"
+    },
+    {
       "id": "f41792b37dcd5027",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-06-26",
@@ -33885,6 +34768,24 @@
       "country": "USA",
       "official_url": "http://www.bigthief.net/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAApfA"
+    },
+    {
+      "id": "0f6f5d7b19b8acfb",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-06-29",
+      "end_date": null,
+      "name": "Pro Pain",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Schön & Frölich",
+      "address": "Broitzemer Str. 220, Braunschweig, Germany",
+      "city": "Braunschweig",
+      "country": "Germany",
+      "official_url": "https://www.instagram.com/propain_official/",
+      "ticket_url": "https://www.universe.com/events/pro-pain-tickets-4TLJDH?ref=ticketmaster"
     },
     {
       "id": "8d5d2e4ce1ba57c6",
@@ -35233,7 +36134,7 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, UK",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
@@ -35349,6 +36250,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7x_A"
     },
     {
+      "id": "28b9d7c3495944a2",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-09-09",
+      "end_date": null,
+      "name": "Nadja Benaissa - orangeblau Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Munich",
+      "address": "Holzstr. 28, Munich, Germany",
+      "city": "Munich",
+      "country": "Germany",
+      "official_url": "https://www.instagram.com/nadjabenaissa",
+      "ticket_url": "https://www.universe.com/events/nadja-benaissa-orangeblau-tour-tickets-JN390T?ref=ticketmaster"
+    },
+    {
       "id": "c5df58fede6bd20a",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-09-09",
@@ -35385,6 +36304,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/the-trevor-horn-band-st-albans-09-09-2027/event/3E0065841D3DDCA1"
     },
     {
+      "id": "c48c08d9abdc0b91",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-09-10",
+      "end_date": null,
+      "name": "Nadja Benaissa - orangeblau Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Cologne",
+      "address": "Bartholomäus-Schink-Straße 65/67, Cologne, Germany",
+      "city": "Cologne",
+      "country": "Germany",
+      "official_url": "https://www.instagram.com/nadjabenaissa",
+      "ticket_url": "https://www.universe.com/events/nadja-benaissa-orangeblau-tour-tickets-XP283C?ref=ticketmaster"
+    },
+    {
       "id": "c344a05d885f5483",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-09-10",
@@ -35419,6 +36356,24 @@
       "country": "UK",
       "official_url": "https://www.ticketmaster.co.uk/the-trevor-horn-band-buxton-10-09-2027/event/1F006587791A0FD0",
       "ticket_url": "https://www.ticketmaster.co.uk/the-trevor-horn-band-buxton-10-09-2027/event/1F006587791A0FD0"
+    },
+    {
+      "id": "b3b8d22176b45e70",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-09-11",
+      "end_date": null,
+      "name": "Nadja Benaissa - orangeblau Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "BETTY (ehem. headCRASH)",
+      "address": "Hamburger Berg 13, Hamburg, Germany",
+      "city": "Hamburg",
+      "country": "Germany",
+      "official_url": "https://www.instagram.com/nadjabenaissa",
+      "ticket_url": "https://www.universe.com/events/nadja-benaissa-orangeblau-tour-tickets-VYCMZR?ref=ticketmaster"
     },
     {
       "id": "7acc8e9888136efa",
@@ -35473,6 +36428,42 @@
       "country": "UK",
       "official_url": "http://www.thesistersofmercy.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/the-sisters-of-mercy-london-17-09-2027/event/1F00655ED9FE9142"
+    },
+    {
+      "id": "b3b893d44b4b8554",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-09-17",
+      "end_date": null,
+      "name": "Blancmange & xPropaganda",
+      "event_type": "spelning",
+      "genres": [
+        "synth",
+        "synthpop"
+      ],
+      "venue": "O2 Academy Oxford",
+      "address": "190 Cowley Rd, Oxford OX4 1UE, United Kingdom",
+      "city": "Oxford",
+      "country": "United Kingdom",
+      "official_url": "https://www.academymusicgroup.com/o2academyoxford",
+      "ticket_url": null
+    },
+    {
+      "id": "80df856d9f743260",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-09-18",
+      "end_date": null,
+      "name": "Nadja Benaissa - orangeblau Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Berlin",
+      "address": "Skalitzer Straße 85-86, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.instagram.com/nadjabenaissa",
+      "ticket_url": "https://www.universe.com/events/nadja-benaissa-orangeblau-tour-tickets-9237N0?ref=ticketmaster"
     },
     {
       "id": "b46106a856acccc6",
@@ -36632,6 +37623,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/the-lightning-seeds-greatest-hits-tour-manchester-13-11-2027/event/1F006557BE006A04"
     },
     {
+      "id": "b1f662b3a0557b51",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-11-14",
+      "end_date": null,
+      "name": "STEPS 30 LIVE - Celebrating 30 years of hits",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "OVO Hydro",
+      "address": "Exhibition Way, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "http://www.stepsofficial.co.uk/",
+      "ticket_url": "https://www.ticketmaster.co.uk/steps-30-live-celebrating-30-years-glasgow-14-11-2027/event/3600657875DE18B5"
+    },
+    {
       "id": "ed83b669c67de57a",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-11-16",
@@ -36882,6 +37891,24 @@
       "country": "UK",
       "official_url": "https://www.pilofficial.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/public-image-ltd-glasgow-21-11-2027/event/3600656CB8AF6568"
+    },
+    {
+      "id": "0aca0330f56172af",
+      "added_at": "2026-12-16T17:54:50.459630+00:00",
+      "date": "2027-11-21",
+      "end_date": null,
+      "name": "STEPS 30 LIVE - Celebrating 30 years of hits",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Utilita Arena Birmingham",
+      "address": "King Edwards Road, Birmingham, UK",
+      "city": "Birmingham",
+      "country": "UK",
+      "official_url": "http://www.stepsofficial.co.uk/",
+      "ticket_url": "https://www.ticketmaster.co.uk/steps-30-live-celebrating-30-years-birmingham-21-11-2027/event/23006579BE8E102A"
     },
     {
       "id": "dcfc981214d8d206",
