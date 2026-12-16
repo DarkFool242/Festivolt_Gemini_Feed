@@ -1,5 +1,57 @@
 [
  {
+  "run_id": "gh-20261216-172327",
+  "date": "2026-12-16",
+  "started_at": "2026-12-16T17:23:27.524911+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 417.0,
+  "checked_count": 140,
+  "verified_count": 13,
+  "resolved_free": 7,
+  "resolved_gemini": 5,
+  "still_null": 78,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 34,
+    "verified": 4,
+    "free": 1,
+    "gemini": 3
+   },
+   "artists": {
+    "checked": 56,
+    "verified": 8,
+    "free": 6,
+    "gemini": 2
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Harderwijk → https://www.harderwijk.nl/ (wikidata_free)",
+   "The Slipper Clutch → https://www.theslipperclutch.com/ (gemini+http)",
+   "Kantine am Berghain → https://www.berghain.berlin/en/ (gemini+http)",
+   "La Gespe → https://www.lagespe.com/ (gemini+http)",
+   "David J → https://www.davidbowie.com/ (wikidata_free)",
+   "Love? → http://love-questionmark.de/ (wikidata_free)",
+   "Sex Pistols → https://www.sexpistolsofficial.com/ (wikidata_free)",
+   "Subway To Sally → https://subwaytosally.com/ (wikidata_free)",
+   "Hallows → https://myspace.com/hallowsevemusic (wikidata_free)",
+   "STELLA → https://www.stellabos.nl/ (musicbrainz_free)",
+   "Roosevelt → https://iamroosevelt.com/ (gemini+http)",
+   "Frustration → https://www.bornbadrecords.net/artists/frustration/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261216-093738",
   "date": "2026-12-16",
   "started_at": "2026-12-16T09:37:38.109039+00:00",

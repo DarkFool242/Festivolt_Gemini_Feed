@@ -332,7 +332,7 @@
   "city": "Denver",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "34949ea2-3c44-4520-b942-2cc5d78d5ce8",
@@ -382,7 +382,7 @@
   "city": "Warsaw",
   "country": "Poland",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "c6ffde9a-df64-43ad-9e1c-f8ff24e9810e",
@@ -906,7 +906,7 @@
   "city": "Zürich",
   "country": "Switzerland",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "76f595d7-c11b-46eb-a2c5-3d765a9d3206",
@@ -985,7 +985,7 @@
   "city": "Athens",
   "country": "Greece",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "a79a484a-003a-4ebf-a261-04fc6e491c78",
@@ -1283,7 +1283,7 @@
   "city": "London",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "123430d0-c7dc-40a1-afa0-621d5fa09dc4",
@@ -1291,7 +1291,7 @@
   "city": "Edinburgh",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "cb0d8066-263d-46b6-ae5f-c7c8fd0da4d3",
@@ -1328,7 +1328,7 @@
   "city": "San Francisco",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "31cbcfb1-8b60-4e06-bc0b-d60d964c2c35",
@@ -1385,7 +1385,7 @@
   "city": "Phoenix",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "96911830-e02a-43fc-934f-6b7c1c9f74bc",
@@ -1429,7 +1429,7 @@
   "city": "Temple",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "a1cc0a88-f7bc-4ea5-a750-08c0f5a0e526",
@@ -2247,8 +2247,8 @@
   "name": "The Slipper Clutch",
   "city": "Los Angeles",
   "country": "United States",
-  "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "url": "https://www.theslipperclutch.com/",
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "68a81e9a-fd9a-48b4-a5db-7b14614d113d",
@@ -2288,7 +2288,7 @@
   "city": "Bergerac",
   "country": "France",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "21ba49c5-712e-4863-9e69-1b6ef0fb15ba",
@@ -2304,7 +2304,7 @@
   "city": "Wanaka",
   "country": "New Zealand",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "30fcb7cd-ea96-4ca1-bc5a-a5138dfecf8d",
@@ -2336,7 +2336,7 @@
   "city": "Dalby",
   "country": "Sverige",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "7c967583-6bb7-4efc-857f-a512a7936ef6",
@@ -2351,8 +2351,8 @@
   "name": "Harderwijk",
   "city": "Estrado",
   "country": "Netherlands",
-  "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "url": "https://www.harderwijk.nl/",
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "9177cfbb-bf18-4a80-8a89-df19ec817bfe",
@@ -2368,7 +2368,7 @@
   "city": "Linköping",
   "country": "Sweden",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "c54ea09d-aa3e-4dea-a15e-f906c7f00338",
@@ -2384,7 +2384,7 @@
   "city": "Denver",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "3523c27f-22c6-40b9-a4f4-70b5534e4fa1",
@@ -2552,7 +2552,7 @@
   "city": "Thunder Bay",
   "country": "Canada",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "db02fdfe-7fc0-4fff-b0c3-b9bccd3dd51a",
@@ -2560,7 +2560,7 @@
   "city": "Wrocław",
   "country": "Poland",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "f7649c15-7775-4a3f-9152-99ab67faf42c",
@@ -2592,7 +2592,7 @@
   "city": "Atlanta",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "1725125d-678d-42ae-9ca8-15b108da98ec",
@@ -2616,7 +2616,7 @@
   "city": "Poznań",
   "country": "Poland",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "8c539a2c-e6b5-466c-af87-e6fb34538405",
@@ -2624,7 +2624,7 @@
   "city": "Boston",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "c57b49a8-1351-44c9-851e-5a519fb4ec9c",
@@ -2656,7 +2656,7 @@
   "city": "San Jose",
   "country": "Costa Rica",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "5c0df10d-0fee-4670-80bd-6ee10c03329d",
@@ -2688,7 +2688,7 @@
   "city": "Paris",
   "country": "France",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "0eae18e6-f533-45c1-ab0d-39a6c1f6579a",
@@ -2696,15 +2696,15 @@
   "city": "Phoenix",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "16d06632-ad55-484a-8533-3558d860f962",
   "name": "La Gespe",
   "city": "Tarbes",
   "country": "France",
-  "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "url": "https://www.lagespe.com/",
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "1cc04131-c3d2-4df3-8c5a-918a2c320f3f",
@@ -2720,7 +2720,7 @@
   "city": "Sheffield",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "97d38490-aadf-486f-be33-65c3f57a3fa7",
@@ -2768,7 +2768,7 @@
   "city": "Bogota",
   "country": "Colombia",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "406dc7c3-992a-40fb-a534-0e4fc44c2467",
@@ -2776,7 +2776,7 @@
   "city": "Brussels",
   "country": "Belgium",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "8720a3cc-7b62-4ef7-a6e6-9401fa2a8cc4",
@@ -2792,7 +2792,7 @@
   "city": "Belgrade",
   "country": "Serbia",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "a018de0c-bd3a-450f-b8a3-f7ccbccaf631",
@@ -2816,7 +2816,7 @@
   "city": "Umeå",
   "country": "Sweden",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "d2dd0fde-718e-4570-9ee3-13c35d6d4619",
@@ -2832,7 +2832,7 @@
   "city": "Las Vegas",
   "country": "USA",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "de4c2592-9ded-4f8d-aab5-05bc7d5e45e0",
@@ -2856,7 +2856,7 @@
   "city": "Marseille",
   "country": "France",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "4a7c20b0-2849-41fe-a314-8ad9dfaabda9",
@@ -2864,7 +2864,7 @@
   "city": "Los Angeles",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "id": "5fcd9f11-6511-4f6e-aae2-aa169cc675e7",
@@ -5545,5 +5545,13 @@
   "country": "Sweden",
   "url": null,
   "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "6d37221c-4613-409d-b3ce-b7a6e93ec7d2",
+  "name": "Kantine am Berghain",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://www.berghain.berlin/en/",
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  }
 ]

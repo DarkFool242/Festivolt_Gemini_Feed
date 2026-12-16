@@ -536,21 +536,21 @@
   "name": "Trevor Horn",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "gwendoline",
   "name": "Gwendoline",
   "country": "France",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "shadowplay-theatre",
   "name": "Shadowplay Theatre",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "the-black-queen",
@@ -571,7 +571,7 @@
   "name": "Antibody",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "caifanes",
@@ -598,8 +598,8 @@
   "slug": "frustration",
   "name": "Frustration",
   "country": "FR",
-  "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "url": "https://www.bornbadrecords.net/artists/frustration/",
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "krampuse-certi-ze-severus",
@@ -641,14 +641,14 @@
   "name": "RJ Pasin",
   "country": "US",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "subway-to-sally",
   "name": "Subway To Sally",
   "country": "DE",
-  "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "url": "https://subwaytosally.com/",
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "twin-noir",
@@ -662,14 +662,14 @@
   "name": "Winter",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "a-a-williams",
   "name": "A.A. Williams",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "black-nail-cabaret",
@@ -683,7 +683,7 @@
   "name": "China Crisis",
   "country": "GB",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "destroy-me-again",
@@ -760,21 +760,21 @@
   "name": "Perkele",
   "country": "Finland",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "reaper",
   "name": "Reaper",
   "country": "DE",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "s-p-o-c-k",
   "name": "S.P.O.C.K",
   "country": "SE",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "statiqbloom",
@@ -795,14 +795,14 @@
   "name": "TRSH",
   "country": "US",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "friends",
   "name": "Friends",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "maustetytot",
@@ -1019,21 +1019,21 @@
   "name": "Divider",
   "country": "US",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "devotional-the-depeche-mode-experience",
   "name": "Devotional (The Depeche Mode Experience)",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "dilemma",
   "name": "Dilemma",
   "country": "US",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "hocico",
@@ -1047,14 +1047,14 @@
   "name": "Missiles",
   "country": "Sweden",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "hallows",
   "name": "Hallows",
   "country": "US",
-  "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "url": "https://myspace.com/hallowsevemusic",
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "wingtips",
@@ -1068,28 +1068,28 @@
   "name": "Alisha",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "lizzie-och-the-banshees",
   "name": "Lizzie & The Banshees",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "regina",
   "name": "Regina",
   "country": "Finland",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "animotion",
   "name": "Animotion",
-  "country": null,
+  "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "missing-persons",
@@ -1103,7 +1103,7 @@
   "name": "KORN AGAIN",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "nin-uk",
@@ -1117,7 +1117,7 @@
   "name": "SPOUKY KIDS",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "gilla-band",
@@ -1131,91 +1131,91 @@
   "name": "Agent Side Grinder",
   "country": "SE",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "asbach",
   "name": "Asbach",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "lead-into-gold",
   "name": "Lead Into Gold",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "strapping-young-lad",
   "name": "Strapping Young Lad",
   "country": "Canada",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "curiosities-expo",
   "name": "Curiosities Expo",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "dystopian-society",
   "name": "Dystopian Society",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "el-angel-exterminador",
   "name": "El Angel Exterminador",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "oddities",
   "name": "Oddities",
   "country": "Canada",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "sacred-legion",
   "name": "Sacred Legion",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "strikkland",
   "name": "Strikkland",
   "country": "SE",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "the-cassandra-complex",
   "name": "The Cassandra Complex",
   "country": "GB",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "resistor",
   "name": "Resistor",
   "country": "Colombia",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "nicole-saboune",
   "name": "Nicole Sabouné",
   "country": "Sweden",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "danz-cm",
@@ -1229,21 +1229,21 @@
   "name": "Leæther Strip",
   "country": "DK",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "louisahhh",
   "name": "Louisahhh",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "mylla-issues",
   "name": "MYLLA ISSUES",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "sven-friedrich",
@@ -1257,42 +1257,42 @@
   "name": "Chains of Agony",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "coppia",
   "name": "Coppia",
   "country": "Sweden",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "das-fortleben",
   "name": "Das Fortleben",
   "country": "CH",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "deutsch-amerikanische-freundschaft",
   "name": "Deutsch Amerikanische Freundschaft",
   "country": "DE",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "evo-lution",
   "name": "Evo+lution",
   "country": "DE",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "frontal-boundry",
   "name": "Frontal Boundry",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "grausame-tochter",
@@ -1306,28 +1306,28 @@
   "name": "Stahlnebel & Black Selket",
   "country": "Netherlands",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "stella",
   "name": "STELLA",
   "country": null,
-  "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "url": "https://www.stellabos.nl/",
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "time-devils",
   "name": "Time Devils",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "cortex",
   "name": "Cortex",
   "country": "Sweden",
   "url": null,
-  "asked_at": "2026-12-09T14:59:01.209237+00:00"
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  },
  {
   "slug": "easy-cure",
@@ -2994,5 +2994,33 @@
   "country": "SE",
   "url": null,
   "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "slug": "david-j",
+  "name": "David J",
+  "country": "United Kingdom",
+  "url": "https://www.davidbowie.com/",
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
+ },
+ {
+  "slug": "love",
+  "name": "Love?",
+  "country": "Germany",
+  "url": "http://love-questionmark.de/",
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
+ },
+ {
+  "slug": "sex-pistols",
+  "name": "Sex Pistols",
+  "country": "United Kingdom",
+  "url": "https://www.sexpistolsofficial.com/",
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
+ },
+ {
+  "slug": "roosevelt",
+  "name": "Roosevelt",
+  "country": null,
+  "url": "https://iamroosevelt.com/",
+  "asked_at": "2026-12-16T17:23:27.524911+00:00"
  }
 ]
