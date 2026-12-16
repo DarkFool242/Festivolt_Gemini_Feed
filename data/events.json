@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:07:12.164528+00:00",
+  "updated_at": "2026-12-16T01:46:27.395793+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -20,238 +20,21 @@
       "ticket_url": "https://www.ticketweb.com/event/fair-warning-tribute-to-van-whisky-a-go-go-tickets/14315194"
     },
     {
-      "id": "49a436830ffca00e",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-14",
-      "end_date": "2026-12-15",
-      "name": "OOF TATATA featuring Jason Momoa, Blaze Francisco, Shark in the Water, Tom Ciurczak",
+      "id": "8a2474a3dab905ac",
+      "added_at": "2026-12-16T01:46:27.395793+00:00",
+      "date": "2026-12-16",
+      "end_date": null,
+      "name": "101 Voices - Depeche Mode Special Tribute",
       "event_type": "spelning",
       "genres": [
         "goth",
-        "synth"
+        "synthpop"
       ],
-      "venue": "Whisky A Go Go",
-      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
-      "city": "West Hollywood",
-      "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/oof-tatata-featuring-jason-momoa-whisky-a-go-go-tickets/14427224",
-      "ticket_url": "https://www.ticketweb.com/event/oof-tatata-featuring-jason-momoa-whisky-a-go-go-tickets/14427224"
-    },
-    {
-      "id": "6766e0dd7148b34f",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-15",
-      "end_date": null,
-      "name": "underscores - GALLERIA Australian Chapter [SECOND SHOW]",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "170 Russell",
-      "address": "170 Russell, Melbourne, Australia",
-      "city": "Melbourne",
-      "country": "Australia",
-      "official_url": "https://www.instagram.com/underscoresplus/",
-      "ticket_url": "https://www.moshtix.com.au/v2/event/underscores-galleria-australian-chapter-second-show-/199686"
-    },
-    {
-      "id": "f76bc0a4f62d82d7",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-15",
-      "end_date": null,
-      "name": "Culture Club",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "OVO Hydro",
-      "address": "Exhibition Way, Glasgow, UK",
-      "city": "Glasgow",
-      "country": "UK",
-      "official_url": "https://boygeorgeandcultureclub.net/",
-      "ticket_url": "https://www.ticketmaster.co.uk/culture-club-glasgow-15-12-2026/event/360064B5F864E7B0"
-    },
-    {
-      "id": "458cef6eaf69913e",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-15",
-      "end_date": null,
-      "name": "Polyphia - BE NOT AFRAID World Tour",
-      "event_type": "spelning",
-      "genres": [
-        "industrial",
-        "synthwave"
-      ],
-      "venue": "O2 Academy Leeds",
-      "address": "55 Cookridge Street, Leeds, UK",
-      "city": "Leeds",
-      "country": "UK",
-      "official_url": "https://www.polyphia.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/polyphia-be-not-afraid-world-tour-leeds-15-12-2026/event/3E0064CAD7C191E9"
-    },
-    {
-      "id": "6913808b3dba9429",
-      "added_at": "2026-12-11T11:39:10.044656+00:00",
-      "date": "2026-12-15",
-      "end_date": null,
-      "name": "The Black Queen - Fever Daydream 10th Anniversary Tour",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "electronic",
-        "synth"
-      ],
-      "venue": "SLAY",
-      "address": "SLAY, Glasgow, UK",
-      "city": "Glasgow",
-      "country": "UK",
-      "official_url": "https://www.theblackqueen.com/",
-      "ticket_url": "https://www.alttickets.com/the-black-queen-tickets/glasgow-slay/2026-12-15-19-00"
-    },
-    {
-      "id": "4b90daa5904e855b",
-      "added_at": "2026-12-14T01:46:24.173772+00:00",
-      "date": "2026-12-15",
-      "end_date": null,
-      "name": "Trevor Horn",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Tramshed",
-      "address": "Clare Road, Cardiff, UK",
-      "city": "Cardiff",
-      "country": "UK",
-      "official_url": "https://www.universe.com/events/trevor-horn-tickets-C1VT5S?ref=ticketmaster",
-      "ticket_url": "https://www.universe.com/events/trevor-horn-tickets-C1VT5S?ref=ticketmaster"
-    },
-    {
-      "id": "7275a83759f0e244",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-15",
-      "end_date": null,
-      "name": "Venue Premium - Culture Club",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "OVO Hydro",
-      "address": "Exhibition Way, Glasgow, UK",
-      "city": "Glasgow",
-      "country": "UK",
-      "official_url": "https://boygeorgeandcultureclub.net/",
-      "ticket_url": "https://www.ticketmaster.co.uk/venue-premium-culture-club-glasgow-15-12-2026/event/360064BABB6F391A"
-    },
-    {
-      "id": "bf41436d2b98eb06",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-15",
-      "end_date": null,
-      "name": "French Police w/ Closed Tear",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Roxy Theatre-CA",
-      "address": "9009 Sunset Blvd, West Hollywood, USA",
-      "city": "West Hollywood",
-      "country": "USA",
-      "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_b",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_b"
-    },
-    {
-      "id": "4d6cb00be0a83098",
-      "added_at": "2026-12-11T00:01:00.533398+00:00",
-      "date": "2026-12-15",
-      "end_date": null,
-      "name": "Holiday Express 2026",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Hackensack Meridian Health Theatre at the Count Basie Center",
-      "address": "99 Monmouth St, Red Bank, USA",
-      "city": "Red Bank",
-      "country": "USA",
-      "official_url": "https://www.ticketmaster.com/holiday-express-2026-red-bank-new-jersey-12-15-2026/event/1D00650A7ADA25A7",
-      "ticket_url": "https://www.ticketmaster.com/holiday-express-2026-red-bank-new-jersey-12-15-2026/event/1D00650A7ADA25A7"
-    },
-    {
-      "id": "45ae01ed0edf324e",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-15",
-      "end_date": null,
-      "name": "Lindsey Stirling - The Snow Waltz Tour",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Canyon View Credit Union Stage at Maverik Center",
-      "address": "3200 South Decker Lake Drive, West Valley City, USA",
-      "city": "West Valley City",
-      "country": "USA",
-      "official_url": "http://www.lindseystirling.com/",
-      "ticket_url": "https://www.ticketmaster.com/lindsey-stirling-the-snow-waltz-tour-west-valley-city-utah-12-15-2026/event/1E006513AAA6B04D"
-    },
-    {
-      "id": "61929beb9a46e706",
-      "added_at": "2026-12-14T01:46:24.173772+00:00",
-      "date": "2026-12-15",
-      "end_date": null,
-      "name": "Songs to Light a Winter's Night ft. Katie Dahl, Anne Heaton, and Jenny Bienemann",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "SPACE",
-      "address": "1245 Chicago Avenue, Evanston, USA",
-      "city": "Evanston",
-      "country": "USA",
-      "official_url": "https://www.ticketweb.com/event/songs-to-light-a-winters-space-tickets/15053103",
-      "ticket_url": "https://www.ticketweb.com/event/songs-to-light-a-winters-space-tickets/15053103"
-    },
-    {
-      "id": "8ace48109925f6fd",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-15",
-      "end_date": null,
-      "name": "Underoath - Define the Great Line 20th Anniversary Tour",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Austin City Limits Live at The Moody Theater",
-      "address": "310 W Willie Nelson Blvd, Austin, USA",
-      "city": "Austin",
-      "country": "USA",
-      "official_url": "http://www.underoath777.com/",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P3__"
-    },
-    {
-      "id": "34814ecaea821c9b",
-      "added_at": "2026-12-15T03:31:50.243510+00:00",
-      "date": "2026-12-15",
-      "end_date": null,
-      "name": "Ruby Haunt: December 2026 Tour",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "goth"
-      ],
-      "venue": "Rickshaw Stop",
-      "address": "Rickshaw Stop, San Francisco, United States",
-      "city": "San Francisco",
-      "country": "United States",
-      "official_url": "https://loveofgothic.com/events/",
+      "venue": "Arena am Ostbahnhof",
+      "address": "Arena am Ostbahnhof, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-16-101-voices-depeche-mode-tribute/",
       "ticket_url": null
     },
     {
@@ -2996,6 +2779,23 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972193",
       "ticket_url": "https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972193"
+    },
+    {
+      "id": "c5784a0eddf1b7e0",
+      "added_at": "2026-12-16T01:46:27.395793+00:00",
+      "date": "2026-12-20",
+      "end_date": null,
+      "name": "CHURCH OF HIVE : OWEN : SKULLY",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Star Theater",
+      "address": "13 NW Sixth Avenue, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "https://www.ticketweb.com/event/church-of-hive-owen-star-theater-tickets/14972193",
+      "ticket_url": "https://www.ticketweb.com/event/church-of-hive-owen-star-theater-tickets/14972193"
     },
     {
       "id": "3d1919fec106ca30",
@@ -6282,6 +6082,23 @@
       "ticket_url": null
     },
     {
+      "id": "23755126aa362615",
+      "added_at": "2026-12-16T01:46:27.395793+00:00",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Shadowplay vol. 2 ★ Post-punk, Alt rock, Shoegaze ★ Hydrozagadka + Chmury, Warszawa",
+      "event_type": "klubb",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Hydrozagadka",
+      "address": "Hydrozagadka, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://allevents.in/warsaw/post-punk",
+      "ticket_url": null
+    },
+    {
       "id": "2658ba11df358fad",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-16",
@@ -6292,6 +6109,7 @@
         "darkwave",
         "goth",
         "industrial",
+        "post-punk",
         "synth"
       ],
       "venue": "AfterDark",
@@ -7768,6 +7586,7 @@
     },
     {
       "id": "2a404b283704fa56",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-23",
       "end_date": null,
       "name": "It's OK to be GOTH - vol. 32 // VooDoo Club // DJs: Fallka, Nowotny",
@@ -7781,8 +7600,7 @@
       "city": "Warsaw",
       "country": "Poland",
       "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "500646560bcf780d",
@@ -8352,8 +8170,8 @@
         "spoken word",
         "synthpop"
       ],
-      "venue": "Lichtburg",
-      "address": "Lichtburg, Essen, Germany",
+      "venue": "Lichtburg Essen",
+      "address": "Lichtburg Essen, Essen, Germany",
       "city": "Essen",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/anne-clark-und-band-edge-of-silence-tour-2027-2027-01-25",
@@ -14133,6 +13951,26 @@
       "ticket_url": "https://www.eventim-light.com/dk/a/62a9b86d97f9043b34af80a7/e/6a86f05e3985f75f20d7545b"
     },
     {
+      "id": "c332a4dace3028ea",
+      "added_at": "2026-12-16T01:46:27.395793+00:00",
+      "date": "2027-02-17",
+      "end_date": null,
+      "name": "Sally Dige",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Musik Loppen",
+      "address": "Sydområdet 4B, 1. sal 1440 København K., Copenhagen, Denmark",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "official_url": "https://loppen.dk/",
+      "ticket_url": "https://www.eventim-light.com/dk/a/62a9b86d97f9043b34af80a7/e/6a86f05e3985f75f20d7545b"
+    },
+    {
       "id": "71a4d988968d53f5",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-02-17",
@@ -17009,6 +16847,23 @@
       "ticket_url": null
     },
     {
+      "id": "ab8d140a33afcbf2",
+      "added_at": "2026-12-16T01:46:27.395793+00:00",
+      "date": "2027-02-27",
+      "end_date": null,
+      "name": "An Afternoon of Goth LONDON - Indie for the over 30s, 3pm-7pm",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Simmon's Bar - Leicester Square",
+      "address": "28a, Leicester Square, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/an-afternoon-of-goth-london-indie-for-the-over-30s-3pm-7pm-tickets-3YQJC1?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/an-afternoon-of-goth-london-indie-for-the-over-30s-3pm-7pm-tickets-3YQJC1?ref=ticketmaster"
+    },
+    {
       "id": "cf93cfff57cb19fe",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-02-27",
@@ -18337,6 +18192,7 @@
       "genres": [
         "coldwave",
         "darkwave",
+        "industrial",
         "post-punk",
         "synth"
       ],
@@ -19456,6 +19312,24 @@
       "country": "USA",
       "official_url": "https://www.blueoctober.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_P7"
+    },
+    {
+      "id": "42eeb4cd6eac1f15",
+      "added_at": "2026-12-16T01:46:27.395793+00:00",
+      "date": "2027-03-07",
+      "end_date": null,
+      "name": "Lennon Stella (17 and Over)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Thalia Hall",
+      "address": "1807 S Allport Street, Chicago, USA",
+      "city": "Chicago",
+      "country": "USA",
+      "official_url": "https://lennonstella.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVp7"
     },
     {
       "id": "ef70cd56e45e6d53",
@@ -28439,6 +28313,23 @@
       "ticket_url": "https://www.ticketmaster.ie/gilla-band-galway-24-04-2027/event/18006570C6A44D78"
     },
     {
+      "id": "8f997140a7928f07",
+      "added_at": "2026-12-16T01:46:27.395793+00:00",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "An Afternoon of Goth BRIGHTON - Indie for the over 30s, 3pm-7pm",
+      "event_type": "spelning",
+      "genres": [
+        "goth"
+      ],
+      "venue": "DUST",
+      "address": "77 East Street, Brighton, UK",
+      "city": "Brighton",
+      "country": "UK",
+      "official_url": "https://www.universe.com/events/an-afternoon-of-goth-brighton-indie-for-the-over-30s-3pm-7pm-tickets-G3WJL2?ref=ticketmaster",
+      "ticket_url": "https://www.universe.com/events/an-afternoon-of-goth-brighton-indie-for-the-over-30s-3pm-7pm-tickets-G3WJL2?ref=ticketmaster"
+    },
+    {
       "id": "17df4d79dacac58d",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-24",
@@ -28925,6 +28816,27 @@
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-silver-spring-maryland-04-30-2027/event/1500657BE9C2C49E"
     },
     {
+      "id": "537499fb2a127fb5",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest",
+      "event_type": "festival",
+      "genres": [
+        "dark alternative",
+        "darkwave",
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd, Parsippany, USA",
+      "city": "Parsippany",
+      "country": "USA",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
+    },
+    {
       "id": "79e862c8af1fa89b",
       "added_at": "2026-12-10T10:34:23.983798+00:00",
       "date": "2027-04-30",
@@ -29015,27 +28927,6 @@
       "country": "United Kingdom",
       "official_url": "https://www.erasureinfo.com/concerts/",
       "ticket_url": "http://myticket.co.uk/artists/erasure"
-    },
-    {
-      "id": "537499fb2a127fb5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-30",
-      "end_date": "2027-05-02",
-      "name": "Dark Force Fest",
-      "event_type": "festival",
-      "genres": [
-        "dark alternative",
-        "darkwave",
-        "goth",
-        "industrial",
-        "metal"
-      ],
-      "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, United States",
-      "city": "Parsippany",
-      "country": "United States",
-      "official_url": "https://darkforcefest.com/",
-      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
     },
     {
       "id": "ec98121797178842",
@@ -30271,7 +30162,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-05-14",
       "end_date": "2027-05-17",
-      "name": "Wave Gotik Treffen",
+      "name": "Wave-Gotik-Treffen",
       "event_type": "festival",
       "genres": [
         "darkwave",
@@ -30282,11 +30173,11 @@
         "synth",
         "synthpop"
       ],
-      "venue": "diverse",
-      "address": "diverse, Leipzig, Germany",
+      "venue": "Agra-Messegelände",
+      "address": "Bornaische Str. 210, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
-      "official_url": "https://dark-festivals.de/kalender/",
+      "official_url": "https://post-punk.com/montreals-the-city-gates-disappear-into-the-night-in-video-for-johatsu-new-album-uchronie-announced/",
       "ticket_url": null
     },
     {
@@ -33425,7 +33316,7 @@
       "address": "Folkets Park, Trollhättan, Sweden",
       "city": "Trollhättan",
       "country": "Sweden",
-      "official_url": "https://subkultfestivalen.se/",
+      "official_url": "https://subkultfestivalen.se",
       "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
@@ -34537,8 +34428,8 @@
         "post-punk",
         "synthpop"
       ],
-      "venue": "Manchester Academy, The University of Manchester Students' Union",
-      "address": "Oxford Road, Manchester, UK",
+      "venue": "Manchester Academy",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
@@ -36705,7 +36596,7 @@
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-12-04",
       "end_date": null,
-      "name": "The Human League: Dusk 'Til Dawn Tour 2027",
+      "name": "THE HUMAN LEAGUE - DUSK 'TIL DAWN TOUR 2027",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -36716,7 +36607,7 @@
       "city": "Nottingham",
       "country": "UK",
       "official_url": "https://www.thehumanleague.co.uk/",
-      "ticket_url": "https://www.ticketmaster.co.uk/the-human-league-dusk-til-dawn-nottingham-04-12-2027/event/3500657191942549"
+      "ticket_url": "https://www.ticketmaster.co.uk/the-human-league-dusk-til-dawn-nottingham-04-12-2027/event/350065899FC4E949"
     },
     {
       "id": "6c0077e87bd5bdd7",
@@ -37197,6 +37088,24 @@
       "ticket_url": null
     },
     {
+      "id": "8b1787fa625e1a45",
+      "added_at": "2026-12-16T01:46:27.395793+00:00",
+      "date": "2027-12-14",
+      "end_date": null,
+      "name": "The Human League: Dusk 'Til Dawn Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Bournemouth International Centre",
+      "address": "Exeter Road, Bournemouth, UK",
+      "city": "Bournemouth",
+      "country": "UK",
+      "official_url": "https://www.thehumanleague.co.uk/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-human-league-dusk-til-dawn-bournemouth-14-12-2027/event/3600656D8F5636A7"
+    },
+    {
       "id": "1b0b517a33b304b2",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-12-14",
@@ -37212,6 +37121,42 @@
       "country": "United Kingdom",
       "official_url": "http://www.thehumanleague.co.uk/",
       "ticket_url": null
+    },
+    {
+      "id": "fce960203c69fd6d",
+      "added_at": "2026-12-16T01:46:27.395793+00:00",
+      "date": "2027-12-16",
+      "end_date": null,
+      "name": "THE HUMAN LEAGUE: DUSK 'TILL DAWN TOUR 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Utilita Arena Sheffield",
+      "address": "Broughton Lane, Sheffield, UK",
+      "city": "Sheffield",
+      "country": "UK",
+      "official_url": "https://www.thehumanleague.co.uk/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-human-league-dusk-till-dawn-sheffield-16-12-2027/event/3500656CA74039D4"
+    },
+    {
+      "id": "900836f1ba5db8ca",
+      "added_at": "2026-12-16T01:46:27.395793+00:00",
+      "date": "2027-12-16",
+      "end_date": null,
+      "name": "The Human League: Venue Premium Tickets",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Utilita Arena Sheffield",
+      "address": "Broughton Lane, Sheffield, UK",
+      "city": "Sheffield",
+      "country": "UK",
+      "official_url": "https://www.thehumanleague.co.uk/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-human-league-venue-premium-tickets-sheffield-16-12-2027/event/3500656CD025668C"
     },
     {
       "id": "a19d4f85c014b94b",
