@@ -2945,5 +2945,54 @@
   "country": "United Kingdom",
   "url": null,
   "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "slug": "the-fright",
+  "name": "The Fright",
+  "country": "Germany",
+  "url": "https://the-fright.de/",
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "slug": "arcana",
+  "name": "Arcana",
+  "country": "Sweden",
+  "url": "http://www.erebusodora.net/arcana/",
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "slug": "vengaboys",
+  "name": "Vengaboys",
+  "country": "NL",
+  "url": "https://vengaboys.com/",
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "slug": "m-onitor",
+  "name": "M:onitor",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "slug": "onitor",
+  "name": "onitor",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "slug": "ulvtharm",
+  "name": "Ulvtharm",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "slug": "the-wide-eye",
+  "name": "The Wide Eye",
+  "country": "SE",
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
  }
 ]

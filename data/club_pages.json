@@ -684,5 +684,19 @@
   "url": "https://markthalle-hamburg.de",
   "asked_at": "2026-12-15T15:41:59.359212+00:00",
   "_asked_for": "club:Hamburg:Germany"
+ },
+ {
+  "_asked_for": "club:Chicago:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "name": "Cold Waves",
+  "city": "Chicago",
+  "country": "United States",
+  "url": "https://coldwaves.net",
+  "asked_at": "2026-12-16T02:27:20.910276+00:00",
+  "_asked_for": "club:Chicago:United States"
  }
 ]

@@ -5409,5 +5409,141 @@
   "country": "Germany",
   "url": null,
   "asked_at": "2026-12-15T15:41:59.359212+00:00"
+ },
+ {
+  "id": "cb287b91-1d92-40af-b135-1ef4910ddb24",
+  "name": "PARK THEATRE",
+  "city": "Winnipeg",
+  "country": "Canada",
+  "url": "https://myparktheatre.com/",
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "0827b545-bfb9-43e5-a069-6ded42375a5a",
+  "name": "Kilby Court",
+  "city": "Salt Lake City",
+  "country": "United States",
+  "url": "https://www.kilbycourt.com/",
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "ce6cc515-0c11-4906-a6de-698dda3161e3",
+  "name": "Madame Underground Club",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "d0d2d655-1d16-415b-9be7-ab49f6196600",
+  "name": "Clube dos Democráticos",
+  "city": "Rio de Janeiro",
+  "country": "Brazil",
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "8307b487-9dd1-49fe-b5c8-816764497750",
+  "name": "Proyecto Kinder",
+  "city": "Bogota",
+  "country": "Colombia",
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "b56c6986-d35b-42e6-b30a-3a503b6e860c",
+  "name": "Laeme Studio",
+  "city": "Culiacán",
+  "country": "Mexico",
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "8c894db4-04ea-46c0-a9ec-6903043bd75f",
+  "name": "BarAmericas",
+  "city": "Guadalajara",
+  "country": "Mexico",
+  "url": "https://baramericas.com.mx/",
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "673db3f7-b242-45b2-bea7-5f7696dda597",
+  "name": "Disco Radar",
+  "city": "Aguascalientes",
+  "country": "Mexico",
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "7717ee51-72d0-46b9-ad42-fd0bb4748bac",
+  "name": "Bar Oriente",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "url": "https://baroriente.com/",
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "5ea9766d-575f-4154-84d1-7f633ede25d5",
+  "name": "St Luke's",
+  "city": "Glasgow",
+  "country": "United Kingdom",
+  "url": "https://www.stlukesglasgow.com/",
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "d6ea137a-4e1a-46a0-aef8-9653b161b979",
+  "name": "Grizzly Fuzz",
+  "city": "Quebec",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "2ea7391f-01a9-4c99-9564-ebe0cb004206",
+  "name": "Maxwell's Concerts and Events",
+  "city": "Waterloo",
+  "country": "Canada",
+  "url": "https://maxwellswaterloo.com/",
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "c9a15865-0041-46be-9e82-a05fe78fe475",
+  "name": "Park West",
+  "city": "Chicago",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "12372d25-3e3b-4008-ad56-3e3aa72b57a4",
+  "name": "Midway Music Hall",
+  "city": "Edmonton",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "a057791e-5783-4698-98ff-26d3dfdc8b57",
+  "name": "medley malmö",
+  "city": "Malmö",
+  "country": "Sweden",
+  "url": "https://medleymalmo.se/",
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "0dbcf46f-f590-4b78-a742-94b180313fa4",
+  "name": "The Palace Theatre",
+  "city": "Calgary",
+  "country": "Canada",
+  "url": "https://www.thepalacetheatre.ca/",
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+ },
+ {
+  "id": "5d539451-b841-4951-ae85-7d0f852551ca",
+  "name": "Savoy Restaurant & Bar",
+  "city": "Trollhättan",
+  "country": "Sweden",
+  "url": null,
+  "asked_at": "2026-12-16T02:27:20.910276+00:00"
  }
 ]

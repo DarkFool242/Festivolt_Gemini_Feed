@@ -1,5 +1,56 @@
 [
  {
+  "run_id": "gh-20261216-022720",
+  "date": "2026-12-16",
+  "started_at": "2026-12-16T02:27:20.910276+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 77.4,
+  "checked_count": 28,
+  "verified_count": 12,
+  "resolved_free": 4,
+  "resolved_gemini": 7,
+  "still_null": 13,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 17,
+    "verified": 8,
+    "free": 2,
+    "gemini": 6
+   },
+   "artists": {
+    "checked": 7,
+    "verified": 3,
+    "free": 2,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "PARK THEATRE → https://myparktheatre.com/ (musicbrainz_free)",
+   "Kilby Court → https://www.kilbycourt.com/ (musicbrainz_free)",
+   "BarAmericas → https://baramericas.com.mx/ (gemini+http)",
+   "Bar Oriente → https://baroriente.com/ (gemini+http)",
+   "St Luke's → https://www.stlukesglasgow.com/ (gemini+http)",
+   "Maxwell's Concerts and Events → https://maxwellswaterloo.com/ (gemini+http)",
+   "medley malmö → https://medleymalmo.se/ (gemini+http)",
+   "The Palace Theatre → https://www.thepalacetheatre.ca/ (gemini+http)",
+   "The Fright → https://the-fright.de/ (wikidata_free)",
+   "Arcana → http://www.erebusodora.net/arcana/ (musicbrainz_free)",
+   "Vengaboys → https://vengaboys.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261215-154159",
   "date": "2026-12-15",
   "started_at": "2026-12-15T15:41:59.359212+00:00",
