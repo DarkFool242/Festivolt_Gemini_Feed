@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:54:50.820388+00:00",
+  "updated_at": "2026-12-16T09:54:55.057436+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -28,6 +28,7 @@
       "event_type": "spelning",
       "genres": [
         "goth",
+        "synth",
         "synthpop"
       ],
       "venue": "Arena am Ostbahnhof",
@@ -494,6 +495,41 @@
       "ticket_url": null
     },
     {
+      "id": "a361ffe131ee38f7",
+      "added_at": "2026-12-16T09:54:55.057436+00:00",
+      "date": "2026-12-17",
+      "end_date": null,
+      "name": "David J (Bauhaus / Love & Rockets)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Frannz Club",
+      "address": "Frannz Club, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-17-david-j-bauhaus-love-rockets/",
+      "ticket_url": null
+    },
+    {
+      "id": "4d8b7ddd8a015d11",
+      "added_at": "2026-12-16T09:54:55.057436+00:00",
+      "date": "2026-12-17",
+      "end_date": null,
+      "name": "Indieground",
+      "event_type": "klubb",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Monarch Bar",
+      "address": "Monarch Bar, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-17-indieground/",
+      "ticket_url": null
+    },
+    {
       "id": "bc6b8d34ff9f99fb",
       "added_at": "2026-12-15T16:07:12.164528+00:00",
       "date": "2026-12-17",
@@ -529,6 +565,25 @@
       "city": "Köln",
       "country": "Germany",
       "official_url": "https://www.unheilig.com/dates/unheilig-dates-17122026-de-koeln-lan-1--7-.html",
+      "ticket_url": null
+    },
+    {
+      "id": "4bc1b8d0af38ce10",
+      "added_at": "2026-12-16T09:54:55.057436+00:00",
+      "date": "2026-12-17",
+      "end_date": null,
+      "name": "Xeno & Oaklander",
+      "event_type": "spelning",
+      "genres": [
+        "electro",
+        "minimal wave",
+        "synth"
+      ],
+      "venue": "Kantine am Berghain",
+      "address": "Kantine am Berghain, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-17-xeno-oaklander/",
       "ticket_url": null
     },
     {
@@ -931,6 +986,23 @@
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://nocturna.events/event/3fd0759c-c9ac-45f1-aafd-d37ad6f0c88e",
+      "ticket_url": null
+    },
+    {
+      "id": "c09600061fd71a46",
+      "added_at": "2026-12-16T09:54:55.057436+00:00",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "Eisheilige Nacht 2026",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Turbinenhalle",
+      "address": "Turbinenhalle, Oberhausen, Germany",
+      "city": "Oberhausen",
+      "country": "Germany",
+      "official_url": "https://manntra.hr/",
       "ticket_url": null
     },
     {
@@ -1812,6 +1884,23 @@
       "ticket_url": "https://darkflower.de/veranstaltung/19-12-2026?floor=second"
     },
     {
+      "id": "b8e7cd5aa66f66cb",
+      "added_at": "2026-12-16T09:54:55.057436+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "Eisheilige Nacht 2026",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Buderus Arena",
+      "address": "Buderus Arena, Wetzlar, Germany",
+      "city": "Wetzlar",
+      "country": "Germany",
+      "official_url": "https://manntra.hr/",
+      "ticket_url": null
+    },
+    {
       "id": "8fdafbc5872ee1ab",
       "date": "2026-12-19",
       "end_date": null,
@@ -2689,6 +2778,23 @@
       "ticket_url": "https://www.ticketmaster.be/event/winter-circus-camille-tickets/883776986"
     },
     {
+      "id": "4b16f7a8a320c894",
+      "added_at": "2026-12-16T09:54:55.057436+00:00",
+      "date": "2026-12-20",
+      "end_date": null,
+      "name": "Eisheilige Nacht 2026",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Alter Schlachthof",
+      "address": "Alter Schlachthof, Dresden, Germany",
+      "city": "Dresden",
+      "country": "Germany",
+      "official_url": "https://manntra.hr/",
+      "ticket_url": null
+    },
+    {
       "id": "147d6b87092ca109",
       "date": "2026-12-20",
       "end_date": null,
@@ -3422,6 +3528,23 @@
       "ticket_url": null
     },
     {
+      "id": "58de86eac23ab7f2",
+      "added_at": "2026-12-16T09:54:55.057436+00:00",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "Eisheilige Nacht 2026",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "MEC",
+      "address": "MEC, Braunschweig, Germany",
+      "city": "Braunschweig",
+      "country": "Germany",
+      "official_url": "https://manntra.hr/",
+      "ticket_url": null
+    },
+    {
       "id": "e1eb620742a10daa",
       "added_at": "2026-12-13T22:47:37.626931+00:00",
       "date": "2026-12-26",
@@ -3588,12 +3711,29 @@
         "ebm",
         "goth"
       ],
-      "venue": "Matrix Bochum",
-      "address": "Matrix Bochum, Bochum, Germany",
+      "venue": "Matrix",
+      "address": "Matrix, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/dark-sunday-der-sunday-club-2026-12-27",
       "ticket_url": "https://matrix.ticket.io/q88QpmLL/"
+    },
+    {
+      "id": "cc7283b1f0e94de9",
+      "added_at": "2026-12-16T09:54:55.057436+00:00",
+      "date": "2026-12-27",
+      "end_date": null,
+      "name": "Eisheilige Nacht 2026",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Posthalle",
+      "address": "Posthalle, Würzburg, Germany",
+      "city": "Würzburg",
+      "country": "Germany",
+      "official_url": "https://manntra.hr/",
+      "ticket_url": null
     },
     {
       "id": "1c1a0b0e8a46a30a",
@@ -5120,8 +5260,8 @@
         "gothic",
         "industrial"
       ],
-      "venue": "Matrix Bochum",
-      "address": "Matrix Bochum, Bochum, Germany",
+      "venue": "Matrix",
+      "address": "Matrix, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2027-01-09",
@@ -6147,8 +6287,8 @@
         "post-punk",
         "shoegaze"
       ],
-      "venue": "Hydrozagadka + Chmury",
-      "address": "Hydrozagadka + Chmury, Warsaw, Poland",
+      "venue": "Hydrozagadka",
+      "address": "Hydrozagadka, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
       "official_url": "https://allevents.in/warsaw/post-punk",
@@ -9620,6 +9760,7 @@
     },
     {
       "id": "de3bcae4ba63f91d",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-30",
       "end_date": null,
       "name": "SPREADING ANXIETY TOUR | Dorian's Steaming Shadow + 25 Jesuses of Fear + Black Mynah",
@@ -9633,8 +9774,7 @@
       "city": "Warsaw",
       "country": "Poland",
       "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "f4d0cd9c50bcc8d5",
@@ -10063,10 +10203,10 @@
         "synthpop"
       ],
       "venue": "Palladium",
-      "address": "ul. Złota 9, Warsaw, Poland",
+      "address": "Palladium, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "http://www.shewantsrevenge.com/",
+      "official_url": "https://allevents.in/warsaw/post-punk",
       "ticket_url": "https://www.ticketmaster.pl/event/she-wants-revenge-tickets/1932724383?language=en-us"
     },
     {
@@ -18630,6 +18770,26 @@
       "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
     },
     {
+      "id": "663c40d9c6645ae2",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-05",
+      "end_date": "2027-03-06",
+      "name": "BLAZE FESTIVAL: THE KVB, WINONA RYDERS, MAQUINA, CLUSTERSUN, GOLDEN HOURS",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "industrial",
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Musik Loppen",
+      "address": "Sydområdet 4B, 1. sal 1440 København K., København, Denmark",
+      "city": "København",
+      "country": "Denmark",
+      "official_url": "https://loppen.dk/kalender/blaze-festival",
+      "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
+    },
+    {
       "id": "9d0dfb1ee7bedf92",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-03-05",
@@ -18668,25 +18828,6 @@
       "country": "Denmark",
       "official_url": "https://loppen.dk/kalender/blaze-festival",
       "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
-    },
-    {
-      "id": "663c40d9c6645ae2",
-      "date": "2027-03-05",
-      "end_date": "2027-03-06",
-      "name": "Blaze Festival: The KVB + Winona Ryders + Maquina + Clustersun + Golden Hours",
-      "event_type": "festival",
-      "genres": [
-        "coldwave",
-        "post-punk",
-        "synth"
-      ],
-      "venue": "Musik Loppen",
-      "address": "Sydområdet 4B, 1. sal 1440 København K.",
-      "city": "København",
-      "country": "Denmark",
-      "official_url": "https://loppen.dk/kalender/blaze-festival",
-      "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935",
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
       "id": "b757ea3941ac1127",
@@ -29338,27 +29479,6 @@
       "ticket_url": "https://www.universe.com/events/china-crisis-leicester-the-international-tickets-PKWCV5?ref=ticketmaster"
     },
     {
-      "id": "537499fb2a127fb5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-30",
-      "end_date": "2027-05-02",
-      "name": "Dark Force Fest",
-      "event_type": "festival",
-      "genres": [
-        "dark alternative",
-        "darkwave",
-        "goth",
-        "industrial",
-        "metal"
-      ],
-      "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, US",
-      "city": "Parsippany",
-      "country": "US",
-      "official_url": "https://darkforcefest.com/",
-      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
-    },
-    {
       "id": "05b30869486526b3",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-04-30",
@@ -29467,6 +29587,27 @@
       "country": "United Kingdom",
       "official_url": "https://www.erasureinfo.com/concerts/",
       "ticket_url": "http://myticket.co.uk/artists/erasure"
+    },
+    {
+      "id": "537499fb2a127fb5",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest",
+      "event_type": "festival",
+      "genres": [
+        "dark alternative",
+        "darkwave",
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd, Parsippany, United States",
+      "city": "Parsippany",
+      "country": "United States",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
     },
     {
       "id": "ec98121797178842",
