@@ -402,5 +402,53 @@
   "url": "https://produccionesbaltimore.es",
   "asked_at": "2026-12-16T17:23:27.524911+00:00",
   "_asked_for": "org::Spain"
+ },
+ {
+  "_asked_for": "org::Canada",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "_asked_for": "org::Sweden",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "_asked_for": "org::Austria",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "_asked_for": "org::Netherlands",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "name": "BodyBeats Productions",
+  "city": "Gent",
+  "country": "Belgium/Netherlands",
+  "url": "https://www.bodybeats.be",
+  "asked_at": "2026-12-17T13:23:29.804181+00:00",
+  "_asked_for": "org::Netherlands"
+ },
+ {
+  "name": "Grauzone Festival",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "url": "https://grauzonefestival.com",
+  "asked_at": "2026-12-17T13:23:29.804181+00:00",
+  "_asked_for": "org::Netherlands"
+ },
+ {
+  "name": "Doomstar Bookings",
+  "city": "Utrecht",
+  "country": "Netherlands",
+  "url": "https://doomstarbookings.com",
+  "asked_at": "2026-12-17T13:23:29.804181+00:00",
+  "_asked_for": "org::Netherlands"
  }
 ]

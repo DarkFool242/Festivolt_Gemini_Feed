@@ -776,5 +776,145 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-17T01:55:04.340024+00:00"
+ },
+ {
+  "_asked_for": "club:Toronto:Canada",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "_asked_for": "club:Vienna:Austria",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "name": "Viper Room Vienna",
+  "city": "Vienna",
+  "country": "Austria",
+  "url": "https://www.viper-room.at",
+  "asked_at": "2026-12-17T13:23:29.804181+00:00",
+  "_asked_for": "club:Vienna:Austria"
+ },
+ {
+  "name": "Szene Wien",
+  "city": "Vienna",
+  "country": "Austria",
+  "url": "https://www.szene.wien",
+  "asked_at": "2026-12-17T13:23:29.804181+00:00",
+  "_asked_for": "club:Vienna:Austria"
+ },
+ {
+  "_asked_for": "club:Cologne:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "name": "Die Werkstatt",
+  "city": "Cologne",
+  "country": "Germany",
+  "url": "https://www.werkstatt-koeln.de",
+  "asked_at": "2026-12-17T13:23:29.804181+00:00",
+  "_asked_for": "club:Cologne:Germany"
+ },
+ {
+  "name": "Sonic Ballroom",
+  "city": "Cologne",
+  "country": "Germany",
+  "url": "https://www.sonic-ballroom.de",
+  "asked_at": "2026-12-17T13:23:29.804181+00:00",
+  "_asked_for": "club:Cologne:Germany"
+ },
+ {
+  "_asked_for": "club:Las Vegas:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "name": "Oddfellows Las Vegas",
+  "city": "Las Vegas",
+  "country": "United States",
+  "url": "https://oddfellowslv.com/",
+  "asked_at": "2026-12-17T13:23:29.804181+00:00",
+  "_asked_for": "club:Las Vegas:United States"
+ },
+ {
+  "_asked_for": "club:Los Angeles:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "_asked_for": "club:Sheffield:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "_asked_for": "club:Barcelona:Spain",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "name": "Upload Barcelona (Goth/Post-Punk events)",
+  "city": "Barcelona",
+  "country": "Spain",
+  "url": "https://www.uploadbarcelona.com/",
+  "asked_at": "2026-12-17T13:23:29.804181+00:00",
+  "_asked_for": "club:Barcelona:Spain"
+ },
+ {
+  "_asked_for": "club:Nottingham:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "_asked_for": "club:Amsterdam:Netherlands",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "name": "Gothic Night at OCCII",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "url": "https://occii.org",
+  "asked_at": "2026-12-17T13:23:29.804181+00:00",
+  "_asked_for": "club:Amsterdam:Netherlands"
+ },
+ {
+  "name": "Club Church (Various Dark/Industrial events)",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "url": "https://www.clubchurch.nl",
+  "asked_at": "2026-12-17T13:23:29.804181+00:00",
+  "_asked_for": "club:Amsterdam:Netherlands"
+ },
+ {
+  "name": "Melkweg (Various Darkwave/Post-punk events)",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "url": "https://www.melkweg.nl",
+  "asked_at": "2026-12-17T13:23:29.804181+00:00",
+  "_asked_for": "club:Amsterdam:Netherlands"
+ },
+ {
+  "name": "Paradiso (Various Darkwave/Post-punk events)",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "url": "https://www.paradiso.nl",
+  "asked_at": "2026-12-17T13:23:29.804181+00:00",
+  "_asked_for": "club:Amsterdam:Netherlands"
+ },
+ {
+  "_asked_for": "club:San Diego:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-17T13:23:29.804181+00:00"
  }
 ]

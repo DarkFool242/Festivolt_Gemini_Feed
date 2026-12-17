@@ -1,5 +1,62 @@
 [
  {
+  "run_id": "gh-20261217-132329",
+  "date": "2026-12-17",
+  "started_at": "2026-12-17T13:23:29.804181+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 534.0,
+  "checked_count": 165,
+  "verified_count": 30,
+  "resolved_free": 10,
+  "resolved_gemini": 7,
+  "still_null": 101,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 37,
+    "verified": 8,
+    "free": 3,
+    "gemini": 5
+   },
+   "artists": {
+    "checked": 81,
+    "verified": 9,
+    "free": 7,
+    "gemini": 2
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "National Stadium → https://www.jpnsport.go.jp/nationalstadium/about/facility/index.html (wikidata_free)",
+   "SilverWings Club → https://www.silverwings.de/ (musicbrainz_free)",
+   "Alexandra Palace → https://www.alexandrapalace.com/ (wikidata_free)",
+   "Stattbahnhof → https://www.stattbahnhof.de/ (gemini+http)",
+   "The Ritz → https://theritzsanjose.com/ (gemini+http)",
+   "Den Grå Hal → https://dengraahal.dk/ (gemini+http)",
+   "Princess Pavilion → https://www.falmouthtowncouncil.co.uk/princesspavilion (gemini+http)",
+   "De Keldr. → https://www.dekelder.be/ (gemini+http)",
+   "Kurschatten → https://linktr.ee/kurschatten (wikidata_free)",
+   "Freunde der Italienischen Oper → https://freunde-der-italienischen-oper.de/ (wikidata_free)",
+   "Iris → https://trupairis-neludumitrescu.ro/ (wikidata_free)",
+   "Signal Aout 42 → https://signalaout42.wixsite.com/sa42 (musicbrainz_free)",
+   "Valley → https://www.thisisvalley.com/ (musicbrainz_free)",
+   "Decibel Blonde → http://www.decibelmusic.com/ (musicbrainz_free)",
+   "Frozen Autumn Teatrino → http://www.thefrozenautumn.com/ (musicbrainz_free)",
+   "This Eternal Decay → https://thiseternaldecay.com/ (gemini+http)",
+   "Black Doldrums → https://www.blackdoldrums.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261217-024721",
   "date": "2026-12-17",
   "started_at": "2026-12-17T02:47:21.788758+00:00",
