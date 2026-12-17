@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:49:01.067101+00:00",
+  "updated_at": "2026-12-17T14:03:39.740383+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -1711,11 +1711,11 @@
         "synth"
       ],
       "venue": "BodyBeats",
-      "address": "BodyBeats, Zwijndrecht, Belgium",
+      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/",
-      "ticket_url": "http://www.bodybeats.be/en/calendar/#event499"
+      "official_url": "http://www.bodybeats.be/en/calendar/#event499",
+      "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
       "id": "b2ed521cf91a88f7",
@@ -1815,8 +1815,10 @@
       "genres": [
         "ebm",
         "electro",
+        "industrial",
         "minimal",
         "minimal wave",
+        "synth",
         "wave"
       ],
       "venue": "Darkflower",
@@ -1929,6 +1931,7 @@
       "event_type": "klubb",
       "genres": [
         "ebm",
+        "electro",
         "electronic",
         "industrial",
         "neue deutsche härte"
@@ -3503,6 +3506,7 @@
         "darkwave",
         "ebm",
         "electro",
+        "goth",
         "industrial"
       ],
       "venue": "Darkflower",
@@ -3904,11 +3908,11 @@
         "synthpop"
       ],
       "venue": "BodyBeats",
-      "address": "BodyBeats, Zwijndrecht, Belgium",
+      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/",
-      "ticket_url": "http://www.bodybeats.be/en/calendar/#event508"
+      "official_url": "http://www.bodybeats.be/en/calendar/#event508",
+      "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
       "id": "d90eb3702df61750",
@@ -4316,7 +4320,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-29",
       "end_date": null,
-      "name": "Waiting For The Night - Depeche Mode Afterworkparty",
+      "name": "Waiting For The Night - Depeche Mode Afterworkparty (Vinyl Only)",
       "event_type": "klubb",
       "genres": [
         "synth",
@@ -9625,8 +9629,8 @@
         "spoken word",
         "synthpop"
       ],
-      "venue": "Lichtburg Essen",
-      "address": "Lichtburg Essen, Essen, Germany",
+      "venue": "Lichtburg",
+      "address": "Lichtburg, Essen, Germany",
       "city": "Essen",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/anne-clark-und-band-edge-of-silence-tour-2027-2027-01-25",
@@ -14104,6 +14108,24 @@
       "ticket_url": "https://www.ticketweb.com/event/shadow-caster-does-the-cure-fitzgeralds-nightclub-tickets/14452834"
     },
     {
+      "id": "49aa96a9391a0df8",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-02-11",
+      "end_date": null,
+      "name": "The Bouncing Souls - Born To Be Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Van Buren",
+      "address": "401 W Van Buren St, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "http://www.bouncingsouls.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-bouncing-souls-born-to-be-phoenix-arizona-02-11-2027/event/190064F4E5BE773A"
+    },
+    {
       "id": "3898b469b74f0fe3",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-11",
@@ -14860,6 +14882,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_vv"
     },
     {
+      "id": "ff9b61b75c4e5d13",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "THE BOUNCING SOULS 'Born To Be Tour' with The Suicide Machines",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Observatory North Park",
+      "address": "2891 University Ave, San Diego, USA",
+      "city": "San Diego",
+      "country": "USA",
+      "official_url": "http://www.bouncingsouls.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-bouncing-souls-born-to-be-san-diego-california-02-12-2027/event/0B00648A912B365F"
+    },
+    {
       "id": "268a4ddb4b196d85",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
@@ -15333,6 +15373,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_ve"
     },
     {
+      "id": "c2cbf90d785c645f",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "The Bouncing Souls",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Observatory",
+      "address": "3503 S. Harbor Blvd., Santa Ana, USA",
+      "city": "Santa Ana",
+      "country": "USA",
+      "official_url": "http://www.bouncingsouls.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-bouncing-souls-santa-ana-california-02-13-2027/event/0900648DEA7DAEC7"
+    },
+    {
       "id": "34e9b3327d8821f2",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-13",
@@ -15640,6 +15698,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeFf0"
     },
     {
+      "id": "edf68dea280ddd02",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-02-15",
+      "end_date": null,
+      "name": "THE BOUNCING SOULS  'Born To Be Tour' with The Suicide Machines",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "House of Blues Las Vegas",
+      "address": "3950 Las Vegas Blvd, Las Vegas, USA",
+      "city": "Las Vegas",
+      "country": "USA",
+      "official_url": "http://www.bouncingsouls.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-bouncing-souls-born-to-be-las-vegas-nevada-02-15-2027/event/1700648CB743F0EE"
+    },
+    {
       "id": "643113298604c5c7",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-16",
@@ -15855,6 +15931,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea40"
     },
     {
+      "id": "5dd17de004d7ac1e",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-02-16",
+      "end_date": null,
+      "name": "THE BOUNCING SOULS 'Born To Be Tour' with The Suicide Machines",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Belasco",
+      "address": "1050 South Hill Street, Los Angeles, USA",
+      "city": "Los Angeles",
+      "country": "USA",
+      "official_url": "http://www.bouncingsouls.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-bouncing-souls-born-to-be-los-angeles-california-02-16-2027/event/0900648AEB0AFC65"
+    },
+    {
       "id": "c58ffa4cf85ffbf9",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-02-16",
@@ -16036,6 +16130,24 @@
       "country": "USA",
       "official_url": "https://www.blueoctober.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_4M"
+    },
+    {
+      "id": "b304d4c11d6827b5",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-02-17",
+      "end_date": null,
+      "name": "Bouncing Souls w/ The Suicide Machines",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The UC Theatre",
+      "address": "2036 University Ave, Berkeley, USA",
+      "city": "Berkeley",
+      "country": "USA",
+      "official_url": "http://www.bouncingsouls.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70o1d"
     },
     {
       "id": "982f729a767f8a1a",
@@ -17110,10 +17222,10 @@
         "industrial"
       ],
       "venue": "BodyBeats",
-      "address": "BodyBeats, Zwijndrecht, Belgium",
+      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/",
+      "official_url": "http://www.bodybeats.be/en/calendar/#event500",
       "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
@@ -17646,6 +17758,24 @@
       "country": "Australia",
       "official_url": "http://www.marilynmanson.com/",
       "ticket_url": "https://www.ticketmaster.com.au/marilyn-manson-brisbane-21-02-2027/event/130065579E8A6C1A"
+    },
+    {
+      "id": "4ca175a36ec8def5",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-02-21",
+      "end_date": null,
+      "name": "THE BOUNCING SOULS 'Born To Be Tour' with The Suicide Machines",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Commodore Ballroom",
+      "address": "868 Granville St., Vancouver, Canada",
+      "city": "Vancouver",
+      "country": "Canada",
+      "official_url": "http://www.bouncingsouls.com/",
+      "ticket_url": "https://www.ticketmaster.ca/the-bouncing-souls-born-to-be-vancouver-british-columbia-02-21-2027/event/110064F07DD03759"
     },
     {
       "id": "5eb53709aa2f29c1",
@@ -25641,7 +25771,7 @@
       "date": "2027-03-20",
       "end_date": null,
       "name": "Synthsläggan 2027",
-      "event_type": "spelning",
+      "event_type": "festival",
       "genres": [
         "ebm",
         "goth",
@@ -25653,8 +25783,8 @@
       "address": "Regeringsgatan 74, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
-      "official_url": "https://www.nalen.com/sv/konsert/synthslaggan-2027",
-      "ticket_url": null
+      "official_url": "https://www.nalen.com/",
+      "ticket_url": "https://www.nalen.com/sv/konsert/synthslaggan-2027"
     },
     {
       "id": "9699b3555e71e504",
@@ -32004,6 +32134,24 @@
       "ticket_url": "https://www.ticketmaster.de/event/simple-minds-european-tour-live-2027-%7C-box-seat-ticketmaster-suite-tickets/1179226384?language=en-us"
     },
     {
+      "id": "da851665ac48c07f",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-04-27",
+      "end_date": null,
+      "name": "Suicide Silence",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Southampton 1865",
+      "address": "Brunswick Square, Southampton, UK",
+      "city": "Southampton",
+      "country": "UK",
+      "official_url": "http://www.fleshgodapocalypse.com/",
+      "ticket_url": "https://www.universe.com/events/suicide-silence-tickets-VN2R1P?ref=ticketmaster"
+    },
+    {
       "id": "8a4bee9d5d030300",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-04-27",
@@ -32077,6 +32225,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-liverpool-28-04-2027/event/37006536E868742F"
     },
     {
+      "id": "5dd5cc010745785f",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-04-28",
+      "end_date": null,
+      "name": "Suicide Silence",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Palais",
+      "address": "Lower Parliament Street, Nottingham, UK",
+      "city": "Nottingham",
+      "country": "UK",
+      "official_url": "http://www.fleshgodapocalypse.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/suicide-silence-nottingham-28-04-2027/event/37006564CFAE5B7F"
+    },
+    {
       "id": "aa1bbc86a47df521",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-28",
@@ -32109,6 +32275,24 @@
       "country": "Germany",
       "official_url": "https://www.inextremo.de/events/2027-04-29-inextremo-sporthalle-hamburg-1169171",
       "ticket_url": null
+    },
+    {
+      "id": "08fe4fc6d4c0b7fd",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-04-29",
+      "end_date": null,
+      "name": "Suicide Silence + Fleshgod Apocalypse + To The Grave",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "SLAY",
+      "address": "24 Glassford Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "http://www.fleshgodapocalypse.com/",
+      "ticket_url": "https://www.universe.com/events/suicide-silence-fleshgod-apocalypse-to-the-grave-tickets-S4R5C3?ref=ticketmaster"
     },
     {
       "id": "11d7c4545432543d",
@@ -32309,6 +32493,24 @@
       "country": "UK",
       "official_url": "http://www.erasureinfo.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-birmingham-30-04-2027/event/23006538F7B01284"
+    },
+    {
+      "id": "5ba63febb89120d5",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-04-30",
+      "end_date": null,
+      "name": "Suicide Silence",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Ritz Manchester",
+      "address": "Whitworth Street West, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "http://www.fleshgodapocalypse.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/suicide-silence-manchester-30-04-2027/event/3E00655BE5B881BD"
     },
     {
       "id": "05b30869486526b3",
@@ -32585,6 +32787,24 @@
       "ticket_url": "https://www.universe.com/events/hellbent-forever-the-ultimate-judas-priest-tribute-tickets-HSPM5Y?ref=ticketmaster"
     },
     {
+      "id": "933cd0bf16607e4f",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-05-01",
+      "end_date": null,
+      "name": "Suicide Silence",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Electric Ballroom",
+      "address": "184 Camden High ST, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "http://www.fleshgodapocalypse.com/",
+      "ticket_url": "https://www.universe.com/events/suicide-silence-tickets-L140FJ?ref=ticketmaster"
+    },
+    {
       "id": "4ccb53e530c3f39e",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-05-01",
@@ -32655,6 +32875,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/mike-watt-the-missingmen-blind-pig-tickets/15091283",
       "ticket_url": "https://www.ticketweb.com/event/mike-watt-the-missingmen-blind-pig-tickets/15091283"
+    },
+    {
+      "id": "f14ec6bc30ed3765",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-05-02",
+      "end_date": null,
+      "name": "Suicide Silence",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Electric Bristol",
+      "address": "15 Nelson Street, Bristol, UK",
+      "city": "Bristol",
+      "country": "UK",
+      "official_url": "http://www.fleshgodapocalypse.com/",
+      "ticket_url": "https://www.universe.com/events/suicide-silence-tickets-D9M2L4?ref=ticketmaster"
     },
     {
       "id": "089b45caa72e2bdd",
@@ -33883,7 +34121,7 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Wave-Gotik-Treffen",
+      "venue": "Wave-Gotik-Treffen Festival Ground",
       "address": "Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
@@ -34786,7 +35024,8 @@
       "genres": [
         "coldwave",
         "ebm",
-        "industrial"
+        "industrial",
+        "industrial-techno"
       ],
       "venue": "PIRANDELLO",
       "address": "PIRANDELLO, Madrid, Spain",
@@ -36307,6 +36546,24 @@
       "country": "Ireland",
       "official_url": "https://bonobomusic.com/",
       "ticket_url": "https://www.ticketmaster.ie/beyond-the-pale-weekend-camping-instalment-wicklow-11-06-2027/event/180064D67C6A8819"
+    },
+    {
+      "id": "ed2734596a1e3564",
+      "added_at": "2026-12-17T14:03:39.740383+00:00",
+      "date": "2027-06-11",
+      "end_date": null,
+      "name": "SLAM DUNK ITALY 2027 con SIMPLE PLAN, THE INTERRUPTERS, BILLY TALENT, The Suicide Machines, Hoobastank, Unpeopleand more",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Kozel Carroponte",
+      "address": "Via Luigi Granelli, 1, Sesto San Giovanni, Italy",
+      "city": "Sesto San Giovanni",
+      "country": "Italy",
+      "official_url": "https://officialsimpleplan.com/",
+      "ticket_url": "https://www.ticketmaster.it/biglietti/slam-dunk-italy-2027-con-simple-plan-the-interrupters-billy-talent-the-suicide-machines-and-more-sesto-san-giovanni-11-06-2027/event/tnk6onleyhtk"
     },
     {
       "id": "79edf632162c363b",
@@ -38108,6 +38365,7 @@
         "ebm",
         "goth",
         "industrial",
+        "post-punk",
         "synth",
         "synthpop"
       ],
@@ -38344,7 +38602,7 @@
         "synthpop"
       ],
       "venue": "Tanzbrunnen",
-      "address": "Tanzbrunnen, Cologne, Germany",
+      "address": "Tanzbrunnen Cologne, Cologne, Germany",
       "city": "Cologne",
       "country": "Germany",
       "official_url": "https://amphi-festival.de/en/",
@@ -38909,8 +39167,8 @@
         "post-punk",
         "synthpop"
       ],
-      "venue": "Manchester Academy",
-      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, Manchester, UK",
+      "venue": "Manchester Academy, The University of Manchester Students' Union",
+      "address": "Oxford Road, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
