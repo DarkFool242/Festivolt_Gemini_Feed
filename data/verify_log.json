@@ -1,5 +1,49 @@
 [
  {
+  "run_id": "gh-20261217-015504",
+  "date": "2026-12-17",
+  "started_at": "2026-12-17T01:55:04.340024+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 57.3,
+  "checked_count": 10,
+  "verified_count": 4,
+  "resolved_free": 2,
+  "resolved_gemini": 2,
+  "still_null": 3,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 3,
+    "verified": 3,
+    "free": 2,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 4,
+    "verified": 1,
+    "free": 0,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Gallery 16 → https://gallery16.com (wikidata_free)",
+   "The Southern Café & Music Hall → https://www.thesoutherncville.com/ (wikidata_free)",
+   "DPRTMNT → https://dprtmnt.com (gemini+http)",
+   "Humour → https://humourband.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261216-172327",
   "date": "2026-12-16",
   "started_at": "2026-12-16T17:23:27.524911+00:00",
