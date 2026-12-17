@@ -285,6 +285,10 @@ def load_existing(fallback_now_iso: str) -> dict[str, dict]:
         for ev in data.get("events", []):
             last_day = ev.get("end_date") or ev.get("date", "")
             if last_day >= today and ev.get("id"):
+                if not is_readable_official_url(ev.get("official_url")):
+                    continue
+                if TM_JUNK_TITLE_RE.search(str(ev.get("name") or "")):
+                    continue
                 if not ev.get("added_at"):
                     ev["added_at"] = fallback_now_iso
                 kept[ev["id"]] = ev
