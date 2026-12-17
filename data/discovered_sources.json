@@ -1,6 +1,195 @@
 {
-  "updated_at": "2026-12-13T19:00:41.466357+00:00",
+  "updated_at": "2026-12-17T13:48:29.244918+00:00",
   "sources": [
+    {
+      "id": "a82e94ffe68e2abf",
+      "added_at": "2026-12-17T13:48:29.244918+00:00",
+      "source_type": "band",
+      "name": "Кино",
+      "genres": [
+        "gothic rock"
+      ],
+      "city": "",
+      "country": "Russia",
+      "url": "http://www.kinoman.net/",
+      "tour_url": "http://www.kinoman.net/concerts/concerts.php",
+      "discovered_from": "MusicBrainz (gothic rock)",
+      "notes": "Aktivt band inom gothic rock"
+    },
+    {
+      "id": "97f77d157ea8a6a1",
+      "added_at": "2026-12-17T13:48:29.244918+00:00",
+      "source_type": "band",
+      "name": "The Mission",
+      "genres": [
+        "gothic rock"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "https://themissionukband.com/",
+      "tour_url": "https://themissionukband.com/tour",
+      "discovered_from": "MusicBrainz (gothic rock)",
+      "notes": "Aktivt band inom gothic rock"
+    },
+    {
+      "id": "b5f9a20dcc4097af",
+      "added_at": "2026-12-17T13:48:29.244918+00:00",
+      "source_type": "band",
+      "name": "The Damned",
+      "genres": [
+        "gothic rock"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "http://www.officialdamned.com/",
+      "tour_url": "http://www.officialdamned.com/live",
+      "discovered_from": "MusicBrainz (gothic rock)",
+      "notes": "Aktivt band inom gothic rock"
+    },
+    {
+      "id": "e276491fd46551d0",
+      "added_at": "2026-12-17T13:48:29.244918+00:00",
+      "source_type": "band",
+      "name": "Sex Gang Children",
+      "genres": [
+        "gothic rock"
+      ],
+      "city": "",
+      "country": "London",
+      "url": "http://www.sexgangchildren.com/",
+      "tour_url": "https://louderthanwar.com/sex-gang-children-oligarch-album-review/",
+      "discovered_from": "MusicBrainz (gothic rock)",
+      "notes": "Aktivt band inom gothic rock"
+    },
+    {
+      "id": "2e6593a1693758b0",
+      "added_at": "2026-12-17T13:48:29.244918+00:00",
+      "source_type": "band",
+      "name": "Never Grow Up",
+      "genres": [
+        "disco",
+        "italo",
+        "synthwave"
+      ],
+      "city": "Leipzig",
+      "country": "Germany",
+      "url": "https://soundcloud.com/italofundamentalo",
+      "tour_url": "https://soundcloud.com/italofundamentalo/gonzo-aka-disco-al-dente-live-set-noch-besser-leben-leipzig",
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Italo and Synthwave DJ event"
+    },
+    {
+      "id": "0402c6934cf73568",
+      "added_at": "2026-12-17T13:48:29.244918+00:00",
+      "source_type": "band",
+      "name": "Killing Joke",
+      "genres": [
+        "gothic rock"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "http://www.killingjoke.com/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (gothic rock)",
+      "notes": "Aktivt band inom gothic rock"
+    },
+    {
+      "id": "ea99a1db402584b3",
+      "added_at": "2026-12-17T13:48:29.244918+00:00",
+      "source_type": "klubb",
+      "name": "Insomnia",
+      "genres": [
+        "electro",
+        "techno"
+      ],
+      "city": "Berlin",
+      "country": "Germany",
+      "url": "https://www.insomnia-berlin.de",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.twenty-four-hours.info",
+      "notes": "Club hosting dark electronic and alternative parties"
+    },
+    {
+      "id": "e9adc0fed485e42c",
+      "added_at": "2026-12-17T13:48:29.244918+00:00",
+      "source_type": "band",
+      "name": "Ikon",
+      "genres": [
+        "gothic rock"
+      ],
+      "city": "",
+      "country": "Australia",
+      "url": "https://www.ikondomain.com.au/",
+      "tour_url": "https://www.ikondomain.com.au/tour",
+      "discovered_from": "MusicBrainz (gothic rock)",
+      "notes": "Aktivt band inom gothic rock"
+    },
+    {
+      "id": "ae07541760420978",
+      "added_at": "2026-12-17T13:48:29.244918+00:00",
+      "source_type": "festival",
+      "name": "Gothic Pogo",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "death-rock",
+        "post-punk",
+        "synthwave"
+      ],
+      "city": "Leipzig",
+      "country": "Germany",
+      "url": "https://www.gothicpogo.com/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Gothic Pogo festival"
+    },
+    {
+      "id": "513b0c68846a203a",
+      "added_at": "2026-12-17T13:48:29.244918+00:00",
+      "source_type": "klubb",
+      "name": "Frannz Club",
+      "genres": [
+        "80s",
+        "post-punk"
+      ],
+      "city": "Berlin",
+      "country": "Germany",
+      "url": "https://www.frannz.de",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.twenty-four-hours.info",
+      "notes": "Concert venue hosting post-punk and 80s acts"
+    },
+    {
+      "id": "6db9349768547a49",
+      "added_at": "2026-12-17T13:48:29.244918+00:00",
+      "source_type": "band",
+      "name": "Alien Sex Fiend",
+      "genres": [
+        "gothic rock"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "http://www.asf-13thmoon.com/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (gothic rock)",
+      "notes": "Aktivt band inom gothic rock"
+    },
+    {
+      "id": "0ab2d49fd41af642",
+      "added_at": "2026-12-17T13:48:29.244918+00:00",
+      "source_type": "arrangör",
+      "name": "A Night Like This",
+      "genres": [
+        "80er",
+        "alternative"
+      ],
+      "city": "Leipzig",
+      "country": "Germany",
+      "url": "https://www.eventbrite.com/cc/a-night-like-this-4390733",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Party series"
+    },
     {
       "id": "c185d25544338577",
       "added_at": "2026-12-09T11:45:42.864068+00:00",
