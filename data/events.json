@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:03:39.740383+00:00",
+  "updated_at": "2026-12-17T14:16:00.479411+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -88,7 +88,8 @@
         "coldwave",
         "darkwave",
         "post-punk",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Le Chinois",
       "address": "Le Chinois, Montreuil, France",
@@ -1965,6 +1966,26 @@
       "ticket_url": null
     },
     {
+      "id": "f53b2cb1b2b30be3",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "Schwarzes Leipzig Tanzt!",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "electro",
+        "goth",
+        "industrial"
+      ],
+      "venue": "Moritzbastei",
+      "address": "Universitätsstraße 9, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.moritzbastei.de/event/party/2026-02-28/schwarzes-leipzig-tanzt-7-2-2-2",
+      "ticket_url": null
+    },
+    {
       "id": "9e0e7b27398bd560",
       "added_at": "2026-12-14T10:04:14.519962+00:00",
       "date": "2026-12-19",
@@ -3406,6 +3427,23 @@
       "ticket_url": "https://www.ticketweb.com/event/ultimate-jam-night-chasing-light-whisky-a-go-go-tickets/14421654"
     },
     {
+      "id": "9ef5f5445c24d52b",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2026-12-22",
+      "end_date": null,
+      "name": "1% Productions Presents: Dark Holiday with Absence + Alchemy, Moon Pigeons, Dead Poets, Aaron Gum's Synthmas Classics",
+      "event_type": "spelning",
+      "genres": [
+        "synth"
+      ],
+      "venue": "The Waiting Room",
+      "address": "The Waiting Room, Omaha, United States",
+      "city": "Omaha",
+      "country": "United States",
+      "official_url": "https://waitingroomlounge.com/",
+      "ticket_url": null
+    },
+    {
       "id": "398ccd63f5a6c792",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2026-12-23",
@@ -3567,8 +3605,8 @@
         "new-wave",
         "post-punk"
       ],
-      "venue": "Bocciofila Vanchiglietta Rami Secchi",
-      "address": "Bocciofila Vanchiglietta Rami Secchi, Torino, Italy",
+      "venue": "Bocciofila Vanchiglietta",
+      "address": "Bocciofila Vanchiglietta, Torino, Italy",
       "city": "Torino",
       "country": "Italy",
       "official_url": "https://nocturna.events/event/87930205-879f-48b9-acce-94faf4dc4659",
@@ -3649,7 +3687,7 @@
       "address": "Hornstulls Strand 4, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
-      "official_url": "https://debaser.se/events/klubb-dod-juldagsdeppen-missiles-principe-valiente",
+      "official_url": "https://debaser.se/",
       "ticket_url": null
     },
     {
@@ -4223,6 +4261,24 @@
       "country": "Belgium",
       "official_url": "https://www.ticketmaster.be/event/tribute-to-queen-by-regina-italy--tickets/788027035",
       "ticket_url": "https://www.ticketmaster.be/event/tribute-to-queen-by-regina-italy--tickets/788027035"
+    },
+    {
+      "id": "7842919bddba7cc2",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2026-12-28",
+      "end_date": "2026-12-29",
+      "name": "UNHEILIG & Special Guests GLAUBE, LIEBE, MONSTER TOUR 2026 / 27",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Westfalenhalle 1",
+      "address": "Rheinlanddamm 200, Dortmund, Germany",
+      "city": "Dortmund",
+      "country": "Germany",
+      "official_url": "https://www.westfalenhalle.de/",
+      "ticket_url": "http://ticket.westfalenhallen.de/eventim.webshop/"
     },
     {
       "id": "281514049544dd5c",
@@ -6834,6 +6890,24 @@
       "ticket_url": null
     },
     {
+      "id": "5425f678c83591e2",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "Purity Ring",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Fortune Sound Club",
+      "address": "147 East Pender Street, Vancouver, Canada",
+      "city": "Vancouver",
+      "country": "Canada",
+      "official_url": "http://purityringthing.com/",
+      "ticket_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AA7f77"
+    },
+    {
       "id": "b30fb63fffcc8e82",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-01-15",
@@ -7012,6 +7086,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/modele-vazum-the-night-fallen-new-world-music-hall-tickets/14381754",
       "ticket_url": "https://www.ticketweb.com/event/modele-vazum-the-night-fallen-new-world-music-hall-tickets/14381754"
+    },
+    {
+      "id": "6bbbe67920833cc9",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Ridgefield Playhouse",
+      "address": "80 E Ridge Rd, Ridgefield, USA",
+      "city": "Ridgefield",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvUQ6"
     },
     {
       "id": "a118e869c59799f4",
@@ -7521,6 +7613,24 @@
       "ticket_url": "https://www.ticketweb.com/event/wikka-turbo-goth-morgan-cole-middle-east-upstairs-tickets/14317864"
     },
     {
+      "id": "28b2a18c8e7aad1a",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "iHeartRadio ALTer EGO Presented by Capital One",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Kia Forum",
+      "address": "3900 W Manchester Blvd., Inglewood, USA",
+      "city": "Inglewood",
+      "country": "USA",
+      "official_url": "https://www.iheart.com/alter-ego/",
+      "ticket_url": "https://www.ticketmaster.com/iheartradio-alter-ego-presented-by-capital-inglewood-california-01-16-2027/event/09006548A834A495"
+    },
+    {
       "id": "32e8fbb4f460a9a3",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-16",
@@ -7722,6 +7832,24 @@
       "ticket_url": "https://www.universe.com/events/lucia-the-best-boys-tickets-5RCY0Z?ref=ticketmaster"
     },
     {
+      "id": "1e24d671ca7f0b4a",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-19",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain & The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Academy Leeds",
+      "address": "55 Cookridge Street, Leeds, UK",
+      "city": "Leeds",
+      "country": "UK",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-jesus-and-mary-chain-the-leeds-19-01-2027/event/3E006531A6CE455F"
+    },
+    {
       "id": "cef940d5918e6bf3",
       "added_at": "2026-12-12T11:54:22.740392+00:00",
       "date": "2027-01-19",
@@ -7899,6 +8027,24 @@
       "country": "UK",
       "official_url": "https://frightyearsband.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/lucia-the-best-boys-london-20-01-2027/event/1F0063740C6BB438"
+    },
+    {
+      "id": "b6ce4ac5ca783808",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-20",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain & The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Usher Hall",
+      "address": "Lothian RD, Edinburgh, UK",
+      "city": "Edinburgh",
+      "country": "UK",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-jesus-and-mary-chain-the-edinburgh-20-01-2027/event/36006541C7A78F64"
     },
     {
       "id": "d47b9ee963f6ba84",
@@ -8411,6 +8557,24 @@
       "ticket_url": "https://www.universe.com/events/mechanical-animal-tickets-DV98MG?ref=ticketmaster"
     },
     {
+      "id": "296b0fc03c80f193",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "The Jesus & Mary Chain & The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Academy Glasgow",
+      "address": "121 Eglinton Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-jesus-mary-chain-the-psychedelic-glasgow-22-01-2027/event/3E006531A81C467F"
+    },
+    {
       "id": "2493cb27acf93dcd",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-22",
@@ -8870,6 +9034,8 @@
       "event_type": "spelning",
       "genres": [
         "coldwave",
+        "electronic",
+        "minimal wave",
         "post-punk",
         "synth",
         "synthpop"
@@ -9133,6 +9299,24 @@
       "country": "UK",
       "official_url": "https://www.facebook.com/KornAgainUK",
       "ticket_url": "https://www.universe.com/events/korn-again-deaftones-nin-uk-tickets-7105SM?ref=ticketmaster"
+    },
+    {
+      "id": "451e8b8b482d2320",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain & The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Manchester Academy",
+      "address": "Oxford Road, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-jesus-and-mary-chain-the-manchester-23-01-2027/event/1F00654184A11509"
     },
     {
       "id": "260f8bf5a440a448",
@@ -9672,6 +9856,24 @@
       "ticket_url": "https://www.universe.com/events/tv-priest-tickets-G0BN78?ref=ticketmaster"
     },
     {
+      "id": "ef921eb9a7e0b4f2",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-25",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain & The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Bristol Beacon",
+      "address": "Trenchard Street, Bristol, UK",
+      "city": "Bristol",
+      "country": "UK",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-jesus-and-mary-chain-the-bristol-25-01-2027/event/37006541A6C43411"
+    },
+    {
       "id": "aca9783c7b6f8b7d",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-01-25",
@@ -9759,6 +9961,24 @@
       "country": "UK",
       "official_url": "https://www.hollyhumberstone.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/holly-humberstone-london-26-01-2027/event/3E006519D94C4B48"
+    },
+    {
+      "id": "3932a60c8b73830a",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-26",
+      "end_date": null,
+      "name": "The Psychedelic Furs + The Jesus & Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Academy Birmingham",
+      "address": "16-18 Horsefair, Birmingham, UK",
+      "city": "Birmingham",
+      "country": "UK",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-psychedelic-furs-the-jesus-mary-birmingham-26-01-2027/event/3E006531A1D24130"
     },
     {
       "id": "8086db968eed1835",
@@ -10190,6 +10410,24 @@
       "ticket_url": "https://www.universe.com/events/tv-priest-tickets-VF01Z2?ref=ticketmaster"
     },
     {
+      "id": "b428b0aa9f3a4c28",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-28",
+      "end_date": null,
+      "name": "The Psychedelic Furs + The Jesus and Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Brighton Dome",
+      "address": "29 New Road, Brighton, UK",
+      "city": "Brighton",
+      "country": "UK",
+      "official_url": "https://themarychain.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-psychedelic-furs-the-jesus-and-brighton-28-01-2027/event/1F00653EFD0D836D"
+    },
+    {
       "id": "9ca2b576398c31b6",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-01-28",
@@ -10224,6 +10462,24 @@
       "country": "USA",
       "official_url": "https://www.ticketmaster.com/elvis-birthday-bash-red-bank-new-jersey-01-28-2027/event/1D00654FE5643FB8",
       "ticket_url": "https://www.ticketmaster.com/elvis-birthday-bash-red-bank-new-jersey-01-28-2027/event/1D00654FE5643FB8"
+    },
+    {
+      "id": "fe72a852e343c16a",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-28",
+      "end_date": null,
+      "name": "Metallica: Life Burns Faster",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Sphere",
+      "address": "255 Sands Avenue, Las Vegas, USA",
+      "city": "Las Vegas",
+      "country": "USA",
+      "official_url": "http://www.metallica.com/",
+      "ticket_url": "https://www.ticketmaster.com/metallica-life-burns-faster-las-vegas-nevada-01-28-2027/event/170064619015BB05"
     },
     {
       "id": "201dfc8eb3cc6924",
@@ -10555,6 +10811,24 @@
       "country": "UK",
       "official_url": "https://musicbrainz.org/event/4f22c113-f566-4729-9096-65c2edf87122",
       "ticket_url": null
+    },
+    {
+      "id": "6a36fbf8308c0141",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "The Psychedelic Furs + The Jesus & Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "British Airways ARC",
+      "address": "British Airways ARC, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/the-psychedelic-furs-the-jesus-mary-london-29-01-2027/event/37006532ACE73314"
     },
     {
       "id": "ae1fa1ceed6ed7d8",
@@ -11258,6 +11532,24 @@
       "ticket_url": "https://www.ticketmaster.com/jefferson-starship-runaway-again-tour-2026-cerritos-california-01-30-2027/event/0B0064FDA5143770"
     },
     {
+      "id": "443e5c5cd777d7ae",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Metallica: Life Burns Faster",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Sphere",
+      "address": "255 Sands Avenue, Las Vegas, USA",
+      "city": "Las Vegas",
+      "country": "USA",
+      "official_url": "http://www.metallica.com/",
+      "ticket_url": "https://www.ticketmaster.com/metallica-life-burns-faster-las-vegas-nevada-01-30-2027/event/1700646192ABBF9E"
+    },
+    {
       "id": "5d899e383485a90d",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-30",
@@ -11274,6 +11566,24 @@
       "country": "USA",
       "official_url": "https://www.ticketweb.com/event/odin-london-american-jetset-mead-whisky-a-go-go-tickets/14854253",
       "ticket_url": "https://www.ticketweb.com/event/odin-london-american-jetset-mead-whisky-a-go-go-tickets/14854253"
+    },
+    {
+      "id": "b6c67093767aec13",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Purity Ring (DJ Set)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Church Nightclub",
+      "address": "1160 Lincoln St, Denver, USA",
+      "city": "Denver",
+      "country": "USA",
+      "official_url": "http://purityringthing.com/",
+      "ticket_url": "https://www.ticketweb.com/event/purity-ring-dj-set-the-church-nightclub-tickets/14407014"
     },
     {
       "id": "e6b8557fd627a9cb",
@@ -11449,8 +11759,8 @@
         "industrial",
         "synth"
       ],
-      "venue": "Venue",
-      "address": "Mexico City, Mexico",
+      "venue": "Alicia",
+      "address": "Alicia, Mexico City, Mexico",
       "city": "Mexico City",
       "country": "Mexico",
       "official_url": "https://personagrataagency.com/events/",
@@ -11674,6 +11984,24 @@
       "country": "Germany",
       "official_url": "https://www.shewantsrevenge.com/",
       "ticket_url": "https://www.livenation.de/she-wants-revenge-tickets-adp295666"
+    },
+    {
+      "id": "ff7a6036a9ba12ef",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-02-01",
+      "end_date": null,
+      "name": "FROZEN SOUL",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Electric Bristol",
+      "address": "15 Nelson Street, Bristol, UK",
+      "city": "Bristol",
+      "country": "UK",
+      "official_url": "http://officialdarkesthour.com/",
+      "ticket_url": "https://www.universe.com/events/frozen-soul-tickets-BZ1KDP?ref=ticketmaster"
     },
     {
       "id": "78f07f81bf1ed850",
@@ -12233,6 +12561,24 @@
       "ticket_url": "https://www.ticketweb.com/event/heal-the-hurt-cultist-whisky-a-go-go-tickets/14298714"
     },
     {
+      "id": "29dc5bd0261d6bdd",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-02-04",
+      "end_date": null,
+      "name": "Metallica: Life Burns Faster",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Sphere",
+      "address": "255 Sands Avenue, Las Vegas, USA",
+      "city": "Las Vegas",
+      "country": "USA",
+      "official_url": "http://www.metallica.com/",
+      "ticket_url": "https://www.ticketmaster.com/metallica-life-burns-faster-las-vegas-nevada-02-04-2027/event/17006461A4E6DFE4"
+    },
+    {
       "id": "bcc557fa8dd2d6c4",
       "added_at": "2026-12-16T02:54:50.820388+00:00",
       "date": "2027-02-04",
@@ -12373,6 +12719,24 @@
       "country": "UK",
       "official_url": "https://www.universe.com/events/fat-dog-tickets-MZK6F7?ref=ticketmaster",
       "ticket_url": "https://www.universe.com/events/fat-dog-tickets-MZK6F7?ref=ticketmaster"
+    },
+    {
+      "id": "da59e3f19d46afde",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-02-05",
+      "end_date": null,
+      "name": "Frozen Soul",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "XOYO Birmingham",
+      "address": "29 Lower Trinity Street, Birmingham, UK",
+      "city": "Birmingham",
+      "country": "UK",
+      "official_url": "http://officialdarkesthour.com/",
+      "ticket_url": "https://www.universe.com/events/frozen-soul-tickets-2ZY8S5?ref=ticketmaster"
     },
     {
       "id": "b20b720bae907f17",
@@ -12677,11 +13041,11 @@
         "synth"
       ],
       "venue": "Lourdes Music Hall",
-      "address": "Lourdes Music Hall, Bogota, Colombia",
+      "address": "Lourdes Music Hall, Bogota, Colombie",
       "city": "Bogota",
-      "country": "Colombia",
+      "country": "Colombie",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://arema.mx/e/21679"
+      "ticket_url": "https://pagos.ansiafestival.com/producto/lebanonhanover/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAUGBjJwZG9mAmZkaWQWUNtTgdVO7_JXWq_bJor5if0SA2pZA2V4dG4DYWVtAjExAHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp4bcIrmMkEPG5hT6vgdZeIFvxoNyRcMM3kA9rquw-erUVj8Q2mQX3dAlfJ8n_aem_rLuLFbcDdO3aPRaSs1QlWw"
     },
     {
       "id": "bbd4cbbc3d05c79d",
@@ -12759,7 +13123,7 @@
       "city": "Paris",
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://dice.fm/partner/tickets/event/wwnlpg-she-wants-revenge-6th-feb-trabendo-paris-tickets?dice_id=10764795&dice_channel=web&dice_tags=organic&dice_campaign=Persona+Grata&dice_feature=mio_marketing&_branch_match_id=1602943972600743683&utm_source=web&utm_campaign=Persona+Grata&utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc2S042sTQ2Tkk2T7WvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAVt81cOwAAAA%3D%3D"
+      "ticket_url": "https://link.dice.fm/C6cc4933dc7e"
     },
     {
       "id": "a44cdbad84105d19",
@@ -13035,6 +13399,24 @@
       "ticket_url": "https://www.ticketmaster.com/letterbomb-the-green-day-experience-akron-ohio-02-06-2027/event/05006554C5FF921E"
     },
     {
+      "id": "81bd22a54595cf86",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "Metallica: Life Burns Faster",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Sphere",
+      "address": "255 Sands Avenue, Las Vegas, USA",
+      "city": "Las Vegas",
+      "country": "USA",
+      "official_url": "http://www.metallica.com/",
+      "ticket_url": "https://www.ticketmaster.com/metallica-life-burns-faster-las-vegas-nevada-02-06-2027/event/17006461A5E1E1F1"
+    },
+    {
       "id": "06cc2c313e1174fe",
       "added_at": "2026-12-14T01:46:24.173772+00:00",
       "date": "2027-02-06",
@@ -13051,6 +13433,24 @@
       "country": "USA",
       "official_url": "https://www.polyphia.com/",
       "ticket_url": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-las-vegas-nevada-02-06-2027/event/17006516949C9A04"
+    },
+    {
+      "id": "bf914e587358f20a",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "Something In The Way Festival w/ Meat Puppets",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Roadrunner-Boston",
+      "address": "89 Guest St, Boston, USA",
+      "city": "Boston",
+      "country": "USA",
+      "official_url": "http://www.themeatpuppets.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAuO"
     },
     {
       "id": "25316b26ba479e54",
@@ -13234,6 +13634,24 @@
       "country": "Peru",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://www.ticketmaster.pe/event/dark-minimal-love-fest-2027-venta-general"
+    },
+    {
+      "id": "799a90ba5f6d268b",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-02-07",
+      "end_date": null,
+      "name": "Frozen Soul",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Scala",
+      "address": "275 Pentonville Road, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "http://officialdarkesthour.com/",
+      "ticket_url": "https://www.ticketmaster.co.uk/frozen-soul-london-07-02-2027/event/1F00652BF4FF7C51"
     },
     {
       "id": "bf5c9cc457127612",
@@ -13630,7 +14048,7 @@
         "post-punk"
       ],
       "venue": "El Teatrito",
-      "address": "El Teatrito, Buenos Aires, Argentina",
+      "address": "El Teatrito, Buoenos Aires, Argentina",
       "city": "Buoenos Aires",
       "country": "Argentina",
       "official_url": "https://personagrataagency.com/events/",
@@ -17247,6 +17665,26 @@
       "ticket_url": null
     },
     {
+      "id": "6e202c1f5efaf711",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "Das Ich + Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "venue": "Bal Chavaux",
+      "address": "Bal Chavaux, Montreuil, FRance",
+      "city": "Montreuil",
+      "country": "FRance",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://link.dice.fm/oc5b13800ead?fbclid=IwRlRTSAV1mqxleHRuA2FlbQIxMABwZG9mAWZkaWQWUS8r8uAlxltNAyZZ7j6DJRCo5i7dp3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9EdMNfsun43-LxySf7aEZrBWWd-iGDYJkKqR7lwZ7zDm3W7i0aUn0l3DEiqA_aem_m4VhdV19VhWPZNwjOIWN5A"
+    },
+    {
       "id": "87c2be060c06300b",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-20",
@@ -17263,26 +17701,6 @@
       "venue": "Le Chinois",
       "address": "Le Chinois, Paris, France",
       "city": "Paris",
-      "country": "France",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://link.dice.fm/l3a3b3c42dc6"
-    },
-    {
-      "id": "6e202c1f5efaf711",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-20",
-      "end_date": null,
-      "name": "Das Ich + Diary of Dreams",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial"
-      ],
-      "venue": "Bal Chavaux",
-      "address": "Bal Chavaux, Montreuil, France",
-      "city": "Montreuil",
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://link.dice.fm/l3a3b3c42dc6"
@@ -18280,7 +18698,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-24",
       "end_date": null,
-      "name": "Maquina.",
+      "name": "MAQUINA.",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -18551,7 +18969,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-25",
       "end_date": null,
-      "name": "Maquina.",
+      "name": "MAQUINA.",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -19508,8 +19926,8 @@
         "synth",
         "synthwave"
       ],
-      "venue": "De Donkerste Beurs",
-      "address": "De Donkerste Beurs, Brugge, Belgium",
+      "venue": "De Donkerste Beurs (The Darkerst Fair )",
+      "address": "De Donkerste Beurs (The Darkerst Fair ), Brugge, Belgium",
       "city": "Brugge",
       "country": "Belgium",
       "official_url": "https://personagrataagency.com/events/",
@@ -19678,6 +20096,24 @@
       "country": "USA",
       "official_url": "https://on.fgtix.com/trk/nlBW",
       "ticket_url": "https://on.fgtix.com/trk/nlBW"
+    },
+    {
+      "id": "93b1d54e28b00189",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-02-28",
+      "end_date": null,
+      "name": "Spiral – The Victorian Blood Sacrifice Tour",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth"
+      ],
+      "venue": "The Waiting Room",
+      "address": "The Waiting Room, Omaha, United States",
+      "city": "Omaha",
+      "country": "United States",
+      "official_url": "https://waitingroomlounge.com/",
+      "ticket_url": null
     },
     {
       "id": "8718db615ec34c7d",
@@ -20187,8 +20623,8 @@
         "post-punk",
         "synth"
       ],
-      "venue": "Meet Factory",
-      "address": "Meet Factory, Praha, Czech Republic",
+      "venue": "Meet factory",
+      "address": "Meet factory, Praha, Czech Republic",
       "city": "Praha",
       "country": "Czech Republic",
       "official_url": "https://personagrataagency.com/events/",
@@ -24641,8 +25077,8 @@
         "post-punk"
       ],
       "venue": "Saint Luke's",
-      "address": "Saint Luke's, Glasgow, UK",
-      "city": "Glasgow",
+      "address": "Saint Luke's, GLASGOW, UK",
+      "city": "GLASGOW",
       "country": "UK",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://corepresents.seetickets.com/event/core-presents-lebanon-hanover/saint-luke-s/3665440"
@@ -24859,11 +25295,11 @@
         "post-punk"
       ],
       "venue": "Brudenell Social Club",
-      "address": "33 Queens Road, Leeds, UK",
+      "address": "Brudenell Social Club, Leeds, UK",
       "city": "Leeds",
       "country": "UK",
-      "official_url": "https://www.lebanonhanover.com/",
-      "ticket_url": "https://www.universe.com/events/lebanon-hanover-tickets-HQW9XM?ref=ticketmaster"
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://brudenellsocialclub.seetickets.com/event/lebanon-hanover/brudenell-social-club/3664061"
     },
     {
       "id": "b2a99ae368781e46",
@@ -25558,6 +25994,24 @@
       "ticket_url": "https://www.ticketmaster.com/interpol-north-america-tour-2027-hidalgo-texas-03-19-2027/event/3A006554F23A7AF3"
     },
     {
+      "id": "fb5794c18091a07a",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-03-19",
+      "end_date": null,
+      "name": "Psychedelic Furs w/ We Are Scientists",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Show - Agua Caliente Casino",
+      "address": "32-250 Bob Hope Drive, Rancho Mirage, USA",
+      "city": "Rancho Mirage",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-N8K"
+    },
+    {
       "id": "15fb9c0f2fa9751f",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-03-19",
@@ -25592,6 +26046,24 @@
       "country": "USA",
       "official_url": "https://www.facebook.com/thefuneralportrait",
       "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-cincinnati-ohio-03-19-2027/event/1600656331E2E17A"
+    },
+    {
+      "id": "a873c2fb06e723ff",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-03-19",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Show at Agua Caliente Casino Rancho Mirage",
+      "address": "32250 Bob Hope Dr, Rancho Mirage, USA",
+      "city": "Rancho Mirage",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-rancho-mirage-california-03-19-2027/event/0900656DEECA6F28"
     },
     {
       "id": "04b12c47b9d5296c",
@@ -25686,6 +26158,24 @@
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
+    },
+    {
+      "id": "ba52156e22c728b0",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-03-20",
+      "end_date": null,
+      "name": "Evanescence",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Spark Arena",
+      "address": "42 - 80 Mahuhu Crescent, Auckland, New Zealand",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "official_url": "http://evanescence.com/",
+      "ticket_url": "https://www.ticketmaster.co.nz/evanescence-auckland-20-03-2027/event/240064C2DD9A5184"
     },
     {
       "id": "5193f5de3c00e081",
@@ -26587,6 +27077,24 @@
       "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-minneapolis-minnesota-03-24-2027/event/06006564DA1D64F2"
     },
     {
+      "id": "0dd11739867ba992",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-03-24",
+      "end_date": null,
+      "name": "The Psychedelic Furs with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Aztec Theatre",
+      "address": "104 North St. Mary's Street, San Antonio, USA",
+      "city": "San Antonio",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-san-antonio-texas-03-24-2027/event/3A006451E6C4A746"
+    },
+    {
       "id": "b35928f8947b29b9",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-24",
@@ -26640,6 +27148,24 @@
       "country": "USA",
       "official_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8fb",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8fb"
+    },
+    {
+      "id": "cd246bc5e4c98933",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-03-25",
+      "end_date": null,
+      "name": "Psychedelic Furs w/ Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Austin City Limits Live at The Moody Theater",
+      "address": "310 W Willie Nelson Blvd, Austin, USA",
+      "city": "Austin",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvso0"
     },
     {
       "id": "f457fbecf25d4704",
@@ -27473,6 +27999,24 @@
       "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-louisville-kentucky-03-27-2027/event/160065622BE9CF8F"
     },
     {
+      "id": "6f100b8b250baa1d",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-03-27",
+      "end_date": null,
+      "name": "The Psychedelic Furs with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "House of Blues Houston",
+      "address": "1204 Caroline Street, Houston, USA",
+      "city": "Houston",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-houston-texas-03-27-2027/event/3A006452F56CD1FC"
+    },
+    {
       "id": "083ad21262fbf60f",
       "added_at": "2026-12-13T22:47:37.626931+00:00",
       "date": "2027-03-27",
@@ -27562,6 +28106,24 @@
       "country": "USA",
       "official_url": "https://www.facebook.com/thefuneralportrait",
       "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-nashville-tennessee-03-28-2027/event/1B006563FCF11A69"
+    },
+    {
+      "id": "1dcd1073a37c0e8b",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-03-28",
+      "end_date": null,
+      "name": "The Psychedelic Furs with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "House of Blues Dallas",
+      "address": "2200 N Lamar St, Dallas, USA",
+      "city": "Dallas",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-dallas-texas-03-28-2027/event/0C006453D77DD1D7"
     },
     {
       "id": "552fa2e47d10f6f5",
@@ -27728,6 +28290,24 @@
       "ticket_url": "https://seatgeek.com/nickelback-tickets/saint-paul-minnesota-grand-casino-arena-2027-03-30-6-30-pm/concert/18655421"
     },
     {
+      "id": "0d77f3ccbbe58ad7",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-03-30",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Factory",
+      "address": "17105 North Outer 40 Road, Saint Louis, USA",
+      "city": "Saint Louis",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-saint-louis-missouri-03-30-2027/event/2100652BBD4D3A24"
+    },
+    {
       "id": "1b4ddd4d6f16aa9d",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-30",
@@ -27817,6 +28397,24 @@
       "country": "USA",
       "official_url": "http://www.davidjonline.com/",
       "ticket_url": "https://www.ticketweb.com/event/david-j-swedish-american-hall-tickets/15105633"
+    },
+    {
+      "id": "3c5fd70912f2cc63",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-01",
+      "end_date": null,
+      "name": "The Psychedelic Furs w/ Special Guest Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Genesee Theatre",
+      "address": "203 N. Genesee St., Waukegan, USA",
+      "city": "Waukegan",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-w-special-guest-waukegan-illinois-04-01-2027/event/07006521911B20A2"
     },
     {
       "id": "eff90dd34588049c",
@@ -28017,6 +28615,24 @@
       "country": "USA",
       "official_url": "https://dasbunker.org/",
       "ticket_url": "https://wl.seetickets.us/event/star-wars-night/647451?afflky=dasbunker"
+    },
+    {
+      "id": "73e55614e8b56ea8",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-02",
+      "end_date": null,
+      "name": "The Psychedelic Furs with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Ryman Auditorium",
+      "address": "116 5th Ave. N, Nashville, USA",
+      "city": "Nashville",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvPQ_"
     },
     {
       "id": "eeee519bfc9d31e9",
@@ -28368,6 +28984,24 @@
       "ticket_url": "https://www.ticketmaster.se/event/rammstein-symphonic-tribute-herzfeuer-tickets/1656368495?language=en-us"
     },
     {
+      "id": "28f09ff5b9fb1c29",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-04",
+      "end_date": null,
+      "name": "The Psychedelic Furs with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Fillmore New Orleans",
+      "address": "6 Canal St, New Orleans, USA",
+      "city": "New Orleans",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-new-orleans-louisiana-04-04-2027/event/1B00649EC74276C7"
+    },
+    {
       "id": "aa9c685e6ab1aa96",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-04-04",
@@ -28678,6 +29312,24 @@
       "ticket_url": "https://www.ticketmaster.com/an-evening-with-vnv-nation-18-boston-massachusetts-04-07-2027/event/0100634DED91D53E"
     },
     {
+      "id": "86bee99bc3777ad0",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-07",
+      "end_date": null,
+      "name": "Psychedelic Furs - All Ages (under 16 with adult)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Moon - FL",
+      "address": "1150 E. Lafayette Street, Tallahassee, USA",
+      "city": "Tallahassee",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvsoP"
+    },
+    {
       "id": "3f196786b119f24e",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-04-08",
@@ -28784,6 +29436,24 @@
       "country": "USA",
       "official_url": "http://www.mana.com.mx/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7x_k"
+    },
+    {
+      "id": "59753ec3a3017c41",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-08",
+      "end_date": null,
+      "name": "Psychedelic Furs w/ Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Jannus Live",
+      "address": "200 First Ave. N, Saint Petersburg, USA",
+      "city": "Saint Petersburg",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvsoF"
     },
     {
       "id": "4da275fa91ffd950",
@@ -29350,6 +30020,24 @@
       "ticket_url": "https://www.ticketweb.com/event/strange-boutique-cemetery-sex-nikki-lopez-philly-tickets/15089433"
     },
     {
+      "id": "4e55c30916511eb2",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-10",
+      "end_date": null,
+      "name": "The Psychedelic Furs with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Fillmore Miami Beach at Jackie Gleason Theater",
+      "address": "1700 Washington Ave, Miami Beach, USA",
+      "city": "Miami Beach",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-miami-beach-florida-04-10-2027/event/0D006529CC72DDED"
+    },
+    {
       "id": "cdce582175e45699",
       "added_at": "2026-12-13T22:47:37.626931+00:00",
       "date": "2027-04-10",
@@ -29518,6 +30206,24 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketweb.com/event/rescheduled-an-evening-mr-smalls-theatre-tickets/14609973"
+    },
+    {
+      "id": "bd28b227061ec371",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-11",
+      "end_date": null,
+      "name": "The Psychedelic Furs with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Hard Rock Live Orlando",
+      "address": "6050 Universal Blvd, Orlando, USA",
+      "city": "Orlando",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-orlando-florida-04-11-2027/event/2200649D992A46CE"
     },
     {
       "id": "06e75adb5f0b20e7",
@@ -29730,6 +30436,7 @@
         "darkwave",
         "ebm",
         "goth",
+        "industrial",
         "synth",
         "synthpop"
       ],
@@ -29862,6 +30569,24 @@
       "country": "USA",
       "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-the-brickworks-tickets/15067533"
+    },
+    {
+      "id": "a1dfc0a63dc8bc7c",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-14",
+      "end_date": null,
+      "name": "Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Florida Theatre Jacksonville",
+      "address": "128 E Forsyth St # 300, Jacksonville, USA",
+      "city": "Jacksonville",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A703Oe"
     },
     {
       "id": "9b06fb319294fa9b",
@@ -30350,6 +31075,24 @@
       "ticket_url": "https://www.ticketweb.com/event/david-j-bauhaus-love-sonia-tickets/15118813"
     },
     {
+      "id": "2d2659193bf97de7",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-16",
+      "end_date": null,
+      "name": "The Psychedelic Furs with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Fillmore Charlotte",
+      "address": "820 Hamilton Street, Charlotte, USA",
+      "city": "Charlotte",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-charlotte-north-carolina-04-16-2027/event/2D00649DB37A8A0D"
+    },
+    {
       "id": "a52e76a1f8facd8f",
       "added_at": "2026-12-17T13:49:01.067101+00:00",
       "date": "2027-04-17",
@@ -30628,6 +31371,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAepfo"
     },
     {
+      "id": "41b0e3280c98e650",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "The Psychedelic Furs with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Harrah's Cherokee Center - Asheville",
+      "address": "87 Haywood Street, Asheville, USA",
+      "city": "Asheville",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-asheville-north-carolina-04-17-2027/event/2D006522DCF260CC"
+    },
+    {
       "id": "f973aa58290dc3bf",
       "added_at": "2026-12-17T13:49:01.067101+00:00",
       "date": "2027-04-17",
@@ -30891,6 +31652,24 @@
       "country": "UK",
       "official_url": "https://themissionukband.com",
       "ticket_url": "https://www.ticketmaster.co.uk/the-mission-glasgow-20-04-2027/event/3600656396564599"
+    },
+    {
+      "id": "b76d314635fb5755",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-20",
+      "end_date": null,
+      "name": "Psychedelic Furs w/ Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Norva",
+      "address": "317 Monticello Ave, Norfolk, USA",
+      "city": "Norfolk",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvs4p"
     },
     {
       "id": "b4ece9a50be23c79",
@@ -31503,6 +32282,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAevZU"
     },
     {
+      "id": "395c77a9f82a7054",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-23",
+      "end_date": null,
+      "name": "The Psychedelic Furs with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Nevermore Hall",
+      "address": "20 Market Place, Baltimore, USA",
+      "city": "Baltimore",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-baltimore-maryland-04-23-2027/event/1500651FDC80B021"
+    },
+    {
       "id": "60bd371ca62c8239",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-04-23",
@@ -31880,6 +32677,24 @@
       "ticket_url": "https://www.ticketweb.com/event/gurriers-the-independent-tickets/14409704"
     },
     {
+      "id": "9e4b0c0196a4d221",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "The Psychedelic Furs: with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Wind Creek Event Center",
+      "address": "77 Wind Creek Blvd., Bethlehem, USA",
+      "city": "Bethlehem",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-bethlehem-pennsylvania-04-24-2027/event/0200652B938C9946"
+    },
+    {
       "id": "0da024bf24627f09",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-04-24",
@@ -32152,6 +32967,24 @@
       "ticket_url": "https://www.universe.com/events/suicide-silence-tickets-VN2R1P?ref=ticketmaster"
     },
     {
+      "id": "28e7cb33e75e7098",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-27",
+      "end_date": null,
+      "name": "The Psychedelic Furs with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Hackensack Meridian Health Theatre at the Count Basie Center",
+      "address": "99 Monmouth St, Red Bank, USA",
+      "city": "Red Bank",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-red-bank-new-jersey-04-27-2027/event/1D00652A1FB5A077"
+    },
+    {
       "id": "8a4bee9d5d030300",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-04-27",
@@ -32258,6 +33091,24 @@
       "country": "USA",
       "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-caster-the-foundry-tickets/15092903"
+    },
+    {
+      "id": "277e398d6e8a616a",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-04-28",
+      "end_date": null,
+      "name": "The Psychedelic Furs with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Paramount in concert with Northwell",
+      "address": "370 New York Ave, Huntington, USA",
+      "city": "Huntington",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-huntington-new-york-04-28-2027/event/00006528D9173DE7"
     },
     {
       "id": "3d092505eacce9da",
@@ -32857,6 +33708,24 @@
       "country": "USA",
       "official_url": "https://www.paulvandyk.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAyrv"
+    },
+    {
+      "id": "4666603bd5aa627d",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-05-01",
+      "end_date": null,
+      "name": "The Psychedelic Furs with Special Guests Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Northfield Park Racino - Center Stage",
+      "address": "10777 Northfield Rd, Northfield, USA",
+      "city": "Northfield",
+      "country": "USA",
+      "official_url": "http://www.thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-northfield-ohio-05-01-2027/event/0500651F0C1B2151"
     },
     {
       "id": "d67d68e546e59c5e",
@@ -36873,6 +37742,24 @@
       "ticket_url": "https://www.ticketmaster.com/an-evening-with-they-might-be-seattle-washington-06-13-2027/event/0F006557B84CB232"
     },
     {
+      "id": "5cf3fc84286bf4f8",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-06-14",
+      "end_date": null,
+      "name": "Evanescence",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "3Arena",
+      "address": "East Link Bridge, Dublin, Ireland",
+      "city": "Dublin",
+      "country": "Ireland",
+      "official_url": "http://evanescence.com/",
+      "ticket_url": "https://www.ticketmaster.ie/evanescence-dublin-14-06-2027/event/1800657ADBA42DE2"
+    },
+    {
       "id": "ecad00eab3e58628",
       "added_at": "2026-12-17T01:46:25.214920+00:00",
       "date": "2027-06-16",
@@ -37513,6 +38400,24 @@
       "country": "Australia",
       "official_url": "https://www.chocolatestarfish.com.au/",
       "ticket_url": "https://www.ticketmaster.com.au/chocolate-starfish-bat-out-of-hell-burswood-26-06-2027/event/25006554E7AA7B4F"
+    },
+    {
+      "id": "33e5f83dc537f9c8",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-06-26",
+      "end_date": null,
+      "name": "Evanescence & more TBA | FIRENZE ROCKS 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Ippodromo del Visarno",
+      "address": "Viale del Visarno, 14, Firenze, Italy",
+      "city": "Firenze",
+      "country": "Italy",
+      "official_url": "http://evanescence.com/",
+      "ticket_url": "https://www.ticketmaster.it/biglietti/evanescence-firenze-26-06-2027/event/98jswvq485vh"
     },
     {
       "id": "eb5fa63a5e9ba9d8",
@@ -40295,6 +41200,24 @@
       "country": "UK",
       "official_url": "https://www.depechemodetribute.co.uk/",
       "ticket_url": "https://www.universe.com/events/the-devout-depeche-mode-tribute-act-tickets-P1X0BZ?ref=ticketmaster"
+    },
+    {
+      "id": "dda4e15b45ed608d",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-10-16",
+      "end_date": null,
+      "name": "When We Were Young",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Las Vegas Festival Grounds",
+      "address": "2594 South Las Vegas Blvd, Las Vegas, USA",
+      "city": "Las Vegas",
+      "country": "USA",
+      "official_url": "http://www.blink182.com/",
+      "ticket_url": "https://on.fgtix.com/trk/9qfL"
     },
     {
       "id": "094a3c55e0bdfd8b",
