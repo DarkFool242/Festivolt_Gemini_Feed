@@ -168,7 +168,34 @@ TICKETMASTER_QUERIES: list[tuple[str, list[str], bool]] = [
 TM_EXCLUDED_SUBGENRES = {
     "country", "hip-hop/rap", "rap", "r&b", "jazz", "classical",
     "blues", "reggae", "folk", "latin", "bluegrass", "gospel",
+    "pop", "comedy", "theatre", "theater", "sports", "metalcore",
+    "death metal", "thrash metal", "hard rock", "classic rock", "indie pop",
+    "christian", "world", "children's music",
 }
+
+TM_GENRE_KEYWORDS = {"darkwave", "ebm", "synthpop", "coldwave", "post-punk", "goth", "industrial"}
+
+TM_JUNK_TITLE_RE = re.compile(
+    r"\b(parking|vip\s+(upgrade|package|club|lounge|access|experience)|fast\s+lane|"
+    r"lounge\s+access|club\s+access|coat\s+check|meal\s+package|dining\s+package|"
+    r"tribute|candlelight|orchestra|symphony|soundcheck\s+experience|early\s+entry)\b",
+    re.IGNORECASE,
+)
+
+NON_CALENDAR_OFFICIAL_DOMAINS = (
+    "facebook.com", "fb.com", "fb.me", "instagram.com", "twitter.com", "x.com",
+    "ticketmaster.", "ticketweb.", "universe.com", "eventim.", "seetickets.",
+    "bandsintown.com", "songkick.com", "side-line.com", "youtube.com", "youtu.be",
+    "tiktok.com", "spotify.com", "discogs.com", "wikipedia.org",
+)
+
+
+def is_readable_official_url(url: str | None) -> bool:
+    if not is_valid_url_format(url):
+        return False
+    low = (url or "").strip().lower()
+    host = urlparse(low).netloc.replace("www.", "")
+    return not any(d in host or d in low for d in NON_CALENDAR_OFFICIAL_DOMAINS)
 
 
 class EventItem(BaseModel):
@@ -440,12 +467,16 @@ def extract_tm_official_url(ev: dict, fallback_url: str) -> str:
     attractions = (ev.get("_embedded") or {}).get("attractions") or []
     for attr in attractions:
         ext = attr.get("externalLinks") or {}
-        for key in ("homepage", "facebook", "instagram"):
-            for entry in ext.get(key) or []:
-                u = (entry.get("url") or "").strip()
-                if is_valid_url_format(u):
-                    return u
-    return fallback_url
+        for entry in ext.get("homepage") or []:
+            u = (entry.get("url") or "").strip()
+            if is_readable_official_url(u):
+                return u
+    venues = (ev.get("_embedded") or {}).get("venues") or []
+    for v in venues:
+        u = (v.get("url") or "").strip()
+        if is_readable_official_url(u):
+            return u
+    return fallback_url if is_readable_official_url(fallback_url) else ""
 
 
 def fetch_mission_paid(client: genai.Client, mission: dict, today_str: str, horizon_str: str) -> list[EventItem]:
@@ -455,9 +486,9 @@ def fetch_mission_paid(client: genai.Client, mission: dict, today_str: str, hori
         "Rules:\n"
         "1. Only include real, confirmed upcoming events found via web search.\n"
         "2. Strictly match synth, synthpop, goth, darkwave, coldwave, minimal wave, "
-        "post-punk, EBM, industrial, or aggrotech.\n"
+        "post-punk, EBM, industrial, or aggrotech. Exclude mainstream pop, classic rock, tribute bands, and parking/VIP add-ons.\n"
         "3. Use 'klubb' for DJ/club nights (even without live bands!), 'spelning' for gigs, 'festival' for festivals.\n"
-        "4. Include the exact street address if available (or 'Venue, City, Country'), and verified URLs.\n"
+        "4. Include the exact street address if available (or 'Venue, City, Country'), and prefer the club's, venue's, festival's, or band's own website as official_url (NEVER Facebook, Instagram, Ticketmaster, Ticketweb, Bandsintown, Songkick, or news articles).\n"
         "5. Return up to 20 high-confidence upcoming events."
     )
 
@@ -539,10 +570,23 @@ def fetch_ticketmaster_direct(
 
                 if not name or not re.match(r"^\d{4}-\d{2}-\d{2}$", start_date):
                     continue
+                if TM_JUNK_TITLE_RE.search(name):
+                    continue
                 if (end_date or start_date) < today_str:
                     continue
                 if not is_valid_url_format(tm_url):
                     continue
+
+                # For artist-name queries, require the artist to actually match an attraction or event title
+                # (Ticketmaster keyword search otherwise returns unrelated mainstream acts).
+                if query.lower() not in TM_GENRE_KEYWORDS:
+                    attr_names = [
+                        (a.get("name") or "").strip()
+                        for a in ((ev.get("_embedded") or {}).get("attractions") or [])
+                    ]
+                    q_pat = re.compile(rf"(?<!\w){re.escape(query)}(?!\w)", re.IGNORECASE)
+                    if not q_pat.search(name) and not any(q_pat.search(an) for an in attr_names):
+                        continue
 
                 classifications = ev.get("classifications") or []
                 tm_genres = set()
@@ -583,6 +627,8 @@ def fetch_ticketmaster_direct(
                 address = ", ".join(filter(None, [addr_line, city, country])) or venue_name
                 event_type = "festival" if "festival" in name.lower() else "spelning"
                 official_url = extract_tm_official_url(ev, tm_url)
+                if not official_url:
+                    continue
 
                 upsert_event(
                     events_by_id,
