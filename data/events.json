@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:46:25.214920+00:00",
+  "updated_at": "2026-12-17T02:36:54.700693+00:00",
   "events": [
     {
       "id": "000ebc6aba343024",
@@ -61,7 +61,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-17",
       "end_date": null,
-      "name": "Maria Violenza + Jessica93 + La Scroafa Emputecida",
+      "name": "Maria Violenza + JESSICA93 + La Scroafa Emputecida",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -71,7 +71,7 @@
         "synth-punk"
       ],
       "venue": "Magasin 4",
-      "address": "Rue de l'entrepôt 7, Brussels, Belgium",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
       "city": "Brussels",
       "country": "Belgium",
       "official_url": "https://www.magasin4.be/concerts/53337/2026-12-17/",
@@ -698,6 +698,7 @@
     },
     {
       "id": "9e661386a417bad2",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-18",
       "end_date": null,
       "name": "Fliehende Stürme",
@@ -713,8 +714,7 @@
       "city": "Karlsruhe",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "a5bcd27eac6f3730",
@@ -2739,6 +2739,7 @@
     },
     {
       "id": "147d6b87092ca109",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-20",
       "end_date": null,
       "name": "Super Schwarzer Nachmittag",
@@ -2755,8 +2756,7 @@
       "city": "Mannheim",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "50f398e94b68d61f",
@@ -3423,6 +3423,7 @@
     },
     {
       "id": "cb334d52f5f49bb6",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-25",
       "end_date": null,
       "name": "Dark Storm Festival",
@@ -3438,8 +3439,7 @@
       "city": "Chemnitz",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "49a3e07d047ad844",
@@ -5292,6 +5292,7 @@
     },
     {
       "id": "7e0a5761e7d5081b",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-08",
       "end_date": null,
       "name": "Rummelsnuff",
@@ -5308,8 +5309,7 @@
       "city": "Weinheim",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "3e1566c5765192e4",
@@ -5719,6 +5719,7 @@
       "name": "Dark Infection 9th aniversary",
       "event_type": "klubb",
       "genres": [
+        "darkwave",
         "ebm",
         "goth",
         "industrial"
@@ -5749,6 +5750,24 @@
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2027-01-09",
       "ticket_url": "https://matrix.ticket.io/"
+    },
+    {
+      "id": "2de7b88c963e78cd",
+      "added_at": "2026-12-17T02:36:54.700693+00:00",
+      "date": "2027-01-09",
+      "end_date": null,
+      "name": "Mottengeflüster",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Steinbruch Theater",
+      "address": "Steinbruch Theater, Mühltal, Germany",
+      "city": "Mühltal",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
     },
     {
       "id": "dea4e658db6f4eba",
@@ -5790,6 +5809,7 @@
     },
     {
       "id": "365ce42b9f3e86fe",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-09",
       "end_date": null,
       "name": "Tanzritual",
@@ -5805,8 +5825,7 @@
       "city": "Saarbrücken",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "62e4dba3a15aab79",
@@ -7714,6 +7733,7 @@
     },
     {
       "id": "b5bce9c7b89dc188",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-21",
       "end_date": null,
       "name": "Staubkind",
@@ -7727,8 +7747,7 @@
       "city": "Frankfurt",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "e5ae85fd1d2adb7a",
@@ -8548,21 +8567,23 @@
     },
     {
       "id": "61d0dacec582f7dd",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-23",
       "end_date": null,
       "name": "Kas Product",
       "event_type": "spelning",
       "genres": [
         "coldwave",
-        "minimal wave"
+        "minimal wave",
+        "post-punk",
+        "synth"
       ],
       "venue": "Le Transbordeur",
       "address": "Le Transbordeur, Villeurbanne, France",
       "city": "Villeurbanne",
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://billetterie.seetickets.fr/club-punk-boite-a-rythmes-kas-product-transbordeur-villeurbanne-23-janvier-2027-css5-transbordeur-pg101-ri12017731.html",
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": "https://billetterie.seetickets.fr/club-punk-boite-a-rythmes-kas-product-transbordeur-villeurbanne-23-janvier-2027-css5-transbordeur-pg101-ri12017731.html"
     },
     {
       "id": "05180b6b7e9243d5",
@@ -9929,6 +9950,24 @@
       "ticket_url": "https://www.ticketweb.com/event/red-hot-all-female-motley-whisky-a-go-go-tickets/14405444"
     },
     {
+      "id": "700b6ee6ed75426b",
+      "added_at": "2026-12-17T02:36:54.700693+00:00",
+      "date": "2027-01-28",
+      "end_date": null,
+      "name": "Social Creatures, Blanket Approval, Fawn Ridge",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Mercury Lounge",
+      "address": "217 East Houston St., New York, USA",
+      "city": "New York",
+      "country": "USA",
+      "official_url": "https://www.instagram.com/socialcreaturesband/",
+      "ticket_url": "https://www.ticketmaster.com/social-creatures-blanket-approval-fawn-ridge-new-york-new-york-01-28-2027/event/0000658BA72CC4B9"
+    },
+    {
       "id": "92cd1915cccbc48f",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-01-28",
@@ -10473,6 +10512,25 @@
       "country": "Canada",
       "official_url": "https://www.safetydance.com/",
       "ticket_url": "https://www.ticketmaster.ca/men-without-hats-with-guest-spoons-winnipeg-manitoba-01-30-2027/event/1100652ABCBE92A1"
+    },
+    {
+      "id": "692567393066b21d",
+      "added_at": "2026-12-17T02:36:54.700693+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Gothic Club 2000",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth"
+      ],
+      "venue": "Steinbruch Theater",
+      "address": "Steinbruch Theater, Mühltal, Germany",
+      "city": "Mühltal",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
     },
     {
       "id": "57bbd1990b3a4de5",
@@ -11061,8 +11119,8 @@
         "industrial",
         "synth"
       ],
-      "venue": "Alicia",
-      "address": "Alicia, Mexico City, Mexico",
+      "venue": "Venue",
+      "address": "Mexico City, Mexico",
       "city": "Mexico City",
       "country": "Mexico",
       "official_url": "https://personagrataagency.com/events/",
@@ -12370,7 +12428,7 @@
       "address": "Trabendo, Paris, France",
       "city": "Paris",
       "country": "France",
-      "official_url": "https://www.shewantsrevenge.com/",
+      "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://dice.fm/partner/tickets/event/wwnlpg-she-wants-revenge-6th-feb-trabendo-paris-tickets?dice_id=10764795&dice_channel=web&dice_tags=organic&dice_campaign=Persona+Grata&dice_feature=mio_marketing&_branch_match_id=1602943972600743683&utm_source=web&utm_campaign=Persona+Grata&utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc2S042sTQ2Tkk2T7WvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAVt81cOwAAAA%3D%3D"
     },
     {
@@ -13924,6 +13982,26 @@
       "ticket_url": null
     },
     {
+      "id": "ec28ba87c9114c6a",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Martin Dupont",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "minimal wave",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Grauzone Festival",
+      "address": "Grauzone Festival, Den Haag, Holland",
+      "city": "Den Haag",
+      "country": "Holland",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "cc7b12a8d4849a80",
       "date": "2027-02-12",
       "end_date": null,
@@ -13976,25 +14054,6 @@
       "country": "Netherlands",
       "official_url": "https://www.ticketmaster.nl/event/fat-dog-tickets/1731398050?language=en-us",
       "ticket_url": "https://www.ticketmaster.nl/event/fat-dog-tickets/1731398050?language=en-us"
-    },
-    {
-      "id": "ec28ba87c9114c6a",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-12",
-      "end_date": null,
-      "name": "Martin Dupont",
-      "event_type": "festival",
-      "genres": [
-        "coldwave",
-        "minimal wave",
-        "synthpop"
-      ],
-      "venue": "Grauzone Festival",
-      "address": "Grauzone Festival, Den Haag, Holland",
-      "city": "Den Haag",
-      "country": "Netherlands",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": null
     },
     {
       "id": "7b32f5f4ab1ff6f8",
@@ -14623,6 +14682,26 @@
       "ticket_url": null
     },
     {
+      "id": "a5d4990d469c4c0d",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "She Past Away",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Grauzone Festival",
+      "address": "Grauzone Festival, Den Haag, Holland",
+      "city": "Den Haag",
+      "country": "Holland",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "1632f3378d574696",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-02-13",
@@ -14656,26 +14735,6 @@
       "country": "Italy",
       "official_url": "https://www.eihwar.com",
       "ticket_url": "https://www.eihwar.com/torino"
-    },
-    {
-      "id": "a5d4990d469c4c0d",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-13",
-      "end_date": null,
-      "name": "She Past Away",
-      "event_type": "festival",
-      "genres": [
-        "coldwave",
-        "darkwave",
-        "goth",
-        "post-punk"
-      ],
-      "venue": "Grauzone Festival",
-      "address": "Grauzone Festival, Den Haag, Holland",
-      "city": "Den Haag",
-      "country": "Netherlands",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": null
     },
     {
       "id": "50001a9991c7bb40",
@@ -17765,12 +17824,13 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-24",
       "end_date": null,
-      "name": "MAQUINA.",
+      "name": "Maquina.",
       "event_type": "spelning",
       "genres": [
         "ebm",
         "industrial",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "L'Autre Canal",
       "address": "L'Autre Canal, Nancy, France",
@@ -18035,12 +18095,13 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-25",
       "end_date": null,
-      "name": "MAQUINA.",
+      "name": "Maquina.",
       "event_type": "spelning",
       "genres": [
         "ebm",
         "industrial",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "LaPeniche",
       "address": "LaPeniche, Chalon-sur-Saône, France",
@@ -18451,12 +18512,13 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-27",
       "end_date": null,
-      "name": "MAQUINA.",
+      "name": "Maquina.",
       "event_type": "spelning",
       "genres": [
         "ebm",
         "industrial",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "La Cordo",
       "address": "La Cordo, Romans-sur-Isère, France",
@@ -19651,8 +19713,8 @@
         "post-punk",
         "synth"
       ],
-      "venue": "Meet factory",
-      "address": "Meet factory, Praha, Czech Republic",
+      "venue": "Meet Factory",
+      "address": "Meet Factory, Praha, Czech Republic",
       "city": "Praha",
       "country": "Czech Republic",
       "official_url": "https://personagrataagency.com/events/",
@@ -20155,6 +20217,7 @@
         "darkwave",
         "goth",
         "industrial",
+        "rock",
         "synth",
         "synthpop",
         "synthrock"
@@ -22314,6 +22377,28 @@
       "ticket_url": "https://www.ticketmaster.co.uk/carpenter-brut-the-end-complete-manchester-11-03-2027/event/1F006539B64C50D6"
     },
     {
+      "id": "83279f999ded5404",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "Ivory Blacks, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger/"
+    },
+    {
       "id": "b003029ea9c35b2e",
       "date": "2027-03-11",
       "end_date": null,
@@ -22422,28 +22507,6 @@
       "country": "USA",
       "official_url": "https://www.facebook.com/thefuneralportrait",
       "ticket_url": "https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-boston-massachusetts-03-11-2027/event/01006562F3152BD9"
-    },
-    {
-      "id": "83279f999ded5404",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-11",
-      "end_date": null,
-      "name": "Diary of Dreams",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Ivory Blacks",
-      "address": "Ivory Blacks, Glasgow, United Kingdom",
-      "city": "Glasgow",
-      "country": "United Kingdom",
-      "official_url": "https://www.diaryofdreams.de/",
-      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger/"
     },
     {
       "id": "9332e3b97708aff2",
@@ -22659,6 +22722,7 @@
       "name": "No Tears & Fat Brain",
       "event_type": "spelning",
       "genres": [
+        "coldwave",
         "post-punk",
         "synth",
         "synthpop"
@@ -22741,6 +22805,28 @@
       "country": "UK",
       "official_url": "https://10cc.world",
       "ticket_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-bath-12-03-2027/event/370064F0B49C1FD7"
+    },
+    {
+      "id": "b4bc9cf64932b012",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Corporation",
+      "address": "Corporation, Sheffield, UK",
+      "city": "Sheffield",
+      "country": "UK",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-2/"
     },
     {
       "id": "631994b7ca9665be",
@@ -23087,28 +23173,6 @@
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-ft-lauderdale-florida-03-12-2027/event/0D00634ED44B687E"
     },
     {
-      "id": "b4bc9cf64932b012",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-12",
-      "end_date": null,
-      "name": "Diary of Dreams",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Corporation",
-      "address": "Corporation, Sheffield, United Kingdom",
-      "city": "Sheffield",
-      "country": "United Kingdom",
-      "official_url": "https://www.diaryofdreams.de/",
-      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-2/"
-    },
-    {
       "id": "4c7569649f16cc02",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-03-13",
@@ -23216,6 +23280,28 @@
       "country": "Sweden",
       "official_url": "https://www.dirkivens.com/",
       "ticket_url": null
+    },
+    {
+      "id": "25c781bc71677425",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-13",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Nambucca",
+      "address": "Nambucca, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-3/"
     },
     {
       "id": "14b467472ed97f8b",
@@ -23581,28 +23667,6 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUQa"
     },
     {
-      "id": "25c781bc71677425",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-13",
-      "end_date": null,
-      "name": "Diary of Dreams",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Nambucca",
-      "address": "Nambucca, London, United Kingdom",
-      "city": "London",
-      "country": "United Kingdom",
-      "official_url": "https://www.diaryofdreams.de/",
-      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-3/"
-    },
-    {
       "id": "303f587cce1a239b",
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-03-14",
@@ -23959,8 +24023,8 @@
         "post-punk"
       ],
       "venue": "Saint Luke's",
-      "address": "Saint Luke's, GLASGOW, UK",
-      "city": "GLASGOW",
+      "address": "Saint Luke's, Glasgow, UK",
+      "city": "Glasgow",
       "country": "UK",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://corepresents.seetickets.com/event/core-presents-lebanon-hanover/saint-luke-s/3665440"
@@ -24177,11 +24241,11 @@
         "post-punk"
       ],
       "venue": "Brudenell Social Club",
-      "address": "Brudenell Social Club, Leeds, UK",
+      "address": "33 Queens Road, Leeds, UK",
       "city": "Leeds",
       "country": "UK",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://brudenellsocialclub.seetickets.com/event/lebanon-hanover/brudenell-social-club/3664061"
+      "official_url": "https://www.lebanonhanover.com/",
+      "ticket_url": "https://www.universe.com/events/lebanon-hanover-tickets-HQW9XM?ref=ticketmaster"
     },
     {
       "id": "b2a99ae368781e46",
@@ -26582,7 +26646,8 @@
         "darkwave",
         "minimal wave",
         "synth",
-        "synthpop"
+        "synthpop",
+        "synthwave"
       ],
       "venue": "Goldene Krone",
       "address": "Goldene Krone, Darmstadt, Germany",
@@ -30003,6 +30068,24 @@
       "country": "USA",
       "official_url": "http://www.tove-lo.com/",
       "ticket_url": "https://www.ticketmaster.com/tove-lo-estrus-tour-moved-to-irving-texas-04-19-2027/event/0C00655AF15D9EFC"
+    },
+    {
+      "id": "531cb055dd1dd131",
+      "added_at": "2026-12-17T02:36:54.700693+00:00",
+      "date": "2027-04-20",
+      "end_date": null,
+      "name": "Gothminister",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "industrial"
+      ],
+      "venue": "Café Central",
+      "address": "Café Central, Weinheim, Germany",
+      "city": "Weinheim",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
     },
     {
       "id": "fcd942661e7b8d90",
