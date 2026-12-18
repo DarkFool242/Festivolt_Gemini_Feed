@@ -916,5 +916,37 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "_asked_for": "club:Madrid:Spain",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+ },
+ {
+  "name": "DarkMad",
+  "city": "Madrid",
+  "country": "Spain",
+  "url": "https://darkmad.es",
+  "asked_at": "2026-12-18T00:59:04.968292+00:00",
+  "_asked_for": "club:Madrid:Spain"
+ },
+ {
+  "_asked_for": "club:San Francisco:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+ },
+ {
+  "_asked_for": "club:Munich:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+ },
+ {
+  "_asked_for": "club:Stuttgart:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  }
 ]

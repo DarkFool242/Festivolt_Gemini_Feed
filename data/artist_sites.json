@@ -2265,7 +2265,7 @@
   "name": "FUTURE POP",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "slug": "heppners-tanzzwang",
@@ -2286,14 +2286,14 @@
   "name": "Haujobb",
   "country": "DE",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "slug": "alien-chicks",
   "name": "Alien Chicks",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "slug": "alizee",
@@ -3085,5 +3085,47 @@
   "country": null,
   "url": null,
   "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "slug": "corde-oblique",
+  "name": "Corde Oblique",
+  "country": "Italy",
+  "url": "https://www.cordeoblique.com/",
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+ },
+ {
+  "slug": "astrodice",
+  "name": "Astrodice",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+ },
+ {
+  "slug": "gaurden",
+  "name": "Gaurden",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+ },
+ {
+  "slug": "klubb-dod-compilation-vol-2",
+  "name": "Klubb DÖD Compilation Vol. 2",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+ },
+ {
+  "slug": "die-todin",
+  "name": "Die Tödin",
+  "country": "DE",
+  "url": null,
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+ },
+ {
+  "slug": "plague-vendor",
+  "name": "Plague Vendor",
+  "country": null,
+  "url": "https://plaguevendor.com/",
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  }
 ]

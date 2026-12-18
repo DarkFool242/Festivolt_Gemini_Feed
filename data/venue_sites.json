@@ -46,8 +46,8 @@
   "name": "Riverstage",
   "city": "Brisbane",
   "country": "Australia",
-  "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "url": "https://www.brisbane.qld.gov.au/libraries-venues-and-facilities/venue-and-places/riverstage",
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "403bac4f-41ce-49bb-80a9-af2be723efbf",
@@ -3720,7 +3720,7 @@
   "city": "Buenos Aires",
   "country": "Argentina",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "48f854ed-3c71-4cef-9d04-bf8d0d532511",
@@ -3728,15 +3728,15 @@
   "city": "Skövde",
   "country": "Sweden",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "60625021-5d5d-45cf-874f-59b1c19017d3",
   "name": "Fillmore Auditorium",
   "city": "Denver",
   "country": "United States",
-  "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "url": "https://www.livenation.com/en-ca/venues/14664/fillmore-auditorium-denver",
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "9b03e2bc-ac10-4d51-af05-7ed238407623",
@@ -3752,7 +3752,7 @@
   "city": "Genova",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "c43e2d76-4618-4862-ab25-b5359b4d34c6",
@@ -3776,7 +3776,7 @@
   "city": "McKees Rocks",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "db172b55-3561-42c6-9620-1371335ba536",
@@ -3784,7 +3784,7 @@
   "city": "Leipzig",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "e453f111-48dd-4776-bb9f-51aa469d448a",
@@ -3799,8 +3799,8 @@
   "name": "Stadtgarten",
   "city": "Erfurt",
   "country": "Germany",
-  "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "url": "https://www.stadtgarten.de/en",
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "ef5e937e-65a7-482e-9b65-3cf1396bffa8",
@@ -3808,7 +3808,7 @@
   "city": "Anaheim",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "f835c3d5-9ecc-41f5-91e6-2450c8362087",
@@ -3816,7 +3816,7 @@
   "city": "Tangermünde",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "06079770-b9c7-42cc-8c42-3e50eae3a3f8",
@@ -3824,7 +3824,7 @@
   "city": "São Paulo",
   "country": "Brazil",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "8a70f07e-0114-45e5-b003-24f361bdb6af",
@@ -3832,15 +3832,15 @@
   "city": "San Antonio",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "9519e57d-af42-4d00-a7d5-183240243a98",
   "name": "The Senate",
   "city": "Columbia",
   "country": "United States",
-  "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "url": "https://thesenatecolumbia.com/",
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "0e4e91fc-5cb4-4937-9034-4c09260448a5",
@@ -3864,7 +3864,7 @@
   "city": "Chicago",
   "country": "Israel",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "f6e76c39-8f68-4a1a-9335-810e95863476",
@@ -3888,7 +3888,7 @@
   "city": "Toronto",
   "country": "Canada",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "e10329a4-b785-4da0-a777-f611bb927469",
@@ -3904,7 +3904,7 @@
   "city": "Dallas",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "61fc926e-49ac-474c-afac-535f27ce915f",
@@ -3927,8 +3927,8 @@
   "name": "Basel Venue",
   "city": "Santiago",
   "country": "Chile",
-  "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "url": "https://www.theater-basel.ch/de",
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "adab2e56-64a2-48c7-8d66-c407803fcd52",
@@ -3952,7 +3952,7 @@
   "city": "Bielefeld",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "73a12d5c-680d-4454-8f98-9e1a01f5c9ce",
@@ -3960,7 +3960,7 @@
   "city": "Tampa",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "ae00833d-1eb7-4c7c-96d2-6518d56f501e",
@@ -3983,8 +3983,8 @@
   "name": "Pabellón del Palacio de los Deportes",
   "city": "México",
   "country": "Mexico",
-  "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "url": "https://www.palaciodelosdeportes.mx/pabellon-oeste",
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "05c2b5e5-c637-4f3c-8eda-300253a36646",
@@ -3992,7 +3992,7 @@
   "city": "Tempe",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "0cf7032a-d441-4b60-b2be-ae61fd87bf41",
@@ -4000,7 +4000,7 @@
   "city": "Charlotte",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "14f7449a-23e2-47b4-80a5-16cb1ce01efa",
@@ -4008,7 +4008,7 @@
   "city": "Krefeld",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "29b11599-3762-4a41-ad60-6e44d511b747",
@@ -4040,7 +4040,7 @@
   "city": "Indianapolis",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-10T23:00:40.793803+00:00"
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  },
  {
   "id": "6ec58d23-8b95-4d1e-99d6-e3e378909e72",
@@ -5633,5 +5633,37 @@
   "country": "United States",
   "url": "https://theritzsanjose.com/",
   "asked_at": "2026-12-17T13:23:29.804181+00:00"
+ },
+ {
+  "id": "e35e919c-68cd-4253-831d-b979e28f2119",
+  "name": "Reggies Music Joint",
+  "city": "Chicago",
+  "country": "United States",
+  "url": "https://www.reggieslive.com/venue/music-joint/",
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+ },
+ {
+  "id": "84f633aa-b9ab-472d-a735-ba19c2d4bfd4",
+  "name": "McGuffie's Live",
+  "city": "San Diego",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+ },
+ {
+  "id": "fcda17fb-ba2f-4299-9b92-5f7c7f718c0c",
+  "name": "Palazzo Serra di Cassano",
+  "city": "Naples",
+  "country": "Italy",
+  "url": "https://www.galleriaborbonica.com/it/percorsi/palazzo-serra-di-cassano",
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+ },
+ {
+  "id": "bd68586f-e84f-45df-9a01-520c42cf09cd",
+  "name": "West End Trading Company",
+  "city": "Sanford",
+  "country": "United States",
+  "url": "https://drinkatwestend.com/",
+  "asked_at": "2026-12-18T00:59:04.968292+00:00"
  }
 ]

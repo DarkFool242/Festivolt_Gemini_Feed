@@ -1,5 +1,56 @@
 [
  {
+  "run_id": "gh-20261218-005904",
+  "date": "2026-12-18",
+  "started_at": "2026-12-18T00:59:04.968292+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 124.6,
+  "checked_count": 50,
+  "verified_count": 12,
+  "resolved_free": 7,
+  "resolved_gemini": 4,
+  "still_null": 26,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 28,
+    "verified": 9,
+    "free": 6,
+    "gemini": 3
+   },
+   "artists": {
+    "checked": 9,
+    "verified": 2,
+    "free": 1,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Reggies Music Joint → https://www.reggieslive.com/venue/music-joint/ (musicbrainz_free)",
+   "Fillmore Auditorium → https://www.livenation.com/en-ca/venues/14664/fillmore-auditorium-denver (musicbrainz_free)",
+   "Stadtgarten → https://www.stadtgarten.de/en (musicbrainz_free)",
+   "Riverstage → https://www.brisbane.qld.gov.au/libraries-venues-and-facilities/venue-and-places/riverstage (musicbrainz_free)",
+   "Basel Venue → https://www.theater-basel.ch/de (musicbrainz_free)",
+   "Pabellón del Palacio de los Deportes → https://www.palaciodelosdeportes.mx/pabellon-oeste (musicbrainz_free)",
+   "Palazzo Serra di Cassano → https://www.galleriaborbonica.com/it/percorsi/palazzo-serra-di-cassano (gemini+http)",
+   "West End Trading Company → https://drinkatwestend.com/ (gemini+http)",
+   "The Senate → https://thesenatecolumbia.com/ (gemini+http)",
+   "Corde Oblique → https://www.cordeoblique.com/ (wikidata_free)",
+   "Plague Vendor → https://plaguevendor.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261217-141259",
   "date": "2026-12-17",
   "started_at": "2026-12-17T14:12:59.245916+00:00",
