@@ -2370,35 +2370,35 @@
   "name": "Dayseeker",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  },
  {
   "slug": "desire",
   "name": "Desire",
   "country": "Canada",
   "url": null,
-  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  },
  {
   "slug": "daniel-myer",
   "name": "Daniel Myer",
   "country": "DE",
-  "url": null,
-  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+  "url": "https://www.danielmyer.de/",
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  },
  {
   "slug": "creeper",
   "name": "Creeper",
   "country": "United Kingdom",
-  "url": null,
-  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+  "url": "https://www.creepercult.com/",
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  },
  {
   "slug": "hana",
   "name": "HANA",
   "country": "United States",
-  "url": null,
-  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+  "url": "https://hanatruly.com",
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  },
  {
   "slug": "mal-di-luna",
@@ -3134,5 +3134,19 @@
   "country": null,
   "url": "https://www.warnerbros.com/movies/new-years-eve",
   "asked_at": "2026-12-18T02:47:27.621386+00:00"
+ },
+ {
+  "slug": "pretty-lights",
+  "name": "Pretty Lights",
+  "country": null,
+  "url": "https://prettylightsmusic.com/",
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
+ },
+ {
+  "slug": "nuovo-testamento",
+  "name": "Nuovo Testamento",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  }
 ]

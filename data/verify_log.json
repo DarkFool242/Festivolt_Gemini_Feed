@@ -1,5 +1,54 @@
 [
  {
+  "run_id": "gh-20261218-125722",
+  "date": "2026-12-18",
+  "started_at": "2026-12-18T12:57:22.083631+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 40.8,
+  "checked_count": 16,
+  "verified_count": 9,
+  "resolved_free": 1,
+  "resolved_gemini": 8,
+  "still_null": 7,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 9,
+    "verified": 5,
+    "free": 0,
+    "gemini": 5
+   },
+   "artists": {
+    "checked": 7,
+    "verified": 4,
+    "free": 1,
+    "gemini": 3
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Mission Ballroom → https://missionballroom.com/ (gemini+http)",
+   "Aviva Studios - Warehouse → https://factoryinternational.org/ (gemini+http)",
+   "Oriental Theatre-CO → https://theorientaltheater.com/ (gemini+http)",
+   "The Midland Theatre - MO → https://www.midlandkc.com/ (gemini+http)",
+   "The Workmans Club → https://theworkmansclub.com/ (gemini+http)",
+   "Pretty Lights → https://prettylightsmusic.com/ (wikidata_free)",
+   "Daniel Myer → https://www.danielmyer.de/ (gemini+http)",
+   "Creeper → https://www.creepercult.com/ (gemini+http)",
+   "HANA → https://hanatruly.com (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261218-024727",
   "date": "2026-12-18",
   "started_at": "2026-12-18T02:47:27.621386+00:00",

@@ -4440,15 +4440,15 @@
   "city": "Palm Springs",
   "country": "Canada",
   "url": null,
-  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  },
  {
   "id": "364b3e45-b2d6-4cca-8831-ba7bb2d80f33",
   "name": "Aviva Studios - Warehouse",
   "city": "Manchester",
   "country": "United Kingdom",
-  "url": null,
-  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+  "url": "https://factoryinternational.org/",
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  },
  {
   "id": "de89ae48-c38d-4dfc-bb2d-e5231763f977",
@@ -4456,7 +4456,7 @@
   "city": "Dresden",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  },
  {
   "id": "41433b00-cfec-4265-a551-8d26da93f9af",
@@ -4471,8 +4471,8 @@
   "name": "Oriental Theatre-CO",
   "city": "Denver",
   "country": "United States",
-  "url": null,
-  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+  "url": "https://theorientaltheater.com/",
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  },
  {
   "id": "d0c083bb-ac9a-4ce1-b46e-0bfe13a8dc19",
@@ -4480,7 +4480,7 @@
   "city": "Amsterdam",
   "country": "Netherlands",
   "url": null,
-  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  },
  {
   "id": "7d1b0a5d-ba37-441b-8bd9-2f0748c4811a",
@@ -4496,23 +4496,23 @@
   "city": "Charlotte",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  },
  {
   "id": "048632ad-e978-43e0-8a9d-f279a3540dd1",
   "name": "The Midland Theatre - MO",
   "city": "Kansas City",
   "country": "United States",
-  "url": null,
-  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+  "url": "https://www.midlandkc.com/",
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  },
  {
   "id": "0580ade3-9299-41bc-9a63-3671a0d69032",
   "name": "The Workmans Club",
   "city": "Dublin",
   "country": "Ireland",
-  "url": null,
-  "asked_at": "2026-12-11T11:09:00.384810+00:00"
+  "url": "https://theworkmansclub.com/",
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  },
  {
   "id": "4a160e57-2fea-4008-963d-d6e81f192e49",
@@ -5681,5 +5681,13 @@
   "country": "United States",
   "url": null,
   "asked_at": "2026-12-18T02:47:27.621386+00:00"
+ },
+ {
+  "id": "7b399aa4-9c25-4af9-9335-c93e2fd3fd6c",
+  "name": "Mission Ballroom",
+  "city": "Denver",
+  "country": "United States",
+  "url": "https://missionballroom.com/",
+  "asked_at": "2026-12-18T12:57:22.083631+00:00"
  }
 ]
