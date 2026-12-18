@@ -1,5 +1,49 @@
 [
  {
+  "run_id": "gh-20261218-024727",
+  "date": "2026-12-18",
+  "started_at": "2026-12-18T02:47:27.621386+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 59.1,
+  "checked_count": 22,
+  "verified_count": 4,
+  "resolved_free": 3,
+  "resolved_gemini": 1,
+  "still_null": 12,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 12,
+    "verified": 3,
+    "free": 2,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 4,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Arlene Schnitzer Concert Hall → https://www.portland5.com/venues/arlene-schnitzer-concert-hall (musicbrainz_free)",
+   "Cirque Royal - Koninklijk Circus → https://www.cirque-royal-bruxelles.be/ (musicbrainz_free)",
+   "Knitting Factory - Boise → https://bo.knittingfactory.com/ (gemini+http)",
+   "NEW YEAR'S EVE → https://www.warnerbros.com/movies/new-years-eve (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261218-005904",
   "date": "2026-12-18",
   "started_at": "2026-12-18T00:59:04.968292+00:00",

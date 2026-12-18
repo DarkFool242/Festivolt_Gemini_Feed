@@ -4184,7 +4184,7 @@
   "city": "Munich",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+  "asked_at": "2026-12-18T02:47:27.621386+00:00"
  },
  {
   "id": "1bd0d476-1b61-4c13-925a-8f405dbbab22",
@@ -4200,7 +4200,7 @@
   "city": "Detroit",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+  "asked_at": "2026-12-18T02:47:27.621386+00:00"
  },
  {
   "id": "7b3387ec-6cdd-40ae-9575-bd01dcc88320",
@@ -4208,7 +4208,7 @@
   "city": "Prague",
   "country": "Czechia",
   "url": null,
-  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+  "asked_at": "2026-12-18T02:47:27.621386+00:00"
  },
  {
   "id": "8082698a-c039-4504-8c9d-adbe3053685e",
@@ -4224,7 +4224,7 @@
   "city": "Paderno Dugnano",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+  "asked_at": "2026-12-18T02:47:27.621386+00:00"
  },
  {
   "id": "b13edbdd-11ee-4189-a541-4ad493e58138",
@@ -4232,7 +4232,7 @@
   "city": "Santiago",
   "country": "Chile",
   "url": null,
-  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+  "asked_at": "2026-12-18T02:47:27.621386+00:00"
  },
  {
   "id": "b36f9715-5a77-4569-97aa-4f61058adc1b",
@@ -4240,7 +4240,7 @@
   "city": "Margate",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+  "asked_at": "2026-12-18T02:47:27.621386+00:00"
  },
  {
   "id": "b95976b4-2d3b-4400-bc00-7cab1810ff36",
@@ -4264,7 +4264,7 @@
   "city": "Braunschweig",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+  "asked_at": "2026-12-18T02:47:27.621386+00:00"
  },
  {
   "id": "3a15acb4-52fe-4a56-8a7c-063a356f02ab",
@@ -4295,8 +4295,8 @@
   "name": "Knitting Factory - Boise",
   "city": "Boise",
   "country": "United States",
-  "url": null,
-  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+  "url": "https://bo.knittingfactory.com/",
+  "asked_at": "2026-12-18T02:47:27.621386+00:00"
  },
  {
   "id": "67c79179-3581-4d4d-bc5f-b2d8765adf93",
@@ -4312,7 +4312,7 @@
   "city": "Syracuse",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+  "asked_at": "2026-12-18T02:47:27.621386+00:00"
  },
  {
   "id": "71b73405-697f-4b0c-8b32-21964fb7608b",
@@ -4343,8 +4343,8 @@
   "name": "Cirque Royal - Koninklijk Circus",
   "city": "Brussels",
   "country": "Belgium",
-  "url": null,
-  "asked_at": "2026-12-11T02:47:25.025423+00:00"
+  "url": "https://www.cirque-royal-bruxelles.be/",
+  "asked_at": "2026-12-18T02:47:27.621386+00:00"
  },
  {
   "id": "355d051c-c40a-4a6a-b670-adeb52be87bc",
@@ -5665,5 +5665,21 @@
   "country": "United States",
   "url": "https://drinkatwestend.com/",
   "asked_at": "2026-12-18T00:59:04.968292+00:00"
+ },
+ {
+  "id": "681dfbf1-94ae-4b1d-87cc-4f0d00dd3568",
+  "name": "Arlene Schnitzer Concert Hall",
+  "city": "Portland",
+  "country": "United States",
+  "url": "https://www.portland5.com/venues/arlene-schnitzer-concert-hall",
+  "asked_at": "2026-12-18T02:47:27.621386+00:00"
+ },
+ {
+  "id": "5a0058bb-ec52-47c7-9ffa-f34afeb44094",
+  "name": "Thirsty Horse Saloon",
+  "city": "San Antonio",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-18T02:47:27.621386+00:00"
  }
 ]
