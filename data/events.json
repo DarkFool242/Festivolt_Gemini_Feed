@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:46:51.640654+00:00",
+  "updated_at": "2026-12-18T13:47:41.973410+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -73,6 +73,44 @@
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://link.dice.fm/Q7279d63895c",
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "f3ca50ddb7764f43",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2026-12-18",
+      "end_date": null,
+      "name": "Chrom - The Weekender - Part 2 - Freitag",
+      "event_type": "spelning",
+      "genres": [
+        "electronic",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Subkultur",
+      "address": "Engelbosteler Damm 87, 30167 Hannover, Germany",
+      "city": "Hannover",
+      "country": "Germany",
+      "official_url": "https://subkultur-hannover.de",
+      "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=7220"
+    },
+    {
+      "id": "48122a104e797f5c",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2026-12-18",
+      "end_date": "2026-12-19",
+      "name": "Chrom - The Weekender - Part 2 - Wochenendticket",
+      "event_type": "spelning",
+      "genres": [
+        "electronic",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Subkultur",
+      "address": "Engelbosteler Damm 87, 30167 Hannover, Germany",
+      "city": "Hannover",
+      "country": "Germany",
+      "official_url": "https://subkultur-hannover.de",
+      "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=6273"
     },
     {
       "id": "d0f5d5c289fe3476",
@@ -196,7 +234,7 @@
       "added_at": "2026-12-12T11:54:22.740392+00:00",
       "date": "2026-12-18",
       "end_date": null,
-      "name": "MELTDOWN",
+      "name": "Meltdown",
       "event_type": "klubb",
       "genres": [
         "aggrotech",
@@ -676,18 +714,18 @@
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2026-12-18",
       "end_date": null,
-      "name": "TEENAGE DREAM / DARKFLOOR",
+      "name": "TEENAGE DREAM/ DARKFLOOR",
       "event_type": "klubb",
       "genres": [
         "darkwave",
         "goth",
         "new wave"
       ],
-      "venue": "Oddfellows Las Vegas",
-      "address": "Oddfellows Las Vegas, Las Vegas, United States",
+      "venue": "Oddfellows",
+      "address": "Oddfellows, Las Vegas, United States",
       "city": "Las Vegas",
       "country": "United States",
-      "official_url": "https://www.oddfellowslv.com/event-listing/honey-spring-gb-tgz5a-c9dkk-gbkt6-rnsax-cr8d9-nh8xg-xp8l7-p4pnc-xxz9s-p7apm",
+      "official_url": "https://oddfellowslv.com/",
       "ticket_url": null
     },
     {
@@ -778,7 +816,7 @@
       "address": "BodyBeats, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/en/calendar/#event499",
+      "official_url": "http://www.bodybeats.be/",
       "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
@@ -804,6 +842,25 @@
       "country": "Germany",
       "official_url": "https://darkflower.de/",
       "ticket_url": "https://darkflower.de/veranstaltung/19-12-2026?floor=second"
+    },
+    {
+      "id": "61336b269872decf",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "Chrom - The Weekender - Part 2 - Samstag",
+      "event_type": "spelning",
+      "genres": [
+        "electronic",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Subkultur",
+      "address": "Engelbosteler Damm 87, 30167 Hannover, Germany",
+      "city": "Hannover",
+      "country": "Germany",
+      "official_url": "https://subkultur-hannover.de",
+      "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=6451"
     },
     {
       "id": "b8e7cd5aa66f66cb",
@@ -1018,6 +1075,24 @@
       "country": "Italy",
       "official_url": "https://nocturna.events/event/4365f4d1-f54b-4c87-833a-224a550c0dda",
       "ticket_url": null
+    },
+    {
+      "id": "56d80eeacfe7e826",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "NEPTUNE + POLARIZED",
+      "event_type": "spelning",
+      "genres": [
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "OCCII",
+      "address": "Amstelveenseweg 134, 1075 XL Amsterdam, Netherlands",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "official_url": "https://occii.org",
+      "ticket_url": "https://occii.org/events/play-some-music/#bookings"
     },
     {
       "id": "c454a6f47550922e",
@@ -1337,7 +1412,7 @@
         "industrial"
       ],
       "venue": "The Masquerade",
-      "address": "The Masquerade, Atlanta, United States",
+      "address": "Heaven at The Masquerade, Atlanta, United States",
       "city": "Atlanta",
       "country": "United States",
       "official_url": "https://www.masq.com",
@@ -1379,6 +1454,24 @@
       "city": "Mannheim",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "ffa94461f25560d6",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2026-12-20",
+      "end_date": null,
+      "name": "VNV Nation",
+      "event_type": "spelning",
+      "genres": [
+        "electro",
+        "synth"
+      ],
+      "venue": "Logo",
+      "address": "Grindelallee 5, Hamburg, Germany",
+      "city": "Hamburg",
+      "country": "Germany",
+      "official_url": "https://www.logohamburg.de/event/vnv-nation_111445853/",
       "ticket_url": null
     },
     {
@@ -1652,6 +1745,25 @@
       "ticket_url": "https://www.etix.com/ticket/p/30846528/lindsey-stirling-the-snow-waltz-tour-lubbock-the-buddy-holly-hall-helen-devitt-jones-theater"
     },
     {
+      "id": "7837610a566458f2",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2026-12-24",
+      "end_date": null,
+      "name": "Die Schwarze Andacht - 2026",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth"
+      ],
+      "venue": "Subkultur",
+      "address": "Engelbosteler Damm 87, 30167 Hannover, Germany",
+      "city": "Hannover",
+      "country": "Germany",
+      "official_url": "https://subkultur-hannover.de",
+      "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=6448"
+    },
+    {
       "id": "e71255a8260ba9c9",
       "added_at": "2026-12-15T03:31:50.243510+00:00",
       "date": "2026-12-25",
@@ -1710,6 +1822,24 @@
       "country": "Germany",
       "official_url": "https://www.kulttempel.com",
       "ticket_url": null
+    },
+    {
+      "id": "6c6d7ecc16604352",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2026-12-25",
+      "end_date": null,
+      "name": "New Wave Party - Die letzte in der Sub",
+      "event_type": "klubb",
+      "genres": [
+        "new wave",
+        "synthpop"
+      ],
+      "venue": "Subkultur",
+      "address": "Engelbosteler Damm 87, 30167 Hannover, Germany",
+      "city": "Hannover",
+      "country": "Germany",
+      "official_url": "https://subkultur-hannover.de",
+      "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=6454"
     },
     {
       "id": "aa121179e1391b3a",
@@ -1924,7 +2054,7 @@
       "address": "BodyBeats, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/en/calendar/#event508",
+      "official_url": "http://www.bodybeats.be/",
       "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
@@ -1984,6 +2114,25 @@
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/dark-sunday-der-sunday-club-2026-12-27",
       "ticket_url": "https://matrix.ticket.io/q88QpmLL/"
+    },
+    {
+      "id": "1e086653e1cc67f9",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2026-12-27",
+      "end_date": null,
+      "name": "Dark Day Disko - der letzte Nachtflug in der Sub",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Subkultur",
+      "address": "Engelbosteler Damm 87, 30167 Hannover, Germany",
+      "city": "Hannover",
+      "country": "Germany",
+      "official_url": "https://subkultur-hannover.de",
+      "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=6414"
     },
     {
       "id": "cc7283b1f0e94de9",
@@ -2342,11 +2491,12 @@
       "event_type": "klubb",
       "genres": [
         "alternative",
+        "ebm",
         "industrial",
         "synth"
       ],
       "venue": "Electrowerkz",
-      "address": "7 Torrens Street Angel, Islington",
+      "address": "7 Torrens Street Angel, Islington, London EC1V 1NQ, UK",
       "city": "London",
       "country": "UK",
       "official_url": "https://www.electrowerkz.co.uk/",
@@ -2425,6 +2575,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7txk"
     },
     {
+      "id": "d6af2abf19b2f9d2",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2026-12-31",
+      "end_date": null,
+      "name": "Starcrawler, Plague Vendor (21+)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Casbah-San Diego",
+      "address": "2501 Kettner Blvd, San Diego, USA",
+      "city": "San Diego",
+      "country": "USA",
+      "official_url": "https://www.starcrawlermusic.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAAjk"
+    },
+    {
       "id": "7e1ab7258a10b49d",
       "added_at": "2026-12-17T01:46:25.214920+00:00",
       "date": "2026-12-31",
@@ -2465,13 +2633,16 @@
       "added_at": "2026-12-15T03:31:50.243510+00:00",
       "date": "2027-01-01",
       "end_date": null,
-      "name": "honey honey",
+      "name": "Honey Honey",
       "event_type": "klubb",
       "genres": [
-        "alternative"
+        "alternative",
+        "ebm",
+        "industrial",
+        "synth"
       ],
       "venue": "Electrowerkz",
-      "address": "7 Torrens Street Angel, Islington",
+      "address": "7 Torrens Street Angel, Islington, London EC1V 1NQ, UK",
       "city": "London",
       "country": "UK",
       "official_url": "https://www.electrowerkz.co.uk/",
@@ -2641,6 +2812,24 @@
       "country": "USA",
       "official_url": "http://prettylightsmusic.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7YAO"
+    },
+    {
+      "id": "0a24b280b842f918",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-01-02",
+      "end_date": null,
+      "name": "Starcrawler, Plague Vendor (21+)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Casbah-San Diego",
+      "address": "2501 Kettner Blvd, San Diego, USA",
+      "city": "San Diego",
+      "country": "USA",
+      "official_url": "https://www.starcrawlermusic.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAAod"
     },
     {
       "id": "a7ebd331db1a92d8",
@@ -2981,6 +3170,25 @@
       "city": "Hamburg",
       "country": "Germany",
       "official_url": "https://markthalle-hamburg.de/",
+      "ticket_url": null
+    },
+    {
+      "id": "e2d27df3dc8f34e0",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-01-09",
+      "end_date": null,
+      "name": "Soft Riot by DJ Delüsches",
+      "event_type": "klubb",
+      "genres": [
+        "post-punk",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Scheune",
+      "address": "Scheune, Dresden, Germany",
+      "city": "Dresden",
+      "country": "Germany",
+      "official_url": "https://scheune.org",
       "ticket_url": null
     },
     {
@@ -4523,6 +4731,25 @@
       "country": "Ireland",
       "official_url": "http://twodoorcinemaclub.com/",
       "ticket_url": "https://www.ticketmaster.ie/two-door-cinema-club-dublin-23-01-2027/event/180064CBB58BEA4E"
+    },
+    {
+      "id": "2c6dea999e1211db",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "Ragdawl presents: Split Tape Album Release w/ The Medicines, Lifeless Past & Raw Desire + DJ Duo NO FUN",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "new wave",
+        "post-punk"
+      ],
+      "venue": "OCCII",
+      "address": "Amstelveenseweg 134, 1075 XL Amsterdam, Netherlands",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "official_url": "https://occii.org",
+      "ticket_url": "https://occii.org/events/ragdawl-presents-split-album-release-w-the-medicines-lifeless-past-raw-desire-dj-no-fun/#bookings"
     },
     {
       "id": "d991448276c3db9f",
@@ -10730,7 +10957,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-20",
       "end_date": null,
-      "name": "International EBM day 2027",
+      "name": "International EBM Day 2027",
       "event_type": "festival",
       "genres": [
         "ebm",
@@ -10740,7 +10967,7 @@
       "address": "BodyBeats, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/en/calendar/#event500",
+      "official_url": "http://www.bodybeats.be/",
       "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
@@ -19072,6 +19299,24 @@
       "ticket_url": "https://go-out.co/event/1770637917505?ref=2g92121999"
     },
     {
+      "id": "3f7a8cadb30e4eb2",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-04-03",
+      "end_date": null,
+      "name": "THE DAMNED - FINAL DAMNATION 50 With Mudhoney",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Commodore Ballroom",
+      "address": "868 Granville St., Vancouver, Canada",
+      "city": "Vancouver",
+      "country": "Canada",
+      "official_url": "http://www.officialdamned.com/",
+      "ticket_url": "https://www.ticketmaster.ca/the-damned-final-damnation-50-with-vancouver-british-columbia-04-03-2027/event/1100654E7FDB69DB"
+    },
+    {
       "id": "2b98cbb548c801cb",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-04-03",
@@ -19422,6 +19667,24 @@
       "country": "USA",
       "official_url": "http://iceagecopenhagen.eu/",
       "ticket_url": "https://www.ticketmaster.com/pretty-but-wicked-presents-iceage-los-angeles-california-04-06-2027/event/09006505D331C7D8"
+    },
+    {
+      "id": "300d718b7ea27bfb",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-04-06",
+      "end_date": null,
+      "name": "The Damned w/ Mudhoney",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Revolution Hall - Portland",
+      "address": "1300 SE Stark Street #110, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "http://www.officialdamned.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7OOo"
     },
     {
       "id": "cbab7b2714f28970",
@@ -19885,6 +20148,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7zAO"
     },
     {
+      "id": "4b91c9219413b35d",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-04-10",
+      "end_date": null,
+      "name": "THE DAMNED - FINAL DAMNATION 50",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Ace of Spades",
+      "address": "1417 R St., Sacramento, USA",
+      "city": "Sacramento",
+      "country": "USA",
+      "official_url": "http://www.officialdamned.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-damned-final-damnation-50-sacramento-california-04-10-2027/event/1C00654DE3E981B5"
+    },
+    {
       "id": "4e55c30916511eb2",
       "added_at": "2026-12-17T14:16:00.479411+00:00",
       "date": "2027-04-10",
@@ -20001,6 +20282,24 @@
       "ticket_url": "https://www.ticketweb.com/event/rescheduled-an-evening-mr-smalls-theatre-tickets/14609973"
     },
     {
+      "id": "230dcb72b03e1d3a",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-04-11",
+      "end_date": null,
+      "name": "THE DAMNED - FINAL DAMNATION 50",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Fillmore",
+      "address": "1805 Geary Boulevard, San Francisco, USA",
+      "city": "San Francisco",
+      "country": "USA",
+      "official_url": "http://www.officialdamned.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-damned-final-damnation-50-san-francisco-california-04-11-2027/event/1C00648ED04CE8BF"
+    },
+    {
       "id": "bd28b227061ec371",
       "added_at": "2026-12-17T14:16:00.479411+00:00",
       "date": "2027-04-11",
@@ -20108,6 +20407,24 @@
       "country": "USA",
       "official_url": "https://www.chasingabbey.ie/",
       "ticket_url": "https://www.ticketweb.com/event/chasing-abbey-blind-pig-tickets/14297944"
+    },
+    {
+      "id": "e38d1fb9419413bc",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-04-13",
+      "end_date": null,
+      "name": "THE DAMNED: FINAL DAMNATION 50",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Van Buren",
+      "address": "401 W Van Buren St, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "http://www.officialdamned.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-damned-final-damnation-50-phoenix-arizona-04-13-2027/event/1900654EE03B8544"
     },
     {
       "id": "ad93f257909b81bc",
@@ -20535,7 +20852,7 @@
         "synthpop"
       ],
       "venue": "Gianpula Main Room",
-      "address": "Gianpula Main Room, Zebbug, Malta",
+      "address": "L/O Zebbug, Zebbug, Malta",
       "city": "Zebbug",
       "country": "Malta",
       "official_url": "https://darkmaltafestival.com/",
@@ -20801,6 +21118,24 @@
       "country": "USA",
       "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAepfo"
+    },
+    {
+      "id": "ddeee917c2b69e00",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "THE DAMNED - FINAL DAMNATION 50",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "House of Blues Las Vegas",
+      "address": "3950 Las Vegas Blvd, Las Vegas, USA",
+      "city": "Las Vegas",
+      "country": "USA",
+      "official_url": "http://www.officialdamned.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-damned-final-damnation-50-las-vegas-nevada-04-17-2027/event/17006548E7847392"
     },
     {
       "id": "41b0e3280c98e650",
@@ -21153,6 +21488,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/the-mission-leeds-21-04-2027/event/3E006565B32F4A56"
     },
     {
+      "id": "6f97e40dce0ec632",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-04-21",
+      "end_date": null,
+      "name": "THE DAMNED ??? FINAL DAMNATION 50 - Ages 18+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Beacham",
+      "address": "46 North Orange Avenue, Orlando, USA",
+      "city": "Orlando",
+      "country": "USA",
+      "official_url": "http://www.officialdamned.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-Gw"
+    },
+    {
       "id": "8e78171b63c2e08b",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-04-21",
@@ -21240,6 +21593,24 @@
       "country": "UK",
       "official_url": "https://www.originaldrifters.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/the-drifters-bath-22-04-2027/event/3700648ED8484834"
+    },
+    {
+      "id": "d40a40a4bad3322e",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-04-22",
+      "end_date": null,
+      "name": "THE DAMNED - FINAL DAMNATION 50",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Jannus Live",
+      "address": "16 2nd Street North, St Petersburg, USA",
+      "city": "St Petersburg",
+      "country": "USA",
+      "official_url": "http://www.officialdamned.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-damned-final-damnation-50-st-petersburg-florida-04-22-2027/event/0D00654FD9BAC2E4"
     },
     {
       "id": "d8d488c54053fff6",
@@ -21383,6 +21754,24 @@
       "country": "USA",
       "official_url": "http://www.julien-k.com/",
       "ticket_url": "https://www.ticketweb.com/event/priest-julien-k-the-pyramid-scheme-tickets/14439844"
+    },
+    {
+      "id": "a5f70c2834902b78",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-04-23",
+      "end_date": null,
+      "name": "THE DAMNED - FINAL DAMNATION 50",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Revolution Live",
+      "address": "100 SW 3rd Ave, Ft Lauderdale, USA",
+      "city": "Ft Lauderdale",
+      "country": "USA",
+      "official_url": "http://www.officialdamned.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-damned-final-damnation-50-ft-lauderdale-florida-04-23-2027/event/0D00654726579349"
     },
     {
       "id": "395c77a9f82a7054",
@@ -24592,7 +24981,7 @@
         "synth"
       ],
       "venue": "Motorpoint Arena Nottingham",
-      "address": "At the National Ice Centre, Bolero Square, Nottingham, UK",
+      "address": "Bolero Square, Nottingham, UK",
       "city": "Nottingham",
       "country": "UK",
       "official_url": "https://smashingpumpkins.com/",
@@ -26997,7 +27386,7 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Tanzbrunnen Cologne",
+      "venue": "Tanzbrunnen",
       "address": "Tanzbrunnen Cologne, Cologne, Germany",
       "city": "Cologne",
       "country": "Germany",
@@ -27375,6 +27764,23 @@
       "city": "Kalmar",
       "country": "Sweden",
       "official_url": "https://synth.nu/nyhet/pet-shop-boys-klara-for-kalmar-sommaren-2027",
+      "ticket_url": null
+    },
+    {
+      "id": "4db7a4b6b5cd133a",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-08-14",
+      "end_date": null,
+      "name": "Pet Shop Boys Dreamworld Tour",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Fredriksskans Arena",
+      "address": "Fredriksskans Arena, Kalmar, Sweden",
+      "city": "Kalmar",
+      "country": "Sweden",
+      "official_url": "https://synth.nu/",
       "ticket_url": null
     },
     {
