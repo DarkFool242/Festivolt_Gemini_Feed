@@ -1,67 +1,6 @@
 {
-  "updated_at": "2026-12-17T14:16:00.479411+00:00",
+  "updated_at": "2026-12-18T01:36:20.150271+00:00",
   "events": [
-    {
-      "id": "cc43aada41a7e52c",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Maria Violenza (IT) + JESSICA93 (FR) + La Scroafa Emputecida (FR)",
-      "event_type": "spelning",
-      "genres": [
-        "post-punk",
-        "shoegaze",
-        "synth-punk"
-      ],
-      "venue": "Magasin 4",
-      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
-      "city": "Brussels",
-      "country": "Belgium",
-      "official_url": "https://www.magasin4.be/concerts/53337/2026-12-17/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
-    },
-    {
-      "id": "0a6f46b89199e9fb",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Maria Violenza + JESSICA93 + La Scroafa Emputecida",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "post-punk",
-        "shoegaze",
-        "synth",
-        "synth-punk"
-      ],
-      "venue": "Magasin 4",
-      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
-      "city": "Brussels",
-      "country": "Belgium",
-      "official_url": "https://www.magasin4.be/concerts/53337/2026-12-17/",
-      "ticket_url": null
-    },
-    {
-      "id": "f3c9accfe77e109d",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Bragolin + Carrellee",
-      "event_type": "spelning",
-      "genres": [
-        "coldwave",
-        "darkwave",
-        "post-punk",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Le Chinois",
-      "address": "Le Chinois, Montreuil, France",
-      "city": "Montreuil",
-      "country": "France",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://link.dice.fm/h4f5ee5ccd8b"
-    },
     {
       "id": "4d4542fc3acaa55f",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
@@ -80,330 +19,22 @@
       "ticket_url": null
     },
     {
-      "id": "a361ffe131ee38f7",
-      "added_at": "2026-12-16T09:54:55.057436+00:00",
-      "date": "2026-12-17",
+      "id": "ddf9df8587280951",
+      "added_at": "2026-12-18T01:36:20.150271+00:00",
+      "date": "2026-12-18",
       "end_date": null,
-      "name": "David J (Bauhaus / Love & Rockets)",
+      "name": "Chrome",
       "event_type": "spelning",
       "genres": [
-        "goth",
-        "post-punk"
-      ],
-      "venue": "Frannz Club",
-      "address": "Frannz Club, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-17-david-j-bauhaus-love-rockets/",
-      "ticket_url": null
-    },
-    {
-      "id": "4d8b7ddd8a015d11",
-      "added_at": "2026-12-16T09:54:55.057436+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Indieground",
-      "event_type": "klubb",
-      "genres": [
-        "post-punk"
-      ],
-      "venue": "Monarch Bar",
-      "address": "Monarch Bar, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-17-indieground/",
-      "ticket_url": null
-    },
-    {
-      "id": "251f5f6add914f43",
-      "added_at": "2026-12-16T17:54:50.459630+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Indieground 180-Minuten-Party",
-      "event_type": "klubb",
-      "genres": [
-        "post-punk"
-      ],
-      "venue": "Monarch Bar",
-      "address": "Monarch Bar, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-17-indieground/",
-      "ticket_url": null
-    },
-    {
-      "id": "bc6b8d34ff9f99fb",
-      "added_at": "2026-12-15T16:07:12.164528+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Thomas Schernikau - From Forced To Mode",
-      "event_type": "spelning",
-      "genres": [
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Studentenclub Bärenzwinger",
-      "address": "Studentenclub Bärenzwinger, Dresden, Germany",
-      "city": "Dresden",
-      "country": "Germany",
-      "official_url": "https://www.baerenzwinger.de/",
-      "ticket_url": null
-    },
-    {
-      "id": "c4ffd851361ec9b2",
-      "added_at": "2026-12-14T10:04:14.519962+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Unheilig @ Lanxess Arena, Köln",
-      "event_type": "spelning",
-      "genres": [
-        "gothic",
         "industrial",
-        "synth",
-        "synthpop"
+        "post-punk"
       ],
-      "venue": "Lanxess Arena",
-      "address": "Lanxess Arena, Köln, Germany",
-      "city": "Köln",
-      "country": "Germany",
-      "official_url": "https://www.unheilig.com/dates/unheilig-dates-17122026-de-koeln-lan-1--7-.html",
+      "venue": "Viper Room",
+      "address": "Viper Room, Vienna, Austria",
+      "city": "Vienna",
+      "country": "Austria",
+      "official_url": "https://www.gothic.at/",
       "ticket_url": null
-    },
-    {
-      "id": "4bc1b8d0af38ce10",
-      "added_at": "2026-12-16T09:54:55.057436+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Xeno & Oaklander",
-      "event_type": "spelning",
-      "genres": [
-        "electro",
-        "minimal wave",
-        "synth"
-      ],
-      "venue": "Kantine am Berghain",
-      "address": "Kantine am Berghain, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-17-xeno-oaklander/",
-      "ticket_url": null
-    },
-    {
-      "id": "5009abc00a141ec1",
-      "added_at": "2026-12-13T01:46:22.786845+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Guns N' Roses: World Tour 2026",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Eden Park",
-      "address": "Reimers Ave, Auckland, New Zealand",
-      "city": "Auckland",
-      "country": "New Zealand",
-      "official_url": "http://www.gunsnroses.com/",
-      "ticket_url": "https://www.ticketmaster.co.nz/guns-n-roses-world-tour-2026-auckland-17-12-2026/event/2400645889371980"
-    },
-    {
-      "id": "ad8e684d9ee7de76",
-      "added_at": "2026-12-17T13:49:01.067101+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Animals And Friends",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Kendal Brewery Arts Centre",
-      "address": "122a Highgate, Kendal, Cumbria, UK",
-      "city": "Cumbria",
-      "country": "UK",
-      "official_url": "https://www.thestylecouncillors.com/",
-      "ticket_url": "https://www.universe.com/events/animals-and-friends-tickets-BF0T1J?ref=ticketmaster"
-    },
-    {
-      "id": "1aab628cd1f64fa0",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Culture Club",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Utilita Arena Sheffield",
-      "address": "Broughton Lane, Sheffield, UK",
-      "city": "Sheffield",
-      "country": "UK",
-      "official_url": "https://boygeorgeandcultureclub.net/",
-      "ticket_url": "https://www.ticketmaster.co.uk/culture-club-sheffield-17-12-2026/event/350064B5F6D39B4C"
-    },
-    {
-      "id": "332a71bd8d726b83",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Culture Club: Venue Premium Tickets",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Utilita Arena Sheffield",
-      "address": "Broughton Lane, Sheffield, UK",
-      "city": "Sheffield",
-      "country": "UK",
-      "official_url": "https://boygeorgeandcultureclub.net/",
-      "ticket_url": "https://www.ticketmaster.co.uk/culture-club-venue-premium-tickets-sheffield-17-12-2026/event/350064BAF0C0A0AA"
-    },
-    {
-      "id": "1be4d57305f47826",
-      "added_at": "2026-12-11T11:39:10.044656+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "The Black Queen - Fever Daydream 10th Anniversary Tour",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "electronic",
-        "synth"
-      ],
-      "venue": "Thekla",
-      "address": "Thekla, Bristol, UK",
-      "city": "Bristol",
-      "country": "UK",
-      "official_url": "https://www.theblackqueen.com/",
-      "ticket_url": "https://www.alttickets.com/the-black-queen-tickets/bristol-thekla/2026-12-17-19-00"
-    },
-    {
-      "id": "3ee5a2b01b8a3a1c",
-      "added_at": "2026-12-14T01:46:24.173772+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Trevor Horn and his Band",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "O2 Shepherds Bush Empire",
-      "address": "Shepherds Bush Green, London, UK",
-      "city": "London",
-      "country": "UK",
-      "official_url": "https://www.sophiegreymusic.com/bio-gallery.html#:~:text=Sophie%20Grey.%20is%20a%20versatile,%2C%20arranging%2C%20and%20music%20directing.",
-      "ticket_url": "https://www.ticketmaster.co.uk/trevor-horn-and-his-band-london-17-12-2026/event/3E006471FA1C7CF9"
-    },
-    {
-      "id": "f0ebb8920628ac6c",
-      "added_at": "2026-12-11T11:39:10.044656+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "107.5 The River's Jingle Ball Presented by Capital One",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Bridgestone Arena",
-      "address": "501 Broadway, Nashville, USA",
-      "city": "Nashville",
-      "country": "USA",
-      "official_url": "https://www.iheart.com/jingle-ball/",
-      "ticket_url": "https://www.ticketmaster.com/1075-the-rivers-jingle-ball-presented-nashville-tennessee-12-17-2026/event/1B006537D7F35E38"
-    },
-    {
-      "id": "f2d234500f35f041",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Aly & AJ: Places to Run Tour 2026 @ Rialto Theatre",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Rialto Theatre-Tucson",
-      "address": "318 Congress St, Tucson, USA",
-      "city": "Tucson",
-      "country": "USA",
-      "official_url": "http://www.alyandaj.com/",
-      "ticket_url": "https://www.ticketmaster.com/aly-aj-places-to-run-tour-tucson-arizona-12-17-2026/event/19006386A95E5968"
-    },
-    {
-      "id": "0e46bc63179c8733",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Blue October",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Selena Auditorium",
-      "address": "1901 N. Shoreline, Corpus Christi, USA",
-      "city": "Corpus Christi",
-      "country": "USA",
-      "official_url": "https://www.blueoctober.com/",
-      "ticket_url": "https://www.ticketmaster.com/blue-october-corpus-christi-texas-12-17-2026/event/3A006472EB730E64"
-    },
-    {
-      "id": "9de675878595cf1a",
-      "added_at": "2026-12-14T01:46:24.173772+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Cascadia Winter Solstice Thursday - Ages 21+",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Nectar Lounge",
-      "address": "412 N 36th St, Seattle, USA",
-      "city": "Seattle",
-      "country": "USA",
-      "official_url": "http://beatsantique.com/",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZa-3"
-    },
-    {
-      "id": "1c7f2c45285eafd6",
-      "added_at": "2026-12-17T01:46:25.214920+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Darlene Love - Love For The Holidays",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Keswick Theatre",
-      "address": "291 Keswick Ave. & Easton Rd., Glenside, USA",
-      "city": "Glenside",
-      "country": "USA",
-      "official_url": "http://darleneloveworld.com/",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvgFI"
-    },
-    {
-      "id": "e854cea08b154b32",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-17",
-      "end_date": null,
-      "name": "Gene Loves Jezebel, Bleu Grave, Roy Maclean, Jake Song, Mother Star, Total Dysfunction, Regina Zernay & The High Rollers",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Whisky A Go Go",
-      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
-      "city": "West Hollywood",
-      "country": "USA",
-      "official_url": "http://www.genelovesjezebel.com/",
-      "ticket_url": "https://www.ticketweb.com/event/gene-loves-jezebel-bleu-grave-whisky-a-go-go-tickets/14202244"
     },
     {
       "id": "57ac795c08222679",
@@ -884,13 +515,14 @@
       "name": "Das Bunker History of Industrial Part 3",
       "event_type": "klubb",
       "genres": [
+        "ebm",
         "industrial"
       ],
       "venue": "Catch One",
-      "address": "4067 W Pico Blvd, Los Angeles, USA",
+      "address": "4067 W Pico Blvd, Los Angeles, CA",
       "city": "Los Angeles",
       "country": "USA",
-      "official_url": "https://dasbunker.org/",
+      "official_url": "https://dasbunker.org/event/history-a23-2/",
       "ticket_url": "https://wl.eventim.us/event/das-bunker-history-of-industrial/708092?afflky=dasbunker"
     },
     {
@@ -1156,6 +788,7 @@
       "name": "Adrenalin Rush Kicks",
       "event_type": "klubb",
       "genres": [
+        "coldwave",
         "ebm",
         "electro",
         "industrial",
@@ -2120,7 +1753,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-25",
       "end_date": null,
-      "name": "Juldagsdeppen: Live Missiles, Principe Valiente",
+      "name": "Juldagsdeppen: Live Missiles + Principe Valiente",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -4610,6 +4243,24 @@
       "country": "UK",
       "official_url": "https://themarychain.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/the-jesus-mary-chain-the-psychedelic-glasgow-22-01-2027/event/3E006531A81C467F"
+    },
+    {
+      "id": "cbd17a8befa76570",
+      "added_at": "2026-12-18T01:36:20.150271+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Missing Persons",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "House of Blues San Diego",
+      "address": "1055 5th Avenue, San Diego, USA",
+      "city": "San Diego",
+      "country": "USA",
+      "official_url": "http://www.genelovesjezebel.com/",
+      "ticket_url": "https://www.ticketmaster.com/missing-persons-san-diego-california-01-22-2027/event/0A00655795128E65"
     },
     {
       "id": "a70a6fd8640ecbf6",
@@ -7519,6 +7170,26 @@
       "ticket_url": null
     },
     {
+      "id": "5afb22099ae7d2d1",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-06",
+      "end_date": null,
+      "name": "Demonen + Sekret Teknik + Maskinpop + DJ The Fixx Bday Bash",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electronic",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
+      "ticket_url": null
+    },
+    {
       "id": "ac5172b9edb5bc7a",
       "date": "2027-02-06",
       "end_date": null,
@@ -7535,26 +7206,6 @@
       "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
-    },
-    {
-      "id": "5afb22099ae7d2d1",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-06",
-      "end_date": null,
-      "name": "Demonen, Sekret Teknik, Maskinpop, DJ The Fixx Bday Bash",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "electronic",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
-      "ticket_url": null
     },
     {
       "id": "2e706192e789b83a",
@@ -8826,7 +8477,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Giftorm, Decibel, Blonde Deposit",
+      "name": "Giftorm + Decibel + Blonde Deposit",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -8931,7 +8582,7 @@
         "post-punk"
       ],
       "venue": "Slaktkyrkan",
-      "address": "Styckmästargatan 10, Johanneshov",
+      "address": "Styckmästargatan 10, Johanneshov, Sweden",
       "city": "Johanneshov",
       "country": "Sweden",
       "official_url": "https://slakthusen.se/slaktkyrkan/",
@@ -8942,7 +8593,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Then Comes Silence, Canis Lupus",
+      "name": "Then Comes Silence + Canis Lupus",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -9855,7 +9506,8 @@
         "darkwave",
         "experimental",
         "goth",
-        "industrial"
+        "industrial",
+        "post-punk"
       ],
       "venue": "Chelsea",
       "address": "Chelsea, Vienna, Austria",
@@ -10657,6 +10309,24 @@
       "ticket_url": "https://www.moshtix.com.au/v2/event/hockey-dad-10-years-of-boronia/202613"
     },
     {
+      "id": "e5b89c8c504b34e0",
+      "added_at": "2026-12-18T01:36:20.150271+00:00",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "ASHES TO ASHES",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Viper Room",
+      "address": "Viper Room, Vienna, Austria",
+      "city": "Vienna",
+      "country": "Austria",
+      "official_url": "https://www.gothic.at/",
+      "ticket_url": null
+    },
+    {
       "id": "571b10fcf880e3c4",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-02-19",
@@ -11180,8 +10850,8 @@
         "minimal wave",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-white-birches-sally-dige/",
@@ -12308,7 +11978,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-26",
       "end_date": null,
-      "name": "Clock DVA, The Cassandra Complex, Rhys Fulber",
+      "name": "Clock DVA + The Cassandra Complex + Rhys Fulber",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -13448,8 +13118,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-inat-bakat-klubb-dod-linear-movement-var-kinder-aus-asbest/",
@@ -15040,8 +14710,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Stockholm, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
@@ -15383,8 +15053,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Göteborg, Sweden",
+      "venue": "Klubb Död",
+      "address": "Göteborg, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
@@ -15730,7 +15400,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-12",
       "end_date": null,
-      "name": "Klubb DÖD på Babel",
+      "name": "Klubb Död på Babel",
       "event_type": "klubb",
       "genres": [
         "ebm",
@@ -15777,8 +15447,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Malmö, Sweden",
+      "venue": "Klubb Död",
+      "address": "Malmö, Malmö, Sweden",
       "city": "Malmö",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
@@ -16860,11 +16530,11 @@
         "post-punk"
       ],
       "venue": "Brudenell Social Club",
-      "address": "Brudenell Social Club, Leeds, UK",
+      "address": "33 Queens Road, Leeds, UK",
       "city": "Leeds",
       "country": "UK",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://brudenellsocialclub.seetickets.com/event/lebanon-hanover/brudenell-social-club/3664061"
+      "official_url": "https://www.lebanonhanover.com/",
+      "ticket_url": "https://www.universe.com/events/lebanon-hanover-tickets-HQW9XM?ref=ticketmaster"
     },
     {
       "id": "b2a99ae368781e46",
@@ -17479,7 +17149,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-20",
       "end_date": null,
-      "name": "Synthslaggan 2027: Karin Park, Menticide, Comfort Module, Nox Moderna",
+      "name": "Synthslaggan 2027: Karin Park + Menticide + Comfort Module + Nox Moderna",
       "event_type": "festival",
       "genres": [
         "ebm",
@@ -18441,7 +18111,7 @@
       "date": "2027-03-26",
       "end_date": null,
       "name": "Påskmörker 3",
-      "event_type": "klubb",
+      "event_type": "festival",
       "genres": [
         "darkwave",
         "ebm",
@@ -21648,8 +21318,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-black-doldrums-aethereals/",
@@ -22867,6 +22537,23 @@
       "country": "Canada",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.ca/carpenter-brut-the-end-complete-tour-toronto-ontario-05-04-2027/event/10006582E732CBBA"
+    },
+    {
+      "id": "f02d3aa92170e101",
+      "added_at": "2026-12-18T01:36:20.150271+00:00",
+      "date": "2027-05-04",
+      "end_date": null,
+      "name": "Priest & Julien-K - The Neon Chronicles III",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Bourbon Theatre",
+      "address": "1415 O Street, Lincoln, USA",
+      "city": "Lincoln",
+      "country": "USA",
+      "official_url": "http://www.julien-k.com/",
+      "ticket_url": "https://www.ticketweb.com/event/priest-julien-k-bourbon-theatre-tickets/15112383"
     },
     {
       "id": "0abcfc6d4a973dd8",
@@ -24818,11 +24505,12 @@
       "added_at": "2026-12-17T13:49:01.067101+00:00",
       "date": "2027-05-28",
       "end_date": null,
-      "name": "Modèle Onde, Cirkel",
+      "name": "Modèle Onde + Cirkel",
       "event_type": "spelning",
       "genres": [
         "coldwave",
-        "minimal wave"
+        "minimal wave",
+        "synth"
       ],
       "venue": "Klubb Död",
       "address": "Klubb Död, Stockholm, Sweden",
@@ -24902,6 +24590,25 @@
       "country": "USA",
       "official_url": "http://twodoorcinemaclub.com/",
       "ticket_url": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-houston-texas-05-28-2027/event/3A006553FDA83DDF"
+    },
+    {
+      "id": "4e1a3d7da60e940f",
+      "added_at": "2026-12-18T01:36:20.150271+00:00",
+      "date": "2027-05-29",
+      "end_date": null,
+      "name": "Modèle Onde + Siluett",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "minimal wave",
+        "synth"
+      ],
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-modele-siluett/",
+      "ticket_url": null
     },
     {
       "id": "eb44a77442ffbd12",
@@ -25171,6 +24878,24 @@
       "country": "UK",
       "official_url": "http://paulheaton.co.uk/",
       "ticket_url": "https://www.ticketmaster.ie/paul-heaton-belfast-04-06-2027/event/38006519C8F12668"
+    },
+    {
+      "id": "b392c3edb33c496d",
+      "added_at": "2026-12-18T01:36:20.150271+00:00",
+      "date": "2027-06-04",
+      "end_date": null,
+      "name": "Terminal V Festival 2027",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Clydeside Live",
+      "address": "225 South Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.mallgrab.world/",
+      "ticket_url": "https://www.universe.com/events/terminal-v-festival-2027-tickets-V5Y14M?ref=ticketmaster"
     },
     {
       "id": "9bafe01985882717",
@@ -27210,12 +26935,12 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Tanzbrunnen",
-      "address": "Tanzbrunnen Cologne, Cologne, Germany",
+      "venue": "Tanzbrunnen Köln",
+      "address": "Tanzbrunnen Köln, Cologne, Germany",
       "city": "Cologne",
       "country": "Germany",
-      "official_url": "https://amphi-festival.de/en/",
-      "ticket_url": "https://www.amphi-shop.de/en"
+      "official_url": "https://www.amphi-festival.de",
+      "ticket_url": "https://www.amphi-shop.de/de/"
     },
     {
       "id": "fd5a95b585178b6c",
@@ -27557,6 +27282,23 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
+      "id": "b2606e39b3921fc5",
+      "added_at": "2026-12-18T01:36:20.150271+00:00",
+      "date": "2027-08-14",
+      "end_date": null,
+      "name": "Pet Shop Boys - Dreamworld",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Fredriksskans Arena",
+      "address": "Fredriksskans Arena, Kalmar, Sweden",
+      "city": "Kalmar",
+      "country": "Sweden",
+      "official_url": "https://synth.nu/nyhet/pet-shop-boys-klara-for-kalmar-sommaren-2027",
+      "ticket_url": null
+    },
+    {
       "id": "fbb182f7a02a401a",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-08-18",
@@ -27876,6 +27618,44 @@
       "ticket_url": "https://www.ticketmaster.co.uk/the-sisters-of-mercy-london-18-09-2027/event/1F00655EE84D9E77"
     },
     {
+      "id": "bb5f5b830d15aa31",
+      "added_at": "2026-12-18T01:36:20.150271+00:00",
+      "date": "2027-09-23",
+      "end_date": null,
+      "name": "IAMX – 2027 UK Tour",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Manchester Academy 3",
+      "address": "Manchester University Union, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "http://www.iamxmusic.com/",
+      "ticket_url": "https://www.universe.com/events/iamx-2027-uk-tour-tickets-7ZDNVY?ref=ticketmaster"
+    },
+    {
+      "id": "e5abc174707ecd77",
+      "added_at": "2026-12-18T01:36:20.150271+00:00",
+      "date": "2027-09-24",
+      "end_date": null,
+      "name": "IAMX – 2027 UK Tour",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "industrial",
+        "synth"
+      ],
+      "venue": "SLAY",
+      "address": "24 Glassford Street, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "http://www.iamxmusic.com/",
+      "ticket_url": "https://www.universe.com/events/iamx-2027-uk-tour-tickets-59VD67?ref=ticketmaster"
+    },
+    {
       "id": "8e8a43425f5e2ebc",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-09-24",
@@ -27906,8 +27686,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-b-movie/",
@@ -27954,6 +27734,25 @@
       "ticket_url": null
     },
     {
+      "id": "69f44313ad122a3e",
+      "added_at": "2026-12-18T01:36:20.150271+00:00",
+      "date": "2027-09-25",
+      "end_date": null,
+      "name": "IAMX – 2027 UK Tour",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Exchange Bristol",
+      "address": "72-73 Old Market Street, Bristol, UK",
+      "city": "Bristol",
+      "country": "UK",
+      "official_url": "http://www.iamxmusic.com/",
+      "ticket_url": "https://www.universe.com/events/iamx-2027-uk-tour-tickets-HR3Q7T?ref=ticketmaster"
+    },
+    {
       "id": "89fa80a5b4d7afa7",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-09-25",
@@ -27988,6 +27787,25 @@
       "country": "Canada",
       "official_url": "https://fontainesdc.com/",
       "ticket_url": "https://www.ticketmaster.ca/fontaines-dc-toronto-ontario-09-26-2027/event/1000653DFBFA0976"
+    },
+    {
+      "id": "fce6a5f087e4e776",
+      "added_at": "2026-12-18T01:36:20.150271+00:00",
+      "date": "2027-09-26",
+      "end_date": null,
+      "name": "IAMX – 2027 UK Tour",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "industrial",
+        "synth"
+      ],
+      "venue": "The Garage",
+      "address": "20-22 Highbury Corner, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "http://www.iamxmusic.com/",
+      "ticket_url": "https://www.universe.com/events/iamx-2027-uk-tour-tickets-3CY9D4?ref=ticketmaster"
     },
     {
       "id": "c5a2b6726562d2d0",
@@ -28497,7 +28315,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-10-22",
       "end_date": null,
-      "name": "Suicide Commando, Miseria Ultima, Breach Unit",
+      "name": "Suicide Commando + Miseria Ultima + Breach Unit",
       "event_type": "spelning",
       "genres": [
         "aggrotech",
