@@ -3190,5 +3190,12 @@
   "country": "BY",
   "url": "https://ambassador21.com/",
   "asked_at": "2026-12-19T00:52:34.172047+00:00"
+ },
+ {
+  "slug": "red-flag",
+  "name": "Red Flag",
+  "country": "US",
+  "url": "https://redflag.org/",
+  "asked_at": "2026-12-19T02:47:24.958268+00:00"
  }
 ]

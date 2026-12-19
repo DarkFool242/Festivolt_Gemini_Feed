@@ -1,5 +1,46 @@
 [
  {
+  "run_id": "gh-20261219-024724",
+  "date": "2026-12-19",
+  "started_at": "2026-12-19T02:47:24.958268+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 20.0,
+  "checked_count": 4,
+  "verified_count": 1,
+  "resolved_free": 0,
+  "resolved_gemini": 1,
+  "still_null": 3,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 3,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "artists": {
+    "checked": 1,
+    "verified": 1,
+    "free": 0,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Red Flag → https://redflag.org/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261219-005234",
   "date": "2026-12-19",
   "started_at": "2026-12-19T00:52:34.172047+00:00",
