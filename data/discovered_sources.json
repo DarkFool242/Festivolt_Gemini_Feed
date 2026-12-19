@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-17T14:03:34.523416+00:00",
+  "updated_at": "2026-12-19T13:18:23.283567+00:00",
   "sources": [
+    {
+      "id": "476a1da99f92305a",
+      "added_at": "2026-12-19T13:18:23.283567+00:00",
+      "source_type": "band",
+      "name": "Pixies",
+      "genres": [
+        "post-punk"
+      ],
+      "city": "",
+      "country": "United States",
+      "url": "https://www.pixiesmusic.com/",
+      "tour_url": "https://www.pixiesmusic.com/#tour-section",
+      "discovered_from": "MusicBrainz (post-punk)",
+      "notes": "Aktivt band inom post-punk"
+    },
+    {
+      "id": "593c4c30949834a7",
+      "added_at": "2026-12-19T13:18:23.283567+00:00",
+      "source_type": "band",
+      "name": "Morrissey",
+      "genres": [
+        "post-punk"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "https://www.morrisseycentral.com/",
+      "tour_url": "https://www.morrisseycentral.com/tour",
+      "discovered_from": "MusicBrainz (post-punk)",
+      "notes": "Aktivt band inom post-punk"
+    },
+    {
+      "id": "ce50a332413c395b",
+      "added_at": "2026-12-19T13:18:23.283567+00:00",
+      "source_type": "festival",
+      "name": "Dark Force Fest",
+      "genres": [
+        "dark alternative",
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "city": "Parsippany",
+      "country": "USA",
+      "url": "https://vampirefreaks.com",
+      "tour_url": null,
+      "discovered_from": "Spindlad från darkforcefest.com",
+      "notes": "Goth / Industrial Music Festival"
+    },
     {
       "id": "a82e94ffe68e2abf",
       "added_at": "2026-12-17T13:48:29.244918+00:00",
