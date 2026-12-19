@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:27:47.400028+00:00",
+  "updated_at": "2026-12-19T01:46:29.324223+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -2792,7 +2792,7 @@
       "city": "Ridgefield",
       "country": "United Kingdom",
       "official_url": "https://thepsychedelicfurs.com/",
-      "ticket_url": null
+      "ticket_url": "https://tickets.ridgefieldplayhouse.org/orderticketsvenue.asp?p=5143"
     },
     {
       "id": "189e8fbe72dcf7c0",
@@ -2975,7 +2975,7 @@
       "city": "Ridgefield",
       "country": "United Kingdom",
       "official_url": "https://thepsychedelicfurs.com/",
-      "ticket_url": null
+      "ticket_url": "https://tickets.ridgefieldplayhouse.org/orderticketsvenue.asp?p=5144"
     },
     {
       "id": "0c835617294d3d7b",
@@ -3415,7 +3415,7 @@
       "city": "Leeds",
       "country": "United Kingdom",
       "official_url": "https://themarychain.com/",
-      "ticket_url": null
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
       "id": "d20ef417e61dfa1b",
@@ -3429,6 +3429,23 @@
       ],
       "venue": "O2 Academy",
       "address": "O2 Academy, Leeds, United Kingdom",
+      "city": "Leeds",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
+      "id": "4973bef00b270bc0",
+      "added_at": "2026-12-19T01:46:29.324223+00:00",
+      "date": "2027-01-19",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "o2 Academy",
+      "address": "o2 Academy, Leeds, United Kingdom",
       "city": "Leeds",
       "country": "United Kingdom",
       "official_url": "https://thepsychedelicfurs.com/",
@@ -3557,7 +3574,7 @@
       "city": "Edinburgh",
       "country": "United Kingdom",
       "official_url": "https://themarychain.com/",
-      "ticket_url": null
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
       "id": "0c3f1bc050265cda",
@@ -3565,6 +3582,23 @@
       "date": "2027-01-20",
       "end_date": null,
       "name": "The Jesus and Mary Chain and The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Usher Hall",
+      "address": "Usher Hall, Edinburgh, United Kingdom",
+      "city": "Edinburgh",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
+      "id": "6823b5bc41f9511e",
+      "added_at": "2026-12-19T01:46:29.324223+00:00",
+      "date": "2027-01-20",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
       "event_type": "spelning",
       "genres": [
         "post-punk"
@@ -3677,9 +3711,9 @@
         "synthpop"
       ],
       "venue": "Auditorio Nacional",
-      "address": "Auditorio Nacional, CDMX, Mexico",
+      "address": "Auditorio Nacional, CDMX, Spain",
       "city": "CDMX",
-      "country": "Mexico",
+      "country": "Spain",
       "official_url": "https://www.fangoriaoficial.com/",
       "ticket_url": "https://www.ticketmaster.com.mx/fangoria-ciudad-de-mexico-21-01-2027/event/3D0064A78CC4404A"
     },
@@ -3872,24 +3906,6 @@
       "ticket_url": "https://www.ticketmaster.com.mx/event/140064F0D4F2DC05"
     },
     {
-      "id": "3a42e6e48633abe6",
-      "added_at": "2026-12-11T11:39:10.044656+00:00",
-      "date": "2027-01-22",
-      "end_date": null,
-      "name": "Fangoria",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Escenario GNP Seguros",
-      "address": "Av. Benito Juárez No. 1002, Monterrey, Mexico",
-      "city": "Monterrey",
-      "country": "Mexico",
-      "official_url": "http://www.fangoriaoficial.com/",
-      "ticket_url": "https://www.ticketmaster.com.mx/fangoria-monterrey-22-01-2027/event/140064F0D4F2DC05"
-    },
-    {
       "id": "619403cab0472f3f",
       "added_at": "2026-12-19T01:27:47.400028+00:00",
       "date": "2027-01-22",
@@ -3903,6 +3919,25 @@
       "address": "Escenario GNP Seguros, Monterrey, Mexico",
       "city": "Monterrey",
       "country": "Mexico",
+      "official_url": "https://www.fangoriaoficial.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/event/140064F0D4F2DC05"
+    },
+    {
+      "id": "3a42e6e48633abe6",
+      "added_at": "2026-12-11T11:39:10.044656+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Fangoria",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Escenario GNP Seguros",
+      "address": "Escenario GNP Seguros, Monterrey, Spain",
+      "city": "Monterrey",
+      "country": "Spain",
       "official_url": "https://www.fangoriaoficial.com/",
       "ticket_url": "https://www.ticketmaster.com.mx/event/140064F0D4F2DC05"
     },
@@ -4066,7 +4101,7 @@
       "city": "Glasgow",
       "country": "United Kingdom",
       "official_url": "https://themarychain.com/",
-      "ticket_url": null
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
       "id": "3c51b04c8416dcb5",
@@ -4084,6 +4119,23 @@
       "country": "United Kingdom",
       "official_url": "https://thepsychedelicfurs.com/",
       "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
+      "id": "90060e092cecf0e2",
+      "added_at": "2026-12-19T01:46:29.324223+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "o2 Academy",
+      "address": "o2 Academy, Glasgow, United Kingdom",
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": null
     },
     {
       "id": "bc2f795788732f3d",
@@ -4523,7 +4575,7 @@
       "city": "Manchester",
       "country": "United Kingdom",
       "official_url": "https://themarychain.com/",
-      "ticket_url": null
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
       "id": "d675ecacc21df7be",
@@ -4531,6 +4583,23 @@
       "date": "2027-01-23",
       "end_date": null,
       "name": "The Jesus and Mary Chain and The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Academy",
+      "address": "Academy, Manchester, United Kingdom",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
+      "id": "b49dec2cc566e312",
+      "added_at": "2026-12-19T01:46:29.324223+00:00",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
       "event_type": "spelning",
       "genres": [
         "post-punk"
@@ -4626,8 +4695,8 @@
         "spoken word",
         "synthpop"
       ],
-      "venue": "Lichtburg",
-      "address": "Lichtburg, Essen, Germany",
+      "venue": "Lichtburg Essen",
+      "address": "Lichtburg Essen, Essen, Germany",
       "city": "Essen",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/anne-clark-und-band-edge-of-silence-tour-2027-2027-01-25",
@@ -4684,7 +4753,7 @@
       "city": "Bristol",
       "country": "United Kingdom",
       "official_url": "https://themarychain.com/",
-      "ticket_url": null
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
       "id": "a8fc50c4743d2f77",
@@ -4692,6 +4761,23 @@
       "date": "2027-01-25",
       "end_date": null,
       "name": "The Jesus and Mary Chain and The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Beacon",
+      "address": "Beacon, Bristol, United Kingdom",
+      "city": "Bristol",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
+      "id": "1a1aa755c478e41e",
+      "added_at": "2026-12-19T01:46:29.324223+00:00",
+      "date": "2027-01-25",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
       "event_type": "spelning",
       "genres": [
         "post-punk"
@@ -4844,7 +4930,7 @@
       "city": "Birmingham",
       "country": "United Kingdom",
       "official_url": "https://themarychain.com/",
-      "ticket_url": null
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
       "id": "3f3607750a55f4e5",
@@ -4858,6 +4944,23 @@
       ],
       "venue": "O2 Academy",
       "address": "O2 Academy, Birmingham, United Kingdom",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
+      "id": "63b2b2cb5e5bbb83",
+      "added_at": "2026-12-19T01:46:29.324223+00:00",
+      "date": "2027-01-26",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "o2 Academy",
+      "address": "o2 Academy, Birmingham, United Kingdom",
       "city": "Birmingham",
       "country": "United Kingdom",
       "official_url": "https://thepsychedelicfurs.com/",
@@ -5217,7 +5320,7 @@
       "city": "Brighton",
       "country": "United Kingdom",
       "official_url": "https://themarychain.com/",
-      "ticket_url": null
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
       "id": "b5bdb927e73914d6",
@@ -5235,6 +5338,23 @@
       "country": "United Kingdom",
       "official_url": "https://thepsychedelicfurs.com/",
       "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
+      "id": "5702d1637bf2bcd9",
+      "added_at": "2026-12-19T01:46:29.324223+00:00",
+      "date": "2027-01-28",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Brighton Dome",
+      "address": "Brighton Dome, Brighton, United Kingdom",
+      "city": "Brighton",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": null
     },
     {
       "id": "dbc44592ac2f20c0",
@@ -5497,7 +5617,7 @@
       "city": "London",
       "country": "United Kingdom",
       "official_url": "https://themarychain.com/",
-      "ticket_url": null
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
       "id": "6553246489ba19dc",
@@ -5505,6 +5625,23 @@
       "date": "2027-01-29",
       "end_date": null,
       "name": "The Jesus and Mary Chain and The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "British Airways ARC",
+      "address": "British Airways ARC, London, United Kingdom",
+      "city": "London",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
+      "id": "c80b923eda9ebcd4",
+      "added_at": "2026-12-19T01:46:29.324223+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
       "event_type": "spelning",
       "genres": [
         "post-punk"
@@ -6621,7 +6758,7 @@
       "city": "Boston",
       "country": "United States",
       "official_url": "https://themarychain.com/",
-      "ticket_url": null
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
       "id": "a8a892162e6d38f4",
@@ -22220,7 +22357,7 @@
         "metal"
       ],
       "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, NJ, US",
+      "address": "199 Smith Rd, Parsippany, United States",
       "city": "Parsippany",
       "country": "United States",
       "official_url": "https://darkforcefest.com/",
@@ -26342,7 +26479,7 @@
       "city": "Barcelona",
       "country": "Spain",
       "official_url": "https://themarychain.com/",
-      "ticket_url": null
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
       "id": "3322d0eb27cf73bb",
@@ -27108,8 +27245,8 @@
       "genres": [
         "synthpop"
       ],
-      "venue": "Bodega TIO PEPE Las Copas",
-      "address": "Bodega TIO PEPE Las Copas, Jerez, Spain",
+      "venue": "Bodega TIO PEPE",
+      "address": "Bodega TIO PEPE, Jerez, Spain",
       "city": "Jerez",
       "country": "Spain",
       "official_url": "https://www.fangoriaoficial.com/",
@@ -27529,8 +27666,8 @@
         "post-punk",
         "synthpop"
       ],
-      "venue": "Manchester Academy, The University of Manchester Students' Union",
-      "address": "Oxford Road, Manchester, UK",
+      "venue": "Manchester Academy",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
