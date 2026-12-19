@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:47:41.973410+00:00",
+  "updated_at": "2026-12-19T01:27:47.400028+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -19,81 +19,6 @@
       "ticket_url": null
     },
     {
-      "id": "ddf9df8587280951",
-      "added_at": "2026-12-18T01:36:20.150271+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Chrome",
-      "event_type": "spelning",
-      "genres": [
-        "experimental",
-        "industrial",
-        "post-punk"
-      ],
-      "venue": "Viper Room",
-      "address": "Viper Room, Vienna, Austria",
-      "city": "Vienna",
-      "country": "Austria",
-      "official_url": "https://www.gothic.at/",
-      "ticket_url": null
-    },
-    {
-      "id": "57ac795c08222679",
-      "added_at": "2026-12-14T01:46:24.173772+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Jessica 93, Noir Boy George, Maria Violenza",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "post-punk"
-      ],
-      "venue": "Badaboum Bal Chavaux",
-      "address": "Badaboum Bal Chavaux, Montreuil, France",
-      "city": "Montreuil",
-      "country": "France",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://link.dice.fm/h4f5ee5ccd8b"
-    },
-    {
-      "id": "cde96e1fb19a1157",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Jessica 93, Noir Boy George, Maria Violenza, Badaboum",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "post-punk",
-        "synth"
-      ],
-      "venue": "Bal Chavaux",
-      "address": "Bal Chavaux, Montreuil, France",
-      "city": "Montreuil",
-      "country": "France",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://link.dice.fm/Q7279d63895c",
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
-    },
-    {
-      "id": "f3ca50ddb7764f43",
-      "added_at": "2026-12-18T13:47:41.973410+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Chrom - The Weekender - Part 2 - Freitag",
-      "event_type": "spelning",
-      "genres": [
-        "electronic",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Subkultur",
-      "address": "Engelbosteler Damm 87, 30167 Hannover, Germany",
-      "city": "Hannover",
-      "country": "Germany",
-      "official_url": "https://subkultur-hannover.de",
-      "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=7220"
-    },
-    {
       "id": "48122a104e797f5c",
       "added_at": "2026-12-18T13:47:41.973410+00:00",
       "date": "2026-12-18",
@@ -111,103 +36,6 @@
       "country": "Germany",
       "official_url": "https://subkultur-hannover.de",
       "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=6273"
-    },
-    {
-      "id": "d0f5d5c289fe3476",
-      "added_at": "2026-12-13T22:47:37.626931+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Dance Dance Revolution",
-      "event_type": "klubb",
-      "genres": [
-        "cold wave",
-        "darkwave",
-        "ebm",
-        "gothicrock",
-        "post-punk",
-        "synthpop"
-      ],
-      "venue": "Privatclub",
-      "address": "Privatclub, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/dance-dance-revolution/",
-      "ticket_url": null
-    },
-    {
-      "id": "7631739b9c29e4aa",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Dance Dance Revolution: Dezember 2026",
-      "event_type": "klubb",
-      "genres": [
-        "coldwave",
-        "ebm",
-        "industrial"
-      ],
-      "venue": "Privatclub",
-      "address": "Privatclub, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://nocturna.events/event/3fd0759c-c9ac-45f1-aafd-d37ad6f0c88e",
-      "ticket_url": null
-    },
-    {
-      "id": "ab471dba8c1fc338",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Dance Dance Revolution: Dezember 2026 - Palme (Factory) & Rebel L",
-      "event_type": "klubb",
-      "genres": [
-        "coldwave",
-        "ebm",
-        "industrial"
-      ],
-      "venue": "Privatclub",
-      "address": "Privatclub, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://nocturna.events/event/3fd0759c-c9ac-45f1-aafd-d37ad6f0c88e",
-      "ticket_url": null
-    },
-    {
-      "id": "c09600061fd71a46",
-      "added_at": "2026-12-16T09:54:55.057436+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Eisheilige Nacht 2026",
-      "event_type": "spelning",
-      "genres": [
-        "industrial"
-      ],
-      "venue": "Turbinenhalle",
-      "address": "Turbinenhalle, Oberhausen, Germany",
-      "city": "Oberhausen",
-      "country": "Germany",
-      "official_url": "https://manntra.hr/",
-      "ticket_url": null
-    },
-    {
-      "id": "9e661386a417bad2",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Fliehende Stürme",
-      "event_type": "spelning",
-      "genres": [
-        "coldwave",
-        "darkwave",
-        "goth",
-        "post-punk"
-      ],
-      "venue": "Alte Hackerei",
-      "address": "Alte Hackerei, Karlsruhe, Germany",
-      "city": "Karlsruhe",
-      "country": "Germany",
-      "official_url": "https://dark-festivals.de/kalender/",
-      "ticket_url": null
     },
     {
       "id": "a5bcd27eac6f3730",
@@ -230,64 +58,6 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
-      "id": "06af4f87c1d56ff5",
-      "added_at": "2026-12-12T11:54:22.740392+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Meltdown",
-      "event_type": "klubb",
-      "genres": [
-        "aggrotech",
-        "dark electro",
-        "ebm",
-        "harsh electro",
-        "industrial",
-        "noise"
-      ],
-      "venue": "Darkflower",
-      "address": "Darkflower, Leipzig, Germany",
-      "city": "Leipzig",
-      "country": "Germany",
-      "official_url": "https://darkflower.de/",
-      "ticket_url": "https://darkflower.de/veranstaltung/18-12-2026?floor=main"
-    },
-    {
-      "id": "7682806f1d242650",
-      "added_at": "2026-12-17T13:49:01.067101+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Pinoreks & Nowaves",
-      "event_type": "spelning",
-      "genres": [
-        "post-punk"
-      ],
-      "venue": "Waschhaus Potsdam",
-      "address": "Waschhaus Potsdam, Potsdam, Germany",
-      "city": "Potsdam",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-18-pinoreks-nowaves/",
-      "ticket_url": null
-    },
-    {
-      "id": "baf73f8596ca421f",
-      "added_at": "2026-12-13T01:46:22.786845+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "ROTERSAND .::. Heimspiel 2026 mit Future Lied To Us & SHOSTA",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "future pop",
-        "synthpop"
-      ],
-      "venue": "Kulttempel",
-      "address": "Zum Hauptinhalt springen Menü Home Aktionen & Infos Monatsprogramm Eventliste Märkte Sport Clubvorstellung Anfahrt / Hotels Getränke / Snacks Jugendschutz Partner Technik Jobs Kontakte Allgemeiner Kontakt Band-Kontakt Old Daddy Tickets Kulttempel Live DeineTickets eventim Impressum Datenschutz Home Aktionen & Infos Monatsprogramm Eventliste Märkte Sport Clubvorstellung Anfahrt / Hotels Getränke / Snacks Jugendschutz Partner Technik Jobs Kontakte Allgemeiner Kontakt Band-Kontakt Old Daddy Tickets Kulttempel Live DeineTickets eventim Impressum Datenschutz ALLE Kulttempel Old Daddy Club Lounge Konzert Troedelmarkt Sport Comedy Revival Party EBM MEETS SYNTH & FUTURE POP (Aftershowparty nach dem Konzert Suicide Commando ) Kulttempel Sa, 12.12.2026 - 23:00 - So, 13.12.2026 Veranstaltungsinfo Facebook Erotik-Szene-Markt (ESM) - Sexy Christmas Shopping 2026 Troedelmarkt So, 13.12.2026 - 11:00 Veranstaltungsinfo Facebook CHRISTIAN SCHOTTSTÄDT - Keyscene Tour26 Konzert Do, 17.12.2026 - 19:00 Veranstaltungsinfo Facebook Kulttempel-Live Tickets Tickets Eventim DeineTickets ROTERSAND .::. Heimspiel 2026 mit Future Lied To Us & SHOSTA Konzert Fr, 18.12.2026 - 19:30 Veranstaltungsinfo Facebook Tickets Eventim Resisdance Noir (Aftershowparty nach Rotersand ) Kulttempel Fr, 18.12.2026 - 23:00 - Sa, 19.12.2026 Veranstaltungsinfo Facebook NEUROTICFISH .::. Heimspiel 2026 mit HAUJOBB & SIIE Konzert Sa, 19.12.2026 - 19:00 - So, 20.12.2026 Veranstaltungsinfo Facebook Tickets Eventim Old Daddy DUISBURG Revival Party Revival Party Sa, 19.12.2026 - 21:00 - So, 20.12.2026 Veranstaltungsinfo Facebook EBM MEETS SYNTH & FUTURE POP (Aftershowparty nach dem Konzert Neuroticfish)) Kulttempel Sa, 19.12.2026 - 23:00 - So, 20.12.2026 Veranstaltungsinfo Facebook STOPPOK RUND-Reise — die SOLO-Tour 2026 Konzert Mo, 21.12.2026 - 18:30 Veranstaltungsinfo Facebook Sonstige Ticketanbieter Tanz in den Heiligabend - EBM meets Synth & Future Pop Party Kulttempel Mi, 23.12.2026 - 21:00 - Do, 24.12.2026 Veranstaltungsinfo Facebook Tempel of Love Old Daddy Club Lounge Mi, 23.12.2026 - 21:00 - Do, 24.12.2026 Veranstaltungsinfo Facebook 80s/90s Party Heiligabend Kulttempel Do, 24.12.2026 - 22:00 - Fr, 25.12.2026 Veranstaltungsinfo Facebook Depeche Mode Party Kulttempel Fr, 25.12.2026 - 22:00 - Sa, 26.12.2026 Veranstaltungsinfo Facebook The Sisters Of Mercy & The Cure Party Old Daddy Club Lounge Fr, 25.12.2026 - 22:00 - Sa, 26.12.2026 Veranstaltungsinfo Facebook NIGHT & SHADOW Old Daddy Club Lounge Sa, 26.12.2026 - 22:00 - So, 27.12.2026 Veranstaltungsinfo Facebook NIGHT & SHADOW Kulttempel Sa, 26.12.2026 - 22:00 - So, 27.12.2026 Veranstaltungsinfo Facebook HUMPPA CON PANHAS - Humppa After Christmas Konzert So, 27.12.2026 - 16:00 Veranstaltungsinfo Facebook Kulttempel-Live Tickets Tickets Eventim CALIBAN Konzert Mi, 30.12.2026 - 18:00 Veranstaltungsinfo Facebook Positive Records SILVESTER 2026!! (AREA1: 70s 80s Party | AREA2: 90s Dance Pop) Old Daddy Club Lounge Do, 31.12.2026 - 21:00 - Fr, 01.01.2027 Veranstaltungsinfo Facebook DeineTickets SILVESTER 2026!! (AREA1: 70s 80s Party | AREA2: 90s Dance Pop) Kulttempel Do, 31.12.2026 - 21:00 - Fr, 01.01.2027 Veranstaltungsinfo Facebook Liebesrausch & Taktgefühl - Das Rebel Tell Neujahrskonzert 2.0 Konzert Fr, 01.01.2027 - 18:00 Veranstaltungsinfo Facebook Kulttempel-Live Tickets Tickets Eventim DeineTickets Z, Oberhausen, Germany",
-      "city": "Oberhausen",
-      "country": "Germany",
-      "official_url": "https://www.kulttempel.com",
-      "ticket_url": null
-    },
-    {
       "id": "2d4437ec0d988434",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2026-12-18",
@@ -304,428 +74,6 @@
       "city": "Oberhausen",
       "country": "Germany",
       "official_url": "https://www.kulttempel.com",
-      "ticket_url": null
-    },
-    {
-      "id": "735dc2d23ea4efaa",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "SYNTH INVASION - From Depeche Mode to VNV Nation",
-      "event_type": "klubb",
-      "genres": [
-        "ebm",
-        "industrial",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "PALAIS Club & Bar",
-      "address": "PALAIS Club & Bar, München, Germany",
-      "city": "München",
-      "country": "Germany",
-      "official_url": "https://schwarzes-muenchen.de/events/details/2138-synth-invasion-from-depeche-mode-to-vnv-nation",
-      "ticket_url": null
-    },
-    {
-      "id": "abb813152ae0d0af",
-      "added_at": "2026-12-14T10:04:14.519962+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Unheilig @ ZAG Arena, Hannover",
-      "event_type": "spelning",
-      "genres": [
-        "gothic",
-        "industrial",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "ZAG Arena",
-      "address": "ZAG Arena, Hannover, Germany",
-      "city": "Hannover",
-      "country": "Germany",
-      "official_url": "https://www.unheilig.com/dates/unheilig-dates-18122026-de-hannover--1--8-.html",
-      "ticket_url": null
-    },
-    {
-      "id": "df02768634b3c5ed",
-      "added_at": "2026-12-11T11:39:10.044656+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "The Black Queen - Fever Daydream 10th Anniversary Tour",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "electronic",
-        "synth"
-      ],
-      "venue": "THE GRAND SOCIAL",
-      "address": "THE GRAND SOCIAL, Dublin, Ireland",
-      "city": "Dublin",
-      "country": "Ireland",
-      "official_url": "https://www.theblackqueen.com/",
-      "ticket_url": "https://ma.to/event/the-black-queen-18-dec-2026"
-    },
-    {
-      "id": "01ef9df60c0a8050",
-      "added_at": "2026-12-17T01:46:25.214920+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Dark Entries Spain presenta Barbara Banu & Friends",
-      "event_type": "spelning",
-      "genres": [
-        "coldwave",
-        "ebm",
-        "industrial"
-      ],
-      "venue": "La Reina Lagarta",
-      "address": "La Reina Lagarta, Madrid, Spain",
-      "city": "Madrid",
-      "country": "Spain",
-      "official_url": "https://nocturna.events/event/f75b5bf7-acd5-4557-ace4-321c821821cf",
-      "ticket_url": null
-    },
-    {
-      "id": "278b1e4086e00866",
-      "added_at": "2026-12-14T01:46:24.173772+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Cara Dillon - Upon A Winter's Night",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Union Chapel",
-      "address": "Compton Terrace, Off Upper ST, London, UK",
-      "city": "London",
-      "country": "UK",
-      "official_url": "http://www.caradillon.co.uk/",
-      "ticket_url": "https://www.universe.com/events/cara-dillon-upon-a-winters-night-tickets-71QPMN?ref=ticketmaster"
-    },
-    {
-      "id": "3c3a94b61201fefe",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Culture Club: The Singles Tour",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Utilita Arena Birmingham",
-      "address": "King Edwards Road, Birmingham, UK",
-      "city": "Birmingham",
-      "country": "UK",
-      "official_url": "https://boygeorgeandcultureclub.net/",
-      "ticket_url": "https://www.ticketmaster.co.uk/culture-club-the-singles-tour-birmingham-18-12-2026/event/230064B5F95E27F2"
-    },
-    {
-      "id": "e4926b69b1426ac1",
-      "added_at": "2026-12-17T01:46:25.214920+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Hounds Of Love - The Kate Bush Celebration",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Platform",
-      "address": "Old Station Building, Morecambe, UK",
-      "city": "Morecambe",
-      "country": "UK",
-      "official_url": "https://www.houndsoflovetribute.com/",
-      "ticket_url": "https://www.universe.com/events/hounds-of-love-the-kate-bush-celebration-tickets-RGLS9Q?ref=ticketmaster"
-    },
-    {
-      "id": "854f3c6f69687a0a",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "The Lightning Seeds",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "O2 Academy Liverpool",
-      "address": "11-13 Hotham Street, Liverpool, UK",
-      "city": "Liverpool",
-      "country": "UK",
-      "official_url": "http://www.lightningseeds.net/",
-      "ticket_url": "https://www.ticketmaster.co.uk/the-lightning-seeds-liverpool-18-12-2026/event/3E006546D1A353D5"
-    },
-    {
-      "id": "7f16550f3a92132c",
-      "added_at": "2026-12-14T01:46:24.173772+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "The Unthanks in Winter - Venue Premium Tickets",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "York Barbican",
-      "address": "Paragon Street, York, UK",
-      "city": "York",
-      "country": "UK",
-      "official_url": "http://www.the-unthanks.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/the-unthanks-in-winter-venue-premium-york-18-12-2026/event/360064D2AD5E506A"
-    },
-    {
-      "id": "110acca0f420f260",
-      "added_at": "2026-12-17T13:49:01.067101+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "VALTOS & Friends Pt2",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "O2 Academy Glasgow",
-      "address": "121 Eglinton Street, Glasgow, UK",
-      "city": "Glasgow",
-      "country": "UK",
-      "official_url": "https://www.valtosband.co.uk/",
-      "ticket_url": "https://www.ticketmaster.co.uk/valtos-friends-pt2-glasgow-18-12-2026/event/3E0064969FBE3058"
-    },
-    {
-      "id": "8e99fec55ea9e609",
-      "added_at": "2026-12-17T13:49:01.067101+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Bloodkin and Friends - Special Guest Kevn Kinney - Ages 18+",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "40 Watt Club",
-      "address": "285 W.  Washington, Athens, USA",
-      "city": "Athens",
-      "country": "USA",
-      "official_url": "https://www.bloodkin.net/",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7bvk"
-    },
-    {
-      "id": "73787a06ccc5eaa4",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Blue October: The Foiled 20th Anniversary World Tour",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "713 Music Hall",
-      "address": "401 Franklin Street, Houston, USA",
-      "city": "Houston",
-      "country": "USA",
-      "official_url": "https://www.blueoctober.com/",
-      "ticket_url": "https://www.ticketmaster.com/blue-october-the-foiled-20th-anniversary-houston-texas-12-18-2026/event/3A006472EBBE0F2C"
-    },
-    {
-      "id": "ebd525593a7a7ee3",
-      "added_at": "2026-12-14T01:46:24.173772+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Cascadia Winter Solstice Friday - Ages 21+",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Nectar Lounge",
-      "address": "412 N 36th St, Seattle, USA",
-      "city": "Seattle",
-      "country": "USA",
-      "official_url": "http://beatsantique.com/",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZa-o"
-    },
-    {
-      "id": "46c6797e4765956b",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Das Bunker History of Industrial Part 3",
-      "event_type": "klubb",
-      "genres": [
-        "ebm",
-        "industrial"
-      ],
-      "venue": "Catch One",
-      "address": "4067 W Pico Blvd, Los Angeles, CA",
-      "city": "Los Angeles",
-      "country": "USA",
-      "official_url": "https://dasbunker.org/event/history-a23-2/",
-      "ticket_url": "https://wl.eventim.us/event/das-bunker-history-of-industrial/708092?afflky=dasbunker"
-    },
-    {
-      "id": "9b317a30cf10bb51",
-      "added_at": "2026-12-17T01:46:25.214920+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Faith No More",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Fox Theater - Oakland",
-      "address": "1807 Telegraph Ave, Oakland, USA",
-      "city": "Oakland",
-      "country": "USA",
-      "official_url": "http://www.fnm.com/",
-      "ticket_url": "https://www.ticketmaster.com/faith-no-more-oakland-california-12-18-2026/event/1C006584CC5B3218"
-    },
-    {
-      "id": "790650a434bf2b39",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Kia Forum",
-      "address": "3900 W Manchester Blvd., Inglewood, USA",
-      "city": "Inglewood",
-      "country": "USA",
-      "official_url": "https://shop.gracieabrams.com/",
-      "ticket_url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-inglewood-california-12-18-2026/event/090064BBE484EE0D"
-    },
-    {
-      "id": "669a23d5dd36564e",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Lindsey Stirling: The Snow Waltz Tour",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "The Venetian Theatre at The Venetian Resort",
-      "address": "3355 S Las Vegas Blvd, Las Vegas, USA",
-      "city": "Las Vegas",
-      "country": "USA",
-      "official_url": "http://www.lindseystirling.com/",
-      "ticket_url": "https://www.ticketmaster.com/lindsey-stirling-the-snow-waltz-tour-las-vegas-nevada-12-18-2026/event/170064FDCC121E0B"
-    },
-    {
-      "id": "b3b14c37aa366393",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Lindsey Stirling: The Snow Waltz Tour | Ticket + Hotel Packages",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "The Venetian Theatre at The Venetian Resort",
-      "address": "3355 S Las Vegas Blvd, Las Vegas, USA",
-      "city": "Las Vegas",
-      "country": "USA",
-      "official_url": "http://www.lindseystirling.com/",
-      "ticket_url": "https://travel.ticketmaster.com/tm-event/170064FDCC121E0B?_uid=0973bfce-689b-4977-b9ba-89e9792aca56&utm_source=Venetian_TM&utm_medium=TM_ADP_Lindsey-Stirling-1218"
-    },
-    {
-      "id": "00fcfe1b30966d83",
-      "added_at": "2026-12-11T11:39:10.044656+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Stella Lefty",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "The Factory",
-      "address": "17105 North Outer 40 Road, Saint Louis, USA",
-      "city": "Saint Louis",
-      "country": "USA",
-      "official_url": "https://www.stella-lefty.com/",
-      "ticket_url": "https://www.ticketmaster.com/stella-lefty-saint-louis-missouri-12-18-2026/event/21006522B5234211"
-    },
-    {
-      "id": "af9f278477eea58f",
-      "added_at": "2026-12-13T22:47:37.626931+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Thievery Corporation",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "The National",
-      "address": "708 East Broad, Richmond, USA",
-      "city": "Richmond",
-      "country": "USA",
-      "official_url": "http://thieverycorporation.com/",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzQA"
-    },
-    {
-      "id": "0d51b2dcc0ec745c",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Underoath - Define the Great Line 20th Anniversary Tour",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Yuengling Center",
-      "address": "4202 East Fowler Ave, Tampa, USA",
-      "city": "Tampa",
-      "country": "USA",
-      "official_url": "http://www.underoath777.com/",
-      "ticket_url": "https://www.ticketmaster.com/underoath-define-the-great-line-20th-tampa-florida-12-18-2026/event/0D0064C4E3065BEF"
-    },
-    {
-      "id": "6fef4707d9ac9ddb",
-      "added_at": "2026-12-10T10:34:23.983798+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "Blackout Club Xmas Bash",
-      "event_type": "klubb",
-      "genres": [
-        "goth",
-        "industrial",
-        "synth"
-      ],
-      "venue": "The Underworld Camden",
-      "address": "The Underworld, London, United Kingdom",
-      "city": "London",
-      "country": "United Kingdom",
-      "official_url": "https://www.theunderworldcamden.co.uk/",
-      "ticket_url": "https://www.theunderworldcamden.co.uk/event/blackout-club-11th-dec-the-underworld-london-tickets/"
-    },
-    {
-      "id": "df47fc7f3937d884",
-      "added_at": "2026-12-13T01:46:22.786845+00:00",
-      "date": "2026-12-18",
-      "end_date": null,
-      "name": "TEENAGE DREAM/ DARKFLOOR",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "goth",
-        "new wave"
-      ],
-      "venue": "Oddfellows",
-      "address": "Oddfellows, Las Vegas, United States",
-      "city": "Las Vegas",
-      "country": "United States",
-      "official_url": "https://oddfellowslv.com/",
       "ticket_url": null
     },
     {
@@ -917,6 +265,24 @@
       "ticket_url": "https://www.eventim-light.com/de/a/58a4822aa5386904b2d2070a/e/69eccea67cbb6317691ff301"
     },
     {
+      "id": "72fac0da331e330b",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "Independent Tanzmusik",
+      "event_type": "klubb",
+      "genres": [
+        "80s",
+        "post-punk"
+      ],
+      "venue": "Dunckerclub",
+      "address": "Dunckerclub, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/independent-tanzmusik/",
+      "ticket_url": null
+    },
+    {
       "id": "526945a1d0bff024",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2026-12-19",
@@ -1016,6 +382,42 @@
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://www.moritzbastei.de/event/party/2026-02-28/schwarzes-leipzig-tanzt-7-2-2-2",
+      "ticket_url": null
+    },
+    {
+      "id": "96b2eddc9a06df14",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "Synthetische Puppen",
+      "event_type": "klubb",
+      "genres": [
+        "minimal wave"
+      ],
+      "venue": "Salon Galerie Studio St. St.",
+      "address": "Salon Galerie Studio St. St., Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-19-synthetische-puppen/",
+      "ticket_url": null
+    },
+    {
+      "id": "d5eef713b85cea4b",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "Ultra Night - Depeche Mode Party",
+      "event_type": "klubb",
+      "genres": [
+        "80s",
+        "darkwave",
+        "synthpop"
+      ],
+      "venue": "Columbia Theater",
+      "address": "Columbia Theater, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-19-19-12-26-ultra-night-dm-party/",
       "ticket_url": null
     },
     {
@@ -1936,7 +1338,7 @@
       "address": "Hornstulls Strand 4, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
-      "official_url": "https://debaser.se/",
+      "official_url": "https://debaser.se/events/klubb-dod-juldagsdeppen-missiles-principe-valiente",
       "ticket_url": null
     },
     {
@@ -2107,6 +1509,24 @@
         "darkwave",
         "ebm",
         "goth"
+      ],
+      "venue": "Matrix",
+      "address": "Matrix, Bochum, Germany",
+      "city": "Bochum",
+      "country": "Germany",
+      "official_url": "https://matrix-bochum.de/event/dark-sunday-der-sunday-club-2026-12-27",
+      "ticket_url": "https://matrix.ticket.io/q88QpmLL/"
+    },
+    {
+      "id": "e9e4ae1945e0360e",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2026-12-27",
+      "end_date": null,
+      "name": "DARK SUNDAY – Der Sunday Club mit DJ Stonie",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "ebm"
       ],
       "venue": "Matrix",
       "address": "Matrix, Bochum, Germany",
@@ -3686,7 +3106,7 @@
       "address": "AfterDark, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
+      "official_url": "https://allevents.in/warsaw/vampiriada-mystic-carnival/200031203225815",
       "ticket_url": null
     },
     {
@@ -3998,6 +3418,23 @@
       "ticket_url": null
     },
     {
+      "id": "d20ef417e61dfa1b",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2027-01-19",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain and The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "O2 Academy",
+      "address": "O2 Academy, Leeds, United Kingdom",
+      "city": "Leeds",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
       "id": "3fd74ca6523f96d7",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-20",
@@ -4123,6 +3560,23 @@
       "ticket_url": null
     },
     {
+      "id": "0c3f1bc050265cda",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2027-01-20",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain and The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Usher Hall",
+      "address": "Usher Hall, Edinburgh, United Kingdom",
+      "city": "Edinburgh",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
       "id": "b5bce9c7b89dc188",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-21",
@@ -4210,6 +3664,23 @@
       "city": "Ciudad de México",
       "country": "Mexico",
       "official_url": "http://www.fangoriaoficial.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/fangoria-ciudad-de-mexico-21-01-2027/event/3D0064A78CC4404A"
+    },
+    {
+      "id": "638aab1828945d1c",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2027-01-21",
+      "end_date": null,
+      "name": "Fangoria",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Auditorio Nacional",
+      "address": "Auditorio Nacional, CDMX, Mexico",
+      "city": "CDMX",
+      "country": "Mexico",
+      "official_url": "https://www.fangoriaoficial.com/",
       "ticket_url": "https://www.ticketmaster.com.mx/fangoria-ciudad-de-mexico-21-01-2027/event/3D0064A78CC4404A"
     },
     {
@@ -4419,6 +3890,23 @@
       "ticket_url": "https://www.ticketmaster.com.mx/fangoria-monterrey-22-01-2027/event/140064F0D4F2DC05"
     },
     {
+      "id": "619403cab0472f3f",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Fangoria with Nancys Rubias",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Escenario GNP Seguros",
+      "address": "Escenario GNP Seguros, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "https://www.fangoriaoficial.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/event/140064F0D4F2DC05"
+    },
+    {
       "id": "d7180b6bc8497a54",
       "added_at": "2026-12-17T13:49:01.067101+00:00",
       "date": "2027-01-22",
@@ -4579,6 +4067,23 @@
       "country": "United Kingdom",
       "official_url": "https://themarychain.com/",
       "ticket_url": null
+    },
+    {
+      "id": "3c51b04c8416dcb5",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain and The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "O2 Academy",
+      "address": "O2 Academy, Glasgow, United Kingdom",
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
       "id": "bc2f795788732f3d",
@@ -5021,6 +4526,23 @@
       "ticket_url": null
     },
     {
+      "id": "d675ecacc21df7be",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain and The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Academy",
+      "address": "Academy, Manchester, United Kingdom",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
       "id": "d70a7e468b349958",
       "added_at": "2026-12-14T10:04:14.519962+00:00",
       "date": "2027-01-24",
@@ -5032,11 +4554,11 @@
         "synth"
       ],
       "venue": "Motorpoint Arena Nottingham",
-      "address": "At the National Ice Centre, Bolero Square, Nottingham, UK",
+      "address": "Bolero Square, Nottingham, UK",
       "city": "Nottingham",
       "country": "UK",
       "official_url": "https://www.electriccallboy.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/electric-callboy-nottingham-24-01-2027/event/350064CFAC7AD09E"
+      "ticket_url": "https://www.ticketmaster.co.uk/electric-callboy-nottingham-24-01-2027/event/35006586FDD1B09A"
     },
     {
       "id": "0a6ad03d2914399b",
@@ -5163,6 +4685,23 @@
       "country": "United Kingdom",
       "official_url": "https://themarychain.com/",
       "ticket_url": null
+    },
+    {
+      "id": "a8fc50c4743d2f77",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2027-01-25",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain and The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Beacon",
+      "address": "Beacon, Bristol, United Kingdom",
+      "city": "Bristol",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
       "id": "753582d203791651",
@@ -5306,6 +4845,23 @@
       "country": "United Kingdom",
       "official_url": "https://themarychain.com/",
       "ticket_url": null
+    },
+    {
+      "id": "3f3607750a55f4e5",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2027-01-26",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain and The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "O2 Academy",
+      "address": "O2 Academy, Birmingham, United Kingdom",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
       "id": "8e59487da1cd6de9",
@@ -5664,6 +5220,23 @@
       "ticket_url": null
     },
     {
+      "id": "b5bdb927e73914d6",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2027-01-28",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain and The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Dome",
+      "address": "Dome, Brighton, United Kingdom",
+      "city": "Brighton",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
       "id": "dbc44592ac2f20c0",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-29",
@@ -5752,15 +5325,16 @@
       "name": "MASTER BOOT RECORD",
       "event_type": "spelning",
       "genres": [
+        "ebm",
         "industrial",
         "synth"
       ],
-      "venue": "LEGEND_CLUB",
-      "address": "LEGEND_CLUB, Milano, Italy",
+      "venue": "Legend Club",
+      "address": "Legend Club, Milano, Italy",
       "city": "Milano",
       "country": "Italy",
       "official_url": "https://mbrserver.com/",
-      "ticket_url": "https://mc2live.it/artista/master-boot-record/"
+      "ticket_url": "https://link.dice.fm/De12ab799002"
     },
     {
       "id": "54bfeae353a28349",
@@ -5926,6 +5500,23 @@
       "ticket_url": null
     },
     {
+      "id": "6553246489ba19dc",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "The Jesus and Mary Chain and The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "British Airways ARC",
+      "address": "British Airways ARC, London, United Kingdom",
+      "city": "London",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
       "id": "9447d21cd8933ad2",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-01-30",
@@ -6025,15 +5616,16 @@
       "name": "MASTER BOOT RECORD",
       "event_type": "spelning",
       "genres": [
+        "ebm",
         "industrial",
         "synth"
       ],
-      "venue": "AUDIODROME",
-      "address": "AUDIODROME, Torino, Italy",
+      "venue": "Audiodrome",
+      "address": "Audiodrome, Torino, Italy",
       "city": "Torino",
       "country": "Italy",
       "official_url": "https://mbrserver.com/",
-      "ticket_url": "https://link.dice.fm/De12ab799002"
+      "ticket_url": "https://mc2live.it/artista/master-boot-record/"
     },
     {
       "id": "f16b002b1bd28f5d",
@@ -6384,11 +5976,12 @@
       "name": "MASTER BOOT RECORD",
       "event_type": "spelning",
       "genres": [
+        "ebm",
         "industrial",
         "synth"
       ],
-      "venue": "DAMAGE_INC",
-      "address": "DAMAGE_INC, Verona, Italy",
+      "venue": "Damage Inc",
+      "address": "Damage Inc, Verona, Italy",
       "city": "Verona",
       "country": "Italy",
       "official_url": "https://mbrserver.com/",
@@ -6535,7 +6128,8 @@
       "genres": [
         "darkwave",
         "goth",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "Kesselhaus",
       "address": "Kesselhaus, Berlin, Germany",
@@ -7358,8 +6952,8 @@
       "address": "Trabendo, Paris, France",
       "city": "Paris",
       "country": "France",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://link.dice.fm/C6cc4933dc7e"
+      "official_url": "https://www.shewantsrevenge.com/",
+      "ticket_url": "https://dice.fm/partner/tickets/event/wwnlpg-she-wants-revenge-6th-feb-trabendo-paris-tickets?dice_id=10764795&dice_channel=web&dice_tags=organic&dice_campaign=Persona+Grata&dice_feature=mio_marketing&_branch_match_id=1602943972600743683&utm_source=web&utm_campaign=Persona+Grata&utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc2S042sTQ2Tkk2T7WvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQAVt81cOwAAAA%3D%3D"
     },
     {
       "id": "a44cdbad84105d19",
@@ -7882,7 +7476,8 @@
       "genres": [
         "darkwave",
         "goth",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "Concorde 2",
       "address": "Concorde 2, Brighton, United Kingdom",
@@ -8081,7 +7676,8 @@
       "genres": [
         "darkwave",
         "goth",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "Electric Ballroom",
       "address": "Electric Ballroom, London, United Kingdom",
@@ -9588,7 +9184,8 @@
       "genres": [
         "darkwave",
         "goth",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "Whelan's",
       "address": "Whelan's, Dublin, Ireland",
@@ -13618,8 +13215,8 @@
       "address": "Sydområdet 4B, 1. sal 1440 København K., Copenhagen, Denmark",
       "city": "Copenhagen",
       "country": "Denmark",
-      "official_url": "https://loppen.dk/kalender/blaze-festival",
-      "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
+      "official_url": "https://loppen.dk/",
+      "ticket_url": "https://loppen.dk/kalender/blaze-festival"
     },
     {
       "id": "b757ea3941ac1127",
@@ -17459,7 +17056,7 @@
       "date": "2027-03-20",
       "end_date": null,
       "name": "Synthsläggan 2027",
-      "event_type": "festival",
+      "event_type": "spelning",
       "genres": [
         "ebm",
         "goth",
@@ -19480,8 +19077,8 @@
       "address": "Regeringsgatan 74, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
-      "official_url": "https://www.nalen.com/sv/konsert/nouvelle-vague-a-date-with-depeche-mode",
-      "ticket_url": null
+      "official_url": "https://www.nalen.com/",
+      "ticket_url": "https://www.nalen.com/sv/konsert/nouvelle-vague-a-date-with-depeche-mode"
     },
     {
       "id": "28f09ff5b9fb1c29",
@@ -21222,6 +20819,7 @@
       "name": "Dark Malta Festival",
       "event_type": "festival",
       "genres": [
+        "dark electro",
         "darkwave",
         "ebm",
         "goth",
@@ -22553,27 +22151,6 @@
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-silver-spring-maryland-04-30-2027/event/1500657BE9C2C49E"
     },
     {
-      "id": "537499fb2a127fb5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-30",
-      "end_date": "2027-05-02",
-      "name": "Dark Force Fest",
-      "event_type": "festival",
-      "genres": [
-        "dark alternative",
-        "darkwave",
-        "goth",
-        "industrial",
-        "metal"
-      ],
-      "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, United States",
-      "city": "Parsippany",
-      "country": "USA",
-      "official_url": "https://darkforcefest.com/",
-      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
-    },
-    {
       "id": "79e862c8af1fa89b",
       "added_at": "2026-12-10T10:34:23.983798+00:00",
       "date": "2027-04-30",
@@ -22627,6 +22204,27 @@
       "country": "USA",
       "official_url": "http://www.tove-lo.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UO-"
+    },
+    {
+      "id": "537499fb2a127fb5",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest",
+      "event_type": "festival",
+      "genres": [
+        "dark alternative",
+        "darkwave",
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd, Parsippany, NJ, US",
+      "city": "Parsippany",
+      "country": "United States",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
     },
     {
       "id": "ec98121797178842",
@@ -26786,7 +26384,7 @@
       "address": "Folkets Park, Trollhättan, Sweden",
       "city": "Trollhättan",
       "country": "Sweden",
-      "official_url": "https://subkultfestivalen.se/",
+      "official_url": "https://subkultfestivalen.se",
       "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
@@ -27501,6 +27099,23 @@
       "ticket_url": "https://www.veraneaenlabodega.com/espectaculo/2027/tio-pepe-festival/fangoria"
     },
     {
+      "id": "df8addeac9d64313",
+      "added_at": "2026-12-19T01:27:47.400028+00:00",
+      "date": "2027-07-31",
+      "end_date": null,
+      "name": "Fangoria",
+      "event_type": "festival",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Bodega TIO PEPE Las Copas",
+      "address": "Bodega TIO PEPE Las Copas, Jerez, Spain",
+      "city": "Jerez",
+      "country": "Spain",
+      "official_url": "https://www.fangoriaoficial.com/",
+      "ticket_url": "https://www.veraneaenlabodega.com/espectaculo/2027/tio-pepe-festival/fangoria"
+    },
+    {
       "id": "773d19d1571b4e26",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-07-31",
@@ -27892,8 +27507,8 @@
         "post-punk",
         "synthpop"
       ],
-      "venue": "Manchester Academy, The University of Manchester Students' Union",
-      "address": "Oxford Road, Manchester, UK",
+      "venue": "Manchester Academy",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
