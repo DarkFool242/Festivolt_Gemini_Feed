@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:46:29.324223+00:00",
+  "updated_at": "2026-12-19T13:09:42.047343+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -246,6 +246,23 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
+      "id": "ed6ba3607f08d7c7",
+      "added_at": "2026-12-19T13:09:42.047343+00:00",
+      "date": "2026-12-19",
+      "end_date": null,
+      "name": "FLIEHENDE STÜRME",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Museumskeller",
+      "address": "Museumskeller, Erfurt, Germany",
+      "city": "Erfurt",
+      "country": "Germany",
+      "official_url": "https://hsd-erfurt.de/events/fliehende-stuerme/",
+      "ticket_url": null
+    },
+    {
       "id": "638f3cc8decf58be",
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2026-12-19",
@@ -392,7 +409,8 @@
       "name": "Synthetische Puppen",
       "event_type": "klubb",
       "genres": [
-        "minimal wave"
+        "minimal wave",
+        "synth"
       ],
       "venue": "Salon Galerie Studio St. St.",
       "address": "Salon Galerie Studio St. St., Berlin, Germany",
@@ -534,6 +552,7 @@
     },
     {
       "id": "b7204b8067732259",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-19",
       "end_date": null,
       "name": "It's OK to be GOTH - vol. 31 // VooDoo Club // DJs: Fallka, Alex Hunter",
@@ -546,9 +565,8 @@
       "address": "VooDoo Club, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "official_url": "https://allevents.in/warsaw/its-ok-to-be-goth-vol-31-voodoo-club-djs-fallka-alex-hunter/200031133560727",
+      "ticket_url": null
     },
     {
       "id": "55b8d1b8e125f384",
@@ -1732,6 +1750,25 @@
       "city": "München",
       "country": "Germany",
       "official_url": "https://schwarzes-muenchen.de/events/details/2143-waiting-for-the-night-depeche-mode-afterworkparty-vinyl-only",
+      "ticket_url": null
+    },
+    {
+      "id": "11828c7149e57e8b",
+      "added_at": "2026-12-19T13:09:42.047343+00:00",
+      "date": "2026-12-29",
+      "end_date": null,
+      "name": "4th Annual End of Year Showcase w/ Concealer, xcalderax, Covenant, Faith, False Alarm, fingerswoventogether, Helvetica, and Lifechord",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Conduit",
+      "address": "Conduit, Winter Park, United States",
+      "city": "Winter Park",
+      "country": "United States",
+      "official_url": "https://www.conduitfl.com/",
       "ticket_url": null
     },
     {
@@ -3542,6 +3579,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/the-jesus-and-mary-chain-the-edinburgh-20-01-2027/event/36006541C7A78F64"
     },
     {
+      "id": "2ee513752210cdff",
+      "added_at": "2026-12-19T13:09:42.047343+00:00",
+      "date": "2027-01-20",
+      "end_date": null,
+      "name": "Smile Empyu Souil, Makes My Blood Dance, and More in Bradenton",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Oscura",
+      "address": "816 Manatee Ave E, Bradenton, USA",
+      "city": "Bradenton",
+      "country": "USA",
+      "official_url": "http://www.smileemptysoul.com/",
+      "ticket_url": "https://www.ticketweb.com/event/smile-empyu-souil-makes-my-oscura-tickets/15063843"
+    },
+    {
       "id": "d47b9ee963f6ba84",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-01-20",
@@ -3887,6 +3942,24 @@
       "country": "Denmark",
       "official_url": "https://stengade.dk/show/2027/1/22/kryer-st-digue",
       "ticket_url": "https://billetto.dk/e/e-2041594/select?color=%23459197"
+    },
+    {
+      "id": "0d0aa9c6c0fe2727",
+      "added_at": "2026-12-19T13:09:42.047343+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Transmission - The Sound Of Joy Division Love Will Tear Us Apart Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Museumskeller",
+      "address": "Museumskeller, Erfurt, Germany",
+      "city": "Erfurt",
+      "country": "Germany",
+      "official_url": "https://hsd-erfurt.de/",
+      "ticket_url": null
     },
     {
       "id": "f75358815a85945e",
@@ -8344,8 +8417,10 @@
       "event_type": "spelning",
       "genres": [
         "coldwave",
+        "dark wave",
         "darkwave",
         "ebm",
+        "electro",
         "industrial",
         "minimal wave",
         "synth",
@@ -8355,7 +8430,7 @@
       "address": "Schlachthof, Wiesbaden, Germany",
       "city": "Wiesbaden",
       "country": "Germany",
-      "official_url": "https://dark-festivals.de/kalender/",
+      "official_url": "https://schlachthof-wiesbaden.de/",
       "ticket_url": null
     },
     {
@@ -10416,6 +10491,24 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
+      "id": "22b02fadc969583a",
+      "added_at": "2026-12-19T13:09:42.047343+00:00",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Unheilig Arena-Tour",
+      "event_type": "spelning",
+      "genres": [
+        "gothic",
+        "synthpop"
+      ],
+      "venue": "SWT Arena",
+      "address": "SWT Arena, Trier, Germany",
+      "city": "Trier",
+      "country": "Germany",
+      "official_url": "https://swtarena-trier.de/",
+      "ticket_url": null
+    },
+    {
       "id": "f7dcba60d84b88cb",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-19",
@@ -11163,23 +11256,6 @@
       "ticket_url": "https://www.ticketmaster.com/lucinda-williams-and-her-band-red-bank-new-jersey-02-21-2027/event/1D006566F2876168"
     },
     {
-      "id": "01cfc8bac972e404",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-21",
-      "end_date": null,
-      "name": "Peter Hook & The Light",
-      "event_type": "spelning",
-      "genres": [
-        "post-punk"
-      ],
-      "venue": "The Senate",
-      "address": "1022 Senate Street, Columbia, USA",
-      "city": "Columbia",
-      "country": "USA",
-      "official_url": "https://peterhookandthelight.live",
-      "ticket_url": "https://www.ticketmaster.com/peter-hook-the-light-columbia-south-carolina-02-21-2027/event/2D00651BBCA6D9DF"
-    },
-    {
       "id": "7f5121c64613076f",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-02-21",
@@ -11196,6 +11272,24 @@
       "country": "USA",
       "official_url": "https://www.pilofficial.com/",
       "ticket_url": "https://www.ticketmaster.com/public-image-ltd-this-is-not-san-antonio-texas-02-21-2027/event/3A00646ABCBEB0D7"
+    },
+    {
+      "id": "01cfc8bac972e404",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-21",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synth"
+      ],
+      "venue": "The Senate",
+      "address": "1022B Senate Street, Columbia, SC, 29201",
+      "city": "Columbia",
+      "country": "United States",
+      "official_url": "https://thesenatecolumbia.com/",
+      "ticket_url": "https://www.ticketmaster.com/peter-hook-the-light-columbia-south-carolina-02-21-2027/event/2D00651BBCA6D9DF"
     },
     {
       "id": "64add514eba037f8",
@@ -11737,6 +11831,25 @@
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://billetterie.lapeniche.org/agenda/182-MAQUINA?fbclid=IwY2xjawUiM2BleHRuA2FlbQIxMABwZG9mBWJyaWQRMWxWMFlCRVdORzdadXg2UWFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeQOSVeLRzG2b_Z0ivQaBnBwZu8KSn3ff3zSSpvQqRy6iBcEW6swUt9_czJTI_aem_sayrVE2i9bAPvP8ORIwNvg"
+    },
+    {
+      "id": "b6dc1a932b770d39",
+      "added_at": "2026-12-19T13:09:42.047343+00:00",
+      "date": "2027-02-25",
+      "end_date": null,
+      "name": "Laibach",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Fuzz Live Music Club",
+      "address": "Fuzz Live Music Club, Athens, Greece",
+      "city": "Athens",
+      "country": "Greece",
+      "official_url": "https://www.fuzzclub.gr/",
+      "ticket_url": null
     },
     {
       "id": "e5c1baa8ddfda20e",
@@ -15753,6 +15866,26 @@
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-ft-lauderdale-florida-03-12-2027/event/0D00634ED44B687E"
     },
     {
+      "id": "e894c83af7503bed",
+      "added_at": "2026-12-19T13:09:42.047343+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "VNV Nation",
+      "event_type": "spelning",
+      "genres": [
+        "electronic",
+        "goth",
+        "industrial",
+        "synthpop"
+      ],
+      "venue": "Culture Room",
+      "address": "3045 N Federal Hwy, Ft Lauderdale, United States",
+      "city": "Ft Lauderdale",
+      "country": "United States",
+      "official_url": "https://cultureroom.net/",
+      "ticket_url": "https://www.ticketmaster.com/event/0D006570FA05B3D2"
+    },
+    {
       "id": "4c7569649f16cc02",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-03-13",
@@ -19092,7 +19225,7 @@
       "added_at": "2026-12-17T01:46:25.214920+00:00",
       "date": "2027-04-03",
       "end_date": null,
-      "name": "DAVID J (Bauhaus/Love & Rockets) & PAUL WALLFISCH (Swans/Little Annie) with Dusty Gannon",
+      "name": "DAVID J (Bauhaus/Love & Rockets) & PAUL WALLFISCH (Swans/Little Annie) with Dusty Gannon (Vision Video/The Agonal Gasps)",
       "event_type": "spelning",
       "genres": [
         "post-punk"
@@ -22270,6 +22403,27 @@
       "ticket_url": "https://www.ticketmaster.co.uk/suicide-silence-manchester-30-04-2027/event/3E00655BE5B881BD"
     },
     {
+      "id": "537499fb2a127fb5",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest",
+      "event_type": "festival",
+      "genres": [
+        "dark alternative",
+        "darkwave",
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd, Parsippany, US",
+      "city": "Parsippany",
+      "country": "US",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
+    },
+    {
       "id": "05b30869486526b3",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-04-30",
@@ -22341,27 +22495,6 @@
       "country": "USA",
       "official_url": "http://www.tove-lo.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UO-"
-    },
-    {
-      "id": "537499fb2a127fb5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-30",
-      "end_date": "2027-05-02",
-      "name": "Dark Force Fest",
-      "event_type": "festival",
-      "genres": [
-        "dark alternative",
-        "darkwave",
-        "goth",
-        "industrial",
-        "metal"
-      ],
-      "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, United States",
-      "city": "Parsippany",
-      "country": "United States",
-      "official_url": "https://darkforcefest.com/",
-      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
     },
     {
       "id": "ec98121797178842",
@@ -24741,6 +24874,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzok"
     },
     {
+      "id": "2a9842a36f09fa55",
+      "added_at": "2026-12-19T13:09:42.047343+00:00",
+      "date": "2027-05-28",
+      "end_date": null,
+      "name": "Otep",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Reverb",
+      "address": "1402 N. 9th St, Reading, USA",
+      "city": "Reading",
+      "country": "USA",
+      "official_url": "http://www.oteploves.me/",
+      "ticket_url": "https://www.ticketmaster.com/otep-reading-pennsylvania-05-28-2027/event/02006591A1A67666"
+    },
+    {
       "id": "2b4fe2580547616a",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-05-28",
@@ -24903,6 +25054,24 @@
       "country": "Australia",
       "official_url": "https://www.safetydance.com/",
       "ticket_url": "https://www.moshtix.com.au/v2/event/men-without-hats-you-can-dance-if-you-want-tour/200586"
+    },
+    {
+      "id": "ba672bd3118edc26",
+      "added_at": "2026-12-19T13:09:42.047343+00:00",
+      "date": "2027-05-30",
+      "end_date": null,
+      "name": "OTEP featuring MAKES MY BLOOD DANCE",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Hop Springs",
+      "address": "6790 John Bragg Highway, Murfreesboro, USA",
+      "city": "Murfreesboro",
+      "country": "USA",
+      "official_url": "http://www.oteploves.me/",
+      "ticket_url": "https://www.ticketweb.com/event/otep-featuring-makes-my-blood-hop-springs-tickets/15126703"
     },
     {
       "id": "62b2999dcd28cad5",
@@ -25246,6 +25415,24 @@
       "country": "USA",
       "official_url": "https://www.systemofadown.com/",
       "ticket_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-05-2027/event/0B00654F03C7CE96"
+    },
+    {
+      "id": "b90317bf68938f5d",
+      "added_at": "2026-12-19T13:09:42.047343+00:00",
+      "date": "2027-06-06",
+      "end_date": null,
+      "name": "OTEP, Makes My Blood Dance, Antania , Sophia Mengrosso",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "http://www.oteploves.me/",
+      "ticket_url": "https://www.ticketweb.com/event/otep-makes-my-blood-dance-whisky-a-go-go-tickets/15130603"
     },
     {
       "id": "9c6e46a6728d3f8e",
@@ -27667,7 +27854,7 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, Manchester, UK",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
