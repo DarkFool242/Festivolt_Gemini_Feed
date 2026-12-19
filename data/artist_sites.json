@@ -2482,7 +2482,7 @@
   "name": "Mortimer",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-12T02:47:26.073957+00:00"
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
  },
  {
   "slug": "the-orb",
@@ -2509,15 +2509,15 @@
   "slug": "tangerine-dream",
   "name": "Tangerine Dream",
   "country": "Germany",
-  "url": null,
-  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+  "url": "https://www.tangerinedreammusic.com/",
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
  },
  {
   "slug": "joy-division",
   "name": "Joy Division",
   "country": "GB",
   "url": null,
-  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
  },
  {
   "slug": "donamorte",
@@ -3197,5 +3197,26 @@
   "country": "US",
   "url": "https://redflag.org/",
   "asked_at": "2026-12-19T02:47:24.958268+00:00"
+ },
+ {
+  "slug": "the-clash",
+  "name": "The Clash",
+  "country": "GB",
+  "url": "https://www.theclash.com/",
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
+ },
+ {
+  "slug": "heartworms",
+  "name": "Heartworms",
+  "country": "GB",
+  "url": "https://www.iamheartworms.com/",
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
+ },
+ {
+  "slug": "angst",
+  "name": "Angst",
+  "country": "Sweden",
+  "url": null,
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
  }
 ]

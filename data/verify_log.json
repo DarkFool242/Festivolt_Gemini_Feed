@@ -1,5 +1,51 @@
 [
  {
+  "run_id": "gh-20261219-122714",
+  "date": "2026-12-19",
+  "started_at": "2026-12-19T12:27:14.862444+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 75.0,
+  "checked_count": 26,
+  "verified_count": 7,
+  "resolved_free": 5,
+  "resolved_gemini": 1,
+  "still_null": 9,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 8,
+    "verified": 2,
+    "free": 1,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 6,
+    "verified": 3,
+    "free": 3,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 1,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Hangar 34 → https://liveathangar34.co.uk/ (musicbrainz_free)",
+   "Bright Box Theatre → https://brightboxwinchester.com/ (gemini+http)",
+   "The Clash → https://www.theclash.com/ (wikidata_free)",
+   "Heartworms → https://www.iamheartworms.com/ (wikidata_free)",
+   "Tangerine Dream → https://www.tangerinedreammusic.com/ (musicbrainz_free)",
+   "Down The Rabbit Hole → https://downtherabbitholegame.com/ (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261219-024724",
   "date": "2026-12-19",
   "started_at": "2026-12-19T02:47:24.958268+00:00",

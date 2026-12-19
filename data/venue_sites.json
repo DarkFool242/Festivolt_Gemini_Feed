@@ -4712,7 +4712,7 @@
   "city": "Madrid",
   "country": "Spain",
   "url": null,
-  "asked_at": "2026-12-12T02:47:26.073957+00:00"
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
  },
  {
   "id": "610706df-a1e3-415f-91a9-7fded2263ab8",
@@ -4792,15 +4792,15 @@
   "city": "Tucson",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
  },
  {
   "id": "f1b845b4-9e93-45d1-8206-024f78b4c905",
   "name": "Bright Box Theatre",
   "city": "Winchester",
-  "country": "Vatican City",
-  "url": null,
-  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+  "country": "United States",
+  "url": "https://brightboxwinchester.com/",
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
  },
  {
   "id": "1f8311fd-b1cc-4923-88e8-729e3fbc1c35",
@@ -4808,15 +4808,15 @@
   "city": "Todmorden",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
  },
  {
   "id": "46cfb1f8-f83b-4288-9f4c-ae9cbe49a379",
   "name": "Hangar 34",
   "city": "Liverpool",
   "country": "United Kingdom",
-  "url": null,
-  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+  "url": "https://liveathangar34.co.uk/",
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
  },
  {
   "id": "88cd2840-cdb5-4c52-a732-97d1a1b8e6dd",
@@ -4824,7 +4824,7 @@
   "city": "Hull",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
  },
  {
   "id": "ac8600bc-7bb7-4a68-a18a-1b19478074e7",
@@ -4832,7 +4832,7 @@
   "city": "The Early Days",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-12T11:30:07.290920+00:00"
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
  },
  {
   "id": "182fa386-78de-42fc-ad7f-ada7b639e377",
@@ -5809,5 +5809,13 @@
   "country": "United States",
   "url": null,
   "asked_at": "2026-12-19T02:47:24.958268+00:00"
+ },
+ {
+  "id": "bd11aad2-6c1c-4e9c-bf08-faf71622c13f",
+  "name": "SPOT  De Oosterpoort",
+  "city": "Groningen",
+  "country": "Netherlands",
+  "url": null,
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
  }
 ]

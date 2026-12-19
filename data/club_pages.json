@@ -1000,5 +1000,37 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-19T00:52:34.172047+00:00"
+ },
+ {
+  "_asked_for": "club:Frankfurt:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
+ },
+ {
+  "name": "Das Bett",
+  "city": "Frankfurt",
+  "country": "Germany",
+  "url": "https://www.bett-club.de",
+  "asked_at": "2026-12-19T12:27:14.862444+00:00",
+  "_asked_for": "club:Frankfurt:Germany"
+ },
+ {
+  "_asked_for": "club:Seattle:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
+ },
+ {
+  "_asked_for": "club:Atlanta:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
+ },
+ {
+  "_asked_for": "club:Göteborg:Sweden",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-19T12:27:14.862444+00:00"
  }
 ]
