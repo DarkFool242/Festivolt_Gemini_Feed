@@ -960,5 +960,45 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-18T02:47:27.621386+00:00"
+ },
+ {
+  "_asked_for": "club:Toronto:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+ },
+ {
+  "name": "Fetish Night at Velvet Underground",
+  "city": "Toronto",
+  "country": "Canada",
+  "url": "https://thevelvet.ca/",
+  "asked_at": "2026-12-19T00:52:34.172047+00:00",
+  "_asked_for": "club:Toronto:United States"
+ },
+ {
+  "_asked_for": "club:Vancouver:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+ },
+ {
+  "_asked_for": "club:Montreal:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+ },
+ {
+  "name": "Bar Le Ritz PDB (Various Events)",
+  "city": "Montreal",
+  "country": "Canada",
+  "url": "https://barleritzpdb.com/",
+  "asked_at": "2026-12-19T00:52:34.172047+00:00",
+  "_asked_for": "club:Montreal:United States"
+ },
+ {
+  "_asked_for": "club:Portland:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
  }
 ]

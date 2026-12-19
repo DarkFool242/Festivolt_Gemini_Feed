@@ -2440,14 +2440,14 @@
   "name": "Curiosities Expo - L",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
  },
  {
   "slug": "donamorte-traffic",
   "name": "Donamorte Traffic",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
  },
  {
   "slug": "images",
@@ -2461,21 +2461,21 @@
   "name": "Strange Tales",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
  },
  {
   "slug": "tube-alloys",
   "name": "Tube Alloys",
   "country": "AU",
   "url": null,
-  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
  },
  {
   "slug": "hugo-russo",
   "name": "Hugo Russo",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-11T23:41:48.544164+00:00"
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
  },
  {
   "slug": "mortimer",
@@ -3148,5 +3148,47 @@
   "country": "United States",
   "url": null,
   "asked_at": "2026-12-18T12:57:22.083631+00:00"
+ },
+ {
+  "slug": "lights",
+  "name": "Lights",
+  "country": "Canada",
+  "url": "https://www.iamlights.com/",
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+ },
+ {
+  "slug": "paris",
+  "name": "Paris",
+  "country": "Sweden",
+  "url": null,
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+ },
+ {
+  "slug": "modele",
+  "name": "Modele",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+ },
+ {
+  "slug": "japan",
+  "name": "Japan",
+  "country": "GB",
+  "url": null,
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+ },
+ {
+  "slug": "octolab",
+  "name": "Octolab",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+ },
+ {
+  "slug": "ambassador21",
+  "name": "Ambassador21",
+  "country": "BY",
+  "url": "https://ambassador21.com/",
+  "asked_at": "2026-12-19T00:52:34.172047+00:00"
  }
 ]

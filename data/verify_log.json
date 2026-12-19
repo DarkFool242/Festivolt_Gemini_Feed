@@ -1,5 +1,54 @@
 [
  {
+  "run_id": "gh-20261219-005234",
+  "date": "2026-12-19",
+  "started_at": "2026-12-19T00:52:34.172047+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 215.5,
+  "checked_count": 40,
+  "verified_count": 11,
+  "resolved_free": 8,
+  "resolved_gemini": 1,
+  "still_null": 20,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 18,
+    "verified": 7,
+    "free": 7,
+    "gemini": 0
+   },
+   "artists": {
+    "checked": 11,
+    "verified": 2,
+    "free": 1,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Le Botanique → https://botanique.be/en (wikidata_free)",
+   "Tolhuistuin → https://tolhuistuin.nl/ (wikidata_free)",
+   "EKKO → https://ekko.nl/ (wikidata_free)",
+   "Musikforeningen Loppen → https://loppen.dk/ (musicbrainz_free)",
+   "Trinity Centre → https://www.trinitybristol.org.uk/ (musicbrainz_free)",
+   "The Classic Grand → https://classicgrand.com/ (musicbrainz_free)",
+   "Lion Arts Factory → https://lionartsfactory.com.au/ (musicbrainz_free)",
+   "Lights → https://www.iamlights.com/ (wikidata_free)",
+   "Ambassador21 → https://ambassador21.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261218-125722",
   "date": "2026-12-18",
   "started_at": "2026-12-18T12:57:22.083631+00:00",
