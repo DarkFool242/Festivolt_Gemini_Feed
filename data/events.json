@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:13:37.031153+00:00",
+  "updated_at": "2026-12-20T01:46:46.215402+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -493,6 +493,25 @@
       "country": "Germany",
       "official_url": "https://subkultur-hannover.de",
       "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=6454"
+    },
+    {
+      "id": "32c9c3f0f410d440",
+      "added_at": "2026-12-20T01:46:46.215402+00:00",
+      "date": "2026-12-25",
+      "end_date": null,
+      "name": "Venerdì 25 Dicembre: Tuxedo LAST CHRISTMAS",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "Bocciofila Vanchiglietta CAP 10100",
+      "address": "Bocciofila Vanchiglietta CAP 10100, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/87930205-879f-48b9-acce-94faf4dc4659",
+      "ticket_url": null
     },
     {
       "id": "aa121179e1391b3a",
@@ -1588,7 +1607,8 @@
       "genres": [
         "goth",
         "post-punk",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Metropol & Mikropol",
       "address": "Nollendorfplatz 5, 10777 Berlin, Deutschland",
@@ -2328,11 +2348,12 @@
       "added_at": "2026-12-20T01:13:37.031153+00:00",
       "date": "2027-01-16",
       "end_date": null,
-      "name": "Sabato 16 gennaio: David Bowie Celebration Night - Tuxedo Darkwave fest + Andy Bluvertigo e Eugene live",
+      "name": "Sabato 16 gennaio: David Bowie Celebration Night",
       "event_type": "spelning",
       "genres": [
         "darkwave",
         "new-wave",
+        "post-punk",
         "synthpop"
       ],
       "venue": "CAP 10100",
@@ -10188,6 +10209,25 @@
       "ticket_url": "https://www.ticketmaster.de/event/schandmaul-sternensegler-tour-2027-tickets/1864043139?language=en-us"
     },
     {
+      "id": "6a5098d109fc6147",
+      "added_at": "2026-12-20T01:46:46.215402+00:00",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "Sabato 20 febbraio: Tuxedo darkwave fest - THE SMITHS Celebration Night",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "CAP 10100",
+      "address": "CAP 10100, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/9ddd3810-9e06-495a-b47e-ab410e5c60a7",
+      "ticket_url": null
+    },
+    {
       "id": "04aa22f67e7dc5e0",
       "date": "2027-02-20",
       "end_date": null,
@@ -12837,6 +12877,24 @@
       "ticket_url": "https://www.ticketmaster.de/event/la-roux-old-flames-tour-2027-tickets/87882152?language=en-us"
     },
     {
+      "id": "0287c293903d4fbc",
+      "added_at": "2026-12-20T01:46:46.215402+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "PURE OBSESSIONS & RED NIGHTS",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "new-wave"
+      ],
+      "venue": "Kulturhaus B.O.",
+      "address": "Kulturhaus B.O., Asendorf, Germany",
+      "city": "Asendorf",
+      "country": "Germany",
+      "official_url": "https://nocturna.events/event/9596ab95-81ce-4fb8-b346-4bf24df4c1be",
+      "ticket_url": null
+    },
+    {
       "id": "c62fbec0b45fdea1",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-05",
@@ -13313,6 +13371,25 @@
       "city": "Mannheim",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "41b6fef2e9a27cb7",
+      "added_at": "2026-12-20T01:46:46.215402+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "Sabato 14 marzo Tuxedo Obscura Darkwave Fest - DEPECHE MODE PARTY",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "CAP 10100",
+      "address": "CAP 10100, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/264cee49-72e2-4198-92c4-7c91841b5c26",
       "ticket_url": null
     },
     {
@@ -14748,6 +14825,24 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
+      "id": "a53483920e79cfaa",
+      "added_at": "2026-12-20T01:46:46.215402+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "VOMITO NEGRO",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Kulturhaus B.O.",
+      "address": "Kulturhaus B.O., Asendorf, Germany",
+      "city": "Asendorf",
+      "country": "Germany",
+      "official_url": "https://nocturna.events/event/8e7916ab-1526-405d-8579-b973feaba96c",
+      "ticket_url": null
+    },
+    {
       "id": "04d816a79acdad8f",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-12",
@@ -16148,7 +16243,7 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
-      "ticket_url": "https://secure.tickster.com/sv/jbp2b1u40f6t2rc/products"
+      "ticket_url": "https://secure.tickster.com/v2/sv/p3k28u1nefz2pcz/qutk00/tickets"
     },
     {
       "id": "480de5857df3645d",
@@ -18755,7 +18850,7 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
-      "ticket_url": "https://secure.tickster.com/sv/jbp2b1u40f6t2rc/products"
+      "ticket_url": "https://secure.tickster.com/w7brwze3bjrc9ca"
     },
     {
       "id": "2ea473014740611f",
@@ -20298,6 +20393,25 @@
       "country": "Italy",
       "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.it/biglietti/simple-minds-casalecchio-di-reno-bologna-17-04-2027/event/v5y2m3rak98m"
+    },
+    {
+      "id": "07c1b0ffbc3e66a6",
+      "added_at": "2026-12-20T01:46:46.215402+00:00",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "Sabato 17 TUXEDO e NIGHT 4 HEROES",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "CAP 10100",
+      "address": "CAP 10100, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/77a868ff-37c5-4970-a6cb-f1311e839bd4",
+      "ticket_url": null
     },
     {
       "id": "6c6ef237da184015",
@@ -27707,7 +27821,7 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
-      "ticket_url": "https://secure.tickster.com/sv/jbp2b1u40f6t2rc/products"
+      "ticket_url": "https://secure.tickster.com/v2/sv/aj6t3y734hz3kc4/qutk00/tickets"
     },
     {
       "id": "ba72af325d2c2eb1",
