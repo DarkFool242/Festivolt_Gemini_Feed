@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:46:46.215402+00:00",
+  "updated_at": "2026-12-20T13:13:29.071998+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -343,6 +343,23 @@
       "ticket_url": null
     },
     {
+      "id": "df144c6f3df8b9cb",
+      "added_at": "2026-12-20T13:13:29.071998+00:00",
+      "date": "2026-12-22",
+      "end_date": null,
+      "name": "Dark Holiday with Absence + Alchemy, Moon Pigeons, Dead Poets, Aaron Gum's Synthmas Classics",
+      "event_type": "spelning",
+      "genres": [
+        "synth"
+      ],
+      "venue": "The Waiting Room",
+      "address": "The Waiting Room, Omaha, United States",
+      "city": "Omaha",
+      "country": "United States",
+      "official_url": "https://waitingroomlounge.com/",
+      "ticket_url": "https://www.etix.com"
+    },
+    {
       "id": "398ccd63f5a6c792",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2026-12-23",
@@ -456,6 +473,25 @@
       "city": "Chemnitz",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "38eb10dae61456ff",
+      "added_at": "2026-12-20T13:13:29.071998+00:00",
+      "date": "2026-12-25",
+      "end_date": null,
+      "name": "Dark Storm Festival 2026",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "venue": "Stadthalle Chemnitz",
+      "address": "Stadthalle Chemnitz, Chemnitz, Germany",
+      "city": "Chemnitz",
+      "country": "Germany",
+      "official_url": "https://www.festivalhopper.de",
       "ticket_url": null
     },
     {
@@ -707,6 +743,25 @@
       "ticket_url": null
     },
     {
+      "id": "da761a7eb5e26946",
+      "added_at": "2026-12-20T13:13:29.071998+00:00",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "The Wingtips",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synth"
+      ],
+      "venue": "The Waiting Room",
+      "address": "The Waiting Room, Omaha, United States",
+      "city": "Omaha",
+      "country": "United States",
+      "official_url": "https://waitingroomlounge.com/",
+      "ticket_url": "https://www.etix.com"
+    },
+    {
       "id": "7a0c96b25cac80ad",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-27",
@@ -904,6 +959,7 @@
       "event_type": "spelning",
       "genres": [
         "goth",
+        "industrial",
         "synthpop"
       ],
       "venue": "Westfalenhalle 1",
@@ -1211,6 +1267,24 @@
       "country": "UK",
       "official_url": "https://www.electrowerkz.co.uk/",
       "ticket_url": "https://ra.co/events/2578476"
+    },
+    {
+      "id": "ff5cb2b7be28f331",
+      "added_at": "2026-12-20T13:13:29.071998+00:00",
+      "date": "2026-12-31",
+      "end_date": null,
+      "name": "2027 NYE Celebration featuring Two Friends",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Seminole Hard Rock Tampa Event Center",
+      "address": "5223 N. Orient Road, Tampa, USA",
+      "city": "Tampa",
+      "country": "USA",
+      "official_url": "http://www.twofriendsmusic.com/",
+      "ticket_url": "https://www.ticketmaster.com/2027-nye-celebration-featuring-two-friends-tampa-florida-12-31-2026/event/0D006546DEFCF300"
     },
     {
       "id": "2faa91ab640df89e",
@@ -2348,7 +2422,7 @@
       "added_at": "2026-12-20T01:13:37.031153+00:00",
       "date": "2027-01-16",
       "end_date": null,
-      "name": "Sabato 16 gennaio: David Bowie Celebration Night",
+      "name": "Sabato 16 gennaio: David Bowie Celebration Night - Tuxedo Darkwave fest",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -6210,8 +6284,8 @@
         "goth",
         "synth"
       ],
-      "venue": "XOYO Birmingham",
-      "address": "29 Lower Trinity Street, Birmingham, UK",
+      "venue": "Asylum",
+      "address": "41 Hampton Street, Birmingham, UK",
       "city": "Birmingham",
       "country": "UK",
       "official_url": "http://officialdarkesthour.com/",
@@ -6909,8 +6983,8 @@
         "goth",
         "synth"
       ],
-      "venue": "Scala",
-      "address": "275 Pentonville Road, London, UK",
+      "venue": "Underworld",
+      "address": "174 Camden High ST, London, UK",
       "city": "London",
       "country": "UK",
       "official_url": "http://officialdarkesthour.com/",
@@ -8228,6 +8302,26 @@
       "country": "USA",
       "official_url": "http://www.thequeersusaband.com/",
       "ticket_url": "https://www.ticketweb.com/event/the-queers-the-gringoz-curbside-whisky-a-go-go-tickets/14265514"
+    },
+    {
+      "id": "532c7dc4add9980d",
+      "added_at": "2026-12-20T13:13:29.071998+00:00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Strangelove: The Depeche Mode Experience",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "The Guild Theatre",
+      "address": "949 El Camino Real, Menlo Park, CA 94025",
+      "city": "Menlo Park",
+      "country": "United States",
+      "official_url": "https://www.guildtheatre.com/",
+      "ticket_url": null
     },
     {
       "id": "f2ef68fc6efa393a",
@@ -10214,6 +10308,25 @@
       "date": "2027-02-20",
       "end_date": null,
       "name": "Sabato 20 febbraio: Tuxedo darkwave fest - THE SMITHS Celebration Night",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "CAP 10100",
+      "address": "CAP 10100, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/9ddd3810-9e06-495a-b47e-ab410e5c60a7",
+      "ticket_url": null
+    },
+    {
+      "id": "77e9ce1f7edaf9dc",
+      "added_at": "2026-12-20T13:13:29.071998+00:00",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "Tuxedo darkwave fest - THE SMITHS Celebration Night",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -13393,6 +13506,25 @@
       "ticket_url": null
     },
     {
+      "id": "009497a81447964f",
+      "added_at": "2026-12-20T13:13:29.071998+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "Tuxedo Obscura Darkwave Fest - DEPECHE MODE PARTY",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "CAP 10100",
+      "address": "CAP 10100, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/264cee49-72e2-4198-92c4-7c91841b5c26",
+      "ticket_url": null
+    },
+    {
       "id": "f327e978ef73a4cc",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-03-06",
@@ -14638,28 +14770,6 @@
       "ticket_url": "https://www.ticketmaster.co.uk/carpenter-brut-the-end-complete-manchester-11-03-2027/event/1F006539B64C50D6"
     },
     {
-      "id": "83279f999ded5404",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-11",
-      "end_date": null,
-      "name": "Diary of Dreams",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Ivory Blacks",
-      "address": "Ivory Blacks, Glasgow, UK",
-      "city": "Glasgow",
-      "country": "UK",
-      "official_url": "https://www.diaryofdreams.de/",
-      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger/"
-    },
-    {
       "id": "b003029ea9c35b2e",
       "date": "2027-03-11",
       "end_date": null,
@@ -14750,6 +14860,28 @@
       "country": "USA",
       "official_url": "https://www.blueoctober.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_-s"
+    },
+    {
+      "id": "83279f999ded5404",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "Ivory Blacks, Glasgow, United Kingdom",
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger/"
     },
     {
       "id": "9332e3b97708aff2",
@@ -15052,28 +15184,6 @@
       "ticket_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-bath-12-03-2027/event/370064F0B49C1FD7"
     },
     {
-      "id": "b4bc9cf64932b012",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-12",
-      "end_date": null,
-      "name": "Diary of Dreams",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Corporation",
-      "address": "Corporation, Sheffield, UK",
-      "city": "Sheffield",
-      "country": "UK",
-      "official_url": "https://www.diaryofdreams.de/",
-      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-2/"
-    },
-    {
       "id": "631994b7ca9665be",
       "date": "2027-03-12",
       "end_date": null,
@@ -15311,6 +15421,28 @@
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-ft-lauderdale-florida-03-12-2027/event/0D00634ED44B687E"
     },
     {
+      "id": "b4bc9cf64932b012",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Corporation",
+      "address": "Corporation, Sheffield, United Kingdom",
+      "city": "Sheffield",
+      "country": "United Kingdom",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-2/"
+    },
+    {
       "id": "e894c83af7503bed",
       "added_at": "2026-12-19T13:09:42.047343+00:00",
       "date": "2027-03-12",
@@ -15438,28 +15570,6 @@
       "country": "Sweden",
       "official_url": "https://www.dirkivens.com/",
       "ticket_url": null
-    },
-    {
-      "id": "25c781bc71677425",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-13",
-      "end_date": null,
-      "name": "Diary of Dreams",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Nambucca",
-      "address": "Nambucca, London, UK",
-      "city": "London",
-      "country": "UK",
-      "official_url": "https://www.diaryofdreams.de/",
-      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-3/"
     },
     {
       "id": "14b467472ed97f8b",
@@ -15697,6 +15807,28 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jv8S"
+    },
+    {
+      "id": "25c781bc71677425",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-13",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Nambucca",
+      "address": "Nambucca, London, United Kingdom",
+      "city": "London",
+      "country": "United Kingdom",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-3/"
     },
     {
       "id": "4bb0481efec3b740",
@@ -16243,7 +16375,7 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
-      "ticket_url": "https://secure.tickster.com/v2/sv/p3k28u1nefz2pcz/qutk00/tickets"
+      "ticket_url": "https://secure.tickster.com/sv/jbp2b1u40f6t2rc/products"
     },
     {
       "id": "480de5857df3645d",
@@ -17585,7 +17717,7 @@
         "synthpop"
       ],
       "venue": "Monument",
-      "address": "Ringön, Gothenburg, Sweden",
+      "address": "Monument, Gothenburg, Sweden",
       "city": "Gothenburg",
       "country": "Sweden",
       "official_url": "https://www.monument031.com/event/my-secret-garden-synthfest-26-3/",
@@ -19552,7 +19684,7 @@
       "city": "Bogotá",
       "country": "Colombia",
       "official_url": "https://www.diaryofdreams.de/",
-      "ticket_url": null
+      "ticket_url": "https://tickevent.shop/producto/diary-of-dreams-en-bogota/"
     },
     {
       "id": "d6cf95f78e1baf4f",
@@ -20400,6 +20532,25 @@
       "date": "2027-04-17",
       "end_date": null,
       "name": "Sabato 17 TUXEDO e NIGHT 4 HEROES",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "CAP 10100",
+      "address": "CAP 10100, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/77a868ff-37c5-4970-a6cb-f1311e839bd4",
+      "ticket_url": null
+    },
+    {
+      "id": "1183b83be977f116",
+      "added_at": "2026-12-20T13:13:29.071998+00:00",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "TUXEDO e NIGHT 4 HEROES",
       "event_type": "klubb",
       "genres": [
         "darkwave",
@@ -27821,7 +27972,7 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
-      "ticket_url": "https://secure.tickster.com/v2/sv/aj6t3y734hz3kc4/qutk00/tickets"
+      "ticket_url": "https://secure.tickster.com/sv/jbp2b1u40f6t2rc/products"
     },
     {
       "id": "ba72af325d2c2eb1",
