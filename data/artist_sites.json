@@ -731,8 +731,8 @@
   "slug": "malefixio",
   "name": "Malefixio",
   "country": "Spain",
-  "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "url": "https://malefixio.com/",
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  },
  {
   "slug": "masquerade",
@@ -2629,7 +2629,7 @@
   "name": "Zoe Heselton",
   "country": "France",
   "url": null,
-  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  },
  {
   "slug": "electric-callboy",
@@ -2643,49 +2643,49 @@
   "name": "PUNCHBAG",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  },
  {
   "slug": "isla-ola",
   "name": "Isla Ola",
   "country": "DE",
   "url": null,
-  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  },
  {
   "slug": "m-h-aol",
   "name": "M(h)aol",
   "country": "IE",
   "url": null,
-  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  },
  {
   "slug": "mangelexemplar",
   "name": "Mängelexemplar",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  },
  {
   "slug": "social-youth-cult",
   "name": "Social Youth Cult",
   "country": "GB",
   "url": null,
-  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  },
  {
   "slug": "the-black-capes",
   "name": "The Black Capes",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  },
  {
   "slug": "the-saint-paul",
   "name": "The Saint Paul",
   "country": "DE",
   "url": null,
-  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  },
  {
   "slug": "current-93",
@@ -2699,28 +2699,28 @@
   "name": "Front Line Assembly",
   "country": "CA",
   "url": null,
-  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  },
  {
   "slug": "omar-souleyman",
   "name": "Omar Souleyman",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  },
  {
   "slug": "youth-code",
   "name": "Youth Code",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  },
  {
   "slug": "clea-vincent",
   "name": "Cléa Vincent",
   "country": "France",
   "url": null,
-  "asked_at": "2026-12-13T02:47:21.340679+00:00"
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  },
  {
   "slug": "peek-a-boo",
@@ -3232,5 +3232,33 @@
   "country": "CA",
   "url": "https://deadlyapples.com/",
   "asked_at": "2026-12-19T23:59:25.105938+00:00"
+ },
+ {
+  "slug": "winona-ryders",
+  "name": "WINONA RYDERS",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
+ },
+ {
+  "slug": "cel-genesis",
+  "name": "CEL GENESIS",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
+ },
+ {
+  "slug": "the-body",
+  "name": "The Body",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
+ },
+ {
+  "slug": "shadowplay",
+  "name": "Shadowplay",
+  "country": "FI",
+  "url": null,
+  "asked_at": "2026-12-20T02:47:26.297775+00:00"
  }
 ]

@@ -1,5 +1,49 @@
 [
  {
+  "run_id": "gh-20261220-024726",
+  "date": "2026-12-20",
+  "started_at": "2026-12-20T02:47:26.297775+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 102.9,
+  "checked_count": 26,
+  "verified_count": 4,
+  "resolved_free": 2,
+  "resolved_gemini": 2,
+  "still_null": 22,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 9,
+    "verified": 3,
+    "free": 2,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 17,
+    "verified": 1,
+    "free": 0,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Co-op Live → https://www.cooplive.com/ (musicbrainz_free)",
+   "Portmeirion → https://portmeirion.wales/ (wikidata_free)",
+   "Gashouder → https://westergas.nl/en/?noredirect=en_US (gemini+http)",
+   "Malefixio → https://malefixio.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261219-235925",
   "date": "2026-12-19",
   "started_at": "2026-12-19T23:59:25.105938+00:00",
