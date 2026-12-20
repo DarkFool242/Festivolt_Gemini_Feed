@@ -1032,5 +1032,25 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-19T12:27:14.862444+00:00"
+ },
+ {
+  "_asked_for": "club:Phoenix:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+ },
+ {
+  "_asked_for": "club:Zürich:Switzerland",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+ },
+ {
+  "name": "Gothic Pogo Party",
+  "city": "Zürich",
+  "country": "Switzerland",
+  "url": "https://www.gothicpogo.com",
+  "asked_at": "2026-12-19T23:59:25.105938+00:00",
+  "_asked_for": "club:Zürich:Switzerland"
  }
 ]

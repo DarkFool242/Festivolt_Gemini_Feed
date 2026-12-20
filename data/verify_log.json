@@ -1,5 +1,48 @@
 [
  {
+  "run_id": "gh-20261219-235925",
+  "date": "2026-12-19",
+  "started_at": "2026-12-19T23:59:25.105938+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 64.4,
+  "checked_count": 22,
+  "verified_count": 5,
+  "resolved_free": 2,
+  "resolved_gemini": 1,
+  "still_null": 10,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 5,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   },
+   "artists": {
+    "checked": 8,
+    "verified": 2,
+    "free": 1,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Union Transfer → https://utphilly.com/ (wikidata_free)",
+   "The Creatures → http://www.thecreatures.com/ (musicbrainz_free)",
+   "Deadly Apples → https://deadlyapples.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261219-122714",
   "date": "2026-12-19",
   "started_at": "2026-12-19T12:27:14.862444+00:00",

@@ -2531,7 +2531,7 @@
   "name": "Gaznevada",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
  },
  {
   "slug": "jungle",
@@ -2545,14 +2545,14 @@
   "name": "Makeshift Art Bar",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
  },
  {
   "slug": "surge",
   "name": "Surge",
   "country": "Sweden",
   "url": null,
-  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
  },
  {
   "slug": "sugababes",
@@ -2566,21 +2566,21 @@
   "name": "No Tears",
   "country": "FR",
   "url": null,
-  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
  },
  {
   "slug": "the-creatures",
   "name": "The Creatures",
   "country": "GB",
-  "url": null,
-  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+  "url": "http://www.thecreatures.com/",
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
  },
  {
   "slug": "years-of-denial",
   "name": "Years Of Denial",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
  },
  {
   "slug": "bigbang",
@@ -3218,5 +3218,19 @@
   "country": "Sweden",
   "url": null,
   "asked_at": "2026-12-19T12:27:14.862444+00:00"
+ },
+ {
+  "slug": "advance",
+  "name": "Advance",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+ },
+ {
+  "slug": "deadly-apples",
+  "name": "Deadly Apples",
+  "country": "CA",
+  "url": "https://deadlyapples.com/",
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
  }
 ]

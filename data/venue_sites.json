@@ -4904,7 +4904,7 @@
   "city": "Bangkok",
   "country": "Thailand",
   "url": null,
-  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
  },
  {
   "id": "13dc1d15-b68b-4832-820c-4ca182f860f7",
@@ -4912,7 +4912,7 @@
   "city": "Benevento",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
  },
  {
   "id": "7bd63d33-cfa2-424e-b291-a58b24f1073d",
@@ -5817,5 +5817,29 @@
   "country": "Netherlands",
   "url": null,
   "asked_at": "2026-12-19T12:27:14.862444+00:00"
+ },
+ {
+  "id": "01657857-bf70-4a9c-a4c5-f20ec9fa9223",
+  "name": "Union Transfer",
+  "city": "Philadelphia",
+  "country": "United States",
+  "url": "https://utphilly.com/",
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+ },
+ {
+  "id": "ea2b365a-5c6e-46e7-a787-5b768f3d497e",
+  "name": "The Fox Den",
+  "city": "Louisville",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+ },
+ {
+  "id": "841483f6-802c-469e-a821-e376db859747",
+  "name": "The Fillmore Silver Spring",
+  "city": "Silver Spring",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
  }
 ]

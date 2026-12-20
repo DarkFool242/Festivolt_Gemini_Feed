@@ -450,5 +450,19 @@
   "url": "https://doomstarbookings.com",
   "asked_at": "2026-12-17T13:23:29.804181+00:00",
   "_asked_for": "org::Netherlands"
+ },
+ {
+  "_asked_for": "org::Switzerland",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+ },
+ {
+  "name": "Dark Dimensions",
+  "city": "Various",
+  "country": "Switzerland",
+  "url": "https://www.darkdimensions.de",
+  "asked_at": "2026-12-19T23:59:25.105938+00:00",
+  "_asked_for": "org::Switzerland"
  }
 ]
