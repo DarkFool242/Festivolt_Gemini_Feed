@@ -5104,7 +5104,7 @@
   "city": "Las Vegas",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
  },
  {
   "id": "629d05d2-2e7d-44ca-b601-2326ab179f6e",
@@ -5136,7 +5136,7 @@
   "city": "Manchester",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
  },
  {
   "id": "97bc0b2b-bc78-4164-8b0c-ffa406320cf7",
@@ -5152,7 +5152,7 @@
   "city": "Auckland",
   "country": "New Zealand",
   "url": null,
-  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
  },
  {
   "id": "c4b4826f-6246-40bf-938e-6409241fe456",
@@ -5865,5 +5865,29 @@
   "country": "Netherlands",
   "url": null,
   "asked_at": "2026-12-20T02:47:26.297775+00:00"
+ },
+ {
+  "id": "85902eee-4f81-460f-ab58-bb0a304e5280",
+  "name": "CC De Schakel",
+  "city": "Waregem",
+  "country": "Belgium",
+  "url": "https://www.ccdeschakel.be/",
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+ },
+ {
+  "id": "e665fc46-c1ca-435e-b0e4-5cc72d7f903d",
+  "name": "Butlin's - Bognor Regis",
+  "city": "Bognor Regis",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+ },
+ {
+  "id": "92a8209c-adb8-454f-8b2f-7781ca44f0a0",
+  "name": "The Chapel",
+  "city": "Nottingham",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
  }
 ]

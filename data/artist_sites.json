@@ -2739,44 +2739,44 @@
  {
   "slug": "haai",
   "name": "HAAi",
-  "country": "AU",
+  "country": "Australia",
   "url": null,
-  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
  },
  {
   "slug": "disorder",
   "name": "Disorder",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
  },
  {
   "slug": "sonja",
   "name": "Sonja",
   "country": "US",
   "url": null,
-  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
  },
  {
   "slug": "t-a-n-k",
   "name": "T.A.N.K.",
   "country": "DE",
   "url": null,
-  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
  },
  {
   "slug": "telehealth",
   "name": "Telehealth",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
  },
  {
   "slug": "crying-vessel",
   "name": "Crying Vessel",
   "country": "Switzerland",
   "url": null,
-  "asked_at": "2026-12-13T09:17:20.110957+00:00"
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
  },
  {
   "slug": "violent-femmes",
@@ -3260,5 +3260,26 @@
   "country": "FI",
   "url": null,
   "asked_at": "2026-12-20T02:47:26.297775+00:00"
+ },
+ {
+  "slug": "alessandro-cortini",
+  "name": "Alessandro Cortini",
+  "country": "Italy",
+  "url": "http://www.modwheelmood.com/",
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+ },
+ {
+  "slug": "grey-gallows",
+  "name": "Grey Gallows",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+ },
+ {
+  "slug": "hurtsfall",
+  "name": "Hurtsfall",
+  "country": "GB",
+  "url": null,
+  "asked_at": "2026-12-20T12:33:08.352267+00:00"
  }
 ]

@@ -1,5 +1,47 @@
 [
  {
+  "run_id": "gh-20261220-123308",
+  "date": "2026-12-20",
+  "started_at": "2026-12-20T12:33:08.352267+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 82.7,
+  "checked_count": 18,
+  "verified_count": 2,
+  "resolved_free": 2,
+  "resolved_gemini": 0,
+  "still_null": 13,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 6,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   },
+   "artists": {
+    "checked": 9,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "CC De Schakel → https://www.ccdeschakel.be/ (wikidata_free)",
+   "Alessandro Cortini → http://www.modwheelmood.com/ (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261220-024726",
   "date": "2026-12-20",
   "started_at": "2026-12-20T02:47:26.297775+00:00",
