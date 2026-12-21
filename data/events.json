@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:13:29.071998+00:00",
+  "updated_at": "2026-12-21T01:24:39.788850+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -17,188 +17,6 @@
       "country": "Germany",
       "official_url": "https://oevb-arena.de/",
       "ticket_url": null
-    },
-    {
-      "id": "53c396f65aa122a8",
-      "added_at": "2026-12-13T01:46:22.786845+00:00",
-      "date": "2026-12-19",
-      "end_date": "2026-12-20",
-      "name": "NEUROTICFISH .::. Heimspiel 2026 mit HAUJOBB & SIIE",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "synthpop"
-      ],
-      "venue": "Kulttempel",
-      "address": "Zum Hauptinhalt springen Menü Home Aktionen & Infos Monatsprogramm Eventliste Märkte Sport Clubvorstellung Anfahrt / Hotels Getränke / Snacks Jugendschutz Partner Technik Jobs Kontakte Allgemeiner Kontakt Band-Kontakt Old Daddy Tickets Kulttempel Live DeineTickets eventim Impressum Datenschutz Home Aktionen & Infos Monatsprogramm Eventliste Märkte Sport Clubvorstellung Anfahrt / Hotels Getränke / Snacks Jugendschutz Partner Technik Jobs Kontakte Allgemeiner Kontakt Band-Kontakt Old Daddy Tickets Kulttempel Live DeineTickets eventim Impressum Datenschutz ALLE Kulttempel Old Daddy Club Lounge Konzert Troedelmarkt Sport Comedy Revival Party EBM MEETS SYNTH & FUTURE POP (Aftershowparty nach dem Konzert Suicide Commando ) Kulttempel Sa, 12.12.2026 - 23:00 - So, 13.12.2026 Veranstaltungsinfo Facebook Erotik-Szene-Markt (ESM) - Sexy Christmas Shopping 2026 Troedelmarkt So, 13.12.2026 - 11:00 Veranstaltungsinfo Facebook CHRISTIAN SCHOTTSTÄDT - Keyscene Tour26 Konzert Do, 17.12.2026 - 19:00 Veranstaltungsinfo Facebook Kulttempel-Live Tickets Tickets Eventim DeineTickets ROTERSAND .::. Heimspiel 2026 mit Future Lied To Us & SHOSTA Konzert Fr, 18.12.2026 - 19:30 Veranstaltungsinfo Facebook Tickets Eventim Resisdance Noir (Aftershowparty nach Rotersand ) Kulttempel Fr, 18.12.2026 - 23:00 - Sa, 19.12.2026 Veranstaltungsinfo Facebook NEUROTICFISH .::. Heimspiel 2026 mit HAUJOBB & SIIE Konzert Sa, 19.12.2026 - 19:00 - So, 20.12.2026 Veranstaltungsinfo Facebook Tickets Eventim Old Daddy DUISBURG Revival Party Revival Party Sa, 19.12.2026 - 21:00 - So, 20.12.2026 Veranstaltungsinfo Facebook EBM MEETS SYNTH & FUTURE POP (Aftershowparty nach dem Konzert Neuroticfish)) Kulttempel Sa, 19.12.2026 - 23:00 - So, 20.12.2026 Veranstaltungsinfo Facebook STOPPOK RUND-Reise — die SOLO-Tour 2026 Konzert Mo, 21.12.2026 - 18:30 Veranstaltungsinfo Facebook Sonstige Ticketanbieter Tanz in den Heiligabend - EBM meets Synth & Future Pop Party Kulttempel Mi, 23.12.2026 - 21:00 - Do, 24.12.2026 Veranstaltungsinfo Facebook Tempel of Love Old Daddy Club Lounge Mi, 23.12.2026 - 21:00 - Do, 24.12.2026 Veranstaltungsinfo Facebook 80s/90s Party Heiligabend Kulttempel Do, 24.12.2026 - 22:00 - Fr, 25.12.2026 Veranstaltungsinfo Facebook Depeche Mode Party Kulttempel Fr, 25.12.2026 - 22:00 - Sa, 26.12.2026 Veranstaltungsinfo Facebook The Sisters Of Mercy & The Cure Party Old Daddy Club Lounge Fr, 25.12.2026 - 22:00 - Sa, 26.12.2026 Veranstaltungsinfo Facebook NIGHT & SHADOW Old Daddy Club Lounge Sa, 26.12.2026 - 22:00 - So, 27.12.2026 Veranstaltungsinfo Facebook NIGHT & SHADOW Kulttempel Sa, 26.12.2026 - 22:00 - So, 27.12.2026 Veranstaltungsinfo Facebook HUMPPA CON PANHAS - Humppa After Christmas Konzert So, 27.12.2026 - 16:00 Veranstaltungsinfo Facebook Kulttempel-Live Tickets Tickets Eventim CALIBAN Konzert Mi, 30.12.2026 - 18:00 Veranstaltungsinfo Facebook Positive Records SILVESTER 2026!! (AREA1: 70s 80s Party | AREA2: 90s Dance Pop) Old Daddy Club Lounge Do, 31.12.2026 - 21:00 - Fr, 01.01.2027 Veranstaltungsinfo Facebook DeineTickets SILVESTER 2026!! (AREA1: 70s 80s Party | AREA2: 90s Dance Pop) Kulttempel Do, 31.12.2026 - 21:00 - Fr, 01.01.2027 Veranstaltungsinfo Facebook Liebesrausch & Taktgefühl - Das Rebel Tell Neujahrskonzert 2.0 Konzert Fr, 01.01.2027 - 18:00 Veranstaltungsinfo Facebook Kulttempel-Live Tickets Tickets Eventim DeineTickets Z, Oberhausen, Germany",
-      "city": "Oberhausen",
-      "country": "Germany",
-      "official_url": "https://www.kulttempel.com",
-      "ticket_url": null
-    },
-    {
-      "id": "9549e2bfa50fc5da",
-      "added_at": "2026-12-13T01:46:22.786845+00:00",
-      "date": "2026-12-19",
-      "end_date": "2026-12-20",
-      "name": "Ascension: A Goth Industrial Night",
-      "event_type": "klubb",
-      "genres": [
-        "goth",
-        "industrial"
-      ],
-      "venue": "The Masquerade",
-      "address": "Heaven at The Masquerade, Atlanta, United States",
-      "city": "Atlanta",
-      "country": "United States",
-      "official_url": "https://www.masq.com",
-      "ticket_url": null
-    },
-    {
-      "id": "4b16f7a8a320c894",
-      "added_at": "2026-12-16T09:54:55.057436+00:00",
-      "date": "2026-12-20",
-      "end_date": null,
-      "name": "Eisheilige Nacht 2026",
-      "event_type": "spelning",
-      "genres": [
-        "industrial"
-      ],
-      "venue": "Alter Schlachthof",
-      "address": "Alter Schlachthof, Dresden, Germany",
-      "city": "Dresden",
-      "country": "Germany",
-      "official_url": "https://manntra.hr/",
-      "ticket_url": null
-    },
-    {
-      "id": "147d6b87092ca109",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-20",
-      "end_date": null,
-      "name": "Super Schwarzer Nachmittag",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "synth"
-      ],
-      "venue": "MS Connexion",
-      "address": "MS Connexion, Mannheim, Germany",
-      "city": "Mannheim",
-      "country": "Germany",
-      "official_url": "https://dark-festivals.de/kalender/",
-      "ticket_url": null
-    },
-    {
-      "id": "ffa94461f25560d6",
-      "added_at": "2026-12-18T13:47:41.973410+00:00",
-      "date": "2026-12-20",
-      "end_date": null,
-      "name": "VNV Nation",
-      "event_type": "spelning",
-      "genres": [
-        "electro",
-        "synth"
-      ],
-      "venue": "Logo",
-      "address": "Grindelallee 5, Hamburg, Germany",
-      "city": "Hamburg",
-      "country": "Germany",
-      "official_url": "https://www.logohamburg.de/event/vnv-nation_111445853/",
-      "ticket_url": null
-    },
-    {
-      "id": "cc505b1655e24a42",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-20",
-      "end_date": null,
-      "name": "Echo & the Bunnymen",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Barrowland Ballroom",
-      "address": "242 the Gallowgate, Glasgow, UK",
-      "city": "Glasgow",
-      "country": "UK",
-      "official_url": "https://www.bunnymen.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/echo-the-bunnymen-glasgow-20-12-2026/event/3600649E8DB51B46"
-    },
-    {
-      "id": "86c0d32e31198855",
-      "added_at": "2026-12-09T09:14:47.205129+00:00",
-      "date": "2026-12-20",
-      "end_date": null,
-      "name": "Echo and the Bunnymen",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Barrowland Ballroom",
-      "address": "242 the Gallowgate, Glasgow, UK",
-      "city": "Glasgow",
-      "country": "UK",
-      "official_url": "https://www.bunnymen.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/echo-and-the-bunnymen-glasgow-20-12-2026/event/3600649E8DB51B46"
-    },
-    {
-      "id": "a609ff064122f279",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-20",
-      "end_date": null,
-      "name": "Blue October: The Foiled 20th Anniversary World Tour",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "713 Music Hall",
-      "address": "401 Franklin Street, Houston, USA",
-      "city": "Houston",
-      "country": "USA",
-      "official_url": "https://www.blueoctober.com/",
-      "ticket_url": "https://www.ticketmaster.com/blue-october-the-foiled-20th-anniversary-houston-texas-12-20-2026/event/3A0064ACC55FD9C3"
-    },
-    {
-      "id": "e7a294ba030ab4c5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-20",
-      "end_date": null,
-      "name": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Kia Forum",
-      "address": "3900 W Manchester Blvd., Inglewood, USA",
-      "city": "Inglewood",
-      "country": "USA",
-      "official_url": "https://shop.gracieabrams.com/",
-      "ticket_url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-inglewood-california-12-20-2026/event/090064BBE49DEE4D"
-    },
-    {
-      "id": "c867b32652e9ef6f",
-      "added_at": "2026-12-13T22:47:37.626931+00:00",
-      "date": "2026-12-20",
-      "end_date": null,
-      "name": "Thievery Corporation",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "9:30 CLUB",
-      "address": "815 V Street N.W., Washington, USA",
-      "city": "Washington",
-      "country": "USA",
-      "official_url": "http://thieverycorporation.com/",
-      "ticket_url": "https://www.ticketmaster.com/thievery-corporation-washington-district-of-columbia-12-20-2026/event/150065426BD13221"
     },
     {
       "id": "95431dee920b125a",
@@ -441,6 +259,7 @@
       "name": "Dark Control",
       "event_type": "klubb",
       "genres": [
+        "dark underground",
         "darkwave",
         "ebm",
         "electro",
@@ -579,6 +398,7 @@
       "genres": [
         "goth",
         "post-punk",
+        "synth",
         "synthpop"
       ],
       "venue": "Klubb Död",
@@ -720,6 +540,28 @@
       "country": "Germany",
       "official_url": "https://manntra.hr/",
       "ticket_url": null
+    },
+    {
+      "id": "b710a7af23f292a1",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "The Night For Bats",
+      "event_type": "klubb",
+      "genres": [
+        "cold wave",
+        "dark wave",
+        "goth rock",
+        "post punk",
+        "shoegaze",
+        "synth wave"
+      ],
+      "venue": "Darkflower",
+      "address": "Darkflower, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://darkflower.de/",
+      "ticket_url": "https://darkflower.de/veranstaltung/26-12-2026?floor=second"
     },
     {
       "id": "e1eb620742a10daa",
@@ -3021,13 +2863,14 @@
       "name": "Anne Clark & Band - Edge of Silence Tour",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "goth",
         "spoken word",
         "synth",
         "synthpop"
       ],
       "venue": "Markthalle",
-      "address": "Klosterwall 11, Hamburg, Germany",
+      "address": "Klosterwall 11, 20095 Hamburg, Germany",
       "city": "Hamburg",
       "country": "Germany",
       "official_url": "https://markthalle-hamburg.de/",
@@ -3310,6 +3153,24 @@
       "country": "Denmark",
       "official_url": "https://stengade.dk/show/2027/1/22/kryer-st-digue",
       "ticket_url": "https://billetto.dk/e/e-2041594/select?color=%23459197"
+    },
+    {
+      "id": "2ef7a2508439607c",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Anne Clark & Band - Edge of Silence Tour",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "synth"
+      ],
+      "venue": "Markthalle",
+      "address": "Klosterwall 11, 20095 Hamburg, Germany",
+      "city": "Hamburg",
+      "country": "Germany",
+      "official_url": "https://markthalle-hamburg.de/",
+      "ticket_url": null
     },
     {
       "id": "0d0aa9c6c0fe2727",
@@ -6573,9 +6434,10 @@
     },
     {
       "id": "ac5172b9edb5bc7a",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-06",
       "end_date": null,
-      "name": "Demonen, Sekret Teknik & Maskinpop",
+      "name": "Demonen + Sekret Teknik + Maskinpop",
       "event_type": "spelning",
       "genres": [
         "synth",
@@ -6586,8 +6448,7 @@
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "5afb22099ae7d2d1",
@@ -7903,7 +7764,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Giftorm, Decibel Blonde, Deposit",
+      "name": "Giftorm + Decibel + Blonde Deposit",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -7943,14 +7804,14 @@
       "date": "2027-02-12",
       "end_date": null,
       "name": "Slaktkyrkan 9 år",
-      "event_type": "spelning",
+      "event_type": "festival",
       "genres": [
         "goth",
         "industrial",
         "post-punk"
       ],
       "venue": "Slaktkyrkan",
-      "address": "Styckmästargatan 10, Johanneshov, Sweden",
+      "address": "Styckmästargatan 10, Johanneshov",
       "city": "Johanneshov",
       "country": "Sweden",
       "official_url": "https://slakthusen.se/slaktkyrkan/",
@@ -8019,7 +7880,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Then Comes Silence, Canis Lupus",
+      "name": "Then Comes Silence + Canis Lupus",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -10364,7 +10225,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-20",
       "end_date": null,
-      "name": "White Birches, Sally Dige",
+      "name": "White Birches + Sally Dige",
       "event_type": "spelning",
       "genres": [
         "coldwave",
@@ -11521,7 +11382,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-26",
       "end_date": null,
-      "name": "Clock DVA, The Cassandra Complex, Rhys Fulber",
+      "name": "Clock DVA + The Cassandra Complex + Rhys Fulber",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -12712,12 +12573,13 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-04",
       "end_date": null,
-      "name": "Linear Movement, War Kinder Aus Asbest",
+      "name": "Linear Movement + War Kinder Aus Asbest",
       "event_type": "spelning",
       "genres": [
         "coldwave",
         "minimal wave",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Klubb Död",
       "address": "Klubb Död, Stockholm, Sweden",
@@ -14348,7 +14210,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Stockholm, Stockholm, Sweden",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
@@ -14691,7 +14553,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Göteborg, Göteborg, Sweden",
+      "address": "Klubb Död, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
@@ -15036,11 +14898,12 @@
       "added_at": "2026-12-12T01:46:25.662301+00:00",
       "date": "2027-03-12",
       "end_date": null,
-      "name": "Klubb DÖD",
+      "name": "Klubb Död",
       "event_type": "klubb",
       "genres": [
         "ebm",
         "goth",
+        "post-punk",
         "synth"
       ],
       "venue": "Babel",
@@ -15123,7 +14986,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Malmö, Malmö, Sweden",
+      "address": "Klubb Död, Malmö, Sweden",
       "city": "Malmö",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
@@ -17701,6 +17564,78 @@
       "country": "Mexico",
       "official_url": "http://travisscott.com/",
       "ticket_url": "https://www.ticketmaster.com.mx/abono-vip-3-dias-tecate-pal-monterrey-26-03-2027/event/1400655798DD4EB0"
+    },
+    {
+      "id": "8f4f9cc68e61f36b",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-03-26",
+      "end_date": null,
+      "name": "Tecate Pal Norte 2027 Ascendente Viernes",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Parque Fundidora",
+      "address": "Av. Fundidora s/n Col. Obrera, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "http://travisscott.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/tecate-pal-norte-2027-ascendente-viernes-monterrey-26-03-2027/event/1400655CA73C7141"
+    },
+    {
+      "id": "24e5b053842ac7c9",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-03-26",
+      "end_date": null,
+      "name": "Tecate Pal Norte 2027 General Plus Viernes",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Parque Fundidora",
+      "address": "Av. Fundidora s/n Col. Obrera, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "http://travisscott.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/tecate-pal-norte-2027-general-plus-monterrey-26-03-2027/event/1400655CBCCDAFA8"
+    },
+    {
+      "id": "d8b5357d240b4f31",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-03-26",
+      "end_date": null,
+      "name": "Tecate Pal Norte 2027 General Viernes",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Parque Fundidora",
+      "address": "Av. Fundidora s/n Col. Obrera, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "http://travisscott.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/tecate-pal-norte-2027-general-viernes-monterrey-26-03-2027/event/1400655CAC308001"
+    },
+    {
+      "id": "d9d720c9e5498ca6",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-03-26",
+      "end_date": null,
+      "name": "Tecate Pal Norte 2027 Vip Viernes",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Parque Fundidora",
+      "address": "Av. Fundidora s/n Col. Obrera, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "http://travisscott.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/tecate-pal-norte-2027-vip-viernes-monterrey-26-03-2027/event/1400655CAD6D88B0"
     },
     {
       "id": "8202efef050bcb66",
@@ -20675,6 +20610,24 @@
       "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-asheville-north-carolina-04-17-2027/event/2D006522DCF260CC"
     },
     {
+      "id": "37740baffd04c458",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "Unto Others",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Echoplex",
+      "address": "1154 Glendale Blvd, Los Angeles, USA",
+      "city": "Los Angeles",
+      "country": "USA",
+      "official_url": "http://pallbearerdoom.com/",
+      "ticket_url": "https://www.ticketmaster.com/unto-others-los-angeles-california-04-17-2027/event/0900658FD326C15B"
+    },
+    {
       "id": "f73c521d2252324d",
       "date": "2027-04-18",
       "end_date": null,
@@ -21042,6 +20995,24 @@
       "country": "USA",
       "official_url": "http://www.tove-lo.com/",
       "ticket_url": "https://www.ticketmaster.com/tove-lo-estrus-tour-irving-texas-04-21-2027/event/0C006583CC499189"
+    },
+    {
+      "id": "cd103b935df1c0f0",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-04-21",
+      "end_date": null,
+      "name": "Unto Others, Pallbearer, Wayfarer",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Club Dada",
+      "address": "2720 Elm Street, Dallas, USA",
+      "city": "Dallas",
+      "country": "USA",
+      "official_url": "http://pallbearerdoom.com/",
+      "ticket_url": "https://www.ticketweb.com/event/unto-others-pallbearer-wayfarer-club-dada-tickets/15116433"
     },
     {
       "id": "e1e1206c612a83cc",
@@ -21603,6 +21574,24 @@
       "ticket_url": "https://www.ticketmaster.com/a-perfect-circle-with-special-guest-detroit-michigan-04-25-2027/event/08006537152DFC58"
     },
     {
+      "id": "dc6be714a4cd6bad",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-04-25",
+      "end_date": null,
+      "name": "Unto Others",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Baltimore Soundstage",
+      "address": "124 Market Place, Baltimore, USA",
+      "city": "Baltimore",
+      "country": "USA",
+      "official_url": "http://pallbearerdoom.com/",
+      "ticket_url": "https://www.ticketmaster.com/unto-others-baltimore-maryland-04-25-2027/event/1500658FE337809F"
+    },
+    {
       "id": "14d93583a3613c75",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-26",
@@ -21909,6 +21898,24 @@
       "ticket_url": "https://seatgeek.com/calvin-harris-tickets/saint-paul-minnesota-grand-casino-arena-2027-04-29-8-pm/concert/18665651"
     },
     {
+      "id": "de835ef01ea371ff",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-04-29",
+      "end_date": null,
+      "name": "Judas Priest: Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "MGM Music Hall at Fenway",
+      "address": "2 Lansdowne St., Boston, USA",
+      "city": "Boston",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-boston-massachusetts-04-29-2027/event/01006584E3AF4242"
+    },
+    {
       "id": "3e61973074a8d210",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-04-29",
@@ -22110,6 +22117,24 @@
       "country": "USA",
       "official_url": "https://darkforcefest.com/",
       "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
+    },
+    {
+      "id": "92446b26781dd970",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-04-30",
+      "end_date": null,
+      "name": "Judas Priest - Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Ovation Hall at Ocean Casino Resort",
+      "address": "500 Boardwalk, Atlantic City, USA",
+      "city": "Atlantic City",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-atlantic-city-new-jersey-04-30-2027/event/0200658A82214FE8"
     },
     {
       "id": "c4e6eb3d05b713b9",
@@ -22347,6 +22372,24 @@
       "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-northfield-ohio-05-01-2027/event/0500651F0C1B2151"
     },
     {
+      "id": "ccb0fd92d99ee947",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-02",
+      "end_date": null,
+      "name": "Unto Others, Pallbearer, Wayfarer",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Lee's Palace",
+      "address": "529 Bloor Street West, Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "http://pallbearerdoom.com/",
+      "ticket_url": "https://www.ticketweb.ca/event/unto-others-pallbearer-wayfarer-lees-palace-tickets/15118543"
+    },
+    {
       "id": "f14ec6bc30ed3765",
       "added_at": "2026-12-17T14:03:39.740383+00:00",
       "date": "2027-05-02",
@@ -22399,6 +22442,24 @@
       "country": "USA",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-brooklyn-new-york-05-02-2027/event/00006581BD90ABB8"
+    },
+    {
+      "id": "521f861d37f05414",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-02",
+      "end_date": null,
+      "name": "Judas Priest: Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Mohegan Sun Arena",
+      "address": "1 Mohegan Sun Blvd, Uncasville, USA",
+      "city": "Uncasville",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-uncasville-connecticut-05-02-2027/event/1D00658AB2EA5566"
     },
     {
       "id": "5304d2846dccf9a7",
@@ -22471,6 +22532,24 @@
       "ticket_url": "https://www.ticketmaster.ie/erasure-dublin-03-05-2027/event/1800653689055024"
     },
     {
+      "id": "8f0da0509efc7420",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-03",
+      "end_date": null,
+      "name": "Unto Others, Pallbearer, Wayfarer",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "TSDMAAC",
+      "address": "15701 James Couzens Fwy., Detroit, USA",
+      "city": "Detroit",
+      "country": "USA",
+      "official_url": "http://pallbearerdoom.com/",
+      "ticket_url": "https://www.ticketweb.com/event/-unto-others-pallbearer-wayfarer-tsdmaac-tickets/15115683"
+    },
+    {
       "id": "a764a8411ffbb733",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-05-04",
@@ -22487,6 +22566,24 @@
       "country": "Canada",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.ca/carpenter-brut-the-end-complete-tour-toronto-ontario-05-04-2027/event/10006582E732CBBA"
+    },
+    {
+      "id": "4b6785496b940214",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-04",
+      "end_date": null,
+      "name": "Judas Priest:  Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Covelli Centre",
+      "address": "229 East Front Street, Youngstown, USA",
+      "city": "Youngstown",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-youngstown-ohio-05-04-2027/event/05006588D9DDAA07"
     },
     {
       "id": "f02d3aa92170e101",
@@ -22524,6 +22621,24 @@
       "ticket_url": "https://www.ticketmaster.com/tove-lo-estrus-tour-seattle-washington-05-04-2027/event/0F006583C8F57B09"
     },
     {
+      "id": "585b934537d63599",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-04",
+      "end_date": null,
+      "name": "Unto Others, Pallbearer, Wayfarer, Tba",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Reggies Rock Club",
+      "address": "2109 South State Street, Chicago, USA",
+      "city": "Chicago",
+      "country": "USA",
+      "official_url": "http://pallbearerdoom.com/",
+      "ticket_url": "https://www.ticketweb.com/event/unto-others-pallbearer-wayfarer-tba-reggies-rock-club-tickets/15124313?REFERRAL_ID=tmfeed"
+    },
+    {
       "id": "49ac899a4aa58c40",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-05-05",
@@ -22558,6 +22673,24 @@
       "country": "UK",
       "official_url": "http://www.erasureinfo.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-nottingham-05-05-2027/event/35006537CF1B834D"
+    },
+    {
+      "id": "e4d93d086cc99ff6",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-05",
+      "end_date": null,
+      "name": "Judas Priest - Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "1st SUMMIT ARENA at Cambria County War Memorial",
+      "address": "326 Napoleon Street, Johnstown, USA",
+      "city": "Johnstown",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-johnstown-pennsylvania-05-05-2027/event/1600658ADAF92048"
     },
     {
       "id": "99be462c603990bf",
@@ -22944,6 +23077,24 @@
       "ticket_url": "https://www.ticketmaster.com/interpol-seattle-washington-05-08-2027/event/0F00658A32367A08"
     },
     {
+      "id": "af27c0f58163e53d",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-08",
+      "end_date": null,
+      "name": "Judas Priest - Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Harrah's Cherokee Resort Event Center",
+      "address": "777 Casino Drive, Cherokee, USA",
+      "city": "Cherokee",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cherokee-north-carolina-05-08-2027/event/2D006589EE028813"
+    },
+    {
       "id": "84f3a95e81bd0e51",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-05-08",
@@ -23088,6 +23239,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-nottingham-10-05-2027/event/3500652293295C0A"
     },
     {
+      "id": "4ae250f9fb24ba3a",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-10",
+      "end_date": null,
+      "name": "Judas Priest: Only The Strong Survive",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Saint Louis Music Park",
+      "address": "750 Casino Center Dr, Maryland Heights, USA",
+      "city": "Maryland Heights",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-maryland-heights-missouri-05-10-2027/event/0600658BA31EFB14"
+    },
+    {
       "id": "48329767e470c14e",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-05-11",
@@ -23158,6 +23327,24 @@
       "country": "USA",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-indianapolis-indiana-05-11-2027/event/0500658232581C70"
+    },
+    {
+      "id": "386b3dc17e9ea40c",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-11",
+      "end_date": null,
+      "name": "Judas Priest: Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "PNC PAVILION",
+      "address": "6295 Kellogg Ave., Cincinnati, USA",
+      "city": "Cincinnati",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cincinnati-ohio-05-11-2027/event/16006589C533ED6D"
     },
     {
       "id": "de375bdfb9af628d",
@@ -23302,6 +23489,24 @@
       "country": "UK",
       "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-venue-premium-tickets-newcastle-upon-tyne-13-05-2027/event/1F006523E2426D29"
+    },
+    {
+      "id": "f64781e774fef50b",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-13",
+      "end_date": null,
+      "name": "Judas Priest: Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Everwise Amphitheater at White River State Park",
+      "address": "801 W. Washington St., Indianapolis, USA",
+      "city": "Indianapolis",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-indianapolis-indiana-05-13-2027/event/0500658898CB4717"
     },
     {
       "id": "8ceef18497d00024",
@@ -23637,6 +23842,24 @@
       "ticket_url": "https://on.fgtix.com/trk/sDh0b"
     },
     {
+      "id": "9223f6435f6f20de",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-15",
+      "end_date": null,
+      "name": "Judas Priest: Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Truliant Amphitheater",
+      "address": "707 Pavilion Boulevard, Charlotte, USA",
+      "city": "Charlotte",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-charlotte-north-carolina-05-15-2027/event/2D00658429CBCA61"
+    },
+    {
       "id": "1f1ecc81039360ae",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-05-15",
@@ -23764,6 +23987,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7x"
     },
     {
+      "id": "292a64592715988e",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-16",
+      "end_date": null,
+      "name": "UNTO OTHERS with Pallbearer, & Wayfarer",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Star Theater",
+      "address": "13 NW Sixth Avenue, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "http://pallbearerdoom.com/",
+      "ticket_url": "https://www.ticketweb.com/event/unto-others-with-pallbearer-star-theater-tickets/15121223"
+    },
+    {
       "id": "fe3e0668d4cc84b5",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-05-17",
@@ -23836,6 +24077,24 @@
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-minneapolis-minnesota-05-18-2027/event/06006582A850860A"
     },
     {
+      "id": "7c7f3d67a464354f",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-18",
+      "end_date": null,
+      "name": "Judas Priest: Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Appalachian Wireless Arena (Formerly Eastern Kentucky Expo Ctr)",
+      "address": "126 Main Street, Pikeville, USA",
+      "city": "Pikeville",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-pikeville-kentucky-05-18-2027/event/1600658AEAC43E01"
+    },
+    {
       "id": "5b14e5773d451acf",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-05-18",
@@ -23851,6 +24110,24 @@
       "country": "USA",
       "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketweb.com/event/powerman-5000-a-killers-confession-the-liberty-tickets/14324954"
+    },
+    {
+      "id": "159ca063b60794d5",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-19",
+      "end_date": null,
+      "name": "\"Judas Priest: Only The Strong Survive Tour\"",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Dow Event Center",
+      "address": "303 Johnson, Saginaw, USA",
+      "city": "Saginaw",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-saginaw-michigan-05-19-2027/event/08006587C0BD46F9"
     },
     {
       "id": "04da074a95addc40",
@@ -23979,6 +24256,24 @@
       "country": "USA",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-denver-colorado-05-21-2027/event/1E006582E553A985"
+    },
+    {
+      "id": "6b3f145d64f5c8d3",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-21",
+      "end_date": null,
+      "name": "Judas Priest -  Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Huntington Center",
+      "address": "500 Jefferson Ave, Toledo, USA",
+      "city": "Toledo",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-toledo-ohio-05-21-2027/event/0800658997E945B3"
     },
     {
       "id": "406d3a814ed906bd",
@@ -24200,6 +24495,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/happy-mondays-echo-the-bunnymen-edinburgh-05-23-2027/event/3600657A9C5A6A39"
     },
     {
+      "id": "1c6994c100b6d18d",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-23",
+      "end_date": null,
+      "name": "Judas Priest:  \"Only The Strong Survive\"",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Vibrant Arena at the Mark",
+      "address": "1201 River Dr, Moline, USA",
+      "city": "Moline",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-moline-illinois-05-23-2027/event/0600658A9AF0CFC4"
+    },
+    {
       "id": "6df6ee8d60e9eaa0",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-05-23",
@@ -24252,6 +24565,24 @@
       "country": "USA",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.etix.com/ticket/p/40678721/carpenter-brut-the-end-complete-tour-drab-majesty-sacred-skin-portland-roseland-theater"
+    },
+    {
+      "id": "eb97e0fc7db28e40",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-25",
+      "end_date": null,
+      "name": "Judas Priest: Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Vibrant Music Hall",
+      "address": "2938 Grand Prairie Pkwy, Waukee, USA",
+      "city": "Waukee",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-waukee-iowa-05-25-2027/event/210065857E300C36"
     },
     {
       "id": "f8a9079623bac879",
@@ -24396,6 +24727,24 @@
       "country": "USA",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-hollywood-california-05-27-2027/event/0900657EE6EEAD6C"
+    },
+    {
+      "id": "e4b6bdec05f001ca",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-27",
+      "end_date": null,
+      "name": "Judas Priest: Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Canyon View Credit Union Stage at Maverik Center",
+      "address": "3200 South Decker Lake Drive, West Valley City, USA",
+      "city": "West Valley City",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-west-valley-city-utah-05-27-2027/event/1E00658A92A35125"
     },
     {
       "id": "b8cf255686a5297f",
@@ -24560,6 +24909,24 @@
       "country": "USA",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzok"
+    },
+    {
+      "id": "a71a7d909822d9b4",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-28",
+      "end_date": null,
+      "name": "Judas Priest - Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Reno Events Center",
+      "address": "400 University Way, Reno, USA",
+      "city": "Reno",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-reno-nevada-05-28-2027/event/170065898CAF8A90"
     },
     {
       "id": "2a9842a36f09fa55",
@@ -24760,6 +25127,24 @@
       "country": "Australia",
       "official_url": "https://www.safetydance.com/",
       "ticket_url": "https://www.moshtix.com.au/v2/event/men-without-hats-you-can-dance-if-you-want-tour/200586"
+    },
+    {
+      "id": "f93d09fe27024c11",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-05-30",
+      "end_date": null,
+      "name": "Judas Priest - Only The Strong Survive Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Fontainebleau Las Vegas",
+      "address": "2777 S Las Vegas Blvd, Las Vegas, USA",
+      "city": "Las Vegas",
+      "country": "USA",
+      "official_url": "http://www.judaspriest.com/",
+      "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-las-vegas-nevada-05-30-2027/event/170065898ED49358"
     },
     {
       "id": "ba672bd3118edc26",
@@ -26006,6 +26391,24 @@
       "date": "2027-06-25",
       "end_date": null,
       "name": "FOO FIGHTERS, QUEENS OF THE STONE AGE, FAT DOG + TBA | FIRENZE ROCKS 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Ippodromo del Visarno",
+      "address": "Viale del Visarno, 14, Firenze, Italy",
+      "city": "Firenze",
+      "country": "Italy",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.it/biglietti/foo-fighters-firenze-25-06-2027/event/ty41ht4bgck7"
+    },
+    {
+      "id": "96f535c4a33b1a48",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-06-25",
+      "end_date": null,
+      "name": "Foo Fighters, Queens of the Stone Age, Fat Dog, Teen Jesus and The Jean Teasers & more TBA | FIRENZE ROCKS 2027",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -27413,6 +27816,23 @@
       "ticket_url": null
     },
     {
+      "id": "4db7a4b6b5cd133a",
+      "added_at": "2026-12-18T13:47:41.973410+00:00",
+      "date": "2027-08-14",
+      "end_date": null,
+      "name": "Pet Shop Boys - Dreamworld Tour",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Fredriksskans Arena",
+      "address": "Fredriksskans Arena, Kalmar, Sweden",
+      "city": "Kalmar",
+      "country": "Sweden",
+      "official_url": "https://synth.nu/",
+      "ticket_url": null
+    },
+    {
       "id": "0a62c7ae5e880e5e",
       "added_at": "2026-12-18T01:46:51.640654+00:00",
       "date": "2027-08-14",
@@ -27427,23 +27847,6 @@
       "city": "Kalmar",
       "country": "Sweden",
       "official_url": "https://synth.nu/nyhet/pet-shop-boys-klara-for-kalmar-sommaren-2027",
-      "ticket_url": null
-    },
-    {
-      "id": "4db7a4b6b5cd133a",
-      "added_at": "2026-12-18T13:47:41.973410+00:00",
-      "date": "2027-08-14",
-      "end_date": null,
-      "name": "Pet Shop Boys Dreamworld Tour",
-      "event_type": "spelning",
-      "genres": [
-        "synthpop"
-      ],
-      "venue": "Fredriksskans Arena",
-      "address": "Fredriksskans Arena, Kalmar, Sweden",
-      "city": "Kalmar",
-      "country": "Sweden",
-      "official_url": "https://synth.nu/",
       "ticket_url": null
     },
     {
@@ -27638,6 +28041,24 @@
       "country": "USA",
       "official_url": "http://www.mana.com.mx/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7NG-"
+    },
+    {
+      "id": "cf1886a091f654b2",
+      "added_at": "2026-12-21T01:24:39.788850+00:00",
+      "date": "2027-09-04",
+      "end_date": null,
+      "name": "Festival Vive Latino España 2027",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Explanada del Recinto Expo",
+      "address": "Parque del Agua, Zaragoza, Spain",
+      "city": "Zaragoza",
+      "country": "Spain",
+      "official_url": "https://www.vivelatino.com.mx/",
+      "ticket_url": "https://www.ticketmaster.es/event/festival-vive-latino-espana-2027-tickets/1977674788?language=en-us"
     },
     {
       "id": "2bed3b309eef6547",
