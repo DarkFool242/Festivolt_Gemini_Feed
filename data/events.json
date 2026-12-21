@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:12:53.310947+00:00",
+  "updated_at": "2026-12-21T16:48:30.649271+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -925,6 +925,23 @@
       "ticket_url": "https://www.ticketmaster.com/the-jungle-show-w-gibbons-vaughan-austin-texas-12-28-2026/event/3A00654C1BEE8A08"
     },
     {
+      "id": "1a1743b49b11bb91",
+      "added_at": "2026-12-21T16:48:30.649271+00:00",
+      "date": "2026-12-29",
+      "end_date": null,
+      "name": "Mini Movie Night",
+      "event_type": "klubb",
+      "genres": [
+        "synth"
+      ],
+      "venue": "Studentenclub Bärenzwinger",
+      "address": "Studentenclub Bärenzwinger, Dresden, Germany",
+      "city": "Dresden",
+      "country": "Germany",
+      "official_url": "https://baerenzwinger.de/Veranstaltungen/mini-movie-night/",
+      "ticket_url": null
+    },
+    {
       "id": "76f3cf63ed649cd0",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-29",
@@ -1293,6 +1310,23 @@
       "country": "Canada",
       "official_url": "http://thieverycorporation.com/",
       "ticket_url": "https://www.ticketmaster.ca/thievery-corporation-vancouver-british-columbia-01-01-2027/event/1100655CC8369AFE"
+    },
+    {
+      "id": "ab0308893f0a112d",
+      "added_at": "2026-12-21T16:48:30.649271+00:00",
+      "date": "2027-01-01",
+      "end_date": null,
+      "name": "🎉 Silvester im Bärenzwinger – Der perfekte Start ins Jahr 2026! 🎉",
+      "event_type": "klubb",
+      "genres": [
+        "techno"
+      ],
+      "venue": "Studentenclub Bärenzwinger",
+      "address": "Studentenclub Bärenzwinger, Dresden, Germany",
+      "city": "Dresden",
+      "country": "Germany",
+      "official_url": "https://baerenzwinger.de/Veranstaltungen/silvester-im-baerenzwinger-2026/",
+      "ticket_url": null
     },
     {
       "id": "0fe7ee3bd5aa91da",
@@ -2059,24 +2093,6 @@
       "country": "Germany",
       "official_url": "https://www.iamroosevelt.com/",
       "ticket_url": "https://www.ticketmaster.de/event/roosevelt-one-night-only-tickets/587914646?language=en-us"
-    },
-    {
-      "id": "e287daad69e6b99f",
-      "added_at": "2026-12-21T11:12:53.310947+00:00",
-      "date": "2027-01-13",
-      "end_date": null,
-      "name": "Leaether Strip and Layne Lyre",
-      "event_type": "spelning",
-      "genres": [
-        "industrial",
-        "post-punk"
-      ],
-      "venue": "Tampa Venue",
-      "address": "Tampa Venue, Tampa, USA",
-      "city": "Tampa",
-      "country": "USA",
-      "official_url": "https://www.side-line.com/layne-lyre-hex/",
-      "ticket_url": null
     },
     {
       "id": "3444b800dd196f72",
@@ -3225,7 +3241,7 @@
         "synthpop"
       ],
       "venue": "Spillestedet Stengade",
-      "address": "18 Stengade, København, 2200, Denmark",
+      "address": "Stengade 18, København, Denmark",
       "city": "København",
       "country": "Denmark",
       "official_url": "https://stengade.dk/show/2027/1/22/kryer-st-digue",
@@ -5133,8 +5149,10 @@
       "name": "Hörsturz",
       "event_type": "klubb",
       "genres": [
+        "alternative",
         "ebm",
         "industrial",
+        "rock",
         "synth"
       ],
       "venue": "Bunker",
@@ -8003,7 +8021,7 @@
         "post-punk"
       ],
       "venue": "Slaktkyrkan",
-      "address": "Styckmästargatan 10, Johanneshov",
+      "address": "Styckmästargatan 10, Johanneshov, Sweden",
       "city": "Johanneshov",
       "country": "Sweden",
       "official_url": "https://slakthusen.se/slaktkyrkan/",
@@ -16223,11 +16241,11 @@
         "post-punk"
       ],
       "venue": "Brudenell Social Club",
-      "address": "Brudenell Social Club, Leeds, UK",
+      "address": "33 Queens Road, Leeds, UK",
       "city": "Leeds",
       "country": "UK",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://brudenellsocialclub.seetickets.com/event/lebanon-hanover/brudenell-social-club/3664061"
+      "official_url": "https://www.lebanonhanover.com/",
+      "ticket_url": "https://www.universe.com/events/lebanon-hanover-tickets-HQW9XM?ref=ticketmaster"
     },
     {
       "id": "b2a99ae368781e46",
@@ -21537,8 +21555,10 @@
       "name": "Hörsturz",
       "event_type": "klubb",
       "genres": [
+        "alternative",
         "ebm",
         "industrial",
+        "rock",
         "synth"
       ],
       "venue": "Bunker",
@@ -21674,25 +21694,6 @@
       "ticket_url": "https://www.ticketmaster.com/tove-lo-estrus-tour-washington-district-of-columbia-04-24-2027/event/1500655D9F7678D7"
     },
     {
-      "id": "4b28891a24f918c9",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-25",
-      "end_date": null,
-      "name": "Erasure: Radio!! Radio!! Tour",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Utilita Arena Cardiff",
-      "address": "Mary Ann Street, Cardiff, UK",
-      "city": "Cardiff",
-      "country": "UK",
-      "official_url": "http://www.erasureinfo.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-cardiff-25-04-2027/event/36006538AD53678B"
-    },
-    {
       "id": "267836ca8567c4ea",
       "added_at": "2026-12-17T13:49:01.067101+00:00",
       "date": "2027-04-25",
@@ -21729,6 +21730,25 @@
       "ticket_url": "https://www.ticketmaster.com/unto-others-baltimore-maryland-04-25-2027/event/1500658FE337809F"
     },
     {
+      "id": "4b28891a24f918c9",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-25",
+      "end_date": null,
+      "name": "Erasure – Radio!! Radio!! Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Cardiff Utilita Arena",
+      "address": "Cardiff Utilita Arena, Cardiff, United Kingdom",
+      "city": "Cardiff",
+      "country": "United Kingdom",
+      "official_url": "https://www.erasureinfo.com/concerts/",
+      "ticket_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-cardiff-25-04-2027/event/36006538AD53678B"
+    },
+    {
       "id": "14d93583a3613c75",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-26",
@@ -21747,25 +21767,6 @@
       "ticket_url": "https://www.ticketmaster.dk/event/ministry-hate-to-go--goodbye-europe-2027-tickets/1196569191?language=en-us"
     },
     {
-      "id": "4f2782f8e9bef58f",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-26",
-      "end_date": null,
-      "name": "ERASURE - RADIO!! RADIO!! TOUR",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Bournemouth International Centre",
-      "address": "Exeter Road, Bournemouth, UK",
-      "city": "Bournemouth",
-      "country": "UK",
-      "official_url": "http://www.erasureinfo.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-bournemouth-26-04-2027/event/3600653884722711"
-    },
-    {
       "id": "520e30bcdfd23744",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-04-26",
@@ -21782,6 +21783,25 @@
       "country": "USA",
       "official_url": "http://www.tove-lo.com/",
       "ticket_url": "https://www.ticketmaster.com/tove-lo-estrus-tour-philadelphia-pennsylvania-04-26-2027/event/0200655ABE5F8EFA"
+    },
+    {
+      "id": "4f2782f8e9bef58f",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-26",
+      "end_date": null,
+      "name": "Erasure – Radio!! Radio!! Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Bournemouth International Centre",
+      "address": "Bournemouth International Centre, Bournemouth, United Kingdom",
+      "city": "Bournemouth",
+      "country": "United Kingdom",
+      "official_url": "https://www.erasureinfo.com/concerts/",
+      "ticket_url": "http://myticket.co.uk/artists/erasure"
     },
     {
       "id": "6edd9105c42c9c11",
@@ -21910,25 +21930,6 @@
       "ticket_url": "https://www.ticketmaster.de/event/simple-minds-european-tour-live-2027-%7C-premium-packages-tickets/1396792398?language=en-us"
     },
     {
-      "id": "4fd4cbac651a0ba2",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-28",
-      "end_date": null,
-      "name": "ERASURE - RADIO!! RADIO!! TOUR",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "M&S Bank Arena Liverpool",
-      "address": "Arena and Convention Centre Liverpool, Liverpool, UK",
-      "city": "Liverpool",
-      "country": "UK",
-      "official_url": "http://www.erasureinfo.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-liverpool-28-04-2027/event/37006536E868742F"
-    },
-    {
       "id": "5dd5cc010745785f",
       "added_at": "2026-12-17T14:03:39.740383+00:00",
       "date": "2027-04-28",
@@ -21980,6 +21981,25 @@
       "country": "USA",
       "official_url": "http://www.thepsychedelicfurs.com/",
       "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-huntington-new-york-04-28-2027/event/00006528D9173DE7"
+    },
+    {
+      "id": "4fd4cbac651a0ba2",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-28",
+      "end_date": null,
+      "name": "Erasure – Radio!! Radio!! Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Liverpool M&S Bank Arena",
+      "address": "Liverpool M&S Bank Arena, Liverpool, United Kingdom",
+      "city": "Liverpool",
+      "country": "United Kingdom",
+      "official_url": "https://www.erasureinfo.com/concerts/",
+      "ticket_url": "http://myticket.co.uk/artists/erasure"
     },
     {
       "id": "3d092505eacce9da",
@@ -22162,25 +22182,6 @@
       "ticket_url": "https://www.ticketmaster.nl/event/simple-minds-%7C-venue-premium-experiences-tickets/2079849618?language=en-us"
     },
     {
-      "id": "cbc0a2d57beb9553",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-30",
-      "end_date": null,
-      "name": "ERASURE - RADIO!! RADIO!! TOUR",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Utilita Arena Birmingham",
-      "address": "King Edwards Road, Birmingham, UK",
-      "city": "Birmingham",
-      "country": "UK",
-      "official_url": "http://www.erasureinfo.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-birmingham-30-04-2027/event/23006538F7B01284"
-    },
-    {
       "id": "5ba63febb89120d5",
       "added_at": "2026-12-17T14:03:39.740383+00:00",
       "date": "2027-04-30",
@@ -22311,6 +22312,25 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UO-"
     },
     {
+      "id": "cbc0a2d57beb9553",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-30",
+      "end_date": null,
+      "name": "Erasure – Radio!! Radio!! Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Birmingham Utilita Arena",
+      "address": "Birmingham Utilita Arena, Birmingham, United Kingdom",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "official_url": "https://www.erasureinfo.com/concerts/",
+      "ticket_url": "http://myticket.co.uk/artists/erasure"
+    },
+    {
       "id": "ec98121797178842",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-05-01",
@@ -22398,25 +22418,6 @@
       "country": "UK",
       "official_url": "http://oceancolourscene.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/blackpool-indie-by-the-sea-weekend-blackpool-01-05-2027/event/1F00650CE6976EB0"
-    },
-    {
-      "id": "cc87ef696f1485a2",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-05-01",
-      "end_date": null,
-      "name": "ERASURE - RADIO!! RADIO!! TOUR",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "AO Arena",
-      "address": "Victoria Station, Hunts Bank, Manchester, UK",
-      "city": "Manchester",
-      "country": "UK",
-      "official_url": "http://www.erasureinfo.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/erasure-radio-radio-tour-manchester-01-05-2027/event/1F006531DAF93E30"
     },
     {
       "id": "b96238642f3a6a71",
@@ -22507,6 +22508,25 @@
       "country": "USA",
       "official_url": "http://www.thepsychedelicfurs.com/",
       "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-with-special-guests-northfield-ohio-05-01-2027/event/0500651F0C1B2151"
+    },
+    {
+      "id": "cc87ef696f1485a2",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-05-01",
+      "end_date": null,
+      "name": "Erasure – Radio!! Radio!! Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Manchester AO Arena",
+      "address": "Manchester AO Arena, Manchester, United Kingdom",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "official_url": "https://www.erasureinfo.com/concerts/",
+      "ticket_url": "http://myticket.co.uk/artists/erasure"
     },
     {
       "id": "ccb0fd92d99ee947",
@@ -23649,19 +23669,21 @@
       "id": "8ceef18497d00024",
       "added_at": "2026-12-16T17:54:50.459630+00:00",
       "date": "2027-05-13",
-      "end_date": null,
+      "end_date": "2027-05-16",
       "name": "Sonic Temple Art + Music Festival",
       "event_type": "festival",
       "genres": [
         "goth",
+        "metal",
+        "rock",
         "synth"
       ],
       "venue": "Historic Crew Stadium",
-      "address": "One Black & Gold Boulevard, Columbus, USA",
+      "address": "Historic Crew Stadium, Columbus, United States",
       "city": "Columbus",
-      "country": "USA",
-      "official_url": "http://www.blink182.com/",
-      "ticket_url": "https://on.fgtix.com/trk/cAUoc"
+      "country": "United States",
+      "official_url": "https://sonictemplefestival.com",
+      "ticket_url": "https://sonictemple.frontgatetickets.com/"
     },
     {
       "id": "b4ff691201868b90",
