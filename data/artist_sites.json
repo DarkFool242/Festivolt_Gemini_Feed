@@ -2867,7 +2867,7 @@
   "name": "Käärijä",
   "country": "Finland",
   "url": null,
-  "asked_at": "2026-12-14T09:41:24.122254+00:00"
+  "asked_at": "2026-12-21T15:41:38.987558+00:00"
  },
  {
   "slug": "corpus-delicti",
@@ -3309,5 +3309,33 @@
   "country": "Italy",
   "url": null,
   "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "slug": "stereo",
+  "name": "Stereo",
+  "country": null,
+  "url": "https://stereomusic.fi/",
+  "asked_at": "2026-12-21T15:41:38.987558+00:00"
+ },
+ {
+  "slug": "dry-cleaning",
+  "name": "Dry Cleaning",
+  "country": null,
+  "url": "https://drycleaningband.com/",
+  "asked_at": "2026-12-21T15:41:38.987558+00:00"
+ },
+ {
+  "slug": "dorrarna-oppnar",
+  "name": "Dörrarna öppnar",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-21T15:41:38.987558+00:00"
+ },
+ {
+  "slug": "eddie-dark",
+  "name": "Eddie Dark",
+  "country": "Greece",
+  "url": null,
+  "asked_at": "2026-12-21T15:41:38.987558+00:00"
  }
 ]

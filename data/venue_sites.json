@@ -5280,7 +5280,7 @@
   "city": "Lubbock",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-14T09:41:24.122254+00:00"
+  "asked_at": "2026-12-21T15:41:38.987558+00:00"
  },
  {
   "id": "5db22189-ad82-4dfb-ad48-0f6d4b43a7e5",
@@ -5288,7 +5288,7 @@
   "city": "Mexico City",
   "country": "Mexico",
   "url": null,
-  "asked_at": "2026-12-14T09:41:24.122254+00:00"
+  "asked_at": "2026-12-21T15:41:38.987558+00:00"
  },
  {
   "id": "4f6606a2-0d8c-48a0-9f01-2a979e683947",
@@ -5993,5 +5993,13 @@
   "country": "United States",
   "url": "https://rosemusichall.com/",
   "asked_at": "2026-12-21T02:47:29.394017+00:00"
+ },
+ {
+  "id": "a7d81f51-316f-4509-bde7-7fe767595fbb",
+  "name": "Lodge Room",
+  "city": "Los Angeles (LA)",
+  "country": "United States",
+  "url": "https://lodgeroomhlp.com/",
+  "asked_at": "2026-12-21T15:41:38.987558+00:00"
  }
 ]
