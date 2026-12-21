@@ -5232,7 +5232,7 @@
   "city": "Pain Of Truth",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-14T02:47:20.263456+00:00"
+  "asked_at": "2026-12-21T02:47:29.394017+00:00"
  },
  {
   "id": "b0f35696-4b2b-4420-bcc2-7e4dde88eed2",
@@ -5985,5 +5985,13 @@
   "country": "Argentina",
   "url": null,
   "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "id": "c773c15a-7cf5-4bb8-84cf-3a937ab1a70d",
+  "name": "Rose Music Hall",
+  "city": "Columbia",
+  "country": "United States",
+  "url": "https://rosemusichall.com/",
+  "asked_at": "2026-12-21T02:47:29.394017+00:00"
  }
 ]

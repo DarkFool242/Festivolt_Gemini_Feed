@@ -1,5 +1,46 @@
 [
  {
+  "run_id": "gh-20261221-024729",
+  "date": "2026-12-21",
+  "started_at": "2026-12-21T02:47:29.394017+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 20.8,
+  "checked_count": 3,
+  "verified_count": 1,
+  "resolved_free": 0,
+  "resolved_gemini": 1,
+  "still_null": 2,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 2,
+    "verified": 1,
+    "free": 0,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 1,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Rose Music Hall → https://rosemusichall.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261221-004242",
   "date": "2026-12-21",
   "started_at": "2026-12-21T00:42:42.155211+00:00",
