@@ -5176,7 +5176,7 @@
   "city": "México",
   "country": "Mexico",
   "url": null,
-  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
  },
  {
   "id": "4d3fe145-cb1e-473f-bf85-322f9aeee1a7",
@@ -5192,7 +5192,7 @@
   "city": "Aspen",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
  },
  {
   "id": "ef2444f3-202b-4c45-b154-55985a009f57",
@@ -5889,5 +5889,101 @@
   "country": "United Kingdom",
   "url": null,
   "asked_at": "2026-12-20T12:33:08.352267+00:00"
+ },
+ {
+  "id": "b31aa17d-f427-4882-8582-3ffc7b034e9c",
+  "name": "Finn's Beach Club",
+  "city": "Bali",
+  "country": "Indonesia",
+  "url": "https://finnsbeachclub.com/",
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "id": "7375f99d-e48c-4069-9581-cff92c0b609d",
+  "name": "Santo Bevitore",
+  "city": "Lamezia Terme",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "id": "a35990d1-1677-4b13-8d68-8e7f939af704",
+  "name": "Kambusa Rock Bar",
+  "city": "Bari",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "id": "e9b1bfdc-7084-4140-9ac4-173dadf86f93",
+  "name": "Dze Pub",
+  "city": "Skopje",
+  "country": "North Macedonia",
+  "url": null,
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "id": "c728a1aa-28cc-4802-90bc-8260108dff19",
+  "name": "Theatre Equilibre",
+  "city": "Fribourg",
+  "country": "Switzerland",
+  "url": "https://www.equilibre-nuithonie.ch/fr",
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "id": "ae911aff-1d2d-4cda-8323-25256307731e",
+  "name": "Margaret T. Hance Park",
+  "city": "Phoenix",
+  "country": "Azerbaijan",
+  "url": null,
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "id": "79767825-3a62-42b7-a205-b25f50b7a326",
+  "name": "Mardi Gras World",
+  "city": "New Orleans",
+  "country": "Laos",
+  "url": "https://www.mardigrasworld.com/",
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "id": "933017f0-89e0-4dcf-9b6b-8667be04609d",
+  "name": "Saturn - Birmingham",
+  "city": "Birmingham",
+  "country": "United States",
+  "url": "https://www.saturnbirmingham.com/",
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "id": "ca5b6fda-c705-4660-b509-4f8ae0621c73",
+  "name": "Velódromo Olímpico",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "url": null,
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "id": "9a9e090e-3320-4376-883c-24a0ad89931a",
+  "name": "Royal Center",
+  "city": "Bogota",
+  "country": "Colombia",
+  "url": "https://www.royalcenter.com.co/",
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "id": "785df40e-400f-45cc-97a6-5c8e8c11b3dc",
+  "name": "Jack Singer Concert Hall at Werklund Centre",
+  "city": "Calgary",
+  "country": "Canada",
+  "url": "https://werklundcentre.ca/",
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "id": "504a7f0a-4a94-493a-bc2a-8415c4b2331a",
+  "name": "C Complejo Art Media",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "url": null,
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
  }
 ]

@@ -1,5 +1,54 @@
 [
  {
+  "run_id": "gh-20261221-004242",
+  "date": "2026-12-21",
+  "started_at": "2026-12-21T00:42:42.155211+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 61.9,
+  "checked_count": 24,
+  "verified_count": 9,
+  "resolved_free": 3,
+  "resolved_gemini": 6,
+  "still_null": 15,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 14,
+    "verified": 6,
+    "free": 0,
+    "gemini": 6
+   },
+   "artists": {
+    "checked": 9,
+    "verified": 3,
+    "free": 3,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 1,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Finn's Beach Club → https://finnsbeachclub.com/ (gemini+http)",
+   "Theatre Equilibre → https://www.equilibre-nuithonie.ch/fr (gemini+http)",
+   "Mardi Gras World → https://www.mardigrasworld.com/ (gemini+http)",
+   "Saturn - Birmingham → https://www.saturnbirmingham.com/ (gemini+http)",
+   "Royal Center → https://www.royalcenter.com.co/ (gemini+http)",
+   "Jack Singer Concert Hall at Werklund Centre → https://werklundcentre.ca/ (gemini+http)",
+   "The Young Gods → https://www.younggods.com/ (wikidata_free)",
+   "MOTIONLESS IN WHITE → https://www.motionlessinwhite.net/ (wikidata_free)",
+   "Tom Morello → https://www.tommorello.com/ (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261220-123308",
   "date": "2026-12-20",
   "started_at": "2026-12-20T12:33:08.352267+00:00",

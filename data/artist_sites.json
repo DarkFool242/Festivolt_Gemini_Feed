@@ -746,7 +746,7 @@
   "name": "Matt Hart",
   "country": "GB",
   "url": null,
-  "asked_at": "2026-12-09T10:17:27.045586+00:00"
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
  },
  {
   "slug": "orange-sector",
@@ -2524,7 +2524,7 @@
   "name": "Donamorte",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-12T22:25:32.856146+00:00"
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
  },
  {
   "slug": "gaznevada",
@@ -2804,21 +2804,21 @@
   "name": "Lust for Youth",
   "country": "Denmark",
   "url": null,
-  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
  },
  {
   "slug": "heimberg",
   "name": "Heimberg",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
  },
  {
   "slug": "brighter-death-now",
   "name": "Brighter Death Now",
   "country": "SE",
   "url": null,
-  "asked_at": "2026-12-13T21:52:57.537391+00:00"
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
  },
  {
   "slug": "pain",
@@ -3281,5 +3281,33 @@
   "country": "GB",
   "url": null,
   "asked_at": "2026-12-20T12:33:08.352267+00:00"
+ },
+ {
+  "slug": "the-young-gods",
+  "name": "The Young Gods",
+  "country": "Switzerland",
+  "url": "https://www.younggods.com/",
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "slug": "motionless-in-white",
+  "name": "MOTIONLESS IN WHITE",
+  "country": "United States",
+  "url": "https://www.motionlessinwhite.net/",
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "slug": "tom-morello",
+  "name": "Tom Morello",
+  "country": "US",
+  "url": "https://www.tommorello.com/",
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+ },
+ {
+  "slug": "tinder-youth",
+  "name": "Tinder Youth",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-21T00:42:42.155211+00:00"
  }
 ]
