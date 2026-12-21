@@ -1,6 +1,115 @@
 {
-  "updated_at": "2026-12-20T10:05:25.929958+00:00",
+  "updated_at": "2026-12-21T11:09:58.913587+00:00",
   "sources": [
+    {
+      "id": "6bfe6b052cc1fda7",
+      "added_at": "2026-12-21T11:09:58.913587+00:00",
+      "source_type": "band",
+      "name": "The Legendary Pink Dots",
+      "genres": [
+        "minimal wave"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "http://legendarypinkdots.org/",
+      "tour_url": "https://legendarypinkdots.org/tour-dates/",
+      "discovered_from": "MusicBrainz (minimal wave)",
+      "notes": "Aktivt band inom minimal wave"
+    },
+    {
+      "id": "0b15c422379527fb",
+      "added_at": "2026-12-21T11:09:58.913587+00:00",
+      "source_type": "band",
+      "name": "Tears for Fears",
+      "genres": [
+        "synthpop"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "http://tearsforfears.com/",
+      "tour_url": "http://tearsforfears.com/#tour",
+      "discovered_from": "MusicBrainz (synthpop)",
+      "notes": "Aktivt band inom synthpop"
+    },
+    {
+      "id": "804d89b4d1dc4c98",
+      "added_at": "2026-12-21T11:09:58.913587+00:00",
+      "source_type": "band",
+      "name": "Kate Bush",
+      "genres": [
+        "synthpop"
+      ],
+      "city": "",
+      "country": "England",
+      "url": "https://www.katebush.com/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (synthpop)",
+      "notes": "Aktivt band inom synthpop"
+    },
+    {
+      "id": "976f534fc958aeac",
+      "added_at": "2026-12-21T11:09:58.913587+00:00",
+      "source_type": "klubb",
+      "name": "Frau Hedis Tanzkaffee",
+      "genres": [
+        "ebm",
+        "elektro",
+        "italo",
+        "post-punk",
+        "wave"
+      ],
+      "city": "Hamburg",
+      "country": "Germany",
+      "url": "https://frauhedi.de/",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.spontis.de",
+      "notes": "Floating venue hosting Modus:Synth and Revolver Club"
+    },
+    {
+      "id": "2ea215a8340050d7",
+      "added_at": "2026-12-21T11:09:58.913587+00:00",
+      "source_type": "band",
+      "name": "Eyeless in Gaza",
+      "genres": [
+        "minimal wave"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "http://www.eyelessingaza.com/",
+      "tour_url": "http://www.anneclarkofficial.com/tourdates.html",
+      "discovered_from": "MusicBrainz (minimal wave)",
+      "notes": "Aktivt band inom minimal wave"
+    },
+    {
+      "id": "4eb4ee909bd88670",
+      "added_at": "2026-12-21T11:09:58.913587+00:00",
+      "source_type": "band",
+      "name": "Björk",
+      "genres": [
+        "synthpop"
+      ],
+      "city": "",
+      "country": "Iceland",
+      "url": "https://bjork.com/",
+      "tour_url": "https://bjorktour.com/photos",
+      "discovered_from": "MusicBrainz (synthpop)",
+      "notes": "Aktivt band inom synthpop"
+    },
+    {
+      "id": "256d80219af99bbd",
+      "added_at": "2026-12-21T11:09:58.913587+00:00",
+      "source_type": "band",
+      "name": "Bill Nelson",
+      "genres": [
+        "synthpop"
+      ],
+      "city": "",
+      "country": "United Kingdom",
+      "url": "http://www.billnelson.com/",
+      "tour_url": null,
+      "discovered_from": "MusicBrainz (synthpop)",
+      "notes": "Aktivt band inom synthpop"
+    },
     {
       "id": "476a1da99f92305a",
       "added_at": "2026-12-19T13:18:23.283567+00:00",
