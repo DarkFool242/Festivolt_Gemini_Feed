@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:48:30.649271+00:00",
+  "updated_at": "2026-12-22T01:46:32.208691+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -17,116 +17,6 @@
       "country": "Germany",
       "official_url": "https://oevb-arena.de/",
       "ticket_url": null
-    },
-    {
-      "id": "5407a8faa9eabd86",
-      "added_at": "2026-12-21T11:12:53.310947+00:00",
-      "date": "2026-12-21",
-      "end_date": null,
-      "name": "JUL CLUB 2026",
-      "event_type": "klubb",
-      "genres": [
-        "goth",
-        "minimal wave"
-      ],
-      "venue": "Dunckerclub",
-      "address": "Dunckerclub, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-21-jul-club-2026/",
-      "ticket_url": null
-    },
-    {
-      "id": "95431dee920b125a",
-      "added_at": "2026-12-20T01:13:37.031153+00:00",
-      "date": "2026-12-21",
-      "end_date": null,
-      "name": "Plattenbau (DE/UK/US/DK)",
-      "event_type": "spelning",
-      "genres": [
-        "post-punk",
-        "synth"
-      ],
-      "venue": "Live-Club",
-      "address": "Obere Sandstraße 7, 96049 Bamberg",
-      "city": "Bamberg",
-      "country": "Germany",
-      "official_url": "https://schwarzes-muenchen.de/events/details/2154-plattenbau-deukusdk",
-      "ticket_url": null
-    },
-    {
-      "id": "5255956528448002",
-      "added_at": "2026-12-21T11:12:53.310947+00:00",
-      "date": "2026-12-21",
-      "end_date": null,
-      "name": "The Dark Mønday",
-      "event_type": "klubb",
-      "genres": [
-        "dark wave",
-        "ebm",
-        "goth",
-        "industrial"
-      ],
-      "venue": "Dunckerclub",
-      "address": "Dunckerclub, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/the-dark-monday-duncker/",
-      "ticket_url": null
-    },
-    {
-      "id": "02a32fc1028a206b",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-21",
-      "end_date": null,
-      "name": "Go West",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Cadogan Hall",
-      "address": "5 Sloane Terrace, London, UK",
-      "city": "London",
-      "country": "UK",
-      "official_url": "http://www.gowest.org.uk",
-      "ticket_url": "https://www.ticketmaster.co.uk/go-west-london-21-12-2026/event/1F0064A88C861FF7"
-    },
-    {
-      "id": "365bc716bd3e1855",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-21",
-      "end_date": null,
-      "name": "Lindsey Stirling - The Snow Waltz Tour",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Tucson Arena",
-      "address": "260 South Church Street, Tucson, USA",
-      "city": "Tucson",
-      "country": "USA",
-      "official_url": "http://www.lindseystirling.com/",
-      "ticket_url": "https://www.ticketmaster.com/lindsey-stirling-the-snow-waltz-tour-tucson-arizona-12-21-2026/event/19006514F084AAEB"
-    },
-    {
-      "id": "52d1b0f2cf911c78",
-      "added_at": "2026-12-13T22:47:37.626931+00:00",
-      "date": "2026-12-21",
-      "end_date": null,
-      "name": "Thievery Corporation",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "9:30 CLUB",
-      "address": "815 V Street N.W., Washington, USA",
-      "city": "Washington",
-      "country": "USA",
-      "official_url": "http://thieverycorporation.com/",
-      "ticket_url": "https://www.ticketmaster.com/thievery-corporation-washington-district-of-columbia-12-21-2026/event/15006578AB344999"
     },
     {
       "id": "ddafd488d8666b81",
@@ -717,8 +607,8 @@
         "ebm",
         "goth"
       ],
-      "venue": "Matrix Bochum",
-      "address": "Matrix Bochum, Bochum, Germany",
+      "venue": "Matrix",
+      "address": "Müser-Turm, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/dark-sunday-der-sunday-club-2026-12-27",
@@ -1828,8 +1718,8 @@
         "gothic",
         "industrial"
       ],
-      "venue": "Matrix Bochum",
-      "address": "Matrix Bochum, Bochum, Germany",
+      "venue": "Matrix",
+      "address": "Müser-Turm, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2027-01-09",
@@ -2447,6 +2337,28 @@
       "country": "Poland",
       "official_url": "https://allevents.in/warsaw/vampiriada-mystic-carnival/200031203225815",
       "ticket_url": null
+    },
+    {
+      "id": "19896ccd5897801d",
+      "added_at": "2026-12-22T01:46:32.208691+00:00",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Winterwaves 2027",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "ebm",
+        "electronic",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Musikens Hus",
+      "address": "Carlandersplatsen 4, Göteborg, Sweden",
+      "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "https://www.musikenshus.se/winterwaves-2027/",
+      "ticket_url": "https://secure.tickster.com/sv/k564vhrw69zawxu/products"
     },
     {
       "id": "b8b40549ba1be7d7",
@@ -3773,7 +3685,7 @@
       "address": "VooDoo Club, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
+      "official_url": "https://allevents.in/warsaw/its-ok-to-be-goth-vol-32-voodoo-club-djs-fallka-nowotny/200031079494738",
       "ticket_url": null
     },
     {
@@ -4127,8 +4039,8 @@
         "spoken word",
         "synthpop"
       ],
-      "venue": "Lichtburg Essen",
-      "address": "Lichtburg Essen, Essen, Germany",
+      "venue": "Lichtburg",
+      "address": "Lichtburg, Essen, Germany",
       "city": "Essen",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/anne-clark-und-band-edge-of-silence-tour-2027-2027-01-25",
@@ -20136,6 +20048,7 @@
         "darkwave",
         "minimal wave",
         "post-punk",
+        "synth",
         "synthpop"
       ],
       "venue": "Klub MECHanik",
@@ -20250,6 +20163,23 @@
       "country": "USA",
       "official_url": "http://www.julien-k.com/",
       "ticket_url": "https://www.ticketweb.com/event/julien-k-priest-aeternum-whisky-a-go-go-tickets/15056893"
+    },
+    {
+      "id": "63ec93f42dfd6e98",
+      "added_at": "2026-12-22T01:46:32.208691+00:00",
+      "date": "2027-04-15",
+      "end_date": "2027-04-17",
+      "name": "Priest, Julien-K, Aeternum, Oblivion Inc.",
+      "event_type": "spelning",
+      "genres": [
+        "industrial"
+      ],
+      "venue": "Whisky A Go Go",
+      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "http://www.julien-k.com/",
+      "ticket_url": "https://www.ticketweb.com/event/julien-k-priest-aeternum-oblivion-whisky-a-go-go-tickets/15056893"
     },
     {
       "id": "4cc1b5923d66fafe",
@@ -21640,6 +21570,24 @@
       "ticket_url": "https://www.ticketmaster.ie/gilla-band-galway-24-04-2027/event/18006570C6A44D78"
     },
     {
+      "id": "a9bd34216ea91a75",
+      "added_at": "2026-12-22T01:46:32.208691+00:00",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "David J w/ special guest Dusty Gannon (Vision Video/The Agonal Gasps)",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Moroccan Lounge",
+      "address": "901 E 1st Street, Los Angeles, USA",
+      "city": "Los Angeles",
+      "country": "USA",
+      "official_url": "http://www.davidjonline.com/",
+      "ticket_url": "https://www.ticketmaster.com/david-j-w-special-guest-dusty-los-angeles-california-04-24-2027/event/0900658EA1376CB8"
+    },
+    {
       "id": "3e6f13f4349c08bf",
       "added_at": "2026-12-17T01:46:25.214920+00:00",
       "date": "2027-04-24",
@@ -22232,7 +22180,7 @@
         "metal"
       ],
       "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, NJ 07054",
+      "address": "199 Smith Rd, Parsippany, USA",
       "city": "Parsippany",
       "country": "USA",
       "official_url": "https://darkforcefest.com/",
@@ -26969,6 +26917,7 @@
         "ebm",
         "goth",
         "industrial",
+        "post-punk",
         "punk",
         "synth",
         "synthpop"
@@ -28140,9 +28089,9 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, Manchester, UK",
+      "address": "Manchester Academy, Oxford Road, Manchester, UK",
       "city": "Manchester",
-      "country": "United Kingdom",
+      "country": "UK",
       "official_url": "https://infestuk.com/",
       "ticket_url": "http://infestuk.com/tickets"
     },
