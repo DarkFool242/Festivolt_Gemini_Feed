@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:46:32.208691+00:00",
+  "updated_at": "2026-12-22T03:24:18.214974+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -471,6 +471,25 @@
       "ticket_url": null
     },
     {
+      "id": "795bb877a1b0fe0e",
+      "added_at": "2026-12-22T03:24:18.214974+00:00",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "SHE PAST AWAY",
+      "event_type": "spelning",
+      "genres": [
+        "dark wave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Berlin Venue",
+      "address": "Berlin Venue, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-26-she-past-away/",
+      "ticket_url": null
+    },
+    {
       "id": "b710a7af23f292a1",
       "added_at": "2026-12-21T01:24:39.788850+00:00",
       "date": "2026-12-26",
@@ -607,8 +626,8 @@
         "ebm",
         "goth"
       ],
-      "venue": "Matrix",
-      "address": "Müser-Turm, Bochum, Germany",
+      "venue": "Matrix Bochum",
+      "address": "Matrix Bochum, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/dark-sunday-der-sunday-club-2026-12-27",
@@ -1718,8 +1737,8 @@
         "gothic",
         "industrial"
       ],
-      "venue": "Matrix",
-      "address": "Müser-Turm, Bochum, Germany",
+      "venue": "Matrix Bochum",
+      "address": "Matrix Bochum, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2027-01-09",
@@ -3081,6 +3100,24 @@
       "ticket_url": "https://www.ticketweb.com/event/the-calling-the-romance-roy-whisky-a-go-go-tickets/14436134"
     },
     {
+      "id": "5d339e7306d6fd37",
+      "added_at": "2026-12-22T03:24:18.214974+00:00",
+      "date": "2027-01-21",
+      "end_date": null,
+      "name": "The Chainsmokers",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Echostage",
+      "address": "2135 Queens Chapel Road NE, Washington, USA",
+      "city": "Washington",
+      "country": "USA",
+      "official_url": "http://www.thechainsmokers.com/",
+      "ticket_url": "https://www.ticketmaster.com/the-chainsmokers-washington-district-of-columbia-01-21-2027/event/15006594C2F76AA3"
+    },
+    {
       "id": "6779f3f16efa019e",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-21",
@@ -3649,7 +3686,7 @@
       "address": "VooDoo Club, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
+      "official_url": "https://allevents.in/warsaw/its-ok-to-be-goth-vol-32-voodoo-club-djs-fallka-nowotny/200031079494738",
       "ticket_url": null
     },
     {
@@ -4039,8 +4076,8 @@
         "spoken word",
         "synthpop"
       ],
-      "venue": "Lichtburg",
-      "address": "Lichtburg, Essen, Germany",
+      "venue": "Lichtburg Essen",
+      "address": "Lichtburg Essen, Essen, Germany",
       "city": "Essen",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/anne-clark-und-band-edge-of-silence-tour-2027-2027-01-25",
@@ -21516,6 +21553,24 @@
       "ticket_url": "https://inextremo-tickets.de/produkt/in-extremo-duesseldorf-2027/"
     },
     {
+      "id": "be8de32ac7649b6e",
+      "added_at": "2026-12-22T03:24:18.214974+00:00",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "Ministry at Columbiahalle, Berlin",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Columbiahalle",
+      "address": "Columbiahalle, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://musicbrainz.org/event/d4fd15c8-74c4-4e3a-bf67-d7406ed11ab0",
+      "ticket_url": null
+    },
+    {
       "id": "04898e15666782a8",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-24",
@@ -22148,6 +22203,27 @@
       "ticket_url": "https://www.ticketmaster.co.uk/suicide-silence-manchester-30-04-2027/event/3E00655BE5B881BD"
     },
     {
+      "id": "537499fb2a127fb5",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest",
+      "event_type": "festival",
+      "genres": [
+        "dark alternative",
+        "darkwave",
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd, Parsippany, NJ, US",
+      "city": "Parsippany",
+      "country": "US",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
+    },
+    {
       "id": "05b30869486526b3",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-04-30",
@@ -22164,27 +22240,6 @@
       "country": "USA",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-silver-spring-maryland-04-30-2027/event/1500657BE9C2C49E"
-    },
-    {
-      "id": "537499fb2a127fb5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-30",
-      "end_date": "2027-05-02",
-      "name": "Dark Force Fest",
-      "event_type": "festival",
-      "genres": [
-        "dark alternative",
-        "darkwave",
-        "goth",
-        "industrial",
-        "metal"
-      ],
-      "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, USA",
-      "city": "Parsippany",
-      "country": "USA",
-      "official_url": "https://darkforcefest.com/",
-      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
     },
     {
       "id": "79e862c8af1fa89b",
@@ -28089,7 +28144,7 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "Manchester Academy, Oxford Road, Manchester, UK",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
