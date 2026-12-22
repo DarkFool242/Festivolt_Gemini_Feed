@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:11:44.368168+00:00",
+  "updated_at": "2026-12-22T14:53:58.266836+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -162,6 +162,23 @@
       "ticket_url": "https://www.etix.com/ticket/p/30846528/lindsey-stirling-the-snow-waltz-tour-lubbock-the-buddy-holly-hall-helen-devitt-jones-theater"
     },
     {
+      "id": "0e0b55b1e5403d99",
+      "added_at": "2026-12-22T14:53:58.266836+00:00",
+      "date": "2026-12-23",
+      "end_date": null,
+      "name": "Goth Night hosted by Gotica Nouveau",
+      "event_type": "klubb",
+      "genres": [
+        "goth"
+      ],
+      "venue": "Vultures",
+      "address": "Vultures, Colorado Springs, United States",
+      "city": "Colorado Springs",
+      "country": "United States",
+      "official_url": "https://loveofgothic.com/events/goth-night-hosted-by-gotica-nouveau/",
+      "ticket_url": null
+    },
+    {
       "id": "7837610a566458f2",
       "added_at": "2026-12-18T13:47:41.973410+00:00",
       "date": "2026-12-24",
@@ -197,7 +214,7 @@
         "synth"
       ],
       "venue": "Darkflower",
-      "address": "Hainstraße 12, Leipzig, Germany",
+      "address": "Second Floor, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://darkflower.de/",
@@ -233,13 +250,14 @@
       "genres": [
         "ebm",
         "goth",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "Stadthalle Chemnitz",
       "address": "Stadthalle Chemnitz, Chemnitz, Germany",
       "city": "Chemnitz",
       "country": "Germany",
-      "official_url": "https://www.festivalhopper.de",
+      "official_url": "https://www.festivalhopper.de/",
       "ticket_url": null
     },
     {
@@ -310,8 +328,8 @@
         "new-wave",
         "post-punk"
       ],
-      "venue": "Bocciofila Vanchiglietta Rami Secchi",
-      "address": "Bocciofila Vanchiglietta Rami Secchi, Torino, Italy",
+      "venue": "Bocciofila Vanchiglietta",
+      "address": "Bocciofila Vanchiglietta, Torino, Italy",
       "city": "Torino",
       "country": "Italy",
       "official_url": "https://nocturna.events/event/87930205-879f-48b9-acce-94faf4dc4659",
@@ -498,15 +516,20 @@
       "event_type": "klubb",
       "genres": [
         "cold wave",
+        "coldwave",
         "dark 80s",
         "dark wave",
+        "darkwave",
+        "goth",
         "goth rock",
         "post punk",
+        "post-punk",
         "shoegaze",
+        "synth",
         "synth wave"
       ],
       "venue": "Darkflower",
-      "address": "Hainstraße 12, Leipzig, Germany",
+      "address": "Second Floor, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://darkflower.de/",
@@ -627,7 +650,7 @@
         "goth"
       ],
       "venue": "Matrix",
-      "address": "Müser-Turm, Bochum, Germany",
+      "address": "Matrix, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/dark-sunday-der-sunday-club-2026-12-27",
@@ -706,6 +729,23 @@
       "ticket_url": null
     },
     {
+      "id": "97fd0a4a54ff3c97",
+      "added_at": "2026-12-22T14:53:58.266836+00:00",
+      "date": "2026-12-27",
+      "end_date": null,
+      "name": "PHILLIP BOA AND THE VOODOOCLUB",
+      "event_type": "spelning",
+      "genres": [
+        "alternative"
+      ],
+      "venue": "Moritzbastei",
+      "address": "Veranstaltungstonne, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.moritzbastei.de/",
+      "ticket_url": "https://www.tixforgigs.com/de-de/Event/77041"
+    },
+    {
       "id": "f2c182051a7b19a9",
       "added_at": "2026-12-15T16:07:12.164528+00:00",
       "date": "2026-12-27",
@@ -740,6 +780,23 @@
       "country": "USA",
       "official_url": "https://billygibbons.com/",
       "ticket_url": "https://www.ticketmaster.com/the-jungle-show-w-gibbons-vaughan-austin-texas-12-27-2026/event/3A00654C1BEC89FF"
+    },
+    {
+      "id": "3d92232f2c0cdec2",
+      "added_at": "2026-12-22T14:53:58.266836+00:00",
+      "date": "2026-12-28",
+      "end_date": null,
+      "name": "PHILLIP BOA AND THE VOODOOCLUB",
+      "event_type": "spelning",
+      "genres": [
+        "alternative"
+      ],
+      "venue": "Moritzbastei",
+      "address": "Veranstaltungstonne, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.moritzbastei.de/",
+      "ticket_url": "https://www.tixforgigs.com/de-de/Event/77043"
     },
     {
       "id": "7842919bddba7cc2",
@@ -885,6 +942,23 @@
       "city": "Winter Park",
       "country": "United States",
       "official_url": "https://www.conduitfl.com/",
+      "ticket_url": null
+    },
+    {
+      "id": "fcc076d2a4f9b96e",
+      "added_at": "2026-12-22T14:53:58.266836+00:00",
+      "date": "2026-12-30",
+      "end_date": null,
+      "name": "Party Take Me Out – Pre-Silvester",
+      "event_type": "klubb",
+      "genres": [
+        "indie"
+      ],
+      "venue": "Werk 2",
+      "address": "Kochstr. 132, 04277 Leipzig",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.spontis.de/veranstaltungen/dunkeltanz/",
       "ticket_url": null
     },
     {
@@ -1738,7 +1812,7 @@
         "industrial"
       ],
       "venue": "Matrix",
-      "address": "Müser-Turm, Bochum, Germany",
+      "address": "Matrix, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2027-01-09",
@@ -2284,7 +2358,7 @@
       "added_at": "2026-12-20T01:13:37.031153+00:00",
       "date": "2027-01-16",
       "end_date": null,
-      "name": "Sabato 16 gennaio: David Bowie Celebration Night - Tuxedo Darkwave fest",
+      "name": "Sabato 16 gennaio: David Bowie Celebration Night",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -2341,7 +2415,7 @@
       "date": "2027-01-16",
       "end_date": null,
       "name": "VAMPIRIADA: MYSTIC CARNIVAL",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "darkwave",
         "ebm",
@@ -3204,13 +3278,14 @@
         "blackwave",
         "coldwave",
         "darkwave",
+        "goth",
         "industrial",
         "post-punk",
         "synth",
         "synthpop"
       ],
       "venue": "Spillestedet Stengade",
-      "address": "Stengade 18, København, Denmark",
+      "address": "18 Stengade, København, 2200, Denmark",
       "city": "København",
       "country": "Denmark",
       "official_url": "https://stengade.dk/show/2027/1/22/kryer-st-digue",
@@ -3323,6 +3398,25 @@
       "country": "Spain",
       "official_url": "https://www.fangoriaoficial.com/",
       "ticket_url": "https://www.ticketmaster.com.mx/event/140064F0D4F2DC05"
+    },
+    {
+      "id": "ed53b19a1062adf8",
+      "added_at": "2026-12-22T14:53:58.266836+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Cat Rapes Dog",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electropunk",
+        "industrial"
+      ],
+      "venue": "Kollektivet Livet",
+      "address": "Kollektivet Livet, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://kollektivetlivet.se/event/cat-rapes-dog-alvar/",
+      "ticket_url": "https://www.tickster.com/se/en/events/en7wrp8zpnnd6ch/2027-01-22/cat-rapes-dog-ekobrottsmyndigheten"
     },
     {
       "id": "d7180b6bc8497a54",
@@ -3751,7 +3845,7 @@
       "date": "2027-01-23",
       "end_date": null,
       "name": "KATARSIS",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "goth",
         "post-punk"
@@ -4096,8 +4190,8 @@
         "spoken word",
         "synthpop"
       ],
-      "venue": "Lichtburg Essen",
-      "address": "Lichtburg Essen, Essen, Germany",
+      "venue": "Lichtburg",
+      "address": "Lichtburg, Essen, Germany",
       "city": "Essen",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/anne-clark-und-band-edge-of-silence-tour-2027-2027-01-25",
@@ -6410,7 +6504,7 @@
         "post-punk"
       ],
       "venue": "Magasin 4",
-      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, 1020 Brussels, Belgium",
       "city": "Brussels",
       "country": "Belgium",
       "official_url": "https://www.magasin4.be/concerts/54087/2027-02-06/",
@@ -7643,7 +7737,7 @@
         "post-punk"
       ],
       "venue": "Magasin 4",
-      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, 1020 Brussels, Belgium",
       "city": "Brussels",
       "country": "Belgium",
       "official_url": "https://www.magasin4.be/concerts/53811/2027-02-12/",
@@ -9226,6 +9320,7 @@
       "genres": [
         "coldwave",
         "darkwave",
+        "synth",
         "synthpop"
       ],
       "venue": "Musik Loppen",
@@ -9233,7 +9328,7 @@
       "city": "København",
       "country": "Denmark",
       "official_url": "https://loppen.dk/",
-      "ticket_url": "https://www.eventim-light.com/dk/a/62a9b86d97f9043b34af80a7/e/6a86f05e3985f75f20d7545b"
+      "ticket_url": "https://www.eventim-light.com/dk/a/62a9b86d97f9043b34af80a7/e/6a3d263857d07c7f74661650"
     },
     {
       "id": "71a4d988968d53f5",
@@ -9415,6 +9510,23 @@
       "country": "Canada",
       "official_url": "http://www.thisisvalley.com/",
       "ticket_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAvzfw"
+    },
+    {
+      "id": "a2b1b0b888e78525",
+      "added_at": "2026-12-22T14:53:58.266836+00:00",
+      "date": "2027-02-18",
+      "end_date": null,
+      "name": "MOTHERMARY (USA) /live",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave"
+      ],
+      "venue": "Bike_Jesus",
+      "address": "Bike_Jesus, Prague, Czech Republic",
+      "city": "Prague",
+      "country": "Czech Republic",
+      "official_url": "https://allevents.in/prague/mothermary-usa-live/200031340113740",
+      "ticket_url": null
     },
     {
       "id": "62d88b97f5e44c99",
@@ -10194,17 +10306,17 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-20",
       "end_date": null,
-      "name": "International EBM Day 2027",
+      "name": "International EBM day 2027",
       "event_type": "festival",
       "genres": [
         "ebm",
         "industrial"
       ],
-      "venue": "BodyBeats venue",
-      "address": "Zwijndrecht, Belgium",
+      "venue": "BodyBeats",
+      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/",
+      "official_url": "http://www.bodybeats.be/en/calendar/#event500",
       "ticket_url": "http://www.bodybeats.be/en/tickets/"
     },
     {
@@ -16360,7 +16472,7 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
-      "ticket_url": "https://secure.tickster.com/sv/jbp2b1u40f6t2rc/products"
+      "ticket_url": "https://secure.tickster.com/w7brwze3bjrc9ca"
     },
     {
       "id": "480de5857df3645d",
@@ -16491,6 +16603,25 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7qp8U"
+    },
+    {
+      "id": "31731893ddfa6a67",
+      "added_at": "2026-12-22T14:53:58.266836+00:00",
+      "date": "2027-03-19",
+      "end_date": null,
+      "name": "Solitary Experiments",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "electro",
+        "synthpop"
+      ],
+      "venue": "Alte Fleischerei",
+      "address": "Alte Fleischerei, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.side-line.com/solitary-experiments-farewell-2027/",
+      "ticket_url": "https://www.alte-fleischerei.com/events/solitary-experiments-fulltime-clubshow-special-guest-imitation-of-life-19-03-2027"
     },
     {
       "id": "c1e3b3b16dfbabd6",
@@ -16777,7 +16908,7 @@
         "ebm"
       ],
       "venue": "Magasin 4",
-      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, 1020 Brussels, Belgium",
       "city": "Brussels",
       "country": "Belgium",
       "official_url": "https://www.magasin4.be/concerts/54039/2027-03-20/",
@@ -22255,7 +22386,7 @@
         "metal"
       ],
       "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, US",
+      "address": "199 Smith Rd, Parsippany, NJ 07054",
       "city": "Parsippany",
       "country": "USA",
       "official_url": "https://darkforcefest.com/",
@@ -27896,6 +28027,7 @@
       "name": "M'era Luna Festival 2027",
       "event_type": "festival",
       "genres": [
+        "aggrotech",
         "darkwave",
         "ebm",
         "goth",
@@ -27995,7 +28127,7 @@
       "address": "Fredriksskans Arena, Kalmar, Sweden",
       "city": "Kalmar",
       "country": "Sweden",
-      "official_url": "https://synth.nu/nyhet/pet-shop-boys-klara-for-kalmar-sommaren-2027",
+      "official_url": "https://synth.nu/",
       "ticket_url": null
     },
     {
@@ -28164,9 +28296,9 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "Oxford Road, Manchester, UK",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, Manchester, UK",
       "city": "Manchester",
-      "country": "UK",
+      "country": "United Kingdom",
       "official_url": "https://infestuk.com/",
       "ticket_url": "http://infestuk.com/tickets"
     },
