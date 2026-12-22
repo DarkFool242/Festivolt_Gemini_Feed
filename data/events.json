@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:24:18.214974+00:00",
+  "updated_at": "2026-12-22T11:11:44.368168+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -626,8 +626,8 @@
         "ebm",
         "goth"
       ],
-      "venue": "Matrix Bochum",
-      "address": "Matrix Bochum, Bochum, Germany",
+      "venue": "Matrix",
+      "address": "Müser-Turm, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/dark-sunday-der-sunday-club-2026-12-27",
@@ -1737,8 +1737,8 @@
         "gothic",
         "industrial"
       ],
-      "venue": "Matrix Bochum",
-      "address": "Matrix Bochum, Bochum, Germany",
+      "venue": "Matrix",
+      "address": "Müser-Turm, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2027-01-09",
@@ -2375,6 +2375,26 @@
       "venue": "Musikens Hus",
       "address": "Carlandersplatsen 4, Göteborg, Sweden",
       "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "https://www.musikenshus.se/winterwaves-2027/",
+      "ticket_url": "https://secure.tickster.com/sv/k564vhrw69zawxu/products"
+    },
+    {
+      "id": "7de5863261ee1e32",
+      "added_at": "2026-12-22T11:11:44.368168+00:00",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Winterwaves 2027",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "electronic",
+        "synth"
+      ],
+      "venue": "Musikens Hus",
+      "address": "Karl Johansgatan 14A, Gothenburg, Sweden",
+      "city": "Gothenburg",
       "country": "Sweden",
       "official_url": "https://www.musikenshus.se/winterwaves-2027/",
       "ticket_url": "https://secure.tickster.com/sv/k564vhrw69zawxu/products"
@@ -22203,27 +22223,6 @@
       "ticket_url": "https://www.ticketmaster.co.uk/suicide-silence-manchester-30-04-2027/event/3E00655BE5B881BD"
     },
     {
-      "id": "537499fb2a127fb5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-30",
-      "end_date": "2027-05-02",
-      "name": "Dark Force Fest",
-      "event_type": "festival",
-      "genres": [
-        "dark alternative",
-        "darkwave",
-        "goth",
-        "industrial",
-        "metal"
-      ],
-      "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, NJ, US",
-      "city": "Parsippany",
-      "country": "US",
-      "official_url": "https://darkforcefest.com/",
-      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
-    },
-    {
       "id": "05b30869486526b3",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-04-30",
@@ -22240,6 +22239,27 @@
       "country": "USA",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-silver-spring-maryland-04-30-2027/event/1500657BE9C2C49E"
+    },
+    {
+      "id": "537499fb2a127fb5",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest",
+      "event_type": "festival",
+      "genres": [
+        "dark alternative",
+        "darkwave",
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd, Parsippany, US",
+      "city": "Parsippany",
+      "country": "USA",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
     },
     {
       "id": "79e862c8af1fa89b",
@@ -26981,7 +27001,7 @@
       "address": "Folkets Park, Trollhättan, Sweden",
       "city": "Trollhättan",
       "country": "Sweden",
-      "official_url": "https://subkultfestivalen.se",
+      "official_url": "https://subkultfestivalen.se/",
       "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
@@ -28144,7 +28164,7 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, Manchester, UK",
+      "address": "Oxford Road, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
