@@ -1,5 +1,47 @@
 [
  {
+  "run_id": "gh-20261222-141736",
+  "date": "2026-12-22",
+  "started_at": "2026-12-22T14:17:36.170530+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 36.9,
+  "checked_count": 9,
+  "verified_count": 2,
+  "resolved_free": 1,
+  "resolved_gemini": 1,
+  "still_null": 7,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 3,
+    "verified": 2,
+    "free": 1,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 6,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Basement → https://basementny.net/ (musicbrainz_free)",
+   "Brick and Mortar Music Hall → https://www.brickandmortarmusic.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261222-025130",
   "date": "2026-12-22",
   "started_at": "2026-12-22T02:51:30.217860+00:00",
