@@ -464,5 +464,25 @@
   "url": "https://www.darkdimensions.de",
   "asked_at": "2026-12-19T23:59:25.105938+00:00",
   "_asked_for": "org::Switzerland"
+ },
+ {
+  "_asked_for": "org::United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+ },
+ {
+  "_asked_for": "org::Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+ },
+ {
+  "name": "Black Harbour Entertainment",
+  "city": "Hamburg",
+  "country": "Germany",
+  "url": "https://black-harbour.com",
+  "asked_at": "2026-12-23T01:43:32.708263+00:00",
+  "_asked_for": "org::Germany"
  }
 ]

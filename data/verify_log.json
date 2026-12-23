@@ -1,5 +1,52 @@
 [
  {
+  "run_id": "gh-20261223-014332",
+  "date": "2026-12-23",
+  "started_at": "2026-12-23T01:43:32.708263+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 218.3,
+  "checked_count": 93,
+  "verified_count": 11,
+  "resolved_free": 5,
+  "resolved_gemini": 2,
+  "still_null": 53,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 11,
+    "verified": 2,
+    "free": 1,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 18,
+    "verified": 4,
+    "free": 3,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 31,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "VEGA - Musikkens Hus, Ideal Bar → https://vega.dk/ (musicbrainz_free)",
+   "Backstage Halle → https://www.backstage.eu/ (gemini+http)",
+   "After Dark → https://www.afterdark.se/ (musicbrainz_free)",
+   "Demented Are Go → http://www.dementedarego.de/ (wikidata_free)",
+   "Model/Actriz → https://modelactriz.com/ (musicbrainz_free)",
+   "Propaganda → https://www.propagandamusic.com/ (gemini+http)",
+   "AMP Industrial Festival → https://www.industrialart.eu/en/fest/wif/15-wif/ (musicbrainz_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261222-141736",
   "date": "2026-12-22",
   "started_at": "2026-12-22T14:17:36.170530+00:00",

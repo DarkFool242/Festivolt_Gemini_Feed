@@ -1070,5 +1070,65 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-22T02:47:30.370218+00:00"
+ },
+ {
+  "_asked_for": "club:London:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+ },
+ {
+  "_asked_for": "club:Berlin:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+ },
+ {
+  "name": "Staub",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://www.tresorberlin.com",
+  "asked_at": "2026-12-23T01:43:32.708263+00:00",
+  "_asked_for": "club:Berlin:Germany"
+ },
+ {
+  "name": "Gegen",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://gegenberlin.com",
+  "asked_at": "2026-12-23T01:43:32.708263+00:00",
+  "_asked_for": "club:Berlin:Germany"
+ },
+ {
+  "name": "Subway",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": "https://www.subway-berlin.de",
+  "asked_at": "2026-12-23T01:43:32.708263+00:00",
+  "_asked_for": "club:Berlin:Germany"
+ },
+ {
+  "_asked_for": "club:Manchester:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+ },
+ {
+  "_asked_for": "club:Glasgow:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+ },
+ {
+  "_asked_for": "club:Paris:France",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+ },
+ {
+  "_asked_for": "club:Hamburg:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-23T01:43:32.708263+00:00"
  }
 ]
