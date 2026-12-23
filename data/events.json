@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:53:58.266836+00:00",
+  "updated_at": "2026-12-23T01:47:29.458901+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -17,94 +17,6 @@
       "country": "Germany",
       "official_url": "https://oevb-arena.de/",
       "ticket_url": null
-    },
-    {
-      "id": "ddafd488d8666b81",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-22",
-      "end_date": null,
-      "name": "Echo & the Bunnymen",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Barrowland Ballroom",
-      "address": "242 the Gallowgate, Glasgow, UK",
-      "city": "Glasgow",
-      "country": "UK",
-      "official_url": "https://www.bunnymen.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/echo-the-bunnymen-glasgow-22-12-2026/event/3600649E99EB22A5"
-    },
-    {
-      "id": "b12928361a0ea408",
-      "added_at": "2026-12-09T09:14:47.205129+00:00",
-      "date": "2026-12-22",
-      "end_date": null,
-      "name": "Echo and the Bunnymen",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Barrowland Ballroom",
-      "address": "242 the Gallowgate, Glasgow, UK",
-      "city": "Glasgow",
-      "country": "UK",
-      "official_url": "https://www.bunnymen.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/echo-and-the-bunnymen-glasgow-22-12-2026/event/3600649E99EB22A5"
-    },
-    {
-      "id": "c1041a8cbe6643a0",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-22",
-      "end_date": null,
-      "name": "Lindsey Stirling - The Snow Waltz Tour",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Abraham Chavez Theatre",
-      "address": "1 Civic Center Plaza, El Paso, USA",
-      "city": "El Paso",
-      "country": "USA",
-      "official_url": "http://www.lindseystirling.com/",
-      "ticket_url": "https://www.ticketmaster.com/lindsey-stirling-the-snow-waltz-tour-el-paso-texas-12-22-2026/event/0C00650EBAF7CD08"
-    },
-    {
-      "id": "9ef5f5445c24d52b",
-      "added_at": "2026-12-17T14:16:00.479411+00:00",
-      "date": "2026-12-22",
-      "end_date": null,
-      "name": "1% Productions Presents: Dark Holiday with Absence + Alchemy, Moon Pigeons, Dead Poets, Aaron Gum's Synthmas Classics",
-      "event_type": "spelning",
-      "genres": [
-        "synth"
-      ],
-      "venue": "The Waiting Room",
-      "address": "The Waiting Room, Omaha, United States",
-      "city": "Omaha",
-      "country": "United States",
-      "official_url": "https://waitingroomlounge.com/",
-      "ticket_url": null
-    },
-    {
-      "id": "df144c6f3df8b9cb",
-      "added_at": "2026-12-20T13:13:29.071998+00:00",
-      "date": "2026-12-22",
-      "end_date": null,
-      "name": "Dark Holiday with Absence + Alchemy, Moon Pigeons, Dead Poets, Aaron Gum's Synthmas Classics",
-      "event_type": "spelning",
-      "genres": [
-        "synth"
-      ],
-      "venue": "The Waiting Room",
-      "address": "The Waiting Room, Omaha, United States",
-      "city": "Omaha",
-      "country": "United States",
-      "official_url": "https://waitingroomlounge.com/",
-      "ticket_url": "https://www.etix.com"
     },
     {
       "id": "398ccd63f5a6c792",
@@ -328,8 +240,8 @@
         "new-wave",
         "post-punk"
       ],
-      "venue": "Bocciofila Vanchiglietta",
-      "address": "Bocciofila Vanchiglietta, Torino, Italy",
+      "venue": "Bocciofila Vanchiglietta Rami Secchi",
+      "address": "Bocciofila Vanchiglietta Rami Secchi, Torino, Italy",
       "city": "Torino",
       "country": "Italy",
       "official_url": "https://nocturna.events/event/87930205-879f-48b9-acce-94faf4dc4659",
@@ -2150,6 +2062,25 @@
       "ticket_url": "https://www.ticketmaster.ca/stella-lefty-long-way-home-tour-montreal-quebec-01-15-2027/event/310065139B293F7D"
     },
     {
+      "id": "c42abd63a9a6658a",
+      "added_at": "2026-12-23T01:47:29.458901+00:00",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "Dance Dance Revolution vs. Flowers of Romance: Januar 2027",
+      "event_type": "klubb",
+      "genres": [
+        "coldwave",
+        "ebm",
+        "new-wave"
+      ],
+      "venue": "Privatclub",
+      "address": "Privatclub, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://nocturna.events/event/2670ee63-338f-43ff-9b21-d6c49716e142",
+      "ticket_url": null
+    },
+    {
       "id": "84c493e83904d723",
       "added_at": "2026-12-17T01:46:25.214920+00:00",
       "date": "2027-01-15",
@@ -2358,7 +2289,7 @@
       "added_at": "2026-12-20T01:13:37.031153+00:00",
       "date": "2027-01-16",
       "end_date": null,
-      "name": "Sabato 16 gennaio: David Bowie Celebration Night",
+      "name": "Sabato 16 gennaio: David Bowie Celebration Night - Tuxedo Darkwave fest",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -9977,6 +9908,23 @@
       "ticket_url": null
     },
     {
+      "id": "d4c167c683f53e78",
+      "added_at": "2026-12-23T01:47:29.458901+00:00",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Equatronic",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Garage",
+      "address": "Garage, Saarbrücken, Germany",
+      "city": "Saarbrücken",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
       "id": "6d5985e9bfb7a92f",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-02-19",
@@ -13548,6 +13496,7 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "ebm",
         "goth",
         "industrial",
         "synth",
@@ -16605,25 +16554,6 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7qp8U"
     },
     {
-      "id": "31731893ddfa6a67",
-      "added_at": "2026-12-22T14:53:58.266836+00:00",
-      "date": "2027-03-19",
-      "end_date": null,
-      "name": "Solitary Experiments",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "electro",
-        "synthpop"
-      ],
-      "venue": "Alte Fleischerei",
-      "address": "Alte Fleischerei, Leipzig, Germany",
-      "city": "Leipzig",
-      "country": "Germany",
-      "official_url": "https://www.side-line.com/solitary-experiments-farewell-2027/",
-      "ticket_url": "https://www.alte-fleischerei.com/events/solitary-experiments-fulltime-clubshow-special-guest-imitation-of-life-19-03-2027"
-    },
-    {
       "id": "c1e3b3b16dfbabd6",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-19",
@@ -18986,6 +18916,24 @@
       "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
+      "id": "07ca5d1cdaf92e24",
+      "added_at": "2026-12-23T01:47:29.458901+00:00",
+      "date": "2027-04-03",
+      "end_date": null,
+      "name": "Ministry",
+      "event_type": "spelning",
+      "genres": [
+        "aggrotech",
+        "industrial"
+      ],
+      "venue": "Garage",
+      "address": "Garage, Saarbrücken, Germany",
+      "city": "Saarbrücken",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
       "id": "fed3fbdca4441b06",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-04-03",
@@ -19171,7 +19119,7 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
-      "ticket_url": "https://secure.tickster.com/w7brwze3bjrc9ca"
+      "ticket_url": "https://secure.tickster.com/sv/jw8wh8n5lypl7ta/products"
     },
     {
       "id": "2ea473014740611f",
@@ -20740,7 +20688,7 @@
       "date": "2027-04-17",
       "end_date": null,
       "name": "Sabato 17 TUXEDO e NIGHT 4 HEROES",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "darkwave",
         "new-wave",
