@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:40:26.393967+00:00",
+  "updated_at": "2026-12-23T14:49:32.214377+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -351,18 +351,20 @@
       "date": "2026-12-26",
       "end_date": null,
       "name": "Absolute Body Control",
-      "event_type": "spelning",
+      "event_type": "festival",
       "genres": [
         "ebm",
         "electronic",
+        "minimal synthpop",
+        "synth",
         "synthpop"
       ],
       "venue": "Neue Stadthalle Langen",
       "address": "Neue Stadthalle Langen, Langen, Germany",
       "city": "Langen",
       "country": "Germany",
-      "official_url": "https://www.neue-stadthalle-langen.de/event/electronic-dance-art-festival-2026/",
-      "ticket_url": null
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://www.neue-stadthalle-langen.de/event/electronic-dance-art-festival-2026/"
     },
     {
       "id": "e98755b53e025744",
@@ -628,17 +630,18 @@
       "date": "2026-12-27",
       "end_date": null,
       "name": "Motor!k",
-      "event_type": "spelning",
+      "event_type": "festival",
       "genres": [
         "electronic",
-        "krautrock"
+        "krautrock",
+        "synth"
       ],
       "venue": "Kulturzentrum Z-Bau",
       "address": "Kulturzentrum Z-Bau, Nürnberg, Germany",
       "city": "Nürnberg",
       "country": "Germany",
-      "official_url": "https://www.tixforgigs.com/Event/75718/monsters-of-psych-kulturzentrum-z-bau-nurnberg",
-      "ticket_url": null
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://www.tixforgigs.com/Event/75718/monsters-of-psych-kulturzentrum-z-bau-nurnberg"
     },
     {
       "id": "97fd0a4a54ff3c97",
@@ -1305,17 +1308,18 @@
       "date": "2027-01-02",
       "end_date": null,
       "name": "Sonar",
-      "event_type": "spelning",
+      "event_type": "klubb",
       "genres": [
         "ebm",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "Urban Spree",
       "address": "Urban Spree, Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
-      "official_url": "https://www.urbanspree.com/program/concerts/hands-label-night-berlin-2027.html",
-      "ticket_url": null
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://www.urbanspree.com/program/concerts/hands-label-night-berlin-2027.html"
     },
     {
       "id": "33e03dbc2a50f8f6",
@@ -2001,9 +2005,9 @@
         "post-punk"
       ],
       "venue": "Ridgefield Playhouse",
-      "address": "Ridgefield Playhouse, Ridgefield, United Kingdom",
+      "address": "Ridgefield Playhouse, Ridgefield, United States",
       "city": "Ridgefield",
-      "country": "United Kingdom",
+      "country": "United States",
       "official_url": "https://thepsychedelicfurs.com/",
       "ticket_url": "https://tickets.ridgefieldplayhouse.org/orderticketsvenue.asp?p=5143"
     },
@@ -2203,9 +2207,9 @@
         "post-punk"
       ],
       "venue": "Ridgefield Playhouse",
-      "address": "Ridgefield Playhouse, Ridgefield, United Kingdom",
+      "address": "Ridgefield Playhouse, Ridgefield, United States",
       "city": "Ridgefield",
-      "country": "United Kingdom",
+      "country": "United States",
       "official_url": "https://thepsychedelicfurs.com/",
       "ticket_url": "https://tickets.ridgefieldplayhouse.org/orderticketsvenue.asp?p=5144"
     },
@@ -2248,6 +2252,27 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
+      "id": "44c279e667a0fc6a",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Grausame Töchter",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial",
+        "pop",
+        "techno"
+      ],
+      "venue": "Moritzbastei",
+      "address": "Moritzbastei, Leipzig, DE",
+      "city": "Leipzig",
+      "country": "DE",
+      "official_url": "https://www.grausametoechter.de/",
+      "ticket_url": null
+    },
+    {
       "id": "11a20e6a4c29df1f",
       "added_at": "2026-12-17T01:46:25.214920+00:00",
       "date": "2027-01-16",
@@ -2264,25 +2289,6 @@
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://www.lalune.net/agenda/evenement/miossec-1"
-    },
-    {
-      "id": "44c279e667a0fc6a",
-      "added_at": "2026-12-12T23:02:20.672049+00:00",
-      "date": "2027-01-16",
-      "end_date": null,
-      "name": "Grausame Töchter",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "goth",
-        "industrial"
-      ],
-      "venue": "Moritzbastei",
-      "address": "Moritzbastei, Leipzig, Germany",
-      "city": "Leipzig",
-      "country": "Germany",
-      "official_url": "https://www.grausametoechter.de/",
-      "ticket_url": null
     },
     {
       "id": "6d57850b473a44d9",
@@ -2705,8 +2711,8 @@
       "genres": [
         "post-punk"
       ],
-      "venue": "02 Academy",
-      "address": "02 Academy, Leeds, United Kingdom",
+      "venue": "O2 Academy",
+      "address": "O2 Academy, Leeds, United Kingdom",
       "city": "Leeds",
       "country": "United Kingdom",
       "official_url": "https://themarychain.com/",
@@ -3045,9 +3051,9 @@
         "synthpop"
       ],
       "venue": "Auditorio Nacional",
-      "address": "Auditorio Nacional, CDMX, Spain",
+      "address": "Auditorio Nacional, CDMX, Mexico",
       "city": "CDMX",
-      "country": "Spain",
+      "country": "Mexico",
       "official_url": "https://www.fangoriaoficial.com/",
       "ticket_url": "https://www.ticketmaster.com.mx/fangoria-ciudad-de-mexico-21-01-2027/event/3D0064A78CC4404A"
     },
@@ -3295,6 +3301,25 @@
       "ticket_url": "https://www.ticketmaster.com.mx/event/140064F0D4F2DC05"
     },
     {
+      "id": "3a42e6e48633abe6",
+      "added_at": "2026-12-11T11:39:10.044656+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "Fangoria",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Escenario GNP Seguros",
+      "address": "Escenario GNP Seguros, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "https://www.fangoriaoficial.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/event/140064F0D4F2DC05"
+    },
+    {
       "id": "619403cab0472f3f",
       "added_at": "2026-12-19T01:27:47.400028+00:00",
       "date": "2027-01-22",
@@ -3308,25 +3333,6 @@
       "address": "Escenario GNP Seguros, Monterrey, Mexico",
       "city": "Monterrey",
       "country": "Mexico",
-      "official_url": "https://www.fangoriaoficial.com/",
-      "ticket_url": "https://www.ticketmaster.com.mx/event/140064F0D4F2DC05"
-    },
-    {
-      "id": "3a42e6e48633abe6",
-      "added_at": "2026-12-11T11:39:10.044656+00:00",
-      "date": "2027-01-22",
-      "end_date": null,
-      "name": "Fangoria",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Escenario GNP Seguros",
-      "address": "Escenario GNP Seguros, Monterrey, Spain",
-      "city": "Monterrey",
-      "country": "Spain",
       "official_url": "https://www.fangoriaoficial.com/",
       "ticket_url": "https://www.ticketmaster.com.mx/event/140064F0D4F2DC05"
     },
@@ -3601,6 +3607,27 @@
       "ticket_url": null
     },
     {
+      "id": "96da7e435ab5d277",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "Grausame Töchter",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial",
+        "pop",
+        "techno"
+      ],
+      "venue": "KitKatClub",
+      "address": "KitKatClub, Berlin, DE",
+      "city": "Berlin",
+      "country": "DE",
+      "official_url": "https://www.grausametoechter.de/",
+      "ticket_url": "https://kitkatclub.org/"
+    },
+    {
       "id": "61d0dacec582f7dd",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-23",
@@ -3659,25 +3686,6 @@
       "country": "Germany",
       "official_url": "http://amorphis.net/",
       "ticket_url": "https://www.ticketmaster.de/event/amorphis-borderlands-tour-2027-tickets/356208147?language=en-us"
-    },
-    {
-      "id": "96da7e435ab5d277",
-      "added_at": "2026-12-12T23:02:20.672049+00:00",
-      "date": "2027-01-23",
-      "end_date": null,
-      "name": "Grausame Töchter",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "goth",
-        "industrial"
-      ],
-      "venue": "KitKatClub",
-      "address": "KitKatClub, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://kitkatclub.org/",
-      "ticket_url": null
     },
     {
       "id": "d2dcdfd445be421e",
@@ -6202,9 +6210,9 @@
         "post-punk"
       ],
       "venue": "The Roadrunner",
-      "address": "The Roadrunner, Boston, United States",
+      "address": "The Roadrunner, Boston, USA",
       "city": "Boston",
-      "country": "United States",
+      "country": "USA",
       "official_url": "https://themarychain.com/",
       "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
@@ -6453,7 +6461,7 @@
         "post-punk"
       ],
       "venue": "Magasin 4",
-      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, 1020 Brussels, Belgium",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
       "city": "Brussels",
       "country": "Belgium",
       "official_url": "https://www.magasin4.be/concerts/54087/2027-02-06/",
@@ -7722,7 +7730,7 @@
         "post-punk"
       ],
       "venue": "Magasin 4",
-      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, 1020 Brussels, Belgium",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
       "city": "Brussels",
       "country": "Belgium",
       "official_url": "https://www.magasin4.be/concerts/53811/2027-02-12/",
@@ -8468,14 +8476,16 @@
       "event_type": "spelning",
       "genres": [
         "ebm",
+        "minimal synthpop",
+        "synth",
         "synthpop"
       ],
       "venue": "Reithalle Straße E",
       "address": "Reithalle Straße E, Dresden, Germany",
       "city": "Dresden",
       "country": "Germany",
-      "official_url": "https://city-ticket.de/events/31-jahre-bunker-strasse-e-dresden-reithalle-strae-e-2027-02-13/",
-      "ticket_url": null
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://city-ticket.de/events/31-jahre-bunker-strasse-e-dresden-reithalle-strae-e-2027-02-13/"
     },
     {
       "id": "81b12745e7c2e808",
@@ -9604,6 +9614,23 @@
       "ticket_url": null
     },
     {
+      "id": "4cf96041aa79da3c",
+      "added_at": "2026-12-23T14:49:32.214377+00:00",
+      "date": "2027-02-18",
+      "end_date": null,
+      "name": "MOTHERMARY /live",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave"
+      ],
+      "venue": "Bike_Jesus",
+      "address": "Bike_Jesus, Prague, Czech Republic",
+      "city": "Prague",
+      "country": "Czech Republic",
+      "official_url": "https://allevents.in/prague/darkwave",
+      "ticket_url": null
+    },
+    {
       "id": "62d88b97f5e44c99",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-02-18",
@@ -10013,8 +10040,8 @@
       "address": "Complexo DJ Club, Sao Paulo, Brasil",
       "city": "Sao Paulo",
       "country": "Brasil",
-      "official_url": "https://lista.djclubbar.com.br/",
-      "ticket_url": null
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://lista.djclubbar.com.br/"
     },
     {
       "id": "75692158d6c03d3c",
@@ -10456,6 +10483,8 @@
       "event_type": "spelning",
       "genres": [
         "ebm",
+        "minimal synthpop",
+        "synth",
         "synthpop"
       ],
       "venue": "Madame",
@@ -12834,6 +12863,25 @@
       "ticket_url": "https://goout.net/cs/lebanon-hanover/szbkxpy/"
     },
     {
+      "id": "71edffb0f4198adc",
+      "added_at": "2026-12-23T14:49:32.214377+00:00",
+      "date": "2027-03-04",
+      "end_date": null,
+      "name": "Lebanon Hanover",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "MeetFactory",
+      "address": "MeetFactory, Prague, Czech Republic",
+      "city": "Prague",
+      "country": "Czech Republic",
+      "official_url": "https://allevents.in/prague/darkwave",
+      "ticket_url": null
+    },
+    {
       "id": "e33bc91a580fbb9f",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-04",
@@ -13110,6 +13158,24 @@
       "country": "Australia",
       "official_url": "https://www.theavalanches.com/",
       "ticket_url": "https://www.ticketmaster.com.au/live-at-the-gardens-the-avalanches-south-yarra-05-03-2027/event/130065379E4D5C99"
+    },
+    {
+      "id": "9a0830a4a199037a",
+      "added_at": "2026-12-23T14:49:32.214377+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "ADULT. + Kontravoid",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "synth"
+      ],
+      "venue": "MeetFactory",
+      "address": "MeetFactory, Prague, Czech Republic",
+      "city": "Prague",
+      "country": "Czech Republic",
+      "official_url": "https://allevents.in/prague/adult-kontravoid/200031358845624",
+      "ticket_url": null
     },
     {
       "id": "d422cac88ab3ba8b",
@@ -17054,7 +17120,7 @@
         "ebm"
       ],
       "venue": "Magasin 4",
-      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, 1020 Brussels, Belgium",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
       "city": "Brussels",
       "country": "Belgium",
       "official_url": "https://www.magasin4.be/concerts/54039/2027-03-20/",
@@ -17603,6 +17669,23 @@
       "country": "USA",
       "official_url": "http://interpolnyc.com/",
       "ticket_url": "https://www.ticketmaster.com/interpol-north-america-tour-2027-asheville-north-carolina-03-23-2027/event/2D00655440543977"
+    },
+    {
+      "id": "ea3a2cba75c5382e",
+      "added_at": "2026-12-23T14:49:32.214377+00:00",
+      "date": "2027-03-24",
+      "end_date": null,
+      "name": "Tempers",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave"
+      ],
+      "venue": "MeetFactory",
+      "address": "MeetFactory, Prague, Czech Republic",
+      "city": "Prague",
+      "country": "Czech Republic",
+      "official_url": "https://allevents.in/prague/tempers/200031358848258",
+      "ticket_url": null
     },
     {
       "id": "5a68dde1e4b61b91",
@@ -18320,8 +18403,8 @@
       "address": "Club Volta, Köln, Germany",
       "city": "Köln",
       "country": "Germany",
-      "official_url": "https://club-volta.com/event/2027-04-27-a-split-second-best-of-dirk-ivens-the-invincible-spirit",
-      "ticket_url": null
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://club-volta.com/event/2027-04-27-a-split-second-best-of-dirk-ivens-the-invincible-spirit"
     },
     {
       "id": "615c287634df81ad",
@@ -19691,14 +19774,15 @@
       "event_type": "spelning",
       "genres": [
         "electronic",
-        "krautrock"
+        "krautrock",
+        "synth"
       ],
       "venue": "De Casino",
       "address": "De Casino, Sint-Niklaas, Belgium",
       "city": "Sint-Niklaas",
       "country": "Belgium",
-      "official_url": "https://decasino.be/concert/motork-parkaparaplu-boi/",
-      "ticket_url": null
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://decasino.be/concert/motork-parkaparaplu-boi/"
     },
     {
       "id": "660ed347dde8ad7e",
@@ -20896,7 +20980,7 @@
       "address": "Futurum Music Bar, Prague, Czech Republic",
       "city": "Prague",
       "country": "Czech Republic",
-      "official_url": "https://allevents.in/prague/depeche-mode-b-sides-special-20/200030903286401",
+      "official_url": "https://allevents.in/prague/darkwave",
       "ticket_url": null
     },
     {
@@ -20958,7 +21042,7 @@
       "date": "2027-04-17",
       "end_date": null,
       "name": "Sabato 17 TUXEDO e NIGHT 4 HEROES",
-      "event_type": "spelning",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "new-wave",
@@ -21707,7 +21791,7 @@
       "date": "2027-04-23",
       "end_date": null,
       "name": "Sonar",
-      "event_type": "spelning",
+      "event_type": "festival",
       "genres": [
         "ebm",
         "industrial"
@@ -23630,13 +23714,15 @@
       "event_type": "festival",
       "genres": [
         "ebm",
+        "minimal synthpop",
+        "synth",
         "synthpop"
       ],
-      "venue": "Berlin",
-      "address": "Berlin, Berlin, Germany",
+      "venue": "Out Of Line Weekender",
+      "address": "Out Of Line Weekender, Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
-      "official_url": "https://www.outoflineshop.de/out-of-line-weekender-2027-06-05-08-05-2027-berlin-weekend-ticket.html",
+      "official_url": "https://www.dirkivens.com/",
       "ticket_url": null
     },
     {
@@ -26624,14 +26710,16 @@
       "event_type": "festival",
       "genres": [
         "ebm",
+        "minimal synthpop",
+        "synth",
         "synthpop"
       ],
       "venue": "Dark City Fest",
       "address": "Dark City Fest, Benidorm, Spain",
       "city": "Benidorm",
       "country": "Spain",
-      "official_url": "https://mutick.com/e/entradas-dark-city-fest-benidorm-2026",
-      "ticket_url": null
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://mutick.com/e/entradas-dark-city-fest-benidorm-2026"
     },
     {
       "id": "8e33c000c3898545",
@@ -28068,6 +28156,7 @@
         "darkwave",
         "ebm",
         "goth",
+        "gothic",
         "industrial",
         "post-punk",
         "synth",
@@ -28078,7 +28167,7 @@
       "city": "Bolków",
       "country": "Poland",
       "official_url": "https://castleparty.com/",
-      "ticket_url": "https://castleparty.com/bilety.html"
+      "ticket_url": "https://biletomat.pl/embedded/rezerwacja/355945?salesChannelId=01992883-b022-7b66-a893-8eeb842e3e96&language=en"
     },
     {
       "id": "b513b52c86dcd8ba",
@@ -28419,6 +28508,23 @@
       "venue": "Bodega TIO PEPE",
       "address": "Bodega TIO PEPE, Jerez, Spain",
       "city": "Jerez",
+      "country": "Spain",
+      "official_url": "https://www.fangoriaoficial.com/",
+      "ticket_url": "https://www.veraneaenlabodega.com/espectaculo/2027/tio-pepe-festival/fangoria"
+    },
+    {
+      "id": "8e9de7a44f71944e",
+      "added_at": "2026-12-23T14:49:32.214377+00:00",
+      "date": "2027-07-31",
+      "end_date": null,
+      "name": "Fangoria",
+      "event_type": "festival",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Bodega TIO PEPE Las Copas",
+      "address": "Bodega TIO PEPE Las Copas, Jerez (Cádiz), Spain",
+      "city": "Jerez (Cádiz)",
       "country": "Spain",
       "official_url": "https://www.fangoriaoficial.com/",
       "ticket_url": "https://www.veraneaenlabodega.com/espectaculo/2027/tio-pepe-festival/fangoria"
@@ -29709,6 +29815,8 @@
       "event_type": "spelning",
       "genres": [
         "ebm",
+        "minimal synthpop",
+        "synth",
         "synthpop"
       ],
       "venue": "Essigfabrik",
