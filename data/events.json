@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:47:29.458901+00:00",
+  "updated_at": "2026-12-23T02:40:26.393967+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -6138,6 +6138,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/bonobo-distance-in-static-live-manchester-04-02-2027/event/3500652F0D167A8F"
     },
     {
+      "id": "d4568a719ccdf9bd",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-02-04",
+      "end_date": null,
+      "name": "Ballyhoo! - We Ride at Dawn Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Cornerstone - CA",
+      "address": "2367 Shattuck Ave, Berkeley, CA 94704, Berkeley, USA",
+      "city": "Berkeley",
+      "country": "USA",
+      "official_url": "https://ballyhoorocks.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7a0w"
+    },
+    {
       "id": "e880ab1c1f8f2c8c",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-02-04",
@@ -7348,6 +7366,24 @@
       "ticket_url": null
     },
     {
+      "id": "4a2598559ba67866",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-02-10",
+      "end_date": null,
+      "name": "Ride",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "National Stadium",
+      "address": "South Circular Road, Dublin, Ireland",
+      "city": "Dublin",
+      "country": "Ireland",
+      "official_url": "https://www.thebandride.com",
+      "ticket_url": "https://www.ticketmaster.ie/ride-dublin-10-02-2027/event/18006523BB19F44B"
+    },
+    {
       "id": "18ad24127bebbe1b",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-02-10",
@@ -7566,6 +7602,24 @@
       "country": "UK",
       "official_url": "https://gillaband.com/",
       "ticket_url": "https://www.universe.com/events/gilla-band-tickets-SHC6XM?ref=ticketmaster"
+    },
+    {
+      "id": "705d5d4fa477353d",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-02-11",
+      "end_date": null,
+      "name": "Amira Elfeky",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "3TEN ACL Live",
+      "address": "310 Willie Nelson Blvd, Austin, USA",
+      "city": "Austin",
+      "country": "USA",
+      "official_url": "https://www.amiraelfeky.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAANqP"
     },
     {
       "id": "4126d8929ea0aeb3",
@@ -8095,6 +8149,24 @@
       "ticket_url": "https://www.universe.com/events/gilla-band-tickets-DC6VL8?ref=ticketmaster"
     },
     {
+      "id": "282f989005a0cef6",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Ride",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Academy Bournemouth",
+      "address": "570 Christchurch Rd, Bournemouth, UK",
+      "city": "Bournemouth",
+      "country": "UK",
+      "official_url": "https://www.thebandride.com",
+      "ticket_url": "https://www.ticketmaster.co.uk/ride-bournemouth-12-02-2027/event/3E0064EFDCCB2AFC"
+    },
+    {
       "id": "a6e08b3aa93f5b8a",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
@@ -8570,6 +8642,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/bonobo-distance-in-static-live-glasgow-13-02-2027/event/3600652B9FB76A9A"
     },
     {
+      "id": "b27a138e5a7411f4",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "Ride",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Academy Brixton",
+      "address": "211 Stockwell Road, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.thebandride.com",
+      "ticket_url": "https://www.ticketmaster.co.uk/ride-london-13-02-2027/event/3E0064F6C5EA1FCB"
+    },
+    {
       "id": "ac06c79fc8a0d6dc",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-02-13",
@@ -8896,6 +8986,24 @@
       "ticket_url": "https://www.ticketmaster.nl/event/electric-callboy-%7C-venue-premium-experiences-tickets/1070319613?language=en-us"
     },
     {
+      "id": "dc44bfdba917f23a",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-02-14",
+      "end_date": null,
+      "name": "Ride",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Institute Birmingham",
+      "address": "78 Digbeth High Street, Birmingham, UK",
+      "city": "Birmingham",
+      "country": "UK",
+      "official_url": "https://www.thebandride.com",
+      "ticket_url": "https://www.ticketmaster.co.uk/ride-birmingham-14-02-2027/event/3E0064F0919716FF"
+    },
+    {
       "id": "6376a12cceab965f",
       "added_at": "2026-12-14T01:46:24.173772+00:00",
       "date": "2027-02-14",
@@ -9110,6 +9218,42 @@
       "country": "New Zealand",
       "official_url": "https://www.thehumanleague.co.uk/",
       "ticket_url": "https://www.ticketmaster.co.nz/the-human-league-generations-greatest-hits-wellington-16-02-2027/event/24006435DE0B2AD7"
+    },
+    {
+      "id": "5d1a2526056da9be",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-02-16",
+      "end_date": null,
+      "name": "Ride",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "O2 Academy Leeds",
+      "address": "55 Cookridge Street, Leeds, UK",
+      "city": "Leeds",
+      "country": "UK",
+      "official_url": "https://www.thebandride.com",
+      "ticket_url": "https://www.ticketmaster.co.uk/ride-leeds-16-02-2027/event/3E0064EFDAAD2A86"
+    },
+    {
+      "id": "2ee6de54bb9b01bb",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-02-16",
+      "end_date": null,
+      "name": "Amira Elfeky",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Crescent Ballroom",
+      "address": "2620 West Dunlap Ave, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "https://www.amiraelfeky.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4jo"
     },
     {
       "id": "72c1bf3a06ce93c9",
@@ -9656,6 +9800,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/bonobo-distance-in-static-live-bristol-18-02-2027/event/3500651E1F44B9DC"
     },
     {
+      "id": "7564e46064b38c17",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-02-18",
+      "end_date": null,
+      "name": "Ride",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Albert Hall",
+      "address": "Peter Street, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://www.thebandride.com",
+      "ticket_url": "https://www.universe.com/events/ride-tickets-V35K0Q?ref=ticketmaster"
+    },
+    {
       "id": "9cf44c669bad736c",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-02-18",
@@ -10032,6 +10194,24 @@
       "country": "UK",
       "official_url": "https://bonobomusic.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/bonobo-distance-in-static-live-bristol-19-02-2027/event/35006522E790C651"
+    },
+    {
+      "id": "52f135f9d6777482",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Ride",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Barrowland Ballroom",
+      "address": "242 the Gallowgate, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.thebandride.com",
+      "ticket_url": "https://www.ticketmaster.co.uk/ride-glasgow-19-02-2027/event/360064FBDFF583E7"
     },
     {
       "id": "3a1be507c037cf14",
@@ -10692,6 +10872,24 @@
       "ticket_url": "https://www.ticketmaster.ie/the-last-internationale-dublin-21-02-2027/event/180064C3AEB36F19"
     },
     {
+      "id": "b6c5a89e445a3941",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-02-21",
+      "end_date": null,
+      "name": "Amira Elfeky",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Roxy Theatre-CA",
+      "address": "9009 Sunset Blvd, West Hollywood, USA",
+      "city": "West Hollywood",
+      "country": "USA",
+      "official_url": "https://www.amiraelfeky.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAANqE"
+    },
+    {
       "id": "609d805322f0c52f",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-02-21",
@@ -10869,6 +11067,24 @@
       "country": "Netherlands",
       "official_url": "https://www.eihwar.com",
       "ticket_url": "https://www.eihwar.com/amsterdam"
+    },
+    {
+      "id": "d502264cf8fa8d9a",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-02-23",
+      "end_date": null,
+      "name": "Amira Elfeky",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Independent",
+      "address": "628 Divisadero St, San Francisco, USA",
+      "city": "San Francisco",
+      "country": "USA",
+      "official_url": "https://www.amiraelfeky.com/",
+      "ticket_url": "https://www.ticketweb.com/event/amira-elfeky-the-independent-tickets/14445364"
     },
     {
       "id": "5b267a50d0157bdb",
@@ -20249,6 +20465,24 @@
       "ticket_url": "https://www.ticketmaster.com/a-flock-of-seagulls-men-without-jim-thorpe-pennsylvania-04-15-2027/event/0200658EE117B1C9"
     },
     {
+      "id": "99206e6aac534355",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-04-15",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Palace Theatre Albany",
+      "address": "19 Clinton Ave, Albany, USA",
+      "city": "Albany",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-albany-new-york-04-15-2027/event/0000658398EC8112"
+    },
+    {
       "id": "61033855ab637854",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-04-15",
@@ -20512,6 +20746,42 @@
       "country": "UK",
       "official_url": "https://themissionukband.com",
       "ticket_url": "https://www.ticketmaster.ie/the-mission-40th-anniversary-tour-belfast-16-04-2027/event/3800656592AA184E"
+    },
+    {
+      "id": "463f2f874e369a41",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-04-16",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Kings Theatre",
+      "address": "1027 Flatbush Avenue, Brooklyn, USA",
+      "city": "Brooklyn",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://us.atgtickets.com/events/beck/kings-theatre-brooklyn/calendar/"
+    },
+    {
+      "id": "83fc1e3269f06ec8",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-04-16",
+      "end_date": null,
+      "name": "Beck: Ride Lonesome Tour with special guest Wayne Faler",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Kings Theatre",
+      "address": "1027 Flatbush Avenue, Brooklyn, USA",
+      "city": "Brooklyn",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfI"
     },
     {
       "id": "d7dff4ec0685320b",
@@ -20948,6 +21218,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/the-mission-liverpool-18-04-2027/event/3E0065649DB23F22"
     },
     {
+      "id": "d6b948fa879dadcb",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-04-18",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Toyota Oakdale Theatre",
+      "address": "95 South Turnpike Road, Wallingford, USA",
+      "city": "Wallingford",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-wallingford-connecticut-04-18-2027/event/1D006582DAC5504A"
+    },
+    {
       "id": "b666524e5349ea54",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-18",
@@ -20982,6 +21270,24 @@
       "country": "Canada",
       "official_url": "http://aperfectcircle.com/",
       "ticket_url": "https://www.ticketmaster.ca/a-perfect-circle-with-special-guest-winnipeg-manitoba-04-19-2027/event/1100653986EB54E6"
+    },
+    {
+      "id": "0677def24b9abbd9",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-04-19",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR - Sièges platine officiels",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Wilfrid-Pelletier",
+      "address": "175 Rue Sainte-Catherine Ouest, Montreal, Canada",
+      "city": "Montreal",
+      "country": "Canada",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.ca/beck-ride-lonesome-tour-sieges-platine-montreal-quebec-04-19-2027/event/310065820A61BF5C"
     },
     {
       "id": "f13f56ad2b7d56a6",
@@ -21182,6 +21488,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/the-mission-leeds-21-04-2027/event/3E006565B32F4A56"
     },
     {
+      "id": "8c94ee5b208e3d48",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-04-21",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Mershon Auditorium",
+      "address": "1871 N High St, Columbus, USA",
+      "city": "Columbus",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-columbus-ohio-04-21-2027/event/05006582E6F18147"
+    },
+    {
       "id": "6f97e40dce0ec632",
       "added_at": "2026-12-18T13:47:41.973410+00:00",
       "date": "2027-04-21",
@@ -21305,6 +21629,24 @@
       "country": "UK",
       "official_url": "https://www.originaldrifters.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/the-drifters-bath-22-04-2027/event/3700648ED8484834"
+    },
+    {
+      "id": "83cba7fd399929ad",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-04-22",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "E.J. Thomas Hall - The University of Akron",
+      "address": "198 Hill St, Akron, USA",
+      "city": "Akron",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-akron-ohio-04-22-2027/event/05006581D062B3E3"
     },
     {
       "id": "d40a40a4bad3322e",
@@ -21724,6 +22066,24 @@
       "ticket_url": "https://www.ticketmaster.ie/gilla-band-galway-24-04-2027/event/18006570C6A44D78"
     },
     {
+      "id": "922eb7de989026f1",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Old National Centre",
+      "address": "502 N. New Jersey, Indianapolis, USA",
+      "city": "Indianapolis",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-indianapolis-indiana-04-24-2027/event/0500658317A42D6D"
+    },
+    {
       "id": "a9bd34216ea91a75",
       "added_at": "2026-12-22T01:46:32.208691+00:00",
       "date": "2027-04-24",
@@ -21812,6 +22172,24 @@
       "country": "USA",
       "official_url": "http://aperfectcircle.com/",
       "ticket_url": "https://www.ticketmaster.com/a-perfect-circle-with-special-guest-detroit-michigan-04-25-2027/event/08006537152DFC58"
+    },
+    {
+      "id": "94d11c7e3ed8be1c",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-04-25",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Andrew J Brady Music Center",
+      "address": "25 Race Street, Cincinnati, USA",
+      "city": "Cincinnati",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-cincinnati-ohio-04-25-2027/event/16006582CB529A56"
     },
     {
       "id": "dc6be714a4cd6bad",
@@ -21958,6 +22336,24 @@
       "country": "UK",
       "official_url": "http://www.fleshgodapocalypse.com/",
       "ticket_url": "https://www.universe.com/events/suicide-silence-tickets-VN2R1P?ref=ticketmaster"
+    },
+    {
+      "id": "bd9c69d7986465e5",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-04-27",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Stifel Theatre",
+      "address": "1400 Market Street, Saint Louis, USA",
+      "city": "Saint Louis",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-saint-louis-missouri-04-27-2027/event/0600658197AF63F7"
     },
     {
       "id": "28e7cb33e75e7098",
@@ -22137,6 +22533,42 @@
       "country": "UK",
       "official_url": "http://www.fleshgodapocalypse.com/",
       "ticket_url": "https://www.universe.com/events/suicide-silence-fleshgod-apocalypse-to-the-grave-tickets-S4R5C3?ref=ticketmaster"
+    },
+    {
+      "id": "88f9e984fdc2514e",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-04-29",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Saenger Theatre New Orleans",
+      "address": "1111 Canal St., New Orleans, USA",
+      "city": "New Orleans",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://us.atgtickets.com/events/beck/saenger-theatre/"
+    },
+    {
+      "id": "4dda645a83ca234c",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-04-29",
+      "end_date": null,
+      "name": "Beck: Ride Lonesome Tour with special guest Wayne Faler",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Saenger Theatre-New Orleans",
+      "address": "1111 Canal Street, New Orleans, USA",
+      "city": "New Orleans",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfY"
     },
     {
       "id": "11d7c4545432543d",
@@ -22558,6 +22990,42 @@
       "ticket_url": "https://www.universe.com/events/suicide-silence-tickets-L140FJ?ref=ticketmaster"
     },
     {
+      "id": "bec22085e0f53195",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-05-01",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Majestic Theatre San Antonio",
+      "address": "226 East Houston Street, San Antonio, USA",
+      "city": "San Antonio",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://us.atgtickets.com/events/beck/majestic-theatre/"
+    },
+    {
+      "id": "3eb81cc36aea4230",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-05-01",
+      "end_date": null,
+      "name": "Beck: Ride Lonesome Tour with special guest Wayne Faler",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Majestic Theatre San Antonio",
+      "address": "226 E. Houston St., San Antonio, USA",
+      "city": "San Antonio",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAgfs"
+    },
+    {
       "id": "4ccb53e530c3f39e",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-05-01",
@@ -22685,6 +23153,24 @@
       "ticket_url": "https://www.universe.com/events/the-orb-tickets-9P2CX4?ref=ticketmaster"
     },
     {
+      "id": "3c3c685c96627511",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-05-02",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Music Hall At Fair Park",
+      "address": "909 1st Ave, Dallas, USA",
+      "city": "Dallas",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-dallas-texas-05-02-2027/event/0C006581BCDE4E7D"
+    },
+    {
       "id": "eb78ed379fb918f2",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-05-02",
@@ -22789,6 +23275,24 @@
       "country": "Ireland",
       "official_url": "http://www.erasureinfo.com/",
       "ticket_url": "https://www.ticketmaster.ie/erasure-dublin-03-05-2027/event/1800653689055024"
+    },
+    {
+      "id": "847cf4f33665110e",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-05-03",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Bass Concert Hall",
+      "address": "2350 Robert Dedman Drive, Austin, USA",
+      "city": "Austin",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMCZ"
     },
     {
       "id": "8f0da0509efc7420",
@@ -23064,6 +23568,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-london-06-05-2027/event/3500652292F75B9E"
     },
     {
+      "id": "d911f7bb9c4557ba",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-05-06",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Arizona Financial Theatre",
+      "address": "400 West Washington Street, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-phoenix-arizona-05-06-2027/event/19006583ABA3516A"
+    },
+    {
       "id": "7481b0af819e5789",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-05-06",
@@ -23171,6 +23693,42 @@
       "country": "UK",
       "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-manchester-07-05-2027/event/37006522C0F666EE"
+    },
+    {
+      "id": "31e7bfc5ce17ce1d",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-05-07",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Fontainebleau Las Vegas",
+      "address": "2777 S Las Vegas Blvd, Las Vegas, USA",
+      "city": "Las Vegas",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-las-vegas-nevada-05-07-2027/event/17006583C6E1F8CB"
+    },
+    {
+      "id": "f4cf8fc1f4900b7b",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-05-07",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME | Official Fontainebleau Ticket + Hotel Packages",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Fontainebleau Las Vegas",
+      "address": "2777 S Las Vegas Blvd, Las Vegas, USA",
+      "city": "Las Vegas",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://ad.doubleclick.net/ddm/clk/658935146;464225345;r;dc_transparent=1;?https://travel.ticketmaster.com/en-US/tm-event/17006583C6E1F8CB?_uid=53477f82-54f0-4429-b7af-746146806a86&utm_source=FB&utm_medium=TM_ADP_BECK-RIDE-LONESOME-TOUR-0507"
     },
     {
       "id": "c38d0d9d07c1b594",
@@ -23316,6 +23874,24 @@
       "country": "UK",
       "official_url": "http://www.simpleminds.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/simple-minds-birmingham-08-05-2027/event/2300652293155BA2"
+    },
+    {
+      "id": "6d7775f784f68f93",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-05-08",
+      "end_date": null,
+      "name": "BECK: RIDE LONESOME TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Dolby Theatre",
+      "address": "6801 Hollywood Blvd., Hollywood, USA",
+      "city": "Hollywood",
+      "country": "USA",
+      "official_url": "http://www.beck.com/",
+      "ticket_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-hollywood-california-05-08-2027/event/09006583B746C0C9"
     },
     {
       "id": "2058b6f4e2718ff0",
@@ -25372,6 +25948,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7P84"
     },
     {
+      "id": "78f171aa9f4a389c",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-05-29",
+      "end_date": "2027-05-30",
+      "name": "WARM LOVE COOL DREAMS Music and Arts Festival - 2 Day Festival Pass",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Salt Shed Outdoors (Fairgrounds)",
+      "address": "1357 N Elston Ave, Chicago, USA",
+      "city": "Chicago",
+      "country": "USA",
+      "official_url": "https://twinpeaksdudes.com",
+      "ticket_url": "https://www.ticketmaster.com/warm-love-cool-dreams-music-and-chicago-illinois-05-29-2027/event/04006583C7048DA0"
+    },
+    {
       "id": "25c225948185f6e1",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-05-30",
@@ -25424,6 +26018,24 @@
       "country": "USA",
       "official_url": "http://www.oteploves.me/",
       "ticket_url": "https://www.ticketweb.com/event/otep-featuring-makes-my-blood-hop-springs-tickets/15126703"
+    },
+    {
+      "id": "74970f7e36e4ba13",
+      "added_at": "2026-12-23T02:40:26.393967+00:00",
+      "date": "2027-05-30",
+      "end_date": null,
+      "name": "WARM LOVE COOL DREAMS Music and Arts Festival - Single Day Ticket",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Salt Shed Outdoors (Fairgrounds)",
+      "address": "1357 N Elston Ave, Chicago, USA",
+      "city": "Chicago",
+      "country": "USA",
+      "official_url": "http://www.myanimalhome.net/",
+      "ticket_url": "https://www.ticketmaster.com/warm-love-cool-dreams-music-and-chicago-illinois-05-30-2027/event/04006591C26D6858"
     },
     {
       "id": "62b2999dcd28cad5",
