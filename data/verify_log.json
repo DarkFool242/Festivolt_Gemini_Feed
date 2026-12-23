@@ -1,5 +1,47 @@
 [
  {
+  "run_id": "gh-20261223-024726",
+  "date": "2026-12-23",
+  "started_at": "2026-12-23T02:47:26.442629+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 57.9,
+  "checked_count": 19,
+  "verified_count": 3,
+  "resolved_free": 1,
+  "resolved_gemini": 1,
+  "still_null": 13,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 9,
+    "verified": 1,
+    "free": 0,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 6,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Reithalle Strasse E → https://strasse-e.de/ (gemini+http)",
+   "In Trance 95 → https://intrance95.com/ (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261223-014332",
   "date": "2026-12-23",
   "started_at": "2026-12-23T01:43:32.708263+00:00",

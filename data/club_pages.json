@@ -1130,5 +1130,19 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-23T01:43:32.708263+00:00"
+ },
+ {
+  "_asked_for": "club:Chicago:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-23T02:47:26.442629+00:00"
+ },
+ {
+  "name": "The Empty Bottle",
+  "city": "Chicago",
+  "country": "United States",
+  "url": "https://emptybottle.com",
+  "asked_at": "2026-12-23T02:47:26.442629+00:00",
+  "_asked_for": "club:Chicago:United States"
  }
 ]

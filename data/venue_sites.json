@@ -5448,7 +5448,7 @@
   "city": "Bogota",
   "country": "Colombia",
   "url": null,
-  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+  "asked_at": "2026-12-23T02:47:26.442629+00:00"
  },
  {
   "id": "b56c6986-d35b-42e6-b30a-3a503b6e860c",
@@ -5456,7 +5456,7 @@
   "city": "Culiacán",
   "country": "Mexico",
   "url": null,
-  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+  "asked_at": "2026-12-23T02:47:26.442629+00:00"
  },
  {
   "id": "8c894db4-04ea-46c0-a9ec-6903043bd75f",
@@ -5472,7 +5472,7 @@
   "city": "Aguascalientes",
   "country": "Mexico",
   "url": null,
-  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+  "asked_at": "2026-12-23T02:47:26.442629+00:00"
  },
  {
   "id": "7717ee51-72d0-46b9-ad42-fd0bb4748bac",
@@ -5494,9 +5494,9 @@
   "id": "d6ea137a-4e1a-46a0-aef8-9653b161b979",
   "name": "Grizzly Fuzz",
   "city": "Quebec",
-  "country": "Canada",
+  "country": "United States",
   "url": null,
-  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+  "asked_at": "2026-12-23T02:47:26.442629+00:00"
  },
  {
   "id": "2ea7391f-01a9-4c99-9564-ebe0cb004206",
@@ -5512,7 +5512,7 @@
   "city": "Chicago",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+  "asked_at": "2026-12-23T02:47:26.442629+00:00"
  },
  {
   "id": "12372d25-3e3b-4008-ad56-3e3aa72b57a4",
@@ -5520,7 +5520,7 @@
   "city": "Edmonton",
   "country": "Canada",
   "url": null,
-  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+  "asked_at": "2026-12-23T02:47:26.442629+00:00"
  },
  {
   "id": "a057791e-5783-4698-98ff-26d3dfdc8b57",
@@ -5544,7 +5544,7 @@
   "city": "Trollhättan",
   "country": "Sweden",
   "url": null,
-  "asked_at": "2026-12-16T02:27:20.910276+00:00"
+  "asked_at": "2026-12-23T02:47:26.442629+00:00"
  },
  {
   "id": "6d37221c-4613-409d-b3ce-b7a6e93ec7d2",
@@ -6041,5 +6041,21 @@
   "country": "Germany",
   "url": "https://www.backstage.eu/",
   "asked_at": "2026-12-23T01:43:32.708263+00:00"
+ },
+ {
+  "id": "779380cc-d63e-47df-ba57-cce737acad39",
+  "name": "Reithalle Strasse E",
+  "city": "Dresden",
+  "country": "Germany",
+  "url": "https://strasse-e.de/",
+  "asked_at": "2026-12-23T02:47:26.442629+00:00"
+ },
+ {
+  "id": "fd7b9ba8-7a57-4850-ab0a-180226e929b1",
+  "name": "Geronimo's FGT",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "url": null,
+  "asked_at": "2026-12-23T02:47:26.442629+00:00"
  }
 ]
