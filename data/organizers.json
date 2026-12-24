@@ -484,5 +484,37 @@
   "url": "https://black-harbour.com",
   "asked_at": "2026-12-23T01:43:32.708263+00:00",
   "_asked_for": "org::Germany"
+ },
+ {
+  "_asked_for": "org::United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-24T01:52:12.743665+00:00"
+ },
+ {
+  "_asked_for": "org::France",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-24T01:52:12.743665+00:00"
+ },
+ {
+  "_asked_for": "org::Spain",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-24T01:52:12.743665+00:00"
+ },
+ {
+  "name": "Houston Party",
+  "city": "Barcelona",
+  "country": "Spain",
+  "url": "https://houstonparty.com",
+  "asked_at": "2026-12-24T01:52:12.743665+00:00",
+  "_asked_for": "org::Spain"
+ },
+ {
+  "_asked_for": "org::Ireland",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-24T01:52:12.743665+00:00"
  }
 ]
