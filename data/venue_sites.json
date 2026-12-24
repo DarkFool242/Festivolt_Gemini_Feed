@@ -3056,7 +3056,7 @@
   "city": "Lima",
   "country": "Peru",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "de54c344-95ce-45ae-af5d-1eea3bcef775",
@@ -3096,7 +3096,7 @@
   "city": "Hof",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "63c9935d-da41-46d8-bb9f-2a6680914851",
@@ -3120,7 +3120,7 @@
   "city": "České Budějovice",
   "country": "Czechia",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "ef199145-5ccd-4146-b505-7d748598cd97",
@@ -3144,7 +3144,7 @@
   "city": "Paris",
   "country": "France",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "54062e98-afd9-4651-8ae1-59e1a9311aef",
@@ -3152,7 +3152,7 @@
   "city": "Tijuana",
   "country": "Mexico",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "917c18c8-9e34-4a0d-b906-67ce911242c0",
@@ -3168,7 +3168,7 @@
   "city": "Anaheim",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "de139aaf-bd7c-483d-878d-d209b05c5ee4",
@@ -3208,7 +3208,7 @@
   "city": "Manchester",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "a5957047-32ba-4b15-b4af-1b47b61edb79",
@@ -3224,7 +3224,7 @@
   "city": "Evreux",
   "country": "France",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "cfe249ca-7ced-4987-9ba9-96c7d0d9e15f",
@@ -3240,7 +3240,7 @@
   "city": "Halifax",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "f8a875b4-7bef-4610-9418-fc9f0a5b5d58",
@@ -3263,8 +3263,8 @@
   "name": "The Depot",
   "city": "Salt Lake City",
   "country": "United States",
-  "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "url": "https://experiencethedepot.org/",
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "3cd3d9bb-c289-4c4b-9a14-6d76ce5eb248",
@@ -3272,7 +3272,7 @@
   "city": "Mexico City",
   "country": "Mexico",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "44cec101-fce2-4fb1-9a89-466b32953e9f",
@@ -3280,7 +3280,7 @@
   "city": "São Paulo",
   "country": "Brazil",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "45c63bf5-cfef-420a-ac89-89e65ffb259a",
@@ -3288,7 +3288,7 @@
   "city": "Tucson",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "6b457559-c364-4c06-b480-21353471ba7a",
@@ -3296,7 +3296,7 @@
   "city": "Mexico City",
   "country": "Mexico",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "6fd94dfe-849a-4151-a891-1ece9d064c94",
@@ -3480,7 +3480,7 @@
   "city": "Kiel",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "63c4bd9c-8b26-47de-98c5-9e54064870f4",
@@ -3488,7 +3488,7 @@
   "city": "San Francisco",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "0c59d0f2-c027-45ce-81cd-b426ac70b233",
@@ -3496,7 +3496,7 @@
   "city": "Zapopan",
   "country": "Mexico",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "9f28b464-fa6c-489f-b221-1af2057184a1",
@@ -3504,7 +3504,7 @@
   "city": "Cedar Rapids",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "cdc12265-7344-43f3-a1a6-a54285e93ffb",
@@ -3520,7 +3520,7 @@
   "city": "Phoenix",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "fe82ac92-15d2-41a6-8d3d-bc1da851dbce",
@@ -3528,7 +3528,7 @@
   "city": "Portland",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "0fec4630-4f52-4926-82fd-f9cb69ab2b50",
@@ -3544,7 +3544,7 @@
   "city": "Las Vegas",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "6056b1d7-8a51-4012-a0e2-929198083dbd",
@@ -3552,7 +3552,7 @@
   "city": "Berlin",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "7fb38512-8833-4781-aa22-8623bd94bedc",
@@ -3568,7 +3568,7 @@
   "city": "Las Vegas",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "a68c2696-78fb-4602-93d4-aaf6a881fa58",
@@ -3592,7 +3592,7 @@
   "city": "Tromsø",
   "country": "Norway",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "f9425af7-fe44-457d-bd20-7e32c2d9e5ac",
@@ -3600,7 +3600,7 @@
   "city": "Munich",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "080227be-a28b-4b66-be1f-62c1c40c5ebe",
@@ -3608,7 +3608,7 @@
   "city": "Freiburg",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "8102f02b-b4c9-4bb1-a7e8-9b7eb411a971",
@@ -5615,8 +5615,8 @@
   "name": "Loco Club",
   "city": "Valencia",
   "country": "Spain",
-  "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "url": "https://lococlub.es/",
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  },
  {
   "id": "25e2d0cd-963d-4736-b14d-d34eec407c59",
@@ -6057,5 +6057,21 @@
   "country": "Sweden",
   "url": null,
   "asked_at": "2026-12-23T02:47:26.442629+00:00"
+ },
+ {
+  "id": "b6064a8a-f7fb-48e7-962d-5120867fa9f5",
+  "name": "Mitropa",
+  "city": "Norrköping",
+  "country": "SE",
+  "url": null,
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
+ },
+ {
+  "id": "f08d28e9-5d6c-4d5c-a5ca-0dba5a0bd3c6",
+  "name": "Roseland Theater",
+  "city": "Portland",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  }
 ]

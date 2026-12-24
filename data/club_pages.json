@@ -1216,5 +1216,83 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-24T01:52:12.743665+00:00"
+ },
+ {
+  "_asked_for": "club:Barcelona:Spain",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
+ },
+ {
+  "_asked_for": "club:Los Angeles:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
+ },
+ {
+  "name": "Bar Sinister",
+  "city": "Los Angeles",
+  "country": "United States",
+  "url": "https://www.barsinister.net",
+  "asked_at": "2026-12-24T14:02:03.449204+00:00",
+  "_asked_for": "club:Los Angeles:United States"
+ },
+ {
+  "_asked_for": "club:Cologne:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
+ },
+ {
+  "_asked_for": "club:Nottingham:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
+ },
+ {
+  "_asked_for": "club:San Diego:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
+ },
+ {
+  "_asked_for": "club:Vienna:Austria",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
+ },
+ {
+  "name": "The Loft",
+  "city": "Vienna",
+  "country": "Austria",
+  "url": "https://theloft.at",
+  "asked_at": "2026-12-24T14:02:03.449204+00:00",
+  "_asked_for": "club:Vienna:Austria"
+ },
+ {
+  "_asked_for": "club:Amsterdam:Netherlands",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
+ },
+ {
+  "name": "Club Church (Various Dark/Industrial events)",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "url": "https://www.church.nl",
+  "asked_at": "2026-12-24T14:02:03.449204+00:00",
+  "_asked_for": "club:Amsterdam:Netherlands"
+ },
+ {
+  "_asked_for": "club:Sheffield:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
+ },
+ {
+  "_asked_for": "club:Las Vegas:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-24T14:02:03.449204+00:00"
  }
 ]

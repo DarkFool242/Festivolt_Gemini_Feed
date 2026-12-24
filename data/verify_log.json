@@ -1,5 +1,52 @@
 [
  {
+  "run_id": "gh-20261224-140203",
+  "date": "2026-12-24",
+  "started_at": "2026-12-24T14:02:03.449204+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 2348.3,
+  "checked_count": 137,
+  "verified_count": 10,
+  "resolved_free": 2,
+  "resolved_gemini": 5,
+  "still_null": 96,
+  "error_count": 2,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 29,
+    "verified": 2,
+    "free": 1,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 74,
+    "verified": 5,
+    "free": 1,
+    "gemini": 4
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "The Depot → https://experiencethedepot.org/ (wikidata_free)",
+   "Loco Club → https://lococlub.es/ (gemini+http)",
+   "Some Days Are Darker → https://somedaysaredarker.com/ (musicbrainz_free)",
+   "Melody Club → https://themelodyclub.se/ (gemini+http)",
+   "Moyka → https://www.moykamusic.com/ (gemini+http)",
+   "Funker Vogt → https://funker-vogt.com/ (gemini+http)",
+   "Tobias Bernstrup → https://www.bernstrup.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261224-024728",
   "date": "2026-12-24",
   "started_at": "2026-12-24T02:47:28.115134+00:00",
