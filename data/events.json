@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:49:32.214377+00:00",
+  "updated_at": "2026-12-24T01:46:33.705196+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -35,59 +35,6 @@
       "city": "Oberhausen",
       "country": "Germany",
       "official_url": "https://www.kulttempel.com",
-      "ticket_url": null
-    },
-    {
-      "id": "bc74fb8b63eba120",
-      "added_at": "2026-12-11T00:01:00.533398+00:00",
-      "date": "2026-12-23",
-      "end_date": null,
-      "name": "Darlene Love",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Hackensack Meridian Health Theatre at the Count Basie Center",
-      "address": "99 Monmouth St, Red Bank, USA",
-      "city": "Red Bank",
-      "country": "USA",
-      "official_url": "http://darleneloveworld.com/",
-      "ticket_url": "https://www.ticketmaster.com/darlene-love-red-bank-new-jersey-12-23-2026/event/1D00651FCCC529C9"
-    },
-    {
-      "id": "6ee1dae10cdfc46a",
-      "added_at": "2026-12-10T01:46:30.352154+00:00",
-      "date": "2026-12-23",
-      "end_date": null,
-      "name": "Lindsey Stirling- The Snow Waltz Tour",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "The Buddy Holly Hall of Performing Arts and Sciences",
-      "address": "1300 Mac Davis LN, Lubbock, USA",
-      "city": "Lubbock",
-      "country": "USA",
-      "official_url": "http://www.lindseystirling.com/",
-      "ticket_url": "https://www.etix.com/ticket/p/30846528/lindsey-stirling-the-snow-waltz-tour-lubbock-the-buddy-holly-hall-helen-devitt-jones-theater"
-    },
-    {
-      "id": "0e0b55b1e5403d99",
-      "added_at": "2026-12-22T14:53:58.266836+00:00",
-      "date": "2026-12-23",
-      "end_date": null,
-      "name": "Goth Night hosted by Gotica Nouveau",
-      "event_type": "klubb",
-      "genres": [
-        "goth"
-      ],
-      "venue": "Vultures",
-      "address": "Vultures, Colorado Springs, United States",
-      "city": "Colorado Springs",
-      "country": "United States",
-      "official_url": "https://loveofgothic.com/events/goth-night-hosted-by-gotica-nouveau/",
       "ticket_url": null
     },
     {
@@ -272,7 +219,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-25",
       "end_date": null,
-      "name": "Juldagsdeppen: Live Missiles, Principe Valiente",
+      "name": "Juldagsdeppen: Live Missiles + Principe Valiente",
       "event_type": "spelning",
       "genres": [
         "goth",
@@ -343,6 +290,25 @@
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2026-juldagsdeppen-live-missiles-principe-valiente/",
+      "ticket_url": null
+    },
+    {
+      "id": "ba26d9ae66350ebc",
+      "added_at": "2026-12-24T01:46:33.705196+00:00",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "Black Christmas",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth"
+      ],
+      "venue": "The Chamber",
+      "address": "The Chamber, Vienna, Austria",
+      "city": "Vienna",
+      "country": "Austria",
+      "official_url": "https://www.gothic.at/",
       "ticket_url": null
     },
     {
@@ -886,8 +852,8 @@
       "genres": [
         "indie"
       ],
-      "venue": "Täubchental",
-      "address": "Wachsmuthstrasse 1, 04229 Leipzig",
+      "venue": "Werk 2",
+      "address": "Kochstr. 132, 04277 Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://www.spontis.de/veranstaltungen/dunkeltanz/",
@@ -2010,6 +1976,24 @@
       "country": "United States",
       "official_url": "https://thepsychedelicfurs.com/",
       "ticket_url": "https://tickets.ridgefieldplayhouse.org/orderticketsvenue.asp?p=5143"
+    },
+    {
+      "id": "be19d50a20cc236c",
+      "added_at": "2026-12-24T01:46:33.705196+00:00",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "BATS CAN DANCE",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Glam Feldbach",
+      "address": "Bürgergasse 4, 8330 Feldbach, Steiermark, Feldbach, Austria",
+      "city": "Feldbach",
+      "country": "Austria",
+      "official_url": "https://www.gothic.at/",
+      "ticket_url": null
     },
     {
       "id": "189e8fbe72dcf7c0",
@@ -3222,7 +3206,7 @@
         "synthpop"
       ],
       "venue": "Spillestedet Stengade",
-      "address": "18 Stengade, København, 2200, Denmark",
+      "address": "Stengade 18, København, Denmark",
       "city": "København",
       "country": "Denmark",
       "official_url": "https://stengade.dk/show/2027/1/22/kryer-st-digue",
@@ -6626,7 +6610,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-06",
       "end_date": null,
-      "name": "Demonen, Sekret Teknik, Maskinpop, DJ The Fixx Bday Bash",
+      "name": "Demonen + Sekret Teknik + Maskinpop + DJ The Fixx Bday Bash",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -8080,7 +8064,7 @@
       "address": "Styckmästargatan 10, Johanneshov, Sweden",
       "city": "Johanneshov",
       "country": "Sweden",
-      "official_url": "https://slakthusen.se/slaktkyrkan/",
+      "official_url": "https://klubbdod.se/event/2027-giftorm-decibel-blonde-deposit/",
       "ticket_url": "https://billetto.se/e/slaktkyrkan-9-ar-biljetter-2105041"
     },
     {
@@ -8088,7 +8072,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Then Comes Silence, Canis Lupus",
+      "name": "Then Comes Silence + Canis Lupus",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -9571,8 +9555,8 @@
         "experimental",
         "industrial"
       ],
-      "venue": "Arena Wien",
-      "address": "Arena Wien, Vienna, Austria",
+      "venue": "Arena Wien - Große Halle",
+      "address": "Arena Wien - Große Halle, Vienna, Austria",
       "city": "Vienna",
       "country": "Austria",
       "official_url": "https://www.gothic.at/",
@@ -11808,7 +11792,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-26",
       "end_date": null,
-      "name": "Clock DVA, The Cassandra Complex, Rhys Fulber",
+      "name": "Clock DVA + The Cassandra Complex + Rhys Fulber",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -12942,7 +12926,7 @@
       "date": "2027-03-04",
       "end_date": null,
       "name": "Inåt Bakåt Klubb Död: Linear Movement + War Kinder Aus Asbest",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "coldwave",
         "minimal wave",
@@ -14675,7 +14659,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Stockholm, Stockholm, Sweden",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
@@ -14734,6 +14718,24 @@
       "country": "USA",
       "official_url": "https://fitforakingband.com/",
       "ticket_url": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-atlanta-georgia-03-10-2027/event/0E006574329CBC2D"
+    },
+    {
+      "id": "f6cd1f664a7ef434",
+      "added_at": "2026-12-24T01:46:33.705196+00:00",
+      "date": "2027-03-10",
+      "end_date": null,
+      "name": "Lennon Stella",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Majestic Theatre-MI",
+      "address": "4140 Woodward Ave, Detroit, USA",
+      "city": "Detroit",
+      "country": "USA",
+      "official_url": "https://lennonstella.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVpk"
     },
     {
       "id": "946d0553419dfc98",
@@ -17190,8 +17192,8 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-20",
       "end_date": null,
-      "name": "Synthslaggan 2027: Karin Park, Menticide, Comfort Module, Nox Moderna",
-      "event_type": "festival",
+      "name": "Synthslaggan 2027: Karin Park + Menticide + Comfort Module + Nox Moderna",
+      "event_type": "spelning",
       "genres": [
         "ebm",
         "industrial",
@@ -21844,7 +21846,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-23",
       "end_date": null,
-      "name": "Black Doldrums, Aethereals",
+      "name": "Black Doldrums + Aethereals",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -25765,7 +25767,7 @@
       "added_at": "2026-12-17T13:49:01.067101+00:00",
       "date": "2027-05-28",
       "end_date": null,
-      "name": "Modèle Onde, Cirkel",
+      "name": "Modèle Onde + Cirkel",
       "event_type": "spelning",
       "genres": [
         "coldwave",
@@ -25888,6 +25890,25 @@
       "ticket_url": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-houston-texas-05-28-2027/event/3A006553FDA83DDF"
     },
     {
+      "id": "e056bf7893efc0e7",
+      "added_at": "2026-12-18T01:46:51.640654+00:00",
+      "date": "2027-05-29",
+      "end_date": null,
+      "name": "Modèle + Siluett",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "minimal wave",
+        "synth"
+      ],
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-modele-siluett/",
+      "ticket_url": null
+    },
+    {
       "id": "d8d4a5cd7f6cf23b",
       "added_at": "2026-12-19T13:20:33.555777+00:00",
       "date": "2027-05-29",
@@ -25911,25 +25932,6 @@
       "date": "2027-05-29",
       "end_date": null,
       "name": "Modèle Onde + Siluett",
-      "event_type": "spelning",
-      "genres": [
-        "coldwave",
-        "minimal wave",
-        "synth"
-      ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "official_url": "https://klubbdod.se/event/2027-modele-siluett/",
-      "ticket_url": null
-    },
-    {
-      "id": "e056bf7893efc0e7",
-      "added_at": "2026-12-18T01:46:51.640654+00:00",
-      "date": "2027-05-29",
-      "end_date": null,
-      "name": "Modèle, Siluett",
       "event_type": "spelning",
       "genres": [
         "coldwave",
@@ -29867,7 +29869,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-10-22",
       "end_date": null,
-      "name": "Suicide Commando, Miseria Ultima, Breach Unit",
+      "name": "Suicide Commando + Miseria Ultima + Breach Unit",
       "event_type": "spelning",
       "genres": [
         "aggrotech",
