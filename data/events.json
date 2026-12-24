@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:46:33.705196+00:00",
+  "updated_at": "2026-12-24T02:50:11.397738+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -57,6 +57,25 @@
       "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=6448"
     },
     {
+      "id": "61997098bfd681f1",
+      "added_at": "2026-12-24T02:50:11.397738+00:00",
+      "date": "2026-12-25",
+      "end_date": null,
+      "name": "Black Christmas",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "venue": "The Chamber",
+      "address": "The Chamber, Vienna, Austria",
+      "city": "Vienna",
+      "country": "Austria",
+      "official_url": "https://www.gothic.at/",
+      "ticket_url": null
+    },
+    {
       "id": "e71255a8260ba9c9",
       "added_at": "2026-12-15T03:31:50.243510+00:00",
       "date": "2026-12-25",
@@ -73,7 +92,7 @@
         "synth"
       ],
       "venue": "Darkflower",
-      "address": "Second Floor, Leipzig, Germany",
+      "address": "Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://darkflower.de/",
@@ -227,8 +246,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2026-juldagsdeppen-live-missiles-principe-valiente/",
@@ -409,7 +428,7 @@
         "synth wave"
       ],
       "venue": "Darkflower",
-      "address": "Second Floor, Leipzig, Germany",
+      "address": "Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://darkflower.de/",
@@ -1445,7 +1464,7 @@
         "metal",
         "post-punk"
       ],
-      "venue": "Markthalle Hamburg",
+      "venue": "Markthalle (MarX)",
       "address": "Klosterwall 11, Hamburg, Germany",
       "city": "Hamburg",
       "country": "Germany",
@@ -2091,7 +2110,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-15",
       "end_date": null,
-      "name": "Klubb Död Compilation Vol. 2 Releaseparty",
+      "name": "Klubb DÖD Compilation Vol. 2 Releaseparty",
       "event_type": "klubb",
       "genres": [
         "ebm",
@@ -2099,8 +2118,8 @@
         "industrial",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-klubb-dod-compilation-vol-2-releaseparty/",
@@ -2922,13 +2941,14 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "electronic",
         "goth",
         "spoken word",
         "synth",
         "synthpop"
       ],
       "venue": "Markthalle",
-      "address": "Klosterwall 11, 20095 Hamburg, Germany",
+      "address": "Klosterwall 11, Hamburg, Germany",
       "city": "Hamburg",
       "country": "Germany",
       "official_url": "https://markthalle-hamburg.de/",
@@ -3209,7 +3229,7 @@
       "address": "Stengade 18, København, Denmark",
       "city": "København",
       "country": "Denmark",
-      "official_url": "https://stengade.dk/show/2027/1/22/kryer-st-digue",
+      "official_url": "https://stengade.dk/",
       "ticket_url": "https://billetto.dk/e/e-2041594/select?color=%23459197"
     },
     {
@@ -3240,10 +3260,12 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "electronic",
+        "spoken word",
         "synth"
       ],
       "venue": "Markthalle",
-      "address": "Klosterwall 11, 20095 Hamburg, Germany",
+      "address": "Klosterwall 11, Hamburg, Germany",
       "city": "Hamburg",
       "country": "Germany",
       "official_url": "https://markthalle-hamburg.de/",
@@ -6618,8 +6640,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
@@ -7956,7 +7978,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-12",
       "end_date": null,
-      "name": "Giftorm, Decibel, Blonde Deposit",
+      "name": "Giftorm + Decibel + Blonde Deposit",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -7965,8 +7987,8 @@
         "post-punk",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-giftorm-decibel-blonde-deposit/",
@@ -8035,11 +8057,12 @@
       "name": "Slaktkyrkan 9 år: Agitator",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "goth",
         "post-punk"
       ],
       "venue": "Slaktkyrkan",
-      "address": "Styckmästargatan 10, Johanneshov, Sweden",
+      "address": "Styckmästargatan 10, Johanneshov",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://slakthusen.se/slaktkyrkan/",
@@ -8079,8 +8102,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-then-comes-silence-canis-lupus/",
@@ -10608,8 +10631,8 @@
         "minimal wave",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-white-birches-sally-dige/",
@@ -11800,8 +11823,8 @@
         "industrial",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-clock-dva-the-cassandra-complex-rhys-fulber/",
@@ -12933,8 +12956,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-inat-bakat-klubb-dod-linear-movement-var-kinder-aus-asbest/",
@@ -14670,14 +14693,14 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-10",
       "end_date": null,
-      "name": "The Chameleons (Stockholm)",
+      "name": "The Chameleons - Stockholm",
       "event_type": "spelning",
       "genres": [
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
@@ -15067,14 +15090,14 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-11",
       "end_date": null,
-      "name": "The Chameleons (Göteborg)",
+      "name": "The Chameleons - Göteborg",
       "event_type": "spelning",
       "genres": [
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Göteborg, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
@@ -15482,14 +15505,14 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-12",
       "end_date": null,
-      "name": "The Chameleons (Malmö)",
+      "name": "The Chameleons - Malmö",
       "event_type": "spelning",
       "genres": [
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Malmö, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Malmö, Sweden",
       "city": "Malmö",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
@@ -17193,15 +17216,15 @@
       "date": "2027-03-20",
       "end_date": null,
       "name": "Synthslaggan 2027: Karin Park + Menticide + Comfort Module + Nox Moderna",
-      "event_type": "spelning",
+      "event_type": "festival",
       "genres": [
         "ebm",
         "industrial",
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-synthslaggan-2027-live-karin-park-menticide-comfort-module-nox-moderna/",
@@ -18243,7 +18266,7 @@
       "date": "2027-03-26",
       "end_date": null,
       "name": "Påskmörker 3",
-      "event_type": "klubb",
+      "event_type": "festival",
       "genres": [
         "darkwave",
         "ebm",
@@ -18252,8 +18275,8 @@
         "post-punk",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-paskmorker-3/",
@@ -21853,8 +21876,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-black-doldrums-aethereals/",
@@ -25774,8 +25797,8 @@
         "minimal wave",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-modele-ond-cirkel/",
@@ -25938,8 +25961,8 @@
         "minimal wave",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-modele-siluett/",
@@ -28806,6 +28829,7 @@
       "name": "Pet Shop Boys - Dreamworld Tour",
       "event_type": "spelning",
       "genres": [
+        "synth",
         "synthpop"
       ],
       "venue": "Fredriksskans Arena",
@@ -29238,8 +29262,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-b-movie/",
@@ -29876,8 +29900,8 @@
         "ebm",
         "industrial"
       ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-suicide-commando-miseria-ultima-breach-unit/",
