@@ -2293,7 +2293,7 @@
   "name": "Alien Chicks",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+  "asked_at": "2026-12-25T01:45:56.329095+00:00"
  },
  {
   "slug": "alizee",
@@ -3112,14 +3112,14 @@
   "name": "Klubb DÖD Compilation Vol. 2",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+  "asked_at": "2026-12-25T01:45:56.329095+00:00"
  },
  {
   "slug": "die-todin",
   "name": "Die Tödin",
   "country": "DE",
   "url": null,
-  "asked_at": "2026-12-18T00:59:04.968292+00:00"
+  "asked_at": "2026-12-25T01:45:56.329095+00:00"
  },
  {
   "slug": "plague-vendor",
@@ -3484,5 +3484,33 @@
   "country": "United Kingdom",
   "url": null,
   "asked_at": "2026-12-24T14:02:03.449204+00:00"
+ },
+ {
+  "slug": "80s",
+  "name": "80s",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-25T01:45:56.329095+00:00"
+ },
+ {
+  "slug": "gothicparty",
+  "name": "Gothicparty",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-25T01:45:56.329095+00:00"
+ },
+ {
+  "slug": "schwarze-krone",
+  "name": "Schwarze Krone",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-25T01:45:56.329095+00:00"
+ },
+ {
+  "slug": "trepaneringsritualen",
+  "name": "Trepaneringsritualen",
+  "country": "SE",
+  "url": null,
+  "asked_at": "2026-12-25T01:45:56.329095+00:00"
  }
 ]

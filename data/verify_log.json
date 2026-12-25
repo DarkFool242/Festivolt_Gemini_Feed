@@ -1,5 +1,46 @@
 [
  {
+  "run_id": "gh-20261225-014556",
+  "date": "2026-12-25",
+  "started_at": "2026-12-25T01:45:56.329095+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 188.5,
+  "checked_count": 33,
+  "verified_count": 1,
+  "resolved_free": 1,
+  "resolved_gemini": 0,
+  "still_null": 25,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 19,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   },
+   "artists": {
+    "checked": 7,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Little Caesars Arena → https://www.313presents.com/ (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261224-140203",
   "date": "2026-12-24",
   "started_at": "2026-12-24T14:02:03.449204+00:00",
