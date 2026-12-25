@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:49:27.917789+00:00",
+  "updated_at": "2026-12-25T02:40:29.284616+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -47,10 +47,11 @@
       "genres": [
         "darkwave",
         "ebm",
+        "electro",
         "industrial"
       ],
       "venue": "Insomnia",
-      "address": "Gotenstraße 50, 10823 Berlin, Germany",
+      "address": "Gotenstraße 50, 10829 Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-25-angel-in-bondage/",
@@ -163,6 +164,7 @@
       "name": "Strangelove",
       "event_type": "klubb",
       "genres": [
+        "80s",
         "post-punk",
         "synthpop"
       ],
@@ -25105,7 +25107,7 @@
       "added_at": "2026-12-21T01:24:39.788850+00:00",
       "date": "2027-05-19",
       "end_date": null,
-      "name": "\"Judas Priest: Only The Strong Survive Tour\"",
+      "name": "Judas Priest: Only The Strong Survive Tour",
       "event_type": "spelning",
       "genres": [
         "goth",
