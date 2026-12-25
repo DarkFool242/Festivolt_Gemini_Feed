@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:40:29.284616+00:00",
+  "updated_at": "2026-12-25T14:42:37.042622+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -51,7 +51,7 @@
         "industrial"
       ],
       "venue": "Insomnia",
-      "address": "Gotenstraße 50, 10829 Berlin, Germany",
+      "address": "Tempelhofer Ufer 17, Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-25-angel-in-bondage/",
@@ -166,10 +166,11 @@
       "genres": [
         "80s",
         "post-punk",
+        "synth",
         "synthpop"
       ],
       "venue": "Dunckerclub",
-      "address": "Dunckerstraße 64, 10437 Berlin, Germany",
+      "address": "Dunckerstrasse 64, Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-25-strangelove-whampee/",
@@ -373,6 +374,24 @@
       "ticket_url": null
     },
     {
+      "id": "fd76fcccbd4436b1",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "Dämonenball",
+      "event_type": "klubb",
+      "genres": [
+        "coldwave",
+        "darkwave"
+      ],
+      "venue": "Der Weiße Hase [RAW Gelände]",
+      "address": "Revaler Str. 99, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/daemonenball/",
+      "ticket_url": null
+    },
+    {
       "id": "58de86eac23ab7f2",
       "added_at": "2026-12-16T09:54:55.057436+00:00",
       "date": "2026-12-26",
@@ -390,6 +409,40 @@
       "ticket_url": null
     },
     {
+      "id": "d1944cd26c82fdbb",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "Factory",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave"
+      ],
+      "venue": "Slaughterhouse Moabit",
+      "address": "Lehrter Str. 35, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/factory/",
+      "ticket_url": null
+    },
+    {
+      "id": "dd482ea41b610385",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "Independent Tanzmusik",
+      "event_type": "klubb",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Dunckerclub",
+      "address": "Dunckerstrasse 64, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/independent-tanzmusik/",
+      "ticket_url": null
+    },
+    {
       "id": "795bb877a1b0fe0e",
       "added_at": "2026-12-22T03:24:18.214974+00:00",
       "date": "2026-12-26",
@@ -403,6 +456,24 @@
       ],
       "venue": "Berlin Venue",
       "address": "Berlin Venue, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-26-she-past-away/",
+      "ticket_url": null
+    },
+    {
+      "id": "1799024d4acdc540",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2026-12-26",
+      "end_date": null,
+      "name": "SHE PAST AWAY Special Christmas Show",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Lido",
+      "address": "Cuvrystraße 7, Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-26-she-past-away/",
@@ -551,7 +622,7 @@
         "goth"
       ],
       "venue": "Matrix",
-      "address": "Matrix, Bochum, Germany",
+      "address": "Rockpalast, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/dark-sunday-der-sunday-club-2026-12-27",
@@ -1751,7 +1822,7 @@
         "industrial"
       ],
       "venue": "Matrix",
-      "address": "Matrix, Bochum, Germany",
+      "address": "Gesamte Matrix, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2027-01-09",
@@ -2126,6 +2197,23 @@
       "ticket_url": null
     },
     {
+      "id": "6cfe56c63383e842",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "PYOGENESIS – „ADOLESCENCE“ RELEASE SHOW",
+      "event_type": "spelning",
+      "genres": [
+        "gothic"
+      ],
+      "venue": "Matrix",
+      "address": "Rockpalast, Bochum, Germany",
+      "city": "Bochum",
+      "country": "Germany",
+      "official_url": "https://matrix-bochum.de/event/pyogenesis-adolescence-release-show-matrix-bochum-2027-01-15",
+      "ticket_url": null
+    },
+    {
       "id": "84c493e83904d723",
       "added_at": "2026-12-17T01:46:25.214920+00:00",
       "date": "2027-01-15",
@@ -2363,8 +2451,8 @@
         "post-punk",
         "shoegaze"
       ],
-      "venue": "Hydrozagadka",
-      "address": "Hydrozagadka, Warsaw, Poland",
+      "venue": "Hydrozagadka + Chmury",
+      "address": "Hydrozagadka + Chmury, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
       "official_url": "https://allevents.in/warsaw/post-punk",
@@ -2393,7 +2481,7 @@
       "date": "2027-01-16",
       "end_date": null,
       "name": "VAMPIRIADA: MYSTIC CARNIVAL",
-      "event_type": "spelning",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "ebm",
@@ -2406,7 +2494,7 @@
       "address": "AfterDark, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/vampiriada-mystic-carnival/200031203225815",
+      "official_url": "https://allevents.in/warsaw/post-punk",
       "ticket_url": null
     },
     {
@@ -4173,8 +4261,8 @@
         "spoken word",
         "synthpop"
       ],
-      "venue": "Lichtburg",
-      "address": "Lichtburg, Essen, Germany",
+      "venue": "Lichtburg Essen",
+      "address": "Lichtburg Essen, Essen, Germany",
       "city": "Essen",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/anne-clark-und-band-edge-of-silence-tour-2027-2027-01-25",
@@ -11067,7 +11155,7 @@
         "synthpop"
       ],
       "venue": "The Senate",
-      "address": "1022B Senate Street, Columbia, SC, 29201",
+      "address": "1022B Senate Street, Columbia, SC, 29201, Columbia, United States",
       "city": "Columbia",
       "country": "United States",
       "official_url": "https://thesenatecolumbia.com/",
@@ -11163,24 +11251,6 @@
       "ticket_url": "https://www.ticketweb.com/event/amira-elfeky-the-independent-tickets/14445364"
     },
     {
-      "id": "5b267a50d0157bdb",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-23",
-      "end_date": null,
-      "name": "Breaking Benjamin",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "KFC Yum! Center",
-      "address": "1 Arena Plaza, Louisville, USA",
-      "city": "Louisville",
-      "country": "USA",
-      "official_url": "http://breakingbenjamin.com/",
-      "ticket_url": "https://www.ticketmaster.com/breaking-benjamin-louisville-kentucky-02-23-2027/event/160065578DB24F47"
-    },
-    {
       "id": "a5652c3d9fbd9d1c",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-02-23",
@@ -11250,6 +11320,25 @@
       "country": "USA",
       "official_url": "https://www.polyphia.com/",
       "ticket_url": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-minneapolis-minnesota-02-23-2027/event/06006518505DBA0F"
+    },
+    {
+      "id": "5b267a50d0157bdb",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-23",
+      "end_date": null,
+      "name": "BREAKING BENJAMIN",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "KFC Yum! Center",
+      "address": "KFC Yum! Center, Louisville, United States",
+      "city": "Louisville",
+      "country": "United States",
+      "official_url": "https://www.kfcyumcenter.com/",
+      "ticket_url": "https://www.ticketmaster.com/breaking-benjamin-louisville-kentucky-02-23-2027/event/160065578DB24F47"
     },
     {
       "id": "a62b8bc722b038dd",
@@ -11467,6 +11556,24 @@
       "country": "USA",
       "official_url": "https://lennonstella.com/",
       "ticket_url": "https://www.ticketmaster.com/lennon-stella-seattle-washington-02-24-2027/event/0F006583C4F377D5"
+    },
+    {
+      "id": "7b60d0f6bcbaeba5",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-02-24",
+      "end_date": null,
+      "name": "Morrissey Blvd.",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Eddie's Attic",
+      "address": "515 N McDonough St, Decatur, USA",
+      "city": "Decatur",
+      "country": "USA",
+      "official_url": "https://www.morrisseyblvd.org/",
+      "ticket_url": "https://www.ticketmaster.com/morrissey-blvd-decatur-georgia-02-24-2027/event/0E006584CF27C75E"
     },
     {
       "id": "b455722652f8e3e6",
@@ -11707,24 +11814,6 @@
       "ticket_url": "https://www.ticketmaster.no/event/future-nostalgia-releasekonsert-tickets/1829472893?language=en-us"
     },
     {
-      "id": "6ecc6f975bb65351",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-25",
-      "end_date": null,
-      "name": "Breaking Benjamin",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Nationwide Arena",
-      "address": "200 West Nationwide Blvd., Columbus, USA",
-      "city": "Columbus",
-      "country": "USA",
-      "official_url": "http://breakingbenjamin.com/",
-      "ticket_url": "https://www.ticketmaster.com/breaking-benjamin-columbus-ohio-02-25-2027/event/05006557B6727C70"
-    },
-    {
       "id": "040654a3be5aa46d",
       "added_at": "2026-12-14T01:46:24.173772+00:00",
       "date": "2027-02-25",
@@ -11777,6 +11866,25 @@
       "country": "USA",
       "official_url": "https://www.starbenders.com/",
       "ticket_url": "https://www.ticketweb.com/event/starbenders-whisky-a-go-go-tickets/14366504"
+    },
+    {
+      "id": "6ecc6f975bb65351",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-25",
+      "end_date": null,
+      "name": "Breaking Benjamin",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Nationwide Arena",
+      "address": "200 West Nationwide Boulevard, Columbus, United States",
+      "city": "Columbus",
+      "country": "United States",
+      "official_url": "https://www.nationwidearena.com/",
+      "ticket_url": "https://www.ticketmaster.com/breaking-benjamin-columbus-ohio-02-25-2027/event/05006557B6727C70"
     },
     {
       "id": "59eecded0c3b6493",
@@ -13261,7 +13369,7 @@
         "synth"
       ],
       "venue": "Musik Loppen",
-      "address": "Sydområdet 4B, 1. sal 1440 København K., Copenhagen, Denmark",
+      "address": "Sydområdet 4B, 1. sal 1440 København K.",
       "city": "Copenhagen",
       "country": "Denmark",
       "official_url": "https://loppen.dk/",
@@ -15796,26 +15904,6 @@
       "ticket_url": "https://www.ticketmaster.com/two-nights-with-they-might-be-los-angeles-california-03-12-2027/event/09006559CA848570"
     },
     {
-      "id": "a7dbff804aa50cee",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-12",
-      "end_date": null,
-      "name": "VNV Nation - An Evening With",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "futurepop",
-        "industrial",
-        "synthpop"
-      ],
-      "venue": "Culture Room",
-      "address": "3045 N Federal Hwy, Ft Lauderdale, USA",
-      "city": "Ft Lauderdale",
-      "country": "USA",
-      "official_url": "http://www.vnvnation.com/",
-      "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-ft-lauderdale-florida-03-12-2027/event/0D00634ED44B687E"
-    },
-    {
       "id": "b4bc9cf64932b012",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-12",
@@ -15856,6 +15944,26 @@
       "country": "United States",
       "official_url": "https://cultureroom.net/",
       "ticket_url": "https://www.ticketmaster.com/event/0D006570FA05B3D2"
+    },
+    {
+      "id": "a7dbff804aa50cee",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "VNV Nation - An Evening With",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "industrial",
+        "synthpop"
+      ],
+      "venue": "Culture Room",
+      "address": "3045 N Federal Hwy, Ft Lauderdale, United States",
+      "city": "Ft Lauderdale",
+      "country": "United States",
+      "official_url": "https://cultureroom.net/",
+      "ticket_url": "https://www.ticketmaster.com/event/0D0065870091D0FB"
     },
     {
       "id": "4c7569649f16cc02",
@@ -20212,6 +20320,24 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
+      "id": "0e995792c9340851",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-04-11",
+      "end_date": null,
+      "name": "Cloudbusting - the Music of Kate Bush",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Oran Mor",
+      "address": "Byres Road, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://katebushtribute.com/",
+      "ticket_url": "https://www.ticketweb.uk/event/cloudbusting-the-music-oran-mor-tickets/14743953?REFERRAL_ID=tmfeed"
+    },
+    {
       "id": "5a1682c6d3637c6e",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-11",
@@ -22918,7 +23044,7 @@
         "metal"
       ],
       "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, NJ 07054",
+      "address": "199 Smith Rd, Parsippany, NJ, US",
       "city": "Parsippany",
       "country": "USA",
       "official_url": "https://darkforcefest.com/",
@@ -23214,6 +23340,24 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAyrv"
     },
     {
+      "id": "01f89eecbbc10167",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-01",
+      "end_date": null,
+      "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Viejas Arena at Aztec Bowl San Diego State University",
+      "address": "SDSU, San Diego, USA",
+      "city": "San Diego",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-san-diego-california-05-01-2027/event/0A006553A1965D05"
+    },
+    {
       "id": "4666603bd5aa627d",
       "added_at": "2026-12-17T14:16:00.479411+00:00",
       "date": "2027-05-01",
@@ -23393,6 +23537,24 @@
       "ticket_url": "https://www.ticketweb.com/event/priest-julien-k-aeternum-bellhead-the-foundry-tickets/15073423"
     },
     {
+      "id": "f9aa42b43e368321",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-02",
+      "end_date": null,
+      "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Kia Forum",
+      "address": "3900 W Manchester Blvd., Inglewood, USA",
+      "city": "Inglewood",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-inglewood-california-05-02-2027/event/0900655402A265F4"
+    },
+    {
       "id": "6dc0c49cd63fdf70",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-05-02",
@@ -23518,6 +23680,24 @@
       "ticket_url": "https://www.ticketweb.com/event/priest-julien-k-bourbon-theatre-tickets/15112383"
     },
     {
+      "id": "e728e2b90d8df4e1",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-04",
+      "end_date": null,
+      "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Oakland Arena",
+      "address": "7000 Coliseum Way, Oakland, USA",
+      "city": "Oakland",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-oakland-california-05-04-2027/event/1C006554C4B298D6"
+    },
+    {
       "id": "0abcfc6d4a973dd8",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-05-04",
@@ -23606,6 +23786,24 @@
       "country": "USA",
       "official_url": "http://www.judaspriest.com/",
       "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-johnstown-pennsylvania-05-05-2027/event/1600658ADAF92048"
+    },
+    {
+      "id": "57b8bd617357fa8a",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-05",
+      "end_date": null,
+      "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Golden 1 Center",
+      "address": "500 David J Stern Walk, Sacramento, USA",
+      "city": "Sacramento",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-sacramento-california-05-05-2027/event/1C00655589B18B27"
     },
     {
       "id": "99be462c603990bf",
@@ -23903,6 +24101,24 @@
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-raleigh-north-carolina-05-07-2027/event/2D006584B63E0F3B"
     },
     {
+      "id": "ac5ea9345e9f1ead",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-07",
+      "end_date": null,
+      "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Climate Pledge Arena",
+      "address": "334 1st Ave N, Seattle, USA",
+      "city": "Seattle",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-seattle-washington-05-07-2027/event/0F006554AA2D7170"
+    },
+    {
       "id": "9a921250787807db",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-05-07",
@@ -24174,6 +24390,24 @@
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-atlanta-georgia-05-09-2027/event/0E00657C29752CB1"
     },
     {
+      "id": "87d6cd217229a4ee",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-09",
+      "end_date": null,
+      "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Moda Center",
+      "address": "One Center Court, Suite 100, Portland, USA",
+      "city": "Portland",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-portland-oregon-05-09-2027/event/0F006553C0E284CF"
+    },
+    {
       "id": "845174f8c76cfc15",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-05-09",
@@ -24336,6 +24570,24 @@
       "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cincinnati-ohio-05-11-2027/event/16006589C533ED6D"
     },
     {
+      "id": "bbfd43df2c40f47f",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-11",
+      "end_date": null,
+      "name": "Queens Of The Stone Age - Perfecth World Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Delta Center",
+      "address": "301 W. South Temple, Salt Lake City, USA",
+      "city": "Salt Lake City",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-1Z"
+    },
+    {
       "id": "de375bdfb9af628d",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-05-11",
@@ -24424,6 +24676,24 @@
       "country": "USA",
       "official_url": "http://interpolnyc.com/",
       "ticket_url": "https://www.ticketmaster.com/interpol-reno-nevada-05-12-2027/event/170065899458B20D"
+    },
+    {
+      "id": "a38dc87eb0ad9c51",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-12",
+      "end_date": null,
+      "name": "Queens of the Stone Age w/ Pixies",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Red Rocks Amphitheatre",
+      "address": "Red Rocks Park, Morrison, USA",
+      "city": "Morrison",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7NqM"
     },
     {
       "id": "3c75a5fd68a13748",
@@ -24851,6 +25121,24 @@
       "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-charlotte-north-carolina-05-15-2027/event/2D00658429CBCA61"
     },
     {
+      "id": "ec2dbe3ca8c556a3",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-15",
+      "end_date": null,
+      "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "American Family Insurance Amphitheater - Summerfest Grounds",
+      "address": "639 E Summerfest Place, Milwaukee, USA",
+      "city": "Milwaukee",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-milwaukee-wisconsin-05-15-2027/event/07006553CE65625E"
+    },
+    {
       "id": "1f1ecc81039360ae",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-05-15",
@@ -24940,6 +25228,24 @@
       "country": "USA",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-saint-louis-missouri-05-16-2027/event/0600657E9B5C631D"
+    },
+    {
+      "id": "6bb494447263f86e",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-16",
+      "end_date": null,
+      "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Allstate Arena",
+      "address": "6920 North Mannheim Road, Rosemont, USA",
+      "city": "Rosemont",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-rosemont-illinois-05-16-2027/event/040065539EE6427C"
     },
     {
       "id": "a69ae3386b85b1ba",
@@ -25103,6 +25409,24 @@
       "ticket_url": "https://www.ticketweb.com/event/powerman-5000-a-killers-confession-the-liberty-tickets/14324954"
     },
     {
+      "id": "b77bb231e3d389f1",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-18",
+      "end_date": null,
+      "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Gainbridge Fieldhouse",
+      "address": "125 S. Pennsylvania St., Indianapolis, USA",
+      "city": "Indianapolis",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-indianapolis-indiana-05-18-2027/event/05006554CF98A7FD"
+    },
+    {
       "id": "159ca063b60794d5",
       "added_at": "2026-12-21T01:24:39.788850+00:00",
       "date": "2027-05-19",
@@ -25138,6 +25462,24 @@
       "country": "USA",
       "official_url": "http://www.powerman5000.com/",
       "ticket_url": "https://www.ticketmaster.com/powerman-5000-tempe-arizona-05-19-2027/event/1900652FBAAC7FC9"
+    },
+    {
+      "id": "4657b933b3a0123f",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-19",
+      "end_date": null,
+      "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Nationwide Arena",
+      "address": "200 West Nationwide Blvd., Columbus, USA",
+      "city": "Columbus",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-columbus-ohio-05-19-2027/event/050065549EDC4B2C"
     },
     {
       "id": "a8a295b907f99779",
@@ -25265,6 +25607,24 @@
       "country": "USA",
       "official_url": "http://www.judaspriest.com/",
       "ticket_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-toledo-ohio-05-21-2027/event/0800658997E945B3"
+    },
+    {
+      "id": "dc32bb3f1d5b24b7",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-21",
+      "end_date": null,
+      "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Petersen Events Center",
+      "address": "3719 Terrace Street, Pittsburgh, USA",
+      "city": "Pittsburgh",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-pittsburgh-pennsylvania-05-21-2027/event/16006555BBB184E5"
     },
     {
       "id": "406d3a814ed906bd",
@@ -25432,6 +25792,24 @@
       "ticket_url": "https://www.ticketweb.com/event/powerman-5000-aesthetic-perfection-a-whisky-a-go-go-tickets/14314324"
     },
     {
+      "id": "2ccdc24a004fa32c",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-22",
+      "end_date": null,
+      "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Little Caesars Arena",
+      "address": "2645 Woodward, Detroit, USA",
+      "city": "Detroit",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-detroit-michigan-05-22-2027/event/080065559CA03C03"
+    },
+    {
       "id": "a0cf3247a8516df9",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-05-22",
@@ -25520,6 +25898,24 @@
       "country": "USA",
       "official_url": "http://twodoorcinemaclub.com/",
       "ticket_url": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-hollywood-california-05-23-2027/event/0900655ABA9598E2"
+    },
+    {
+      "id": "9f94c0bbc2116b73",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-05-24",
+      "end_date": null,
+      "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "TD Garden",
+      "address": "100 Legends Way, Boston, USA",
+      "city": "Boston",
+      "country": "USA",
+      "official_url": "http://www.qotsa.com/",
+      "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-boston-massachusetts-05-24-2027/event/01006552F1C61FAB"
     },
     {
       "id": "16a1aa24743f3b31",
@@ -26533,6 +26929,24 @@
       "country": "USA",
       "official_url": "https://www.systemofadown.com/",
       "ticket_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-05-2027/event/0B00654F03C7CE96"
+    },
+    {
+      "id": "b9c8a480124ee8a1",
+      "added_at": "2026-12-25T14:42:37.042622+00:00",
+      "date": "2027-06-06",
+      "end_date": null,
+      "name": "Almost Kate Bush",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Cluny 2",
+      "address": "34 Lime Street, Newcastle upon Tyne, NE1 2PQ, UK",
+      "city": "Newcastle upon Tyne, NE1 2PQ",
+      "country": "UK",
+      "official_url": "https://www.almostkatebush.com/",
+      "ticket_url": "https://www.universe.com/events/almost-kate-bush-tickets-L70XSY?ref=ticketmaster"
     },
     {
       "id": "b90317bf68938f5d",
@@ -27848,7 +28262,7 @@
       "address": "Folkets Park, Trollhättan, Sweden",
       "city": "Trollhättan",
       "country": "Sweden",
-      "official_url": "https://subkultfestivalen.se/",
+      "official_url": "https://subkultfestivalen.se",
       "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
@@ -29033,7 +29447,7 @@
       "venue": "Manchester Academy",
       "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, Manchester, UK",
       "city": "Manchester",
-      "country": "United Kingdom",
+      "country": "UK",
       "official_url": "https://infestuk.com/",
       "ticket_url": "http://infestuk.com/tickets"
     },
