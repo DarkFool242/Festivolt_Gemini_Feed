@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:48:26.813858+00:00",
+  "updated_at": "2026-12-25T01:49:27.917789+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -19,44 +19,6 @@
       "ticket_url": null
     },
     {
-      "id": "398ccd63f5a6c792",
-      "added_at": "2026-12-13T01:46:22.786845+00:00",
-      "date": "2026-12-23",
-      "end_date": "2026-12-24",
-      "name": "Tanz in den Heiligabend - EBM meets Synth & Future Pop Party",
-      "event_type": "klubb",
-      "genres": [
-        "ebm",
-        "future pop",
-        "synth"
-      ],
-      "venue": "Kulttempel",
-      "address": "Zum Hauptinhalt springen Menü Home Aktionen & Infos Monatsprogramm Eventliste Märkte Sport Clubvorstellung Anfahrt / Hotels Getränke / Snacks Jugendschutz Partner Technik Jobs Kontakte Allgemeiner Kontakt Band-Kontakt Old Daddy Tickets Kulttempel Live DeineTickets eventim Impressum Datenschutz Home Aktionen & Infos Monatsprogramm Eventliste Märkte Sport Clubvorstellung Anfahrt / Hotels Getränke / Snacks Jugendschutz Partner Technik Jobs Kontakte Allgemeiner Kontakt Band-Kontakt Old Daddy Tickets Kulttempel Live DeineTickets eventim Impressum Datenschutz ALLE Kulttempel Old Daddy Club Lounge Konzert Troedelmarkt Sport Comedy Revival Party EBM MEETS SYNTH & FUTURE POP (Aftershowparty nach dem Konzert Suicide Commando ) Kulttempel Sa, 12.12.2026 - 23:00 - So, 13.12.2026 Veranstaltungsinfo Facebook Erotik-Szene-Markt (ESM) - Sexy Christmas Shopping 2026 Troedelmarkt So, 13.12.2026 - 11:00 Veranstaltungsinfo Facebook CHRISTIAN SCHOTTSTÄDT - Keyscene Tour26 Konzert Do, 17.12.2026 - 19:00 Veranstaltungsinfo Facebook Kulttempel-Live Tickets Tickets Eventim DeineTickets ROTERSAND .::. Heimspiel 2026 mit Future Lied To Us & SHOSTA Konzert Fr, 18.12.2026 - 19:30 Veranstaltungsinfo Facebook Tickets Eventim Resisdance Noir (Aftershowparty nach Rotersand ) Kulttempel Fr, 18.12.2026 - 23:00 - Sa, 19.12.2026 Veranstaltungsinfo Facebook NEUROTICFISH .::. Heimspiel 2026 mit HAUJOBB & SIIE Konzert Sa, 19.12.2026 - 19:00 - So, 20.12.2026 Veranstaltungsinfo Facebook Tickets Eventim Old Daddy DUISBURG Revival Party Revival Party Sa, 19.12.2026 - 21:00 - So, 20.12.2026 Veranstaltungsinfo Facebook EBM MEETS SYNTH & FUTURE POP (Aftershowparty nach dem Konzert Neuroticfish)) Kulttempel Sa, 19.12.2026 - 23:00 - So, 20.12.2026 Veranstaltungsinfo Facebook STOPPOK RUND-Reise — die SOLO-Tour 2026 Konzert Mo, 21.12.2026 - 18:30 Veranstaltungsinfo Facebook Sonstige Ticketanbieter Tanz in den Heiligabend - EBM meets Synth & Future Pop Party Kulttempel Mi, 23.12.2026 - 21:00 - Do, 24.12.2026 Veranstaltungsinfo Facebook Tempel of Love Old Daddy Club Lounge Mi, 23.12.2026 - 21:00 - Do, 24.12.2026 Veranstaltungsinfo Facebook 80s/90s Party Heiligabend Kulttempel Do, 24.12.2026 - 22:00 - Fr, 25.12.2026 Veranstaltungsinfo Facebook Depeche Mode Party Kulttempel Fr, 25.12.2026 - 22:00 - Sa, 26.12.2026 Veranstaltungsinfo Facebook The Sisters Of Mercy & The Cure Party Old Daddy Club Lounge Fr, 25.12.2026 - 22:00 - Sa, 26.12.2026 Veranstaltungsinfo Facebook NIGHT & SHADOW Old Daddy Club Lounge Sa, 26.12.2026 - 22:00 - So, 27.12.2026 Veranstaltungsinfo Facebook NIGHT & SHADOW Kulttempel Sa, 26.12.2026 - 22:00 - So, 27.12.2026 Veranstaltungsinfo Facebook HUMPPA CON PANHAS - Humppa After Christmas Konzert So, 27.12.2026 - 16:00 Veranstaltungsinfo Facebook Kulttempel-Live Tickets Tickets Eventim CALIBAN Konzert Mi, 30.12.2026 - 18:00 Veranstaltungsinfo Facebook Positive Records SILVESTER 2026!! (AREA1: 70s 80s Party | AREA2: 90s Dance Pop) Old Daddy Club Lounge Do, 31.12.2026 - 21:00 - Fr, 01.01.2027 Veranstaltungsinfo Facebook DeineTickets SILVESTER 2026!! (AREA1: 70s 80s Party | AREA2: 90s Dance Pop) Kulttempel Do, 31.12.2026 - 21:00 - Fr, 01.01.2027 Veranstaltungsinfo Facebook Liebesrausch & Taktgefühl - Das Rebel Tell Neujahrskonzert 2.0 Konzert Fr, 01.01.2027 - 18:00 Veranstaltungsinfo Facebook Kulttempel-Live Tickets Tickets Eventim DeineTickets Z, Oberhausen, Germany",
-      "city": "Oberhausen",
-      "country": "Germany",
-      "official_url": "https://www.kulttempel.com",
-      "ticket_url": null
-    },
-    {
-      "id": "7837610a566458f2",
-      "added_at": "2026-12-18T13:47:41.973410+00:00",
-      "date": "2026-12-24",
-      "end_date": null,
-      "name": "Die Schwarze Andacht - 2026",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth"
-      ],
-      "venue": "Subkultur",
-      "address": "Engelbosteler Damm 87, 30167 Hannover, Germany",
-      "city": "Hannover",
-      "country": "Germany",
-      "official_url": "https://subkultur-hannover.de",
-      "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=6448"
-    },
-    {
       "id": "61997098bfd681f1",
       "added_at": "2026-12-24T02:50:11.397738+00:00",
       "date": "2026-12-25",
@@ -73,6 +35,25 @@
       "city": "Vienna",
       "country": "Austria",
       "official_url": "https://www.gothic.at/",
+      "ticket_url": null
+    },
+    {
+      "id": "df4ac496664c6da4",
+      "added_at": "2026-12-25T01:49:27.917789+00:00",
+      "date": "2026-12-25",
+      "end_date": null,
+      "name": "ANGEL-IN-BONDAGE",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Insomnia",
+      "address": "Gotenstraße 50, 10823 Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-25-angel-in-bondage/",
       "ticket_url": null
     },
     {
@@ -173,6 +154,24 @@
       "country": "Germany",
       "official_url": "https://subkultur-hannover.de",
       "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=6454"
+    },
+    {
+      "id": "fdf131460c8b73de",
+      "added_at": "2026-12-25T01:49:27.917789+00:00",
+      "date": "2026-12-25",
+      "end_date": null,
+      "name": "Strangelove",
+      "event_type": "klubb",
+      "genres": [
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Dunckerclub",
+      "address": "Dunckerstraße 64, 10437 Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-25-strangelove-whampee/",
+      "ticket_url": null
     },
     {
       "id": "32c9c3f0f410d440",
@@ -15795,6 +15794,26 @@
       "ticket_url": "https://www.ticketmaster.com/two-nights-with-they-might-be-los-angeles-california-03-12-2027/event/09006559CA848570"
     },
     {
+      "id": "a7dbff804aa50cee",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "VNV Nation - An Evening With",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "industrial",
+        "synthpop"
+      ],
+      "venue": "Culture Room",
+      "address": "3045 N Federal Hwy, Ft Lauderdale, USA",
+      "city": "Ft Lauderdale",
+      "country": "USA",
+      "official_url": "http://www.vnvnation.com/",
+      "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-ft-lauderdale-florida-03-12-2027/event/0D00634ED44B687E"
+    },
+    {
       "id": "b4bc9cf64932b012",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-12",
@@ -15815,26 +15834,6 @@
       "country": "United Kingdom",
       "official_url": "https://www.diaryofdreams.de/",
       "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-2/"
-    },
-    {
-      "id": "a7dbff804aa50cee",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-12",
-      "end_date": null,
-      "name": "VNV NATION AN EVENING WITH",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "futurepop",
-        "industrial",
-        "synthpop"
-      ],
-      "venue": "Culture Room",
-      "address": "3045 N Federal Hwy, Fort Lauderdale, United States",
-      "city": "Ft Lauderdale",
-      "country": "United States",
-      "official_url": "https://cultureroom.net/",
-      "ticket_url": "https://www.ticketmaster.com/event/0D0065870091D0FB"
     },
     {
       "id": "e894c83af7503bed",
