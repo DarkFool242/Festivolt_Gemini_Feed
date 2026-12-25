@@ -4438,9 +4438,9 @@
   "id": "be30404c-a3b5-4c67-a8aa-e65c92e073b4",
   "name": "Ace Hotel & Swim Club",
   "city": "Palm Springs",
-  "country": "Canada",
+  "country": "United States",
   "url": null,
-  "asked_at": "2026-12-18T12:57:22.083631+00:00"
+  "asked_at": "2026-12-25T13:59:16.028483+00:00"
  },
  {
   "id": "364b3e45-b2d6-4cca-8831-ba7bb2d80f33",
@@ -4455,8 +4455,8 @@
   "name": "Club Tante JU",
   "city": "Dresden",
   "country": "Germany",
-  "url": null,
-  "asked_at": "2026-12-18T12:57:22.083631+00:00"
+  "url": "https://www.liveclub-dresden.de/",
+  "asked_at": "2026-12-25T13:59:16.028483+00:00"
  },
  {
   "id": "41433b00-cfec-4265-a551-8d26da93f9af",
@@ -4480,7 +4480,7 @@
   "city": "Amsterdam",
   "country": "Netherlands",
   "url": null,
-  "asked_at": "2026-12-18T12:57:22.083631+00:00"
+  "asked_at": "2026-12-25T13:59:16.028483+00:00"
  },
  {
   "id": "7d1b0a5d-ba37-441b-8bd9-2f0748c4811a",
@@ -6081,5 +6081,29 @@
   "country": "United States",
   "url": "https://www.313presents.com/",
   "asked_at": "2026-12-25T01:45:56.329095+00:00"
+ },
+ {
+  "id": "72af1365-b1e2-4b56-917f-441b6aca6c2f",
+  "name": "The Banshee",
+  "city": "San Diego",
+  "country": "Canada",
+  "url": "http://www.thebanshee.it/",
+  "asked_at": "2026-12-25T13:59:16.028483+00:00"
+ },
+ {
+  "id": "bc2a3d2b-497c-48a6-8882-a6ad70e7ff37",
+  "name": "The Venue at Thunder Valley Casino Resort",
+  "city": "Lincoln",
+  "country": "Canada",
+  "url": null,
+  "asked_at": "2026-12-25T13:59:16.028483+00:00"
+ },
+ {
+  "id": "1e2409af-b2b6-467e-923f-cb0221d37aaa",
+  "name": "Slowdown",
+  "city": "Omaha",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-25T13:59:16.028483+00:00"
  }
 ]

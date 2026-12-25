@@ -1,5 +1,48 @@
 [
  {
+  "run_id": "gh-20261225-135916",
+  "date": "2026-12-25",
+  "started_at": "2026-12-25T13:59:16.028483+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 44.4,
+  "checked_count": 13,
+  "verified_count": 3,
+  "resolved_free": 2,
+  "resolved_gemini": 1,
+  "still_null": 10,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 6,
+    "verified": 2,
+    "free": 2,
+    "gemini": 0
+   },
+   "artists": {
+    "checked": 7,
+    "verified": 1,
+    "free": 0,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "The Banshee → http://www.thebanshee.it/ (wikidata_free)",
+   "Club Tante JU → https://www.liveclub-dresden.de/ (musicbrainz_free)",
+   "Sturm Café → https://sturmcafe.se/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261225-024745",
   "date": "2026-12-25",
   "started_at": "2026-12-25T02:47:45.133875+00:00",

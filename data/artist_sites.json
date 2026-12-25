@@ -2370,14 +2370,14 @@
   "name": "Dayseeker",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-18T12:57:22.083631+00:00"
+  "asked_at": "2026-12-25T13:59:16.028483+00:00"
  },
  {
   "slug": "desire",
   "name": "Desire",
   "country": "Canada",
   "url": null,
-  "asked_at": "2026-12-18T12:57:22.083631+00:00"
+  "asked_at": "2026-12-25T13:59:16.028483+00:00"
  },
  {
   "slug": "daniel-myer",
@@ -3512,5 +3512,40 @@
   "country": "SE",
   "url": null,
   "asked_at": "2026-12-25T01:45:56.329095+00:00"
+ },
+ {
+  "slug": "feuer-frei",
+  "name": "Feuer Frei",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-25T13:59:16.028483+00:00"
+ },
+ {
+  "slug": "two-of-us",
+  "name": "Two of Us",
+  "country": "DE",
+  "url": null,
+  "asked_at": "2026-12-25T13:59:16.028483+00:00"
+ },
+ {
+  "slug": "anything-box",
+  "name": "Anything Box",
+  "country": "US",
+  "url": null,
+  "asked_at": "2026-12-25T13:59:16.028483+00:00"
+ },
+ {
+  "slug": "moody-joody",
+  "name": "Moody Joody",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-25T13:59:16.028483+00:00"
+ },
+ {
+  "slug": "sturm-cafe",
+  "name": "Sturm Café",
+  "country": "Sweden",
+  "url": "https://sturmcafe.se/",
+  "asked_at": "2026-12-25T13:59:16.028483+00:00"
  }
 ]
