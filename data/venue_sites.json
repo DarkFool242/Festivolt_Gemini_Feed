@@ -4712,7 +4712,7 @@
   "city": "Madrid",
   "country": "Spain",
   "url": null,
-  "asked_at": "2026-12-19T12:27:14.862444+00:00"
+  "asked_at": "2026-12-26T13:23:14.843258+00:00"
  },
  {
   "id": "610706df-a1e3-415f-91a9-7fded2263ab8",
@@ -4808,7 +4808,7 @@
   "city": "Todmorden",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-19T12:27:14.862444+00:00"
+  "asked_at": "2026-12-26T13:23:14.843258+00:00"
  },
  {
   "id": "46cfb1f8-f83b-4288-9f4c-ae9cbe49a379",
@@ -4824,7 +4824,7 @@
   "city": "Hull",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-19T12:27:14.862444+00:00"
+  "asked_at": "2026-12-26T13:23:14.843258+00:00"
  },
  {
   "id": "ac8600bc-7bb7-4a68-a18a-1b19478074e7",
@@ -4832,7 +4832,7 @@
   "city": "The Early Days",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-19T12:27:14.862444+00:00"
+  "asked_at": "2026-12-26T13:23:14.843258+00:00"
  },
  {
   "id": "182fa386-78de-42fc-ad7f-ada7b639e377",
@@ -5816,7 +5816,7 @@
   "city": "Groningen",
   "country": "Netherlands",
   "url": null,
-  "asked_at": "2026-12-19T12:27:14.862444+00:00"
+  "asked_at": "2026-12-26T13:23:14.843258+00:00"
  },
  {
   "id": "01657857-bf70-4a9c-a4c5-f20ec9fa9223",
@@ -6105,5 +6105,37 @@
   "country": "United States",
   "url": null,
   "asked_at": "2026-12-25T13:59:16.028483+00:00"
+ },
+ {
+  "id": "ef7b84f0-6ec3-4607-a847-6edba99fbfcf",
+  "name": "UFO Rock Pub",
+  "city": "Mozzo",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-26T13:23:14.843258+00:00"
+ },
+ {
+  "id": "be2ede6d-e69b-472a-b8b5-b1654d04a782",
+  "name": "ivy Sydney",
+  "city": "Sydney",
+  "country": "Australia",
+  "url": null,
+  "asked_at": "2026-12-26T13:23:14.843258+00:00"
+ },
+ {
+  "id": "8a815ca5-d9de-4ef6-bbec-3fa37427538d",
+  "name": "MTC Cologne",
+  "city": "Köln",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-26T13:23:14.843258+00:00"
+ },
+ {
+  "id": "4764ade8-ffa9-4679-90e0-9e82bdbb5f19",
+  "name": "Qudos Bank Arena",
+  "city": "Sydney",
+  "country": "Australia",
+  "url": null,
+  "asked_at": "2026-12-26T13:23:14.843258+00:00"
  }
 ]

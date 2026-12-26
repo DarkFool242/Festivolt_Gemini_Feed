@@ -1338,5 +1338,23 @@
   "url": "https://www.katacombes.com/",
   "asked_at": "2026-12-26T01:43:41.790570+00:00",
   "_asked_for": "club:Montreal:United States"
+ },
+ {
+  "_asked_for": "club:Göteborg:Sweden",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-26T13:23:14.843258+00:00"
+ },
+ {
+  "_asked_for": "club:Seattle:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-26T13:23:14.843258+00:00"
+ },
+ {
+  "_asked_for": "club:Atlanta:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-26T13:23:14.843258+00:00"
  }
 ]
