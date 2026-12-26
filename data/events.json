@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:28:26.387958+00:00",
+  "updated_at": "2026-12-26T14:06:27.033503+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -269,6 +269,24 @@
       "country": "United States",
       "official_url": "https://waitingroomlounge.com/",
       "ticket_url": "https://www.etix.com"
+    },
+    {
+      "id": "a94dfe00df04a59a",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2026-12-26",
+      "end_date": "2026-12-28",
+      "name": "Ehrnau.Rave 2026",
+      "event_type": "festival",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "Mautern",
+      "address": "Mautern, Mautern, Österreich",
+      "city": "Mautern",
+      "country": "Österreich",
+      "official_url": "https://www.festivalhopper.de/",
+      "ticket_url": null
     },
     {
       "id": "7a0c96b25cac80ad",
@@ -622,6 +640,24 @@
       "ticket_url": null
     },
     {
+      "id": "987cf40db2878077",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2026-12-29",
+      "end_date": null,
+      "name": "LIGHTS ALL NIGHT PRE-PARTY FT. GRYFFIN - Ages 18+",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "SILO",
+      "address": "1340 Manufacturing St, Dallas, USA",
+      "city": "Dallas",
+      "country": "USA",
+      "official_url": "https://www.gryffinofficial.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv83e"
+    },
+    {
       "id": "11828c7149e57e8b",
       "added_at": "2026-12-19T13:09:42.047343+00:00",
       "date": "2026-12-29",
@@ -709,6 +745,24 @@
       "country": "USA",
       "official_url": "https://www.fasterpussycat.com/",
       "ticket_url": "https://www.ticketweb.com/event/faster-pussycat-nasty-passion-alexis-whisky-a-go-go-tickets/14912023"
+    },
+    {
+      "id": "9d686b5e453f1a25",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2026-12-30",
+      "end_date": null,
+      "name": "Lights All Night Festival - Ages 18+",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Fair Park",
+      "address": "909 1st Ave, Dallas, USA",
+      "city": "Dallas",
+      "country": "USA",
+      "official_url": "https://lightsallnight.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pg_Z"
     },
     {
       "id": "86085f0c63c03717",
@@ -881,6 +935,24 @@
       "country": "USA",
       "official_url": "https://www.lagunsmusic.com/",
       "ticket_url": "https://www.ticketweb.com/event/la-guns-urick-taz-taylor-whisky-a-go-go-tickets/14912043"
+    },
+    {
+      "id": "eb4cb2ae35276133",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2026-12-31",
+      "end_date": null,
+      "name": "Lights All Night Festival - Ages 18+",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Fair Park",
+      "address": "909 1st Ave, Dallas, USA",
+      "city": "Dallas",
+      "country": "USA",
+      "official_url": "https://lightsallnight.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JF-N"
     },
     {
       "id": "75552a09086bf5d7",
@@ -1957,6 +2029,24 @@
       "ticket_url": null
     },
     {
+      "id": "f270430d4045f474",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "Unheilig (Zusatzshow) Liebe Glaube Monster Tour 2026/27",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Zenith",
+      "address": "Zenith, Munich, Germany",
+      "city": "Munich",
+      "country": "Germany",
+      "official_url": "https://muenchen.motorworld.de/veranstaltungen/unheilig-zusatzshow-2/",
+      "ticket_url": null
+    },
+    {
       "id": "84c493e83904d723",
       "added_at": "2026-12-17T01:46:25.214920+00:00",
       "date": "2027-01-15",
@@ -2161,6 +2251,24 @@
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://www.lalune.net/agenda/evenement/miossec-1"
+    },
+    {
+      "id": "848b74b29ad2bbd7",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Unheilig (ausverkauft) Liebe Glaube Monster Tour 2026/27",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Zenith",
+      "address": "Zenith, Munich, Germany",
+      "city": "Munich",
+      "country": "Germany",
+      "official_url": "https://muenchen.motorworld.de/veranstaltungen/unheilig/",
+      "ticket_url": null
     },
     {
       "id": "e2edb5748fe9bcee",
@@ -3322,6 +3430,24 @@
       "ticket_url": "https://www.universe.com/events/four-tet-tickets-DVML2Y?ref=ticketmaster"
     },
     {
+      "id": "c2531959dcbe55ec",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "LONDON CALLING play THE CLASH",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Bedford Esquires",
+      "address": "60A Bromham Road, Bedford, UK",
+      "city": "Bedford",
+      "country": "UK",
+      "official_url": "https://www.londoncalling.nl/",
+      "ticket_url": "https://www.universe.com/events/london-calling-play-the-clash-tickets-QYM8F9?ref=ticketmaster"
+    },
+    {
       "id": "296b0fc03c80f193",
       "added_at": "2026-12-17T14:16:00.479411+00:00",
       "date": "2027-01-22",
@@ -3833,6 +3959,24 @@
       "country": "UK",
       "official_url": "https://www.hollyhumberstone.com/",
       "ticket_url": "https://www.universe.com/events/holly-humberstone-tickets-NGHWB6?ref=ticketmaster"
+    },
+    {
+      "id": "8a4b9b5c6de9e5bb",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "LONDON CALLING play THE CLASH",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Electric Ballroom Camden",
+      "address": "184 Camden High Street, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.londoncalling.nl/",
+      "ticket_url": "https://www.universe.com/events/london-calling-play-the-clash-tickets-0SY2TQ?ref=ticketmaster"
     },
     {
       "id": "451e8b8b482d2320",
@@ -4856,6 +5000,24 @@
       "ticket_url": "https://www.nortic.se/ticket/show/365167"
     },
     {
+      "id": "a3635bbbce259a07",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "LONDON CALLING play THE CLASH",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Cluny",
+      "address": "36 Lime Street, Newcastle Upon Tyne, UK",
+      "city": "Newcastle Upon Tyne",
+      "country": "UK",
+      "official_url": "https://www.londoncalling.nl/",
+      "ticket_url": "https://www.universe.com/events/london-calling-play-the-clash-tickets-G67P12?ref=ticketmaster"
+    },
+    {
       "id": "9a8daaa533d22628",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-29",
@@ -5069,6 +5231,26 @@
       "country": "Canada",
       "official_url": "https://www.safetydance.com/",
       "ticket_url": "https://www.ticketmaster.ca/men-without-hats-with-guest-spoons-winnipeg-manitoba-01-30-2027/event/1100652ABCBE92A1"
+    },
+    {
+      "id": "83ee8a8e3652ad00",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Berlin Darknights Festival",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Festsaal Kreuzberg",
+      "address": "Festsaal Kreuzberg, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
     },
     {
       "id": "692567393066b21d",
@@ -5292,6 +5474,24 @@
       "official_url": "https://pustervik.se/kalender/",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "fb931a47d4590b67",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "London Calling play The Clash",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "The Cluny",
+      "address": "36 Lime Street, Newcastle Upon Tyne, UK",
+      "city": "Newcastle Upon Tyne",
+      "country": "UK",
+      "official_url": "https://www.londoncalling.nl/",
+      "ticket_url": "https://www.universe.com/events/london-calling-play-the-clash-tickets-4QJWBG?ref=ticketmaster"
     },
     {
       "id": "dc3694527e9c35ac",
@@ -5523,8 +5723,8 @@
         "industrial",
         "synth"
       ],
-      "venue": "Venue",
-      "address": "Mexico City, Mexico",
+      "venue": "Alicia",
+      "address": "Alicia, Mexico City, Mexico",
       "city": "Mexico City",
       "country": "Mexico",
       "official_url": "https://personagrataagency.com/events/",
@@ -6042,6 +6242,7 @@
     },
     {
       "id": "6839f2ab94700e6c",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-04",
       "end_date": null,
       "name": "Tramhaus",
@@ -6054,8 +6255,7 @@
       "city": "Paris",
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://dice.fm/event/mx95pk-tramhaus-leroy-se-meurt-4th-feb-trabendo-paris-tickets?dice_id=N8c99bdc87f3",
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": "https://link.dice.fm/Rff1d2b245cf"
     },
     {
       "id": "ab183581e3484a57",
@@ -6434,7 +6634,7 @@
       "city": "Bogota",
       "country": "Colombia",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://pagos.ansiafestival.com/producto/lebanonhanover/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAUGBjJwZG9mAmZkaWQWUNtTgdVO7_JXWq_bJor5if0SA2pZA2V4dG4DYWVtAjExAHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp4bcIrmMkEPG5hT6vgdZeIFvxoNyRcMM3kA9rquw-erUVj8Q2mQX3dAlfJ8n_aem_rLuLFbcDdO3aPRaSs1QlWw"
+      "ticket_url": "https://pagos.ansiafestival.com/producto/lebanonhanover/?utm_source=ig&utm_medium=social&utm_content=link_in_bio"
     },
     {
       "id": "bbd4cbbc3d05c79d",
@@ -6512,7 +6712,7 @@
       "city": "Paris",
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://link.dice.fm/C6cc4933dc7e"
+      "ticket_url": "https://link.dice.fm/Gb22ecd3501b"
     },
     {
       "id": "a44cdbad84105d19",
@@ -6903,6 +7103,7 @@
       "name": "EDITORS Tour 2027",
       "event_type": "spelning",
       "genres": [
+        "indie rock",
         "post-punk",
         "synth"
       ],
@@ -6910,7 +7111,7 @@
       "address": "Zenith, Munich, Germany",
       "city": "Munich",
       "country": "Germany",
-      "official_url": "https://muenchen.motorworld.de/veranstaltungen/editors/",
+      "official_url": "https://muenchen.motorworld.de/",
       "ticket_url": null
     },
     {
@@ -7281,7 +7482,7 @@
       "city": "Buenos Aires",
       "country": "Argentina",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://link.dice.fm/Gb22ecd3501b"
+      "ticket_url": "https://www.passline.com/sitio-evento/lebanon-hanover"
     },
     {
       "id": "a91f5eec6c704138",
@@ -7319,6 +7520,24 @@
       "city": "Nancy",
       "country": "France",
       "official_url": "https://www.andalsothetrees.co.uk/shows/lautre-canal-club-nancy-fr",
+      "ticket_url": null
+    },
+    {
+      "id": "e8d459581f8de252",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-02-10",
+      "end_date": null,
+      "name": "Ghost Cop",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "synthwave"
+      ],
+      "venue": "Kreativfabrik",
+      "address": "Kreativfabrik, Wiesbaden, Germany",
+      "city": "Wiesbaden",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
     },
     {
@@ -7720,7 +7939,7 @@
       "city": "Santiago",
       "country": "Chile",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://www.passline.com/sitio-evento/lebanon-hanover"
+      "ticket_url": "https://eventr.id/0027yCSg"
     },
     {
       "id": "b1135c975587c019",
@@ -7839,27 +8058,6 @@
       "ticket_url": null
     },
     {
-      "id": "ec28ba87c9114c6a",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-12",
-      "end_date": null,
-      "name": "Martin Dupont",
-      "event_type": "festival",
-      "genres": [
-        "coldwave",
-        "minimal wave",
-        "post-punk",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Grauzone Festival",
-      "address": "Grauzone Festival, Den Haag, Holland",
-      "city": "Den Haag",
-      "country": "Holland",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": null
-    },
-    {
       "id": "cc7b12a8d4849a80",
       "date": "2027-02-12",
       "end_date": null,
@@ -7877,6 +8075,27 @@
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "ec28ba87c9114c6a",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Martin Dupont",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "minimal wave",
+        "post-punk",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Grauzone Festival",
+      "address": "Grauzone Festival, Den Haag, Holland",
+      "city": "Den Haag",
+      "country": "Netherlands",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
     },
     {
       "id": "7b32f5f4ab1ff6f8",
@@ -8456,26 +8675,6 @@
       "ticket_url": null
     },
     {
-      "id": "a5d4990d469c4c0d",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-13",
-      "end_date": null,
-      "name": "She Past Away",
-      "event_type": "festival",
-      "genres": [
-        "coldwave",
-        "darkwave",
-        "goth",
-        "post-punk"
-      ],
-      "venue": "Grauzone Festival",
-      "address": "Grauzone Festival, Den Haag, Holland",
-      "city": "Den Haag",
-      "country": "Holland",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": null
-    },
-    {
       "id": "1632f3378d574696",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-02-13",
@@ -8509,6 +8708,26 @@
       "country": "Italy",
       "official_url": "https://www.eihwar.com",
       "ticket_url": "https://www.eihwar.com/torino"
+    },
+    {
+      "id": "a5d4990d469c4c0d",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "She Past Away",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Grauzone Festival",
+      "address": "Grauzone Festival, Den Haag, Holland",
+      "city": "Den Haag",
+      "country": "Netherlands",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
     },
     {
       "id": "50001a9991c7bb40",
@@ -10620,6 +10839,24 @@
       "ticket_url": "https://www.ticketmaster.ie/iceage-belfast-20-02-2027/event/380064DAB1A63F53"
     },
     {
+      "id": "4ea2d0b28ee8f221",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "LONDON CALLING play THE CLASH",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Chinnerys",
+      "address": "21 Marine Parade, Southend-On-Sea, UK",
+      "city": "Southend-On-Sea",
+      "country": "UK",
+      "official_url": "https://www.londoncalling.nl/",
+      "ticket_url": "https://www.universe.com/events/london-calling-play-the-clash-tickets-V4916P?ref=ticketmaster"
+    },
+    {
       "id": "1206d8bbc1e5663b",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-02-20",
@@ -11288,7 +11525,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-24",
       "end_date": null,
-      "name": "MAQUINA.",
+      "name": "Maquina.",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -11560,7 +11797,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-25",
       "end_date": null,
-      "name": "MAQUINA.",
+      "name": "Maquina.",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -11573,7 +11810,7 @@
       "city": "Chalon-sur-Saône",
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://billetterie.lapeniche.org/agenda/182-MAQUINA?fbclid=IwY2xjawUiM2BleHRuA2FlbQIxMABwZG9mBWJyaWQRMWxWMFlCRVdORzdadXg2UWFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeQOSVeLRzG2b_Z0ivQaBnBwZu8KSn3ff3zSSpvQqRy6iBcEW6swUt9_czJTI_aem_sayrVE2i9bAPvP8ORIwNvg"
+      "ticket_url": "https://billetterie.lapeniche.org/agenda/182-MAQUINA?fbclid"
     },
     {
       "id": "b6dc1a932b770d39",
@@ -11910,7 +12147,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-27",
       "end_date": null,
-      "name": "MAQUINA.",
+      "name": "Maquina.",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -12078,6 +12315,24 @@
       "country": "UK",
       "official_url": "https://bonobomusic.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/bonobo-distance-in-static-live-london-27-02-2027/event/1F0065223C508DA4"
+    },
+    {
+      "id": "0861052e274b35dc",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-02-27",
+      "end_date": null,
+      "name": "Glitterbox Bristol",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Electric Bristol",
+      "address": "15 Nelson Street, Bristol, UK",
+      "city": "Bristol",
+      "country": "UK",
+      "official_url": "https://glitterboxibiza.com/",
+      "ticket_url": "https://www.universe.com/events/glitterbox-bristol-tickets-9L562R?ref=ticketmaster"
     },
     {
       "id": "aa5890c66231b8ec",
@@ -12487,7 +12742,7 @@
       "city": "Budapest",
       "country": "Hungary",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://www.tixa.hu/lebanonhanover-budapest?fbclid=IwY2xjawT-vBZwZG9mBWV4dG4DYWVtAjEwAGJyaWQRMTNGRDNMYXBYWlhBcXdrNXlzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEewy7nIFXRigTmrGgM6Pttqfh8ciP8qdEvEAjzgtQ5g4KxQpuS0JmjYd7V1B0_aem_rpSSWlh24VJaI1HoPfF3KA"
+      "ticket_url": "https://www.tixa.hu/lebanonhanover-budapest"
     },
     {
       "id": "eb4200d5ee69d52c",
@@ -12542,6 +12797,24 @@
       "country": "USA",
       "official_url": "https://lennonstella.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVpv"
+    },
+    {
+      "id": "eef4ffdb30c9c737",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-03-01",
+      "end_date": null,
+      "name": "Yamato: The Drummers of Japan",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Florida Theatre Jacksonville",
+      "address": "128 E Forsyth St # 300, Jacksonville, USA",
+      "city": "Jacksonville",
+      "country": "USA",
+      "official_url": "http://www.yamatodrummers.com/index.html",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PVGO"
     },
     {
       "id": "4147637d5f59604d",
@@ -13177,6 +13450,7 @@
       "name": "ADULT. + Kontravoid",
       "event_type": "spelning",
       "genres": [
+        "coldwave",
         "darkwave",
         "synth"
       ],
@@ -13953,6 +14227,24 @@
       "country": "UK",
       "official_url": "http://www.hotchip.co.uk/",
       "ticket_url": "https://www.universe.com/events/hot-chip-tickets-WD3049?ref=ticketmaster"
+    },
+    {
+      "id": "c4d465bcd2d171c0",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "LONDON CALLING play THE CLASH",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "La Belle Angèle",
+      "address": "Hastie's Close, Edinburgh, UK",
+      "city": "Edinburgh",
+      "country": "UK",
+      "official_url": "https://www.londoncalling.nl/",
+      "ticket_url": "https://www.universe.com/events/london-calling-play-the-clash-tickets-K97Z2L?ref=ticketmaster"
     },
     {
       "id": "638781e27ba6147e",
@@ -15162,6 +15454,28 @@
       "ticket_url": "https://www.ticketmaster.co.uk/carpenter-brut-the-end-complete-manchester-11-03-2027/event/1F006539B64C50D6"
     },
     {
+      "id": "83279f999ded5404",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Ivory Blacks",
+      "address": "Ivory Blacks, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger/"
+    },
+    {
       "id": "b003029ea9c35b2e",
       "date": "2027-03-11",
       "end_date": null,
@@ -15254,26 +15568,22 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_-s"
     },
     {
-      "id": "83279f999ded5404",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "id": "f03eaaa64a6ac908",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
       "date": "2027-03-11",
       "end_date": null,
-      "name": "Diary of Dreams",
+      "name": "Yamato: The Drummers of Japan",
       "event_type": "spelning",
       "genres": [
-        "darkwave",
-        "ebm",
         "goth",
-        "industrial",
-        "synth",
-        "synthpop"
+        "synth"
       ],
-      "venue": "Ivory Blacks",
-      "address": "Ivory Blacks, Glasgow, United Kingdom",
-      "city": "Glasgow",
-      "country": "United Kingdom",
-      "official_url": "https://www.diaryofdreams.de/",
-      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger/"
+      "venue": "Kuss Auditorium",
+      "address": "300 South Fountain Avenue, Springfield, USA",
+      "city": "Springfield",
+      "country": "USA",
+      "official_url": "http://www.yamatodrummers.com/index.html",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvZua"
     },
     {
       "id": "9332e3b97708aff2",
@@ -15493,6 +15803,7 @@
       "event_type": "spelning",
       "genres": [
         "coldwave",
+        "goth",
         "post-punk",
         "synth",
         "synthpop"
@@ -15575,6 +15886,28 @@
       "country": "UK",
       "official_url": "https://10cc.world",
       "ticket_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-bath-12-03-2027/event/370064F0B49C1FD7"
+    },
+    {
+      "id": "b4bc9cf64932b012",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Corporation",
+      "address": "Corporation, Sheffield, UK",
+      "city": "Sheffield",
+      "country": "UK",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-2/"
     },
     {
       "id": "631994b7ca9665be",
@@ -15815,28 +16148,6 @@
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-ft-lauderdale-florida-03-12-2027/event/0D00634ED44B687E"
     },
     {
-      "id": "b4bc9cf64932b012",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-12",
-      "end_date": null,
-      "name": "Diary of Dreams",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Corporation",
-      "address": "Corporation, Sheffield, United Kingdom",
-      "city": "Sheffield",
-      "country": "United Kingdom",
-      "official_url": "https://www.diaryofdreams.de/",
-      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-2/"
-    },
-    {
       "id": "e894c83af7503bed",
       "added_at": "2026-12-19T13:09:42.047343+00:00",
       "date": "2027-03-12",
@@ -15964,6 +16275,28 @@
       "country": "Sweden",
       "official_url": "https://www.dirkivens.com/",
       "ticket_url": null
+    },
+    {
+      "id": "25c781bc71677425",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-13",
+      "end_date": null,
+      "name": "Diary of Dreams",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Nambucca",
+      "address": "Nambucca, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.diaryofdreams.de/",
+      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-3/"
     },
     {
       "id": "14b467472ed97f8b",
@@ -16201,28 +16534,6 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jv8S"
-    },
-    {
-      "id": "25c781bc71677425",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-13",
-      "end_date": null,
-      "name": "Diary of Dreams",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Nambucca",
-      "address": "Nambucca, London, United Kingdom",
-      "city": "London",
-      "country": "United Kingdom",
-      "official_url": "https://www.diaryofdreams.de/",
-      "ticket_url": "https://www.stigmata.uk/event/stigmata-presents-diary-of-dreams-the-electronic-duet-plus-special-guests-auger-3/"
     },
     {
       "id": "4bb0481efec3b740",
@@ -16619,11 +16930,11 @@
         "post-punk"
       ],
       "venue": "Brudenell Social Club",
-      "address": "33 Queens Road, Leeds, UK",
+      "address": "Brudenell Social Club, Leeds, UK",
       "city": "Leeds",
       "country": "UK",
-      "official_url": "https://www.lebanonhanover.com/",
-      "ticket_url": "https://www.universe.com/events/lebanon-hanover-tickets-HQW9XM?ref=ticketmaster"
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://brudenellsocialclub.seetickets.com/event/lebanon-hanover/brudenell-social-club/3664061"
     },
     {
       "id": "b2a99ae368781e46",
@@ -16648,7 +16959,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-17",
       "end_date": null,
-      "name": "ACTORS",
+      "name": "Actors",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -16809,25 +17120,6 @@
       "ticket_url": "https://www.seetickets.com/event/lebanon-hanover/rough-trade/3652575"
     },
     {
-      "id": "d047994f7b82ba55",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-18",
-      "end_date": null,
-      "name": "ACTORS",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "post-punk",
-        "synthpop"
-      ],
-      "venue": "Palazzo",
-      "address": "Palazzo, Phoenix, USA",
-      "city": "Phoenix",
-      "country": "USA",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://6feetunderphx.com/event/6-feet-under-and-nitewave-present-actors-featuring-special-guest-hallows-march-18-2027/"
-    },
-    {
       "id": "3ba3b24ab809263d",
       "added_at": "2026-12-14T10:04:14.519962+00:00",
       "date": "2027-03-18",
@@ -16845,6 +17137,25 @@
       "country": "USA",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://link.dice.fm/le34eded1ff9"
+    },
+    {
+      "id": "d047994f7b82ba55",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-18",
+      "end_date": null,
+      "name": "Actors",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Palazzo",
+      "address": "Palazzo, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://6feetunderphx.com/event/6-feet-under-and-nitewave-present-actors-featuring-special-guest-hallows-march-18-2027/"
     },
     {
       "id": "c8d900a0ff1cd95e",
@@ -17701,6 +18012,27 @@
       "ticket_url": "https://www.ticketmaster.ca/dayseeker-the-creature-in-the-black-toronto-ontario-03-23-2027/event/10006579E4BBD67B"
     },
     {
+      "id": "e453ccbccdbafaad",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-03-23",
+      "end_date": null,
+      "name": "MY SECRET GARDEN: COVENANT, S.P.O.C.K, HENRIC DE LA COUR & THE MOBILE HOMES",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Monument",
+      "address": "Ringön, Gothenburg, Sweden",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "official_url": "https://www.monument031.com/event/my-secret-garden-synthfest-26-3/",
+      "ticket_url": null
+    },
+    {
       "id": "f94977209978298c",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-03-23",
@@ -17744,7 +18076,8 @@
       "name": "Tempers",
       "event_type": "spelning",
       "genres": [
-        "darkwave"
+        "darkwave",
+        "synthpop"
       ],
       "venue": "MeetFactory",
       "address": "MeetFactory, Prague, Czech Republic",
@@ -18677,6 +19010,25 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jv8M"
     },
     {
+      "id": "10cfbfe5e0e962de",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-03-28",
+      "end_date": null,
+      "name": "Dark East Festival",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "venue": "East Club",
+      "address": "East Club, Bischofswerda, Germany",
+      "city": "Bischofswerda",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
       "id": "5fc9317bd78e1bb6",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-03-28",
@@ -18802,7 +19154,7 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
-      "ticket_url": "https://secure.tickster.com/v2/sv/b085fpdje4r2c3m/qutk00/tickets"
+      "ticket_url": "https://secure.tickster.com/v2/sv/p3k28u1nefz2pcz/qutk00/tickets"
     },
     {
       "id": "63034c9938a6e46c",
@@ -19486,7 +19838,7 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
-      "ticket_url": "https://secure.tickster.com/p88y1n7xe1413h4"
+      "ticket_url": "https://secure.tickster.com/w7brwze3bjrc9ca"
     },
     {
       "id": "2ea473014740611f",
@@ -23054,6 +23406,43 @@
       "ticket_url": "https://www.ticketmaster.com.au/chocolate-starfish-bat-out-of-hell-sydney-01-05-2027/event/130065559D4546E0"
     },
     {
+      "id": "d45fbdf86fe57dda",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-05-01",
+      "end_date": null,
+      "name": "Denn Die Todten Reiten Schnell",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Reithalle",
+      "address": "Reithalle, Dresden, Germany",
+      "city": "Dresden",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "38b74a032a1a656e",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-05-01",
+      "end_date": null,
+      "name": "Modele",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Ponyhof Club",
+      "address": "Klappergasse 16, Frankfurt am Main, Germany",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "official_url": "https://www.modelemusic.com/",
+      "ticket_url": "https://www.universe.com/events/modele-tickets-X72QZ8?ref=ticketmaster"
+    },
+    {
       "id": "3cb8d6423dfcffae",
       "added_at": "2026-12-16T17:54:50.459630+00:00",
       "date": "2027-05-01",
@@ -23123,6 +23512,24 @@
       "country": "UK",
       "official_url": "http://oceancolourscene.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/blackpool-indie-by-the-sea-weekend-blackpool-01-05-2027/event/1F00650CE6976EB0"
+    },
+    {
+      "id": "3c505d68eb5b71a5",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-05-01",
+      "end_date": null,
+      "name": "Brixton Disco Festival 2027",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Electric Brixton",
+      "address": "1 Town Hall Parade, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.fazeaction.com/",
+      "ticket_url": "https://www.universe.com/events/brixton-disco-festival-2027-tickets-VNGZ05?ref=ticketmaster"
     },
     {
       "id": "b96238642f3a6a71",
@@ -23922,6 +24329,26 @@
       "ticket_url": null
     },
     {
+      "id": "873b79835bd1f19f",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-05-07",
+      "end_date": null,
+      "name": "Out Of Line Weekender",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "industrial",
+        "synthpop"
+      ],
+      "venue": "Astra Kulturhaus",
+      "address": "Astra Kulturhaus, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
       "id": "11f6052cc95dec79",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-05-07",
@@ -24064,6 +24491,26 @@
       "country": "USA",
       "official_url": "https://welcometorockville.com/",
       "ticket_url": "https://on.fgtix.com/trk/4zUoc"
+    },
+    {
+      "id": "ad4656878c39c318",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-05-08",
+      "end_date": null,
+      "name": "Out Of Line Weekender",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "industrial",
+        "synthpop"
+      ],
+      "venue": "Astra Kulturhaus",
+      "address": "Astra Kulturhaus, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
     },
     {
       "id": "d7c08656327ec181",
@@ -25485,6 +25932,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/boyzlife-featuring-keith-duffy-brian-mcfadden-scunthorpe-21-05-2027/event/360064F0B1E95591"
     },
     {
+      "id": "d74e2e6bc1c4d478",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-05-21",
+      "end_date": null,
+      "name": "LONDON CALLING play THE CLASH",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Leamington Spa Assembly",
+      "address": "Spencer Street, Leamington Spa, UK",
+      "city": "Leamington Spa",
+      "country": "UK",
+      "official_url": "https://www.londoncalling.nl/",
+      "ticket_url": "https://www.universe.com/events/london-calling-play-the-clash-tickets-LG2TZH?ref=ticketmaster"
+    },
+    {
       "id": "e8a017180b2755bb",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-05-21",
@@ -25650,6 +26115,24 @@
       "country": "UK",
       "official_url": "https://www.bunnymen.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/echo-the-bunnymen-happy-mondays-edinburgh-05-22-2027/event/3600657AA63B7C4A"
+    },
+    {
+      "id": "2346f7d8e5e7541c",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-05-22",
+      "end_date": null,
+      "name": "LONDON CALLING play THE CLASH",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Colchester Arts Centre",
+      "address": "Church Street, Colchester, UK",
+      "city": "Colchester",
+      "country": "UK",
+      "official_url": "https://www.londoncalling.nl/",
+      "ticket_url": "https://www.universe.com/events/london-calling-play-the-clash-tickets-4Y9XJB?ref=ticketmaster"
     },
     {
       "id": "38ee0ae7eec6aaf4",
@@ -27135,6 +27618,24 @@
       "ticket_url": null
     },
     {
+      "id": "1530e2cf19fb8366",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-06-12",
+      "end_date": null,
+      "name": "Goodlife Festival 2027",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Harewood House",
+      "address": "Harewood, Leeds, UK",
+      "city": "Leeds",
+      "country": "UK",
+      "official_url": "https://sophieellisbextor.net/",
+      "ticket_url": "https://www.universe.com/events/goodlife-festival-2027-tickets-VHFC23?ref=ticketmaster"
+    },
+    {
       "id": "6e853c7eb3287123",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-06-12",
@@ -27561,6 +28062,24 @@
       "country": "UK",
       "official_url": "http://www.bananarama.co.uk/",
       "ticket_url": "https://www.ticketmaster.co.uk/bananarama-too-hot-to-handle-greatest-lincoln-19-06-2027/event/1F006528A77B2926"
+    },
+    {
+      "id": "26551b1c77dac29e",
+      "added_at": "2026-12-26T14:06:27.033503+00:00",
+      "date": "2027-06-19",
+      "end_date": null,
+      "name": "Daresbury Festival 2027",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Walton Hall and Gardens",
+      "address": "Walton Lea Road, Warrington, UK",
+      "city": "Warrington",
+      "country": "UK",
+      "official_url": "http://eatseverything.com/",
+      "ticket_url": "https://www.universe.com/events/daresbury-festival-2027-tickets-FYM587?ref=ticketmaster"
     },
     {
       "id": "5599b75d5fdac6bf",
@@ -29805,7 +30324,7 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
-      "ticket_url": "https://secure.tickster.com/sv/jbp2b1u40f6t2rc/products"
+      "ticket_url": "https://secure.tickster.com/vpnv7lnt3tv4lzx"
     },
     {
       "id": "ba72af325d2c2eb1",
