@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:42:37.042622+00:00",
+  "updated_at": "2026-12-26T01:46:30.977822+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -19,108 +19,6 @@
       "ticket_url": null
     },
     {
-      "id": "61997098bfd681f1",
-      "added_at": "2026-12-24T02:50:11.397738+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "Black Christmas",
-      "event_type": "klubb",
-      "genres": [
-        "ebm",
-        "goth",
-        "industrial"
-      ],
-      "venue": "The Chamber",
-      "address": "The Chamber, Vienna, Austria",
-      "city": "Vienna",
-      "country": "Austria",
-      "official_url": "https://www.gothic.at/",
-      "ticket_url": null
-    },
-    {
-      "id": "df4ac496664c6da4",
-      "added_at": "2026-12-25T01:49:27.917789+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "ANGEL-IN-BONDAGE",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "electro",
-        "industrial"
-      ],
-      "venue": "Insomnia",
-      "address": "Tempelhofer Ufer 17, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-25-angel-in-bondage/",
-      "ticket_url": null
-    },
-    {
-      "id": "e71255a8260ba9c9",
-      "added_at": "2026-12-15T03:31:50.243510+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "Dark Control",
-      "event_type": "klubb",
-      "genres": [
-        "dark underground",
-        "darkwave",
-        "ebm",
-        "electro",
-        "goth",
-        "industrial",
-        "synth"
-      ],
-      "venue": "Darkflower",
-      "address": "Darkflower, Leipzig, Germany",
-      "city": "Leipzig",
-      "country": "Germany",
-      "official_url": "https://darkflower.de/",
-      "ticket_url": "https://darkflower.de/veranstaltung/25-12-2026?floor=second"
-    },
-    {
-      "id": "cb334d52f5f49bb6",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "Dark Storm Festival",
-      "event_type": "festival",
-      "genres": [
-        "ebm",
-        "goth",
-        "industrial",
-        "synthpop"
-      ],
-      "venue": "Stadthalle Chemnitz – Stadthallen-Saal",
-      "address": "Stadthalle Chemnitz – Stadthallen-Saal, Chemnitz, Germany",
-      "city": "Chemnitz",
-      "country": "Germany",
-      "official_url": "https://loveofgothic.com/events/dark-storm-festival/",
-      "ticket_url": null
-    },
-    {
-      "id": "38eb10dae61456ff",
-      "added_at": "2026-12-20T13:13:29.071998+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "Dark Storm Festival 2026",
-      "event_type": "festival",
-      "genres": [
-        "ebm",
-        "goth",
-        "industrial",
-        "synth"
-      ],
-      "venue": "Stadthalle Chemnitz",
-      "address": "Stadthalle Chemnitz, Chemnitz, Germany",
-      "city": "Chemnitz",
-      "country": "Germany",
-      "official_url": "https://www.festivalhopper.de/",
-      "ticket_url": null
-    },
-    {
       "id": "49a3e07d047ad844",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2026-12-25",
@@ -136,181 +34,6 @@
       "city": "Oberhausen",
       "country": "Germany",
       "official_url": "https://www.kulttempel.com",
-      "ticket_url": null
-    },
-    {
-      "id": "6c6d7ecc16604352",
-      "added_at": "2026-12-18T13:47:41.973410+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "New Wave Party - Die letzte in der Sub",
-      "event_type": "klubb",
-      "genres": [
-        "new wave",
-        "synthpop"
-      ],
-      "venue": "Subkultur",
-      "address": "Engelbosteler Damm 87, 30167 Hannover, Germany",
-      "city": "Hannover",
-      "country": "Germany",
-      "official_url": "https://subkultur-hannover.de",
-      "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=6454"
-    },
-    {
-      "id": "fdf131460c8b73de",
-      "added_at": "2026-12-25T01:49:27.917789+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "Strangelove",
-      "event_type": "klubb",
-      "genres": [
-        "80s",
-        "post-punk",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Dunckerclub",
-      "address": "Dunckerstrasse 64, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-25-strangelove-whampee/",
-      "ticket_url": null
-    },
-    {
-      "id": "32c9c3f0f410d440",
-      "added_at": "2026-12-20T01:46:46.215402+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "Venerdì 25 Dicembre: Tuxedo LAST CHRISTMAS",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "new-wave",
-        "post-punk"
-      ],
-      "venue": "Bocciofila Vanchiglietta CAP 10100",
-      "address": "Bocciofila Vanchiglietta CAP 10100, Torino, Italy",
-      "city": "Torino",
-      "country": "Italy",
-      "official_url": "https://nocturna.events/event/87930205-879f-48b9-acce-94faf4dc4659",
-      "ticket_url": null
-    },
-    {
-      "id": "aa121179e1391b3a",
-      "added_at": "2026-12-14T01:46:24.173772+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "Venerdì 25 Dicembre: Tuxedo LAST CHRISTMAS alla Bocciofila Vanchiglietta",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "new wave",
-        "new-wave",
-        "post-punk"
-      ],
-      "venue": "Bocciofila Vanchiglietta Rami Secchi",
-      "address": "Bocciofila Vanchiglietta Rami Secchi, Torino, Italy",
-      "city": "Torino",
-      "country": "Italy",
-      "official_url": "https://nocturna.events/event/87930205-879f-48b9-acce-94faf4dc4659",
-      "ticket_url": null
-    },
-    {
-      "id": "c0a218e20e1e5047",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "Juldagsdeppen",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "post-punk",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "official_url": "https://klubbdod.se/event/2026-juldagsdeppen-live-missiles-principe-valiente/",
-      "ticket_url": null
-    },
-    {
-      "id": "c3dcf4347274dac7",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "Juldagsdeppen: Live Missiles & Principe Valiente",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "post-punk",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "official_url": "https://klubbdod.se/event/2026-juldagsdeppen-live-missiles-principe-valiente/",
-      "ticket_url": null
-    },
-    {
-      "id": "f6b22eadecb4b65e",
-      "added_at": "2026-12-12T01:46:25.662301+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "Juldagsdeppen: Live Missiles, Príncipe Valiente",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "post-punk",
-        "synthpop"
-      ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "official_url": "https://klubbdod.se/event/2026-juldagsdeppen-live-missiles-principe-valiente/",
-      "ticket_url": null
-    },
-    {
-      "id": "33a728c9d615bf6b",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "Klubb Död: Juldagsdeppen: Missiles + Principe Valiente",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "goth",
-        "post-punk",
-        "postpunk"
-      ],
-      "venue": "Debaser Nova",
-      "address": "Hornstulls Strand 4, Stockholm, Sweden",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "official_url": "https://debaser.se/events/klubb-dod-juldagsdeppen-missiles-principe-valiente",
-      "ticket_url": null
-    },
-    {
-      "id": "505ab745f1157629",
-      "added_at": "2026-12-09T09:14:47.205129+00:00",
-      "date": "2026-12-25",
-      "end_date": null,
-      "name": "Live Missiles + Principe Valiente",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "official_url": "https://klubbdod.se/event/2026-juldagsdeppen-live-missiles-principe-valiente/",
       "ticket_url": null
     },
     {
@@ -1838,6 +1561,7 @@
       "genres": [
         "darkwave",
         "goth",
+        "post-punk",
         "synthpop"
       ],
       "venue": "Steinbruch Theater",
@@ -2197,6 +1921,25 @@
       "ticket_url": null
     },
     {
+      "id": "c7caa50c4b6e7a91",
+      "added_at": "2026-12-26T01:46:30.977822+00:00",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "Mondscheinball",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Nachtleben",
+      "address": "Nachtleben, Frankfurt, Germany",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
       "id": "6cfe56c63383e842",
       "added_at": "2026-12-25T14:42:37.042622+00:00",
       "date": "2027-01-15",
@@ -2420,6 +2163,25 @@
       "ticket_url": "https://www.lalune.net/agenda/evenement/miossec-1"
     },
     {
+      "id": "e2edb5748fe9bcee",
+      "added_at": "2026-12-26T01:46:30.977822+00:00",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "David Bowie Celebration Night",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "CAP 10100",
+      "address": "CAP 10100, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/2b71901f-2f51-4741-8265-9b86892e43c3",
+      "ticket_url": null
+    },
+    {
       "id": "6d57850b473a44d9",
       "added_at": "2026-12-20T01:13:37.031153+00:00",
       "date": "2027-01-16",
@@ -2574,6 +2336,24 @@
       "country": "UK",
       "official_url": "http://www.theorb.com/",
       "ticket_url": "https://www.universe.com/events/the-orb-tickets-DNGLQW?ref=ticketmaster"
+    },
+    {
+      "id": "56f660c48ea8da26",
+      "added_at": "2026-12-26T01:46:30.977822+00:00",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "X-Posure Live All Dayer",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "London Barfly",
+      "address": "49 Chalk Farm Road, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://fastmoneymusic.myshopify.com/",
+      "ticket_url": "https://www.universe.com/events/x-posure-live-all-dayer-tickets-ZLVW08?ref=ticketmaster"
     },
     {
       "id": "0e35ee471095a39d",
@@ -10237,6 +10017,7 @@
       "name": "Equatronic",
       "event_type": "spelning",
       "genres": [
+        "synth",
         "synthpop"
       ],
       "venue": "Garage",
@@ -10693,6 +10474,25 @@
       "date": "2027-02-20",
       "end_date": null,
       "name": "Sabato 20 febbraio: Tuxedo darkwave fest - THE SMITHS Celebration Night",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "CAP 10100",
+      "address": "CAP 10100, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/9ddd3810-9e06-495a-b47e-ab410e5c60a7",
+      "ticket_url": null
+    },
+    {
+      "id": "3cbe3defa160abec",
+      "added_at": "2026-12-26T01:46:30.977822+00:00",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "THE SMITHS Celebration Night",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -12574,6 +12374,24 @@
       "ticket_url": "https://www.ticketmaster.com.au/tove-lo-estrus-tour-brisbane-01-03-2027/event/130065279CFD6075"
     },
     {
+      "id": "261a4857ca31cb74",
+      "added_at": "2026-12-26T01:46:30.977822+00:00",
+      "date": "2027-03-01",
+      "end_date": null,
+      "name": "Tom Morello: A Night Of Stories & Music",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Jack Singer Concert Hall at Werklund Centre",
+      "address": "201 8th Ave. SE, Calgary, Canada",
+      "city": "Calgary",
+      "country": "Canada",
+      "official_url": "https://tommorello.com/",
+      "ticket_url": "https://werklundcentre.ca/events/tom-morello"
+    },
+    {
       "id": "fc81f0573175f73c",
       "date": "2027-03-01",
       "end_date": null,
@@ -13970,6 +13788,25 @@
       "ticket_url": null
     },
     {
+      "id": "2c8da58ad75b1932",
+      "added_at": "2026-12-26T01:46:30.977822+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "DEPECHE MODE PARTY",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "CAP 10100",
+      "address": "CAP 10100, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/264cee49-72e2-4198-92c4-7c91841b5c26",
+      "ticket_url": null
+    },
+    {
       "id": "41b6fef2e9a27cb7",
       "added_at": "2026-12-20T01:46:46.215402+00:00",
       "date": "2027-03-06",
@@ -15072,6 +14909,24 @@
       "ticket_url": "https://www.moshtix.com.au/v2/event/d-a-d-denmark-the-very-best-of-tour/199009"
     },
     {
+      "id": "5526176e9a632323",
+      "added_at": "2026-12-26T01:46:30.977822+00:00",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "Tom Morello : A Night of Stories & Music",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Club Regent Event Centre",
+      "address": "1425 Regent Ave. W., Winnipeg, Canada",
+      "city": "Winnipeg",
+      "country": "Canada",
+      "official_url": "https://tommorello.com/",
+      "ticket_url": "https://www.ticketmaster.ca/tom-morello-a-night-of-stories-winnipeg-manitoba-03-11-2027/event/11006548B7FDA2AE"
+    },
+    {
       "id": "e170097e62c2052e",
       "date": "2027-03-11",
       "end_date": null,
@@ -15904,6 +15759,26 @@
       "ticket_url": "https://www.ticketmaster.com/two-nights-with-they-might-be-los-angeles-california-03-12-2027/event/09006559CA848570"
     },
     {
+      "id": "a7dbff804aa50cee",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "VNV Nation - An Evening With",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "futurepop",
+        "industrial",
+        "synthpop"
+      ],
+      "venue": "Culture Room",
+      "address": "3045 N Federal Hwy, Ft Lauderdale, USA",
+      "city": "Ft Lauderdale",
+      "country": "USA",
+      "official_url": "http://www.vnvnation.com/",
+      "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-ft-lauderdale-florida-03-12-2027/event/0D00634ED44B687E"
+    },
+    {
       "id": "b4bc9cf64932b012",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-12",
@@ -15944,26 +15819,6 @@
       "country": "United States",
       "official_url": "https://cultureroom.net/",
       "ticket_url": "https://www.ticketmaster.com/event/0D006570FA05B3D2"
-    },
-    {
-      "id": "a7dbff804aa50cee",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-12",
-      "end_date": null,
-      "name": "VNV Nation - An Evening With",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "futurepop",
-        "industrial",
-        "synthpop"
-      ],
-      "venue": "Culture Room",
-      "address": "3045 N Federal Hwy, Ft Lauderdale, United States",
-      "city": "Ft Lauderdale",
-      "country": "United States",
-      "official_url": "https://cultureroom.net/",
-      "ticket_url": "https://www.ticketmaster.com/event/0D0065870091D0FB"
     },
     {
       "id": "4c7569649f16cc02",
@@ -19399,6 +19254,7 @@
       "event_type": "spelning",
       "genres": [
         "aggrotech",
+        "ebm",
         "industrial"
       ],
       "venue": "Garage",
@@ -21594,7 +21450,8 @@
       "event_type": "spelning",
       "genres": [
         "goth",
-        "industrial"
+        "industrial",
+        "metal"
       ],
       "venue": "Café Central",
       "address": "Café Central, Weinheim, Germany",
@@ -23828,6 +23685,24 @@
       "ticket_url": null
     },
     {
+      "id": "555bdeba1c95e0d2",
+      "added_at": "2026-12-26T01:46:30.977822+00:00",
+      "date": "2027-05-06",
+      "end_date": null,
+      "name": "Stereo MC's",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Melkweg",
+      "address": "Lijnbaansgracht 234 A, Amsterdam, Netherlands",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "official_url": "https://connected.co.com/",
+      "ticket_url": "https://www.ticketmaster.nl/event/stereo-mcs-tickets/2094866244?language=en-us"
+    },
+    {
       "id": "97c031869f626440",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-05-06",
@@ -24834,6 +24709,7 @@
       "name": "Wave Gotik Treffen",
       "event_type": "festival",
       "genres": [
+        "coldwave",
         "darkwave",
         "ebm",
         "goth",
@@ -29314,6 +29190,24 @@
       "ticket_url": null
     },
     {
+      "id": "061e7a3a54ad3feb",
+      "added_at": "2026-12-26T01:46:30.977822+00:00",
+      "date": "2027-08-15",
+      "end_date": null,
+      "name": "Slipknot: (sic)est Tour at Golden Gate Park",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Golden Gate Park",
+      "address": "Golden Gate Park, San Francisco, USA",
+      "city": "San Francisco",
+      "country": "USA",
+      "official_url": "http://www.slipknot1.com/",
+      "ticket_url": "https://www.ticketmaster.com/slipknot-sicest-tour-at-golden-gate-san-francisco-california-08-15-2027/event/1C006536F362FAE5"
+    },
+    {
       "id": "fbb182f7a02a401a",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-08-18",
@@ -29331,6 +29225,24 @@
       "country": "Germany",
       "official_url": "https://www.eihwar.com",
       "ticket_url": null
+    },
+    {
+      "id": "c3e8a7b578839cbc",
+      "added_at": "2026-12-26T01:46:30.977822+00:00",
+      "date": "2027-08-18",
+      "end_date": null,
+      "name": "Slipknot: (sic)est Stadium Tour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Chase Field",
+      "address": "401 E. Jefferson, Phoenix, USA",
+      "city": "Phoenix",
+      "country": "USA",
+      "official_url": "http://www.slipknot1.com/",
+      "ticket_url": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-phoenix-arizona-08-18-2027/event/19006535C882821D"
     },
     {
       "id": "254b4e4db5ae3403",
@@ -30344,6 +30256,24 @@
       "country": "UK",
       "official_url": "https://www.abcmartinfry.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/abc-bournemouth-17-10-2027/event/36006583B83C6216"
+    },
+    {
+      "id": "7451579cd241e0eb",
+      "added_at": "2026-12-26T01:46:30.977822+00:00",
+      "date": "2027-10-19",
+      "end_date": null,
+      "name": "Stereo MC´s",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Sono Centrum",
+      "address": "Veveří 113, Brno, Czech Republic",
+      "city": "Brno",
+      "country": "Czech Republic",
+      "official_url": "https://connected.co.com/",
+      "ticket_url": "https://www.ticketmaster.cz/event/stereo-mcs-tickets/1150365305?language=en-us"
     },
     {
       "id": "6e5ca6a7215f9da4",
