@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:46:30.977822+00:00",
+  "updated_at": "2026-12-26T02:28:26.387958+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -2182,6 +2182,25 @@
       "ticket_url": null
     },
     {
+      "id": "68d4873a03e49555",
+      "added_at": "2026-12-26T02:28:26.387958+00:00",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "David Bowie Celebration Night - Tuxedo Darkwave fest",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "CAP 10100",
+      "address": "CAP 10100, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/2b71901f-2f51-4741-8265-9b86892e43c3",
+      "ticket_url": null
+    },
+    {
       "id": "6d57850b473a44d9",
       "added_at": "2026-12-20T01:13:37.031153+00:00",
       "date": "2027-01-16",
@@ -2876,6 +2895,23 @@
       "city": "Frankfurt",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "c53a89f0f798e108",
+      "added_at": "2026-12-26T02:28:26.387958+00:00",
+      "date": "2027-01-21",
+      "end_date": null,
+      "name": "Transmission The Sound of Joy Division",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Backstage Club",
+      "address": "Backstage Club, München, Germany",
+      "city": "München",
+      "country": "Germany",
+      "official_url": "https://schwarzes-muenchen.de/events/details/2134-transmission-the-sound-of-joy-division",
       "ticket_url": null
     },
     {
@@ -16733,7 +16769,7 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
-      "ticket_url": "https://secure.tickster.com/w7brwze3bjrc9ca"
+      "ticket_url": "https://secure.tickster.com/p88y1n7xe1413h4"
     },
     {
       "id": "480de5857df3645d",
@@ -19450,7 +19486,7 @@
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
-      "ticket_url": "https://secure.tickster.com/sv/jw8wh8n5lypl7ta/products"
+      "ticket_url": "https://secure.tickster.com/p88y1n7xe1413h4"
     },
     {
       "id": "2ea473014740611f",
