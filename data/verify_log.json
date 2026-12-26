@@ -1,5 +1,48 @@
 [
  {
+  "run_id": "gh-20261226-014341",
+  "date": "2026-12-26",
+  "started_at": "2026-12-26T01:43:41.790570+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 73.9,
+  "checked_count": 34,
+  "verified_count": 4,
+  "resolved_free": 2,
+  "resolved_gemini": 1,
+  "still_null": 22,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 12,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "artists": {
+    "checked": 13,
+    "verified": 3,
+    "free": 2,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "The Kooks → http://www.thekooks.com/ (wikidata_free)",
+   "ADULT. → https://www.adultperiod.com/ (wikidata_free)",
+   "CROOKED MOUTH → https://crookedmouth.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261225-135916",
   "date": "2026-12-25",
   "started_at": "2026-12-25T13:59:16.028483+00:00",

@@ -2440,14 +2440,14 @@
   "name": "Curiosities Expo - L",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
  },
  {
   "slug": "donamorte-traffic",
   "name": "Donamorte Traffic",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
  },
  {
   "slug": "images",
@@ -2461,21 +2461,21 @@
   "name": "Strange Tales",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
  },
  {
   "slug": "tube-alloys",
   "name": "Tube Alloys",
   "country": "AU",
   "url": null,
-  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
  },
  {
   "slug": "hugo-russo",
   "name": "Hugo Russo",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
  },
  {
   "slug": "mortimer",
@@ -3062,8 +3062,8 @@
   "slug": "crooked-mouth",
   "name": "CROOKED MOUTH",
   "country": null,
-  "url": null,
-  "asked_at": "2026-12-17T13:23:29.804181+00:00"
+  "url": "https://crookedmouth.com/",
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
  },
  {
   "slug": "haunt-me",
@@ -3168,21 +3168,21 @@
   "name": "Modele",
   "country": "Canada",
   "url": null,
-  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
  },
  {
   "slug": "japan",
   "name": "Japan",
   "country": "GB",
   "url": null,
-  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
  },
  {
   "slug": "octolab",
   "name": "Octolab",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-19T00:52:34.172047+00:00"
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
  },
  {
   "slug": "ambassador21",
@@ -3547,5 +3547,33 @@
   "country": "Sweden",
   "url": "https://sturmcafe.se/",
   "asked_at": "2026-12-25T13:59:16.028483+00:00"
+ },
+ {
+  "slug": "the-kooks",
+  "name": "The Kooks",
+  "country": null,
+  "url": "http://www.thekooks.com/",
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+ },
+ {
+  "slug": "adult",
+  "name": "ADULT.",
+  "country": "United States",
+  "url": "https://www.adultperiod.com/",
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+ },
+ {
+  "slug": "twilight-ritual",
+  "name": "Twilight Ritual",
+  "country": "BE",
+  "url": null,
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+ },
+ {
+  "slug": "opera-of-lust",
+  "name": "Opera of Lust",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
  }
 ]

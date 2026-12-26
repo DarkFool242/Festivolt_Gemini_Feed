@@ -1312,5 +1312,31 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-25T02:47:45.133875+00:00"
+ },
+ {
+  "_asked_for": "club:Toronto:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+ },
+ {
+  "_asked_for": "club:Portland:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+ },
+ {
+  "_asked_for": "club:Montreal:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+ },
+ {
+  "name": "Montreal Industrial / EBM Events at Katacombes",
+  "city": "Montreal",
+  "country": "Canada",
+  "url": "https://www.katacombes.com/",
+  "asked_at": "2026-12-26T01:43:41.790570+00:00",
+  "_asked_for": "club:Montreal:United States"
  }
 ]
