@@ -1,5 +1,47 @@
 [
  {
+  "run_id": "gh-20261227-024727",
+  "date": "2026-12-27",
+  "started_at": "2026-12-27T02:47:27.304813+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 47.0,
+  "checked_count": 18,
+  "verified_count": 7,
+  "resolved_free": 2,
+  "resolved_gemini": 0,
+  "still_null": 9,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 2,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "artists": {
+    "checked": 9,
+    "verified": 2,
+    "free": 2,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Pastvina → https://www.past-vina.cz/ (wikidata_free)",
+   "BØRNS → https://www.borns.com/ (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261227-010054",
   "date": "2026-12-27",
   "started_at": "2026-12-27T01:00:54.716629+00:00",
