@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:44:26.934600+00:00",
+  "updated_at": "2026-12-27T11:18:25.812812+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -208,6 +208,26 @@
       "ticket_url": "https://www.tixforgigs.com/de-de/Event/77041"
     },
     {
+      "id": "86c46eb497128de0",
+      "added_at": "2026-12-27T11:18:25.812812+00:00",
+      "date": "2026-12-27",
+      "end_date": null,
+      "name": "SONNTAGSSCHÖN",
+      "event_type": "klubb",
+      "genres": [
+        "80s",
+        "darkwave",
+        "indie",
+        "wave"
+      ],
+      "venue": "Kulturhaus Peter Edel",
+      "address": "Kulturhaus Peter Edel, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/sonntagsschoen/",
+      "ticket_url": null
+    },
+    {
       "id": "f2c182051a7b19a9",
       "added_at": "2026-12-15T16:07:12.164528+00:00",
       "date": "2026-12-27",
@@ -259,6 +279,27 @@
       "country": "Germany",
       "official_url": "https://www.moritzbastei.de/",
       "ticket_url": "https://www.tixforgigs.com/de-de/Event/77043"
+    },
+    {
+      "id": "f78fb6798ab19a9a",
+      "added_at": "2026-12-27T11:18:25.812812+00:00",
+      "date": "2026-12-28",
+      "end_date": null,
+      "name": "The Dark Mønday",
+      "event_type": "klubb",
+      "genres": [
+        "dark",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth"
+      ],
+      "venue": "Dunckerclub",
+      "address": "Dunckerclub, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/the-dark-monday-duncker/",
+      "ticket_url": null
     },
     {
       "id": "7842919bddba7cc2",
@@ -594,6 +635,47 @@
       "ticket_url": null
     },
     {
+      "id": "003af631b84d775e",
+      "added_at": "2026-12-27T11:18:25.812812+00:00",
+      "date": "2026-12-31",
+      "end_date": null,
+      "name": "Moritzbastei Silvesterparty 2026",
+      "event_type": "klubb",
+      "genres": [
+        "indie",
+        "pop",
+        "rock"
+      ],
+      "venue": "Moritzbastei",
+      "address": "Moritzbastei, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.moritzbastei.de/event/party/2026-12-31/moritzbastei-silvesterparty-2026",
+      "ticket_url": "https://www.tixforgigs.com/de-de/Event/78138"
+    },
+    {
+      "id": "55e16a1cf63b1547",
+      "added_at": "2026-12-27T11:18:25.812812+00:00",
+      "date": "2026-12-31",
+      "end_date": null,
+      "name": "Silvesterparty",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "electro",
+        "minimal",
+        "punk",
+        "rock",
+        "wave"
+      ],
+      "venue": "Darkflower",
+      "address": "Darkflower, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://darkflower.de/veranstaltung/31-12-2026",
+      "ticket_url": null
+    },
+    {
       "id": "a355cbae0e7c2d89",
       "date": "2026-12-31",
       "end_date": null,
@@ -815,7 +897,7 @@
       "added_at": "2026-12-27T01:44:26.934600+00:00",
       "date": "2027-01-01",
       "end_date": null,
-      "name": "OBSCURUM – NEW YEAR PARTY 2027",
+      "name": "Obscurum – New Year Party 2027",
       "event_type": "klubb",
       "genres": [
         "dark electro",
@@ -829,7 +911,7 @@
       "address": "Darkflower, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
-      "official_url": "https://darkflower.de/",
+      "official_url": "https://darkflower.de/veranstaltung/01-01-2027?floor=main",
       "ticket_url": null
     },
     {
@@ -1110,6 +1192,25 @@
       "ticket_url": null
     },
     {
+      "id": "91d5cc0b4e92edc4",
+      "added_at": "2026-12-27T11:18:25.812812+00:00",
+      "date": "2027-01-07",
+      "end_date": null,
+      "name": "Visionnaire D.N.// Numa Echos & Andrea LF Djset/Amirage Band live",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Al Vapore Bar & Music",
+      "address": "Al Vapore Bar & Music, Venezia, Italy",
+      "city": "Venezia",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/e839ab9c-ff02-450c-8269-146fd30c60e8",
+      "ticket_url": null
+    },
+    {
       "id": "42417ea1b5c9b8d9",
       "added_at": "2026-12-17T13:49:01.067101+00:00",
       "date": "2027-01-08",
@@ -1387,7 +1488,7 @@
         "industrial"
       ],
       "venue": "Matrix",
-      "address": "Gesamte Matrix, Bochum, Germany",
+      "address": "Matrix, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2027-01-09",
@@ -1792,7 +1893,7 @@
         "gothic"
       ],
       "venue": "Matrix",
-      "address": "Rockpalast, Bochum, Germany",
+      "address": "Matrix, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/pyogenesis-adolescence-release-show-matrix-bochum-2027-01-15",
@@ -1839,8 +1940,8 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-15",
       "end_date": null,
-      "name": "Klubb DÖD Compilation Vol. 2 Releaseparty",
-      "event_type": "klubb",
+      "name": "Klubb Död Compilation Vol. 2 Releaseparty",
+      "event_type": "spelning",
       "genres": [
         "darkwave",
         "ebm",
@@ -1849,8 +1950,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-klubb-dod-compilation-vol-2-releaseparty/",
@@ -2086,7 +2187,7 @@
       "date": "2027-01-16",
       "end_date": null,
       "name": "Sabato 16 gennaio: David Bowie Celebration Night - Tuxedo Darkwave fest",
-      "event_type": "spelning",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "new-wave",
@@ -2106,7 +2207,7 @@
       "date": "2027-01-16",
       "end_date": null,
       "name": "Shadowplay vol. 2",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "goth",
         "post-punk",
@@ -2155,7 +2256,7 @@
       "address": "AfterDark, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
+      "official_url": "https://allevents.in/warsaw/vampiriada-mystic-carnival/200031203225815",
       "ticket_url": null
     },
     {
@@ -2783,8 +2884,10 @@
       "date": "2027-01-21",
       "end_date": null,
       "name": "Transmission The Sound of Joy Division",
-      "event_type": "spelning",
+      "event_type": "klubb",
       "genres": [
+        "coldwave",
+        "minimal wave",
         "post-punk"
       ],
       "venue": "Backstage Club",
@@ -3048,10 +3151,10 @@
         "synthpop"
       ],
       "venue": "Spillestedet Stengade",
-      "address": "18 Stengade, København, Denmark",
+      "address": "18 Stengade, København, 2200, Denmark",
       "city": "København",
       "country": "Denmark",
-      "official_url": "https://stengade.dk/show/2027/1/22/kryer-st-digue",
+      "official_url": "https://stengade.dk/",
       "ticket_url": "https://billetto.dk/e/e-2041594/select?color=%23459197"
     },
     {
@@ -3163,6 +3266,23 @@
       "country": "Mexico",
       "official_url": "https://www.fangoriaoficial.com/",
       "ticket_url": "https://www.ticketmaster.com.mx/event/140064F0D4F2DC05"
+    },
+    {
+      "id": "e47acd7eb1eeee62",
+      "added_at": "2026-12-27T11:18:25.812812+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "SHARD: PASTRAM (Geneva), Dyktando, Revolt (live), Sołowiński, WeraWait",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "K-Bar Powiśle",
+      "address": "K-Bar Powiśle, Warsaw, Poland",
+      "city": "Warsaw",
+      "country": "Poland",
+      "official_url": "https://allevents.in/warsaw/shard-pastram-geneva-dyktando-revolt-live-sołowiński-werawait/200031354584330",
+      "ticket_url": null
     },
     {
       "id": "ed53b19a1062adf8",
@@ -3534,6 +3654,25 @@
       "ticket_url": "https://www.ticketmaster.de/event/amorphis-borderlands-tour-2027-tickets/356208147?language=en-us"
     },
     {
+      "id": "3ed61fd365c57f93",
+      "added_at": "2026-12-27T11:18:25.812812+00:00",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "UNTERWELT (Exil Edition) - Cyber / EBM / Electro / Industrial / Techno",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "industrial",
+        "synth"
+      ],
+      "venue": "PALAIS Club & Bar",
+      "address": "PALAIS Club & Bar, München, Germany",
+      "city": "München",
+      "country": "Germany",
+      "official_url": "https://schwarzes-muenchen.de/events/details/2157-unterwelt-exil-edition-cyber-ebm-electro-industrial-techno",
+      "ticket_url": null
+    },
+    {
       "id": "d2dcdfd445be421e",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-01-23",
@@ -3621,7 +3760,7 @@
       "address": "VooDoo Club, Warsaw, Poland",
       "city": "Warsaw",
       "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/its-ok-to-be-goth-vol-32-voodoo-club-djs-fallka-nowotny/200031079494738",
+      "official_url": "https://allevents.in/warsaw/post-punk",
       "ticket_url": null
     },
     {
@@ -6378,6 +6517,7 @@
       "event_type": "spelning",
       "genres": [
         "new wave",
+        "post punk",
         "post-punk"
       ],
       "venue": "Magasin 4",
@@ -6546,16 +6686,16 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-06",
       "end_date": null,
-      "name": "Demonen + Sekret Teknik + Maskinpop + DJ The Fixx Bday Bash",
-      "event_type": "klubb",
+      "name": "Demonen + Sekret Teknik + Maskinpop (DJ The Fixx Bday Bash)",
+      "event_type": "spelning",
       "genres": [
         "ebm",
         "electronic",
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
@@ -7303,6 +7443,7 @@
       "event_type": "spelning",
       "genres": [
         "darkwave",
+        "synth",
         "synthwave"
       ],
       "venue": "Kreativfabrik",
@@ -7666,6 +7807,7 @@
       "name": "Tube Alloys",
       "event_type": "spelning",
       "genres": [
+        "post punk",
         "post-punk"
       ],
       "venue": "Magasin 4",
@@ -7921,7 +8063,7 @@
         "synth"
       ],
       "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-giftorm-decibel-blonde-deposit/",
@@ -8038,8 +8180,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-then-comes-silence-canis-lupus/",
@@ -9348,11 +9490,12 @@
       "genres": [
         "coldwave",
         "darkwave",
+        "minimal wave",
         "synth",
         "synthpop"
       ],
       "venue": "Musik Loppen",
-      "address": "Sydområdet 4B, 1. sal 1440 København K.",
+      "address": "Sydområdet 4B, 1. sal 1440 København K., København, Denmark",
       "city": "København",
       "country": "Denmark",
       "official_url": "https://loppen.dk/",
@@ -9553,7 +9696,7 @@
       "address": "Bike_Jesus, Prague, Czech Republic",
       "city": "Prague",
       "country": "Czech Republic",
-      "official_url": "https://allevents.in/prague/mothermary-usa-live/200031340113740",
+      "official_url": "https://allevents.in/prague/darkwave",
       "ticket_url": null
     },
     {
@@ -10542,7 +10685,7 @@
       "date": "2027-02-20",
       "end_date": null,
       "name": "Tuxedo darkwave fest - THE SMITHS Celebration Night",
-      "event_type": "spelning",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "new-wave",
@@ -10588,8 +10731,8 @@
         "minimal wave",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-white-birches-sally-dige/",
@@ -11820,8 +11963,8 @@
         "industrial",
         "synth"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-clock-dva-the-cassandra-complex-rhys-fulber/",
@@ -12017,21 +12160,22 @@
     },
     {
       "id": "ec8fc9df74c8f723",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-27",
       "end_date": null,
       "name": "The Cassandra Complex, Clock DVA & Rhys Fulber",
       "event_type": "spelning",
       "genres": [
         "ebm",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "Monument",
-      "address": "Göteborg, Sweden",
+      "address": "Ringön, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://www.monument031.com/event/the-cassandra-complex-clock-dva-rhys-fulber-27-2/",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": null
     },
     {
       "id": "340026681958a04a",
@@ -12995,6 +13139,24 @@
       "ticket_url": "https://www.ticketmaster.co.nz/abc-auckland-04-03-2027/event/240064EF4D7E4851"
     },
     {
+      "id": "37804b4d9d301d76",
+      "added_at": "2026-12-27T11:18:25.812812+00:00",
+      "date": "2027-03-04",
+      "end_date": null,
+      "name": "Inåt Bakåt Klubb Död + Linear Movement + Waar Kinder Aus Asbest",
+      "event_type": "spelning",
+      "genres": [
+        "minimal wave",
+        "synth"
+      ],
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-inat-bakat-klubb-dod-linear-movement-var-kinder-aus-asbest/",
+      "ticket_url": null
+    },
+    {
       "id": "aa3375ad9f3f7e45",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-04",
@@ -13322,7 +13484,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-05",
       "end_date": "2027-03-06",
-      "name": "Blaze Festival: The KVB + Winona Ryders + Maquina. + Clustersun + Golden Hours",
+      "name": "Blaze Festival: The Kvb + Winona Ryders + Maquina. + Clustersun + Golden Hours",
       "event_type": "festival",
       "genres": [
         "coldwave",
@@ -13332,11 +13494,11 @@
         "synth"
       ],
       "venue": "Musik Loppen",
-      "address": "Sydområdet 4B, 1. sal 1440 København K.",
+      "address": "Sydområdet 4B, 1. sal 1440 København K., København, Denmark",
       "city": "København",
       "country": "Denmark",
       "official_url": "https://loppen.dk/kalender/blaze-festival",
-      "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
+      "ticket_url": "https://www.eventim-light.com/dk/a/62a9b86d97f9043b34af80a7/e/6a86f05e3985f75f20d7545b"
     },
     {
       "id": "b757ea3941ac1127",
@@ -13916,7 +14078,7 @@
       "date": "2027-03-06",
       "end_date": null,
       "name": "Tuxedo Obscura Darkwave Fest - DEPECHE MODE PARTY",
-      "event_type": "spelning",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "new-wave",
@@ -14771,7 +14933,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Stockholm, Sweden",
+      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
@@ -15150,7 +15312,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Göteborg, Sweden",
+      "address": "Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
@@ -15591,6 +15753,24 @@
       "ticket_url": null
     },
     {
+      "id": "66394fbd6bfbaea9",
+      "added_at": "2026-12-27T11:18:25.812812+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "No Tears & Fat Brain",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Monument",
+      "address": "Ringön, Göteborg, Sweden",
+      "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "https://www.monument031.com/event/no-tears-fat-brain-12-3/",
+      "ticket_url": null
+    },
+    {
       "id": "2b3af2bc1d8522e4",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-12",
@@ -15602,7 +15782,7 @@
         "post-punk"
       ],
       "venue": "Klubb Död",
-      "address": "Klubb Död, Malmö, Sweden",
+      "address": "Malmö, Sweden",
       "city": "Malmö",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
@@ -16851,7 +17031,7 @@
         "synth"
       ],
       "venue": "Stora Klubben",
-      "address": "Järntorgsgatan 12–14, Göteborg, Sweden",
+      "address": "Stora Klubben, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
@@ -17342,7 +17522,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-20",
       "end_date": null,
-      "name": "Synthslaggan 2027: Karin Park + Menticide + Comfort Module + Nox Moderna",
+      "name": "Synthslaggan 2027: Karin Park, Menticide, Comfort Module, Nox Moderna",
       "event_type": "festival",
       "genres": [
         "ebm",
@@ -17350,8 +17530,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-synthslaggan-2027-live-karin-park-menticide-comfort-module-nox-moderna/",
@@ -17803,6 +17983,25 @@
       "venue": "Monument",
       "address": "Ringön, Gothenburg, Sweden",
       "city": "Gothenburg",
+      "country": "Sweden",
+      "official_url": "https://www.monument031.com/event/my-secret-garden-synthfest-26-3/",
+      "ticket_url": null
+    },
+    {
+      "id": "8be1d12076ed29e4",
+      "added_at": "2026-12-27T11:18:25.812812+00:00",
+      "date": "2027-03-23",
+      "end_date": null,
+      "name": "My Secret Garden Synthfest: Covenant, S.P.O.C.K, Henric de la Cour & The Mobile Homes",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Monument",
+      "address": "Ringön, Göteborg, Sweden",
+      "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://www.monument031.com/event/my-secret-garden-synthfest-26-3/",
       "ticket_url": null
@@ -18424,8 +18623,8 @@
         "post-punk",
         "synth"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-paskmorker-3/",
@@ -18925,7 +19124,7 @@
         "synth"
       ],
       "venue": "Stora Klubben",
-      "address": "Järntorgsgatan 12–14, Göteborg, Sweden",
+      "address": "Stora Klubben, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
@@ -19609,7 +19808,7 @@
         "synthpop"
       ],
       "venue": "Stora Klubben",
-      "address": "Järntorgsgatan 12–14, Göteborg, Sweden",
+      "address": "Stora Klubben, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
@@ -21001,7 +21200,7 @@
         "synthpop"
       ],
       "venue": "Gianpula Main Room",
-      "address": "L/O Zebbug, Zebbug, Malta",
+      "address": "L/O Zebbug, Malta",
       "city": "Zebbug",
       "country": "Malta",
       "official_url": "https://darkmaltafestival.com/",
@@ -22065,8 +22264,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-black-doldrums-aethereals/",
@@ -26426,7 +26625,7 @@
         "synth"
       ],
       "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-modele-ond-cirkel/",
@@ -26589,8 +26788,8 @@
         "minimal wave",
         "synth"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-modele-siluett/",
@@ -28506,7 +28705,7 @@
       "address": "Folkets Park, Trollhättan, Sweden",
       "city": "Trollhättan",
       "country": "Sweden",
-      "official_url": "https://subkultfestivalen.se",
+      "official_url": "https://subkultfestivalen.se/",
       "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
@@ -28916,7 +29115,7 @@
       "city": "Bolków",
       "country": "Poland",
       "official_url": "https://castleparty.com/",
-      "ticket_url": "https://biletomat.pl/embedded/rezerwacja/355945?salesChannelId=01992883-b022-7b66-a893-8eeb842e3e96&language=en"
+      "ticket_url": "https://castleparty.com/tickets,bilety.html"
     },
     {
       "id": "1481e62de05380ba",
@@ -29108,7 +29307,7 @@
         "synthpop"
       ],
       "venue": "Tanzbrunnen",
-      "address": "Tanzbrunnen, Cologne, Germany",
+      "address": "Tanzbrunnen Cologne, Cologne, Germany",
       "city": "Cologne",
       "country": "Germany",
       "official_url": "https://amphi-festival.de/en/",
@@ -29725,9 +29924,9 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, Manchester, UK",
+      "address": "The University of Manchester Students' Union, Oxford Road, Manchester, UK",
       "city": "Manchester",
-      "country": "UK",
+      "country": "United Kingdom",
       "official_url": "https://infestuk.com/",
       "ticket_url": "http://infestuk.com/tickets"
     },
@@ -29999,8 +30198,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-b-movie/",
@@ -30655,8 +30854,8 @@
         "ebm",
         "industrial"
       ],
-      "venue": "Klubb DÖD",
-      "address": "Klubb DÖD, Stockholm, Sweden",
+      "venue": "Klubb Död",
+      "address": "Klubb Död, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-suicide-commando-miseria-ultima-breach-unit/",
