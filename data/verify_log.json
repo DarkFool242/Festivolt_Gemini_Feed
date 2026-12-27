@@ -1,5 +1,51 @@
 [
  {
+  "run_id": "gh-20261227-010054",
+  "date": "2026-12-27",
+  "started_at": "2026-12-27T01:00:54.716629+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 388.7,
+  "checked_count": 19,
+  "verified_count": 6,
+  "resolved_free": 3,
+  "resolved_gemini": 3,
+  "still_null": 11,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 6,
+    "verified": 3,
+    "free": 0,
+    "gemini": 3
+   },
+   "artists": {
+    "checked": 11,
+    "verified": 3,
+    "free": 3,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "3TEN ACL Live → https://www.acllive.com/stages/3ten (gemini+http)",
+   "Teatro Dehon - Centro Culturale Teatroaperto → https://www.teatrodehon.it/ (gemini+http)",
+   "The Santander Arena → https://www.santander-arena.com/ (gemini+http)",
+   "Claudio Simonetti’s Goblin → https://www.goblinsimonetti.com/ (wikidata_free)",
+   "U2 → https://www.u2.com/ (wikidata_free)",
+   "Rod Stewart → https://rodstewart.com/ (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261226-132314",
   "date": "2026-12-26",
   "started_at": "2026-12-26T13:23:14.843258+00:00",

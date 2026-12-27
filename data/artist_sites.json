@@ -2545,14 +2545,14 @@
   "name": "Makeshift Art Bar",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
  },
  {
   "slug": "surge",
   "name": "Surge",
   "country": "Sweden",
   "url": null,
-  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
  },
  {
   "slug": "sugababes",
@@ -2566,7 +2566,7 @@
   "name": "No Tears",
   "country": "FR",
   "url": null,
-  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
  },
  {
   "slug": "the-creatures",
@@ -3224,7 +3224,7 @@
   "name": "Advance",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
  },
  {
   "slug": "deadly-apples",
@@ -3589,5 +3589,54 @@
   "country": null,
   "url": "https://noir-music.com/",
   "asked_at": "2026-12-26T13:23:14.843258+00:00"
+ },
+ {
+  "slug": "claudio-simonetti-s-goblin",
+  "name": "Claudio Simonetti’s Goblin",
+  "country": null,
+  "url": "https://www.goblinsimonetti.com/",
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
+ },
+ {
+  "slug": "u2",
+  "name": "U2",
+  "country": "Ireland",
+  "url": "https://www.u2.com/",
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
+ },
+ {
+  "slug": "rod-stewart",
+  "name": "Rod Stewart",
+  "country": "GB",
+  "url": "https://rodstewart.com/",
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
+ },
+ {
+  "slug": "m",
+  "name": "MØ",
+  "country": "Denmark",
+  "url": null,
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
+ },
+ {
+  "slug": "lord-gen-o",
+  "name": "Lord gen'o",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
+ },
+ {
+  "slug": "sinful-jolies",
+  "name": "Sinful Jolies",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
+ },
+ {
+  "slug": "a-ghost",
+  "name": "A ghost",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
  }
 ]

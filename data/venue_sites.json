@@ -4904,7 +4904,7 @@
   "city": "Bangkok",
   "country": "Thailand",
   "url": null,
-  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
  },
  {
   "id": "13dc1d15-b68b-4832-820c-4ca182f860f7",
@@ -5832,7 +5832,7 @@
   "city": "Louisville",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
  },
  {
   "id": "841483f6-802c-469e-a821-e376db859747",
@@ -6137,5 +6137,37 @@
   "country": "Australia",
   "url": null,
   "asked_at": "2026-12-26T13:23:14.843258+00:00"
+ },
+ {
+  "id": "30edacb4-90a8-4f27-8dcc-97d8efc7edb2",
+  "name": "Alibi",
+  "city": "Roma",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
+ },
+ {
+  "id": "6b76401f-48b4-4e26-89ca-52899e0e54fa",
+  "name": "3TEN ACL Live",
+  "city": "Austin",
+  "country": "United States",
+  "url": "https://www.acllive.com/stages/3ten",
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
+ },
+ {
+  "id": "ece906b9-6e71-4f2b-a5c3-0d013a1a3460",
+  "name": "Teatro Dehon - Centro Culturale Teatroaperto",
+  "city": "Bologna",
+  "country": "Italy",
+  "url": "https://www.teatrodehon.it/",
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
+ },
+ {
+  "id": "38a91f9c-3c21-4563-92d3-856be4e3d6e3",
+  "name": "The Santander Arena",
+  "city": "Reading",
+  "country": "United States",
+  "url": "https://www.santander-arena.com/",
+  "asked_at": "2026-12-27T01:00:54.716629+00:00"
  }
 ]
