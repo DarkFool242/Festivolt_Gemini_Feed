@@ -5103,8 +5103,8 @@
   "name": "On the Record",
   "city": "Las Vegas",
   "country": "United States",
-  "url": null,
-  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+  "url": "https://ontherecordlv.com/",
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  },
  {
   "id": "629d05d2-2e7d-44ca-b601-2326ab179f6e",
@@ -5136,7 +5136,7 @@
   "city": "Manchester",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  },
  {
   "id": "97bc0b2b-bc78-4164-8b0c-ffa406320cf7",
@@ -5152,7 +5152,7 @@
   "city": "Auckland",
   "country": "New Zealand",
   "url": null,
-  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  },
  {
   "id": "c4b4826f-6246-40bf-938e-6409241fe456",
@@ -5880,7 +5880,7 @@
   "city": "Bognor Regis",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  },
  {
   "id": "92a8209c-adb8-454f-8b2f-7781ca44f0a0",
@@ -5888,7 +5888,7 @@
   "city": "Nottingham",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  },
  {
   "id": "b31aa17d-f427-4882-8582-3ffc7b034e9c",
@@ -6177,5 +6177,37 @@
   "country": "Czechia",
   "url": null,
   "asked_at": "2026-12-27T02:47:27.304813+00:00"
+ },
+ {
+  "id": "570e42b0-7283-4de4-bbe2-94a7eb4bd4b5",
+  "name": "Kreuzmühle Rübeland",
+  "city": "Rübeland",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "id": "636f0c5b-c8c2-47b9-9e9d-21eb7aeca099",
+  "name": "Burg Giech Schesslitz",
+  "city": "Scheßlitz",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "id": "36ad90f2-554b-4d60-bf5a-9dd143090990",
+  "name": "Zita Club &amp; Bar Berlin",
+  "city": "Berlin",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "id": "1bbfcbf9-e856-4994-85c0-d73fb086774f",
+  "name": "The HQ",
+  "city": "Denver",
+  "country": "Colombia",
+  "url": null,
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  }
 ]

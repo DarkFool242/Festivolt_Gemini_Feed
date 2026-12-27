@@ -2741,7 +2741,7 @@
   "name": "HAAi",
   "country": "Australia",
   "url": null,
-  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  },
  {
   "slug": "disorder",
@@ -2755,28 +2755,28 @@
   "name": "Sonja",
   "country": "US",
   "url": null,
-  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  },
  {
   "slug": "t-a-n-k",
   "name": "T.A.N.K.",
   "country": "DE",
   "url": null,
-  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  },
  {
   "slug": "telehealth",
   "name": "Telehealth",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  },
  {
   "slug": "crying-vessel",
   "name": "Crying Vessel",
   "country": "Switzerland",
   "url": null,
-  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  },
  {
   "slug": "violent-femmes",
@@ -3273,14 +3273,14 @@
   "name": "Grey Gallows",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  },
  {
   "slug": "hurtsfall",
   "name": "Hurtsfall",
   "country": "GB",
   "url": null,
-  "asked_at": "2026-12-20T12:33:08.352267+00:00"
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  },
  {
   "slug": "the-young-gods",
@@ -3680,5 +3680,89 @@
   "country": null,
   "url": null,
   "asked_at": "2026-12-27T02:47:27.304813+00:00"
+ },
+ {
+  "slug": "klimt-1918",
+  "name": "Klimt 1918",
+  "country": null,
+  "url": "https://www.klimt1918.com/",
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "slug": "more-than-mode",
+  "name": "More Than Mode",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "slug": "katzenclub",
+  "name": "Katzenclub",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "slug": "ultima-nocte",
+  "name": "Ultima Nocte",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "slug": "vampire-ball",
+  "name": "Vampire Ball",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "slug": "mayence-noir",
+  "name": "Mayence Noir",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "slug": "bar-berlin",
+  "name": "Bar Berlin",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "slug": "church-fire",
+  "name": "Church Fire",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "slug": "der-kunftige-musikant",
+  "name": "Der Künftige Musikant",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "slug": "negative-approach",
+  "name": "Negative Approach",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "slug": "huma-utku",
+  "name": "Hüma Utku",
+  "country": "DE",
+  "url": "https://humautku.com/",
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "slug": "raderkraft",
+  "name": "Raderkraft",
+  "country": "NL",
+  "url": "https://raderkraft.com/",
+  "asked_at": "2026-12-27T13:33:32.376161+00:00"
  }
 ]

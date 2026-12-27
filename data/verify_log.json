@@ -1,5 +1,49 @@
 [
  {
+  "run_id": "gh-20261227-133332",
+  "date": "2026-12-27",
+  "started_at": "2026-12-27T13:33:32.376161+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 1753.4,
+  "checked_count": 31,
+  "verified_count": 4,
+  "resolved_free": 1,
+  "resolved_gemini": 3,
+  "still_null": 24,
+  "error_count": 1,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 9,
+    "verified": 1,
+    "free": 0,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 19,
+    "verified": 3,
+    "free": 1,
+    "gemini": 2
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "On the Record → https://ontherecordlv.com/ (gemini+http)",
+   "Klimt 1918 → https://www.klimt1918.com/ (wikidata_free)",
+   "Hüma Utku → https://humautku.com/ (gemini+http)",
+   "Raderkraft → https://raderkraft.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261227-024727",
   "date": "2026-12-27",
   "started_at": "2026-12-27T02:47:27.304813+00:00",
