@@ -1,5 +1,51 @@
 [
  {
+  "run_id": "gh-20261228-014046",
+  "date": "2026-12-28",
+  "started_at": "2026-12-28T01:40:46.492940+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 80.8,
+  "checked_count": 32,
+  "verified_count": 6,
+  "resolved_free": 1,
+  "resolved_gemini": 5,
+  "still_null": 26,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 12,
+    "verified": 2,
+    "free": 0,
+    "gemini": 2
+   },
+   "artists": {
+    "checked": 19,
+    "verified": 4,
+    "free": 1,
+    "gemini": 3
+   },
+   "festivals": {
+    "checked": 1,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Al Vapore → https://www.alvapore.it/ (gemini+http)",
+   "Tambourine → https://www.tambourine.it/ (gemini+http)",
+   "Camilla Sparksss → https://www.camillasparksss.com/ (wikidata_free)",
+   "Numa Echos → https://www.numaechos.com/en/ (gemini+http)",
+   "Matt Hart → https://matthart.co.uk/ (gemini+http)",
+   "Ras Bolding → https://rasbolding.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261227-133332",
   "date": "2026-12-27",
   "started_at": "2026-12-27T13:33:32.376161+00:00",

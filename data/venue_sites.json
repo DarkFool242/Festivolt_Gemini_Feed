@@ -4912,7 +4912,7 @@
   "city": "Benevento",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "id": "7bd63d33-cfa2-424e-b291-a58b24f1073d",
@@ -5176,7 +5176,7 @@
   "city": "México",
   "country": "Mexico",
   "url": null,
-  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "id": "4d3fe145-cb1e-473f-bf85-322f9aeee1a7",
@@ -5192,7 +5192,7 @@
   "city": "Aspen",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "id": "ef2444f3-202b-4c45-b154-55985a009f57",
@@ -5904,7 +5904,7 @@
   "city": "Lamezia Terme",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "id": "a35990d1-1677-4b13-8d68-8e7f939af704",
@@ -5912,7 +5912,7 @@
   "city": "Bari",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "id": "e9b1bfdc-7084-4140-9ac4-173dadf86f93",
@@ -5920,7 +5920,7 @@
   "city": "Skopje",
   "country": "North Macedonia",
   "url": null,
-  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "id": "c728a1aa-28cc-4802-90bc-8260108dff19",
@@ -5934,9 +5934,9 @@
   "id": "ae911aff-1d2d-4cda-8323-25256307731e",
   "name": "Margaret T. Hance Park",
   "city": "Phoenix",
-  "country": "Azerbaijan",
+  "country": "United States",
   "url": null,
-  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "id": "79767825-3a62-42b7-a205-b25f50b7a326",
@@ -5960,7 +5960,7 @@
   "city": "Mexico City",
   "country": "Mexico",
   "url": null,
-  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "id": "9a9e090e-3320-4376-883c-24a0ad89931a",
@@ -6209,5 +6209,37 @@
   "country": "Colombia",
   "url": null,
   "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "id": "22cd572e-43e5-4694-a5bb-551780b023f6",
+  "name": "Al Vapore",
+  "city": "Venezia",
+  "country": "Italy",
+  "url": "https://www.alvapore.it/",
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
+ },
+ {
+  "id": "1f004889-289b-4181-872c-aaaa4985d81b",
+  "name": "Tambourine",
+  "city": "Seregno",
+  "country": "Italy",
+  "url": "https://www.tambourine.it/",
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
+ },
+ {
+  "id": "377a35e6-8883-4804-9c97-a51d75103630",
+  "name": "Damage inc live club",
+  "city": "San Giovanni Lupatoto",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
+ },
+ {
+  "id": "ae5dad47-ca16-4572-8380-a62ff20dd988",
+  "name": "Circolo Arci Margot",
+  "city": "Carmagnola",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  }
 ]

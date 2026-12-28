@@ -745,8 +745,8 @@
   "slug": "matt-hart",
   "name": "Matt Hart",
   "country": "GB",
-  "url": null,
-  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+  "url": "https://matthart.co.uk/",
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "slug": "orange-sector",
@@ -2524,14 +2524,14 @@
   "name": "Donamorte",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "slug": "gaznevada",
   "name": "Gaznevada",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "slug": "jungle",
@@ -2580,7 +2580,7 @@
   "name": "Years Of Denial",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-19T23:59:25.105938+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "slug": "bigbang",
@@ -2804,21 +2804,21 @@
   "name": "Lust for Youth",
   "country": "Denmark",
   "url": null,
-  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "slug": "heimberg",
   "name": "Heimberg",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "slug": "brighter-death-now",
   "name": "Brighter Death Now",
   "country": "SE",
   "url": null,
-  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "slug": "pain",
@@ -3308,7 +3308,7 @@
   "name": "Tinder Youth",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-21T00:42:42.155211+00:00"
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  },
  {
   "slug": "stereo",
@@ -3764,5 +3764,82 @@
   "country": "NL",
   "url": "https://raderkraft.com/",
   "asked_at": "2026-12-27T13:33:32.376161+00:00"
+ },
+ {
+  "slug": "camilla-sparksss",
+  "name": "Camilla Sparksss",
+  "country": "Switzerland",
+  "url": "https://www.camillasparksss.com/",
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
+ },
+ {
+  "slug": "xiii",
+  "name": "XIII",
+  "country": "IS",
+  "url": null,
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
+ },
+ {
+  "slug": "amirage",
+  "name": "Amirage",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
+ },
+ {
+  "slug": "la-mano-sinistra",
+  "name": "La mano sinistra",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
+ },
+ {
+  "slug": "numa-echos",
+  "name": "Numa Echos",
+  "country": null,
+  "url": "https://www.numaechos.com/en/",
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
+ },
+ {
+  "slug": "minatov",
+  "name": "Minatov",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
+ },
+ {
+  "slug": "purple-death",
+  "name": "Purple Death",
+  "country": "IT",
+  "url": null,
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
+ },
+ {
+  "slug": "zoe-diffusione-notturna",
+  "name": "Zoe! Diffusione Notturna",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
+ },
+ {
+  "slug": "lizzie-in-my-bed",
+  "name": "Lizzie in my bed",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
+ },
+ {
+  "slug": "morgue-ensemble",
+  "name": "Morgue ensemble",
+  "country": null,
+  "url": null,
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
+ },
+ {
+  "slug": "ras-bolding",
+  "name": "Ras Bolding",
+  "country": "DK",
+  "url": "https://rasbolding.com/",
+  "asked_at": "2026-12-28T01:40:46.492940+00:00"
  }
 ]
