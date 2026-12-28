@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:32:18.490964+00:00",
+  "updated_at": "2026-12-28T01:46:31.408149+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -37,233 +37,6 @@
       "ticket_url": null
     },
     {
-      "id": "7a0c96b25cac80ad",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-27",
-      "end_date": null,
-      "name": "In Between Days featuring Collapsing New People",
-      "event_type": "spelning",
-      "genres": [
-        "coldwave",
-        "darkwave",
-        "ebm",
-        "goth",
-        "post-punk",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "BodyBeats",
-      "address": "BodyBeats, Zwijndrecht, Belgium",
-      "city": "Zwijndrecht",
-      "country": "Belgium",
-      "official_url": "http://www.bodybeats.be/",
-      "ticket_url": "http://www.bodybeats.be/en/tickets/"
-    },
-    {
-      "id": "d90eb3702df61750",
-      "date": "2026-12-27",
-      "end_date": null,
-      "name": "In Between Days with The Multicoloured Shades, Twin Noir, UV PØP & Hinfort",
-      "event_type": "festival",
-      "genres": [
-        "darkwave",
-        "goth",
-        "post-punk",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Mono - Delux",
-      "address": "Mono - Delux, Belgium, Belgium",
-      "city": "Belgium",
-      "country": "Belgium",
-      "official_url": "https://www.peek-a-boo-magazine.be/en/events/in-between-days-with-the-multicoloured-shades-twin-noir-uv-pp-hinfort",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
-    },
-    {
-      "id": "684388bbbc0ddb61",
-      "date": "2026-12-27",
-      "end_date": null,
-      "name": "In Between days with The Multicoloured Shades, Twin Noir, UV PØP & Hinfort",
-      "event_type": "festival",
-      "genres": [
-        "post-punk",
-        "synthpop"
-      ],
-      "venue": "Mono - Delux",
-      "address": "Mono - Delux, Kortrijk, Belgium",
-      "city": "Kortrijk",
-      "country": "Belgium",
-      "official_url": "https://www.peek-a-boo-magazine.be/en/events/in-between-days-with-the-multicoloured-shades-twin-noir-uv-pp-hinfort",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
-    },
-    {
-      "id": "b469f041a995afbc",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-27",
-      "end_date": null,
-      "name": "DARK SUNDAY – Der Sunday Club",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth"
-      ],
-      "venue": "Matrix",
-      "address": "Matrix, Bochum, Germany",
-      "city": "Bochum",
-      "country": "Germany",
-      "official_url": "https://matrix-bochum.de/event/dark-sunday-der-sunday-club-2026-12-27",
-      "ticket_url": "https://matrix.ticket.io/q88QpmLL/"
-    },
-    {
-      "id": "e9e4ae1945e0360e",
-      "added_at": "2026-12-19T01:27:47.400028+00:00",
-      "date": "2026-12-27",
-      "end_date": null,
-      "name": "DARK SUNDAY – Der Sunday Club mit DJ Stonie",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "ebm"
-      ],
-      "venue": "Matrix",
-      "address": "Matrix, Bochum, Germany",
-      "city": "Bochum",
-      "country": "Germany",
-      "official_url": "https://matrix-bochum.de/event/dark-sunday-der-sunday-club-2026-12-27",
-      "ticket_url": "https://matrix.ticket.io/q88QpmLL/"
-    },
-    {
-      "id": "1e086653e1cc67f9",
-      "added_at": "2026-12-18T13:47:41.973410+00:00",
-      "date": "2026-12-27",
-      "end_date": null,
-      "name": "Dark Day Disko - der letzte Nachtflug in der Sub",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "goth",
-        "post-punk"
-      ],
-      "venue": "Subkultur",
-      "address": "Engelbosteler Damm 87, 30167 Hannover, Germany",
-      "city": "Hannover",
-      "country": "Germany",
-      "official_url": "https://subkultur-hannover.de",
-      "ticket_url": "https://www.deinetickets.de/shop/skh/de/start/?g=6414"
-    },
-    {
-      "id": "cc7283b1f0e94de9",
-      "added_at": "2026-12-16T09:54:55.057436+00:00",
-      "date": "2026-12-27",
-      "end_date": null,
-      "name": "Eisheilige Nacht 2026",
-      "event_type": "spelning",
-      "genres": [
-        "industrial"
-      ],
-      "venue": "Posthalle",
-      "address": "Posthalle, Würzburg, Germany",
-      "city": "Würzburg",
-      "country": "Germany",
-      "official_url": "https://manntra.hr/",
-      "ticket_url": null
-    },
-    {
-      "id": "1c1a0b0e8a46a30a",
-      "added_at": "2026-12-15T01:46:30.515264+00:00",
-      "date": "2026-12-27",
-      "end_date": null,
-      "name": "Motor!k",
-      "event_type": "festival",
-      "genres": [
-        "electronic",
-        "krautrock",
-        "synth"
-      ],
-      "venue": "Kulturzentrum Z-Bau",
-      "address": "Kulturzentrum Z-Bau, Nürnberg, Germany",
-      "city": "Nürnberg",
-      "country": "Germany",
-      "official_url": "https://www.dirkivens.com/",
-      "ticket_url": "https://www.tixforgigs.com/Event/75718/monsters-of-psych-kulturzentrum-z-bau-nurnberg"
-    },
-    {
-      "id": "97fd0a4a54ff3c97",
-      "added_at": "2026-12-22T14:53:58.266836+00:00",
-      "date": "2026-12-27",
-      "end_date": null,
-      "name": "PHILLIP BOA AND THE VOODOOCLUB",
-      "event_type": "spelning",
-      "genres": [
-        "alternative"
-      ],
-      "venue": "Moritzbastei",
-      "address": "Veranstaltungstonne, Leipzig, Germany",
-      "city": "Leipzig",
-      "country": "Germany",
-      "official_url": "https://www.moritzbastei.de/",
-      "ticket_url": "https://www.tixforgigs.com/de-de/Event/77041"
-    },
-    {
-      "id": "86c46eb497128de0",
-      "added_at": "2026-12-27T11:18:25.812812+00:00",
-      "date": "2026-12-27",
-      "end_date": null,
-      "name": "SONNTAGSSCHÖN",
-      "event_type": "klubb",
-      "genres": [
-        "80s",
-        "darkwave",
-        "indie",
-        "wave"
-      ],
-      "venue": "Kulturhaus Peter Edel",
-      "address": "Kulturhaus Peter Edel, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/sonntagsschoen/",
-      "ticket_url": null
-    },
-    {
-      "id": "f2c182051a7b19a9",
-      "added_at": "2026-12-15T16:07:12.164528+00:00",
-      "date": "2026-12-27",
-      "end_date": null,
-      "name": "WHP presents: Kaluki",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Depot Mayfield",
-      "address": "Temperance Street, Manchester, UK",
-      "city": "Manchester",
-      "country": "UK",
-      "official_url": "https://www.thewarehouseproject.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/whp-presents-kaluki-manchester-27-12-2026/event/3500653DC7A3CAF2"
-    },
-    {
-      "id": "716b08d705fff3c0",
-      "added_at": "2026-12-13T01:46:22.786845+00:00",
-      "date": "2026-12-27",
-      "end_date": null,
-      "name": "The Jungle Show w/ Gibbons, Vaughan, Flanigin & Layton",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Antone's Nightclub",
-      "address": "305 E 5th Street, Austin, USA",
-      "city": "Austin",
-      "country": "USA",
-      "official_url": "https://billygibbons.com/",
-      "ticket_url": "https://www.ticketmaster.com/the-jungle-show-w-gibbons-vaughan-austin-texas-12-27-2026/event/3A00654C1BEC89FF"
-    },
-    {
       "id": "3d92232f2c0cdec2",
       "added_at": "2026-12-22T14:53:58.266836+00:00",
       "date": "2026-12-28",
@@ -289,6 +62,7 @@
       "event_type": "klubb",
       "genres": [
         "dark",
+        "darkwave",
         "ebm",
         "goth",
         "industrial",
@@ -1939,6 +1713,24 @@
       "ticket_url": null
     },
     {
+      "id": "561ef01def7b4d87",
+      "added_at": "2026-12-28T01:46:31.408149+00:00",
+      "date": "2027-01-15",
+      "end_date": null,
+      "name": "PYOGENESIS – „ADOLESCENCE“ RELEASE SHOW | MATRIX BOCHUM",
+      "event_type": "spelning",
+      "genres": [
+        "alternative",
+        "gothic"
+      ],
+      "venue": "Matrix",
+      "address": "Matrix, Bochum, Germany",
+      "city": "Bochum",
+      "country": "Germany",
+      "official_url": "https://matrix-bochum.de/event/pyogenesis-adolescence-release-show-matrix-bochum-2027-01-15",
+      "ticket_url": null
+    },
+    {
       "id": "f270430d4045f474",
       "added_at": "2026-12-26T14:06:27.033503+00:00",
       "date": "2027-01-15",
@@ -2332,11 +2124,11 @@
         "synth"
       ],
       "venue": "Musikens Hus",
-      "address": "Stigbergsliden 14, 414 55 Göteborg, Sweden",
+      "address": "Karl Johansgatan 16, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://www.musikenshus.se/winterwaves-2027/",
-      "ticket_url": "https://secure.tickster.com/sv/jxu6fuky1dr9gf9/selectevent"
+      "ticket_url": "https://secure.tickster.com/sv/k564vhrw69zawxu/products"
     },
     {
       "id": "7de5863261ee1e32",
@@ -5788,6 +5580,26 @@
       "country": "Mexico",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://arema.mx/e/21679"
+    },
+    {
+      "id": "45a57b88410286fe",
+      "added_at": "2026-12-28T01:46:31.408149+00:00",
+      "date": "2027-01-31",
+      "end_date": null,
+      "name": "Wavefest XIV",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "ebm",
+        "gothic"
+      ],
+      "venue": "Baroeg",
+      "address": "Spinozaweg 300, 3076 ET Rotterdam, Netherlands",
+      "city": "Rotterdam",
+      "country": "Netherlands",
+      "official_url": "https://baroeg.nl/",
+      "ticket_url": "https://baroeg.stager.co/shop/default/events/111633675?utm_campaign=wavefest2027&utm_source=website"
     },
     {
       "id": "ebc8add879119a24",
@@ -13655,7 +13467,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-05",
       "end_date": "2027-03-06",
-      "name": "Blaze Festival: The Kvb + Winona Ryders + Maquina. + Clustersun + Golden Hours",
+      "name": "BLAZE FESTIVAL: THE KVB, WINONA RYDERS, MAQUINA., CLUSTERSUN, GOLDEN HOURS",
       "event_type": "festival",
       "genres": [
         "coldwave",
@@ -17769,9 +17581,10 @@
       "date": "2027-03-20",
       "end_date": null,
       "name": "Synthsläggan 2027",
-      "event_type": "spelning",
+      "event_type": "festival",
       "genres": [
         "ebm",
+        "electronic",
         "goth",
         "industrial",
         "synth",
@@ -23458,27 +23271,6 @@
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-silver-spring-maryland-04-30-2027/event/1500657BE9C2C49E"
     },
     {
-      "id": "537499fb2a127fb5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-30",
-      "end_date": "2027-05-02",
-      "name": "Dark Force Fest",
-      "event_type": "festival",
-      "genres": [
-        "dark alternative",
-        "darkwave",
-        "goth",
-        "industrial",
-        "metal"
-      ],
-      "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, NJ, US",
-      "city": "Parsippany",
-      "country": "USA",
-      "official_url": "https://darkforcefest.com/",
-      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
-    },
-    {
       "id": "79e862c8af1fa89b",
       "added_at": "2026-12-10T10:34:23.983798+00:00",
       "date": "2027-04-30",
@@ -23569,6 +23361,27 @@
       "country": "United Kingdom",
       "official_url": "https://www.erasureinfo.com/concerts/",
       "ticket_url": "http://myticket.co.uk/artists/erasure"
+    },
+    {
+      "id": "537499fb2a127fb5",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest",
+      "event_type": "festival",
+      "genres": [
+        "dark alternative",
+        "darkwave",
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd, Parsippany, United States",
+      "city": "Parsippany",
+      "country": "United States",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
     },
     {
       "id": "ec98121797178842",
@@ -28968,7 +28781,7 @@
       "address": "Folkets Park, Trollhättan, Sweden",
       "city": "Trollhättan",
       "country": "Sweden",
-      "official_url": "https://subkultfestivalen.se/",
+      "official_url": "https://subkultfestivalen.se",
       "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
@@ -29569,12 +29382,12 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Tanzbrunnen Cologne",
-      "address": "Tanzbrunnen Cologne, Cologne, Germany",
+      "venue": "Tanzbrunnen Köln",
+      "address": "Tanzbrunnen Köln, Cologne, Germany",
       "city": "Cologne",
       "country": "Germany",
-      "official_url": "https://amphi-festival.de/en/",
-      "ticket_url": "https://www.amphi-shop.de/en/amphi-festival-2027/"
+      "official_url": "https://www.amphi-festival.de",
+      "ticket_url": "https://www.amphi-shop.de/de/"
     },
     {
       "id": "fd5a95b585178b6c",
@@ -30187,7 +30000,7 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, Manchester, UK",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
