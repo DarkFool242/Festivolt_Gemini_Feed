@@ -1,5 +1,47 @@
 [
  {
+  "run_id": "gh-20261228-024730",
+  "date": "2026-12-28",
+  "started_at": "2026-12-28T02:47:30.255124+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 26.1,
+  "checked_count": 5,
+  "verified_count": 2,
+  "resolved_free": 1,
+  "resolved_gemini": 1,
+  "still_null": 3,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 2,
+    "verified": 1,
+    "free": 0,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 3,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Slaughterhouse → https://slaughterhouse-berlin.de/ (gemini+http)",
+   "Ball Pink Noir → https://ballnoir.nl/ (musicbrainz_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261228-014046",
   "date": "2026-12-28",
   "started_at": "2026-12-28T01:40:46.492940+00:00",
