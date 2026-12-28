@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:15:11.961579+00:00",
+  "updated_at": "2026-12-28T09:42:28.301981+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -415,7 +415,7 @@
       "added_at": "2026-12-27T11:18:25.812812+00:00",
       "date": "2026-12-31",
       "end_date": null,
-      "name": "Moritzbastei Silvesterparty 2026",
+      "name": "Moritzbastei SILVESTERPARTY 2026",
       "event_type": "klubb",
       "genres": [
         "indie",
@@ -423,10 +423,10 @@
         "rock"
       ],
       "venue": "Moritzbastei",
-      "address": "Moritzbastei, Leipzig, Germany",
+      "address": "Universitätsstraße 9, 04109 Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
-      "official_url": "https://www.moritzbastei.de/event/party/2026-12-31/moritzbastei-silvesterparty-2026",
+      "official_url": "https://www.moritzbastei.de/",
       "ticket_url": "https://www.tixforgigs.com/de-de/Event/78138"
     },
     {
@@ -445,7 +445,7 @@
         "wave"
       ],
       "venue": "Darkflower",
-      "address": "Darkflower, Leipzig, Germany",
+      "address": "Hainstraße 12, 04109 Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://darkflower.de/",
@@ -685,7 +685,7 @@
         "synthwave"
       ],
       "venue": "Darkflower",
-      "address": "Darkflower, Leipzig, Germany",
+      "address": "Hainstraße 12, 04109 Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://darkflower.de/",
@@ -1595,11 +1595,12 @@
       "name": "BATS CAN DANCE Glam",
       "event_type": "klubb",
       "genres": [
+        "darkwave",
         "goth",
         "synth"
       ],
       "venue": "Bürgergasse 4",
-      "address": "Bürgergasse 4, 8330 Feldbach, Steiermark, Austria",
+      "address": "Bürgergasse 4, Feldbach, Austria",
       "city": "Feldbach",
       "country": "Austria",
       "official_url": "https://www.gothic.at/",
@@ -2053,64 +2054,6 @@
       "ticket_url": null
     },
     {
-      "id": "37dec42e10fc3fe4",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-01-16",
-      "end_date": null,
-      "name": "Shadowplay vol. 2",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "post-punk",
-        "shoegaze"
-      ],
-      "venue": "Hydrozagadka + Chmury",
-      "address": "Hydrozagadka + Chmury, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null
-    },
-    {
-      "id": "23755126aa362615",
-      "added_at": "2026-12-16T01:46:27.395793+00:00",
-      "date": "2027-01-16",
-      "end_date": null,
-      "name": "Shadowplay vol. 2 ★ Post-punk, Alt rock, Shoegaze ★ Hydrozagadka + Chmury, Warszawa",
-      "event_type": "spelning",
-      "genres": [
-        "post-punk"
-      ],
-      "venue": "Hydrozagadka",
-      "address": "Hydrozagadka, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null
-    },
-    {
-      "id": "2658ba11df358fad",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-01-16",
-      "end_date": null,
-      "name": "VAMPIRIADA: MYSTIC CARNIVAL",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "post-punk",
-        "synth"
-      ],
-      "venue": "AfterDark",
-      "address": "AfterDark, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/vampiriada-mystic-carnival/200031203225815",
-      "ticket_url": null
-    },
-    {
       "id": "19896ccd5897801d",
       "added_at": "2026-12-22T01:46:32.208691+00:00",
       "date": "2027-01-16",
@@ -2142,15 +2085,18 @@
       "genres": [
         "coldwave",
         "darkwave",
+        "ebm",
         "electronic",
-        "synth"
+        "industrial",
+        "synth",
+        "synthpop"
       ],
       "venue": "Musikens Hus",
-      "address": "Karl Johansgatan 14A, Gothenburg, Sweden",
+      "address": "Carlanders Place 1, Gothenburg, Sweden",
       "city": "Gothenburg",
       "country": "Sweden",
-      "official_url": "https://www.musikenshus.se/winterwaves-2027/",
-      "ticket_url": "https://secure.tickster.com/sv/k564vhrw69zawxu/products"
+      "official_url": "https://www.musikenshus.se/",
+      "ticket_url": "https://secure.tickster.com/sv/jxu6fuky1dr9gf9/selectevent"
     },
     {
       "id": "b8b40549ba1be7d7",
@@ -2771,7 +2717,7 @@
       "date": "2027-01-21",
       "end_date": null,
       "name": "Transmission The Sound of Joy Division",
-      "event_type": "spelning",
+      "event_type": "klubb",
       "genres": [
         "coldwave",
         "goth",
@@ -3154,23 +3100,6 @@
       "country": "Mexico",
       "official_url": "https://www.fangoriaoficial.com/",
       "ticket_url": "https://www.ticketmaster.com.mx/event/140064F0D4F2DC05"
-    },
-    {
-      "id": "e47acd7eb1eeee62",
-      "added_at": "2026-12-27T11:18:25.812812+00:00",
-      "date": "2027-01-22",
-      "end_date": null,
-      "name": "SHARD: PASTRAM (Geneva), Dyktando, Revolt (live), Sołowiński, WeraWait",
-      "event_type": "spelning",
-      "genres": [
-        "post-punk"
-      ],
-      "venue": "K-Bar Powiśle",
-      "address": "K-Bar Powiśle, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/shard-pastram-geneva-dyktando-revolt-live-sołowiński-werawait/200031354584330",
-      "ticket_url": null
     },
     {
       "id": "ed53b19a1062adf8",
@@ -3596,78 +3525,6 @@
       "country": "Netherlands",
       "official_url": "https://occii.org",
       "ticket_url": "https://occii.org/events/ragdawl-presents-split-album-release-w-the-medicines-lifeless-past-raw-desire-dj-no-fun/#bookings"
-    },
-    {
-      "id": "d991448276c3db9f",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-01-23",
-      "end_date": null,
-      "name": "It's OK to be GOTH - vol. 32",
-      "event_type": "klubb",
-      "genres": [
-        "goth",
-        "post-punk"
-      ],
-      "venue": "VooDoo Club",
-      "address": "VooDoo Club, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null
-    },
-    {
-      "id": "a233e4f44dd1b050",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-01-23",
-      "end_date": null,
-      "name": "It's OK to be GOTH - vol. 32 // VooDoo Club",
-      "event_type": "klubb",
-      "genres": [
-        "goth",
-        "post-punk"
-      ],
-      "venue": "VooDoo Club",
-      "address": "VooDoo Club, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/its-ok-to-be-goth-vol-32-voodoo-club-djs-fallka-nowotny/200031079494738",
-      "ticket_url": null
-    },
-    {
-      "id": "2a404b283704fa56",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-01-23",
-      "end_date": null,
-      "name": "It's OK to be GOTH - vol. 32 // VooDoo Club // DJs: Fallka, Nowotny",
-      "event_type": "klubb",
-      "genres": [
-        "goth",
-        "post-punk"
-      ],
-      "venue": "VooDoo Club",
-      "address": "VooDoo Club, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null
-    },
-    {
-      "id": "7aa2753387f357d8",
-      "added_at": "2026-12-21T11:12:53.310947+00:00",
-      "date": "2027-01-23",
-      "end_date": null,
-      "name": "KATARSIS",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "post-punk"
-      ],
-      "venue": "Niebo",
-      "address": "Niebo, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/katarsis/210001404679841",
-      "ticket_url": null
     },
     {
       "id": "e03fea6532a9a9c0",
@@ -4381,23 +4238,6 @@
       "ticket_url": "https://www.ticketmaster.ca/men-without-hats-calgary-alberta-01-27-2027/event/11006519B4D1A9EE"
     },
     {
-      "id": "ac4b9db59e526023",
-      "added_at": "2026-12-17T01:46:25.214920+00:00",
-      "date": "2027-01-27",
-      "end_date": null,
-      "name": "SALO LIVE: Saint Just",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave"
-      ],
-      "venue": "Štvanice",
-      "address": "Štvanice, 17000 Prague, Czech Republic",
-      "city": "Prague",
-      "country": "Czech Republic",
-      "official_url": "https://allevents.in/prague/salo-live-saint-just/200031294563138",
-      "ticket_url": null
-    },
-    {
       "id": "2e86dbacda1734f3",
       "added_at": "2026-12-14T10:04:14.519962+00:00",
       "date": "2027-01-27",
@@ -5096,7 +4936,8 @@
         "darkwave",
         "ebm",
         "goth",
-        "post-punk"
+        "post-punk",
+        "synthpop"
       ],
       "venue": "Festsaal Kreuzberg",
       "address": "Festsaal Kreuzberg, Berlin, Germany",
@@ -5204,23 +5045,6 @@
       "ticket_url": "https://www.moshtix.co.nz/v2/event/w-naka-summer-concert-2027/199578"
     },
     {
-      "id": "2ab06a9fdd3e3293",
-      "added_at": "2026-12-13T22:47:37.626931+00:00",
-      "date": "2027-01-30",
-      "end_date": null,
-      "name": "Gilla Band",
-      "event_type": "spelning",
-      "genres": [
-        "post-punk"
-      ],
-      "venue": "Hydrozagadka",
-      "address": "Hydrozagadka, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null
-    },
-    {
       "id": "7f730119269d520a",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-30",
@@ -5256,60 +5080,6 @@
       "country": "Poland",
       "official_url": "https://nouvellevaguemusic.com/",
       "ticket_url": "https://www.ticketmaster.pl/event/nouvelle-vague-a-date-with-depeche-mode-hedone-tickets/1341566580?language=en-us"
-    },
-    {
-      "id": "a02dd5ff34f33e68",
-      "added_at": "2026-12-09T09:14:47.205129+00:00",
-      "date": "2027-01-30",
-      "end_date": null,
-      "name": "SHE WANTS REVENGE",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "post-punk",
-        "synthpop"
-      ],
-      "venue": "Palladium",
-      "address": "Palladium, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null
-    },
-    {
-      "id": "41c26d3ab521772e",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-01-30",
-      "end_date": null,
-      "name": "SPREADING ANXIETY TOUR",
-      "event_type": "spelning",
-      "genres": [
-        "post-punk"
-      ],
-      "venue": "Chmury",
-      "address": "Chmury, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null
-    },
-    {
-      "id": "de3bcae4ba63f91d",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-01-30",
-      "end_date": null,
-      "name": "SPREADING ANXIETY TOUR | Dorian's Steaming Shadow➕25 Jesuses of Fear➕Black Mynah",
-      "event_type": "spelning",
-      "genres": [
-        "coldwave",
-        "post-punk"
-      ],
-      "venue": "Chmury",
-      "address": "Chmury, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null
     },
     {
       "id": "36b911f2dda52b43",
@@ -5604,6 +5374,26 @@
       "ticket_url": "https://baroeg.stager.co/shop/default/events/111633675?utm_campaign=wavefest2027&utm_source=website"
     },
     {
+      "id": "edb804a7d4be2535",
+      "added_at": "2026-12-28T09:42:28.301981+00:00",
+      "date": "2027-01-31",
+      "end_date": null,
+      "name": "Wavefest XIV: Clan Of Xymox + Ultra Sunn + Selofan + Dear Omen + IDLEYES",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "ebm",
+        "gothic rock"
+      ],
+      "venue": "Poppodium Baroeg",
+      "address": "Spinozaweg 300, 3076 ET Rotterdam, Netherlands",
+      "city": "Rotterdam",
+      "country": "Netherlands",
+      "official_url": "https://baroeg.nl/",
+      "ticket_url": "https://baroeg.stager.co/shop/default/events/111633675"
+    },
+    {
       "id": "ebc8add879119a24",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-01-31",
@@ -5620,27 +5410,6 @@
       "country": "New Zealand",
       "official_url": "http://www.bastillebastille.com/",
       "ticket_url": "https://www.moshtix.co.nz/v2/event/taup-summer-concert-2027/199614"
-    },
-    {
-      "id": "7aee50cbd4c19f4d",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-01-31",
-      "end_date": null,
-      "name": "SHE WANTS REVENGE",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "goth",
-        "post-punk",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Palladium",
-      "address": "Palladium, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": "https://www.ticketmaster.pl/event/she-wants-revenge-tickets/1932724383?language=en-us"
     },
     {
       "id": "d7e9b3284d5d8631",
@@ -9480,7 +9249,7 @@
         "synthpop"
       ],
       "venue": "Musik Loppen",
-      "address": "Sydområdet 4B, 1. sal 1440 København K., København, Denmark",
+      "address": "Sydområdet 4B, 1. sal 1440 København K.",
       "city": "København",
       "country": "Denmark",
       "official_url": "https://loppen.dk/",
@@ -9666,40 +9435,6 @@
       "country": "Canada",
       "official_url": "http://www.thisisvalley.com/",
       "ticket_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAvzfw"
-    },
-    {
-      "id": "a2b1b0b888e78525",
-      "added_at": "2026-12-22T14:53:58.266836+00:00",
-      "date": "2027-02-18",
-      "end_date": null,
-      "name": "MOTHERMARY (USA) /live",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave"
-      ],
-      "venue": "Bike_Jesus",
-      "address": "Bike_Jesus, Prague, Czech Republic",
-      "city": "Prague",
-      "country": "Czech Republic",
-      "official_url": "https://allevents.in/prague/darkwave",
-      "ticket_url": null
-    },
-    {
-      "id": "4cf96041aa79da3c",
-      "added_at": "2026-12-23T14:49:32.214377+00:00",
-      "date": "2027-02-18",
-      "end_date": null,
-      "name": "MOTHERMARY /live",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave"
-      ],
-      "venue": "Bike_Jesus",
-      "address": "Bike_Jesus, Prague, Czech Republic",
-      "city": "Prague",
-      "country": "Czech Republic",
-      "official_url": "https://allevents.in/prague/darkwave",
-      "ticket_url": null
     },
     {
       "id": "62d88b97f5e44c99",
@@ -10067,6 +9802,7 @@
       "name": "ASHES TO ASHES",
       "event_type": "klubb",
       "genres": [
+        "darkwave",
         "goth",
         "post-punk",
         "synthpop"
@@ -12074,7 +11810,8 @@
       "event_type": "spelning",
       "genres": [
         "ebm",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "Mergener Hof",
       "address": "Mergener Hof, Trier, Germany",
@@ -13050,44 +12787,6 @@
       "ticket_url": "https://goout.net/cs/lebanon-hanover/szbkxpy/"
     },
     {
-      "id": "71edffb0f4198adc",
-      "added_at": "2026-12-23T14:49:32.214377+00:00",
-      "date": "2027-03-04",
-      "end_date": null,
-      "name": "Lebanon Hanover",
-      "event_type": "spelning",
-      "genres": [
-        "coldwave",
-        "darkwave",
-        "post-punk"
-      ],
-      "venue": "MeetFactory",
-      "address": "MeetFactory, Prague, Czech Republic",
-      "city": "Prague",
-      "country": "Czech Republic",
-      "official_url": "https://allevents.in/prague/darkwave",
-      "ticket_url": null
-    },
-    {
-      "id": "e33bc91a580fbb9f",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-04",
-      "end_date": null,
-      "name": "Lebanon Hanover (DE) - Prague",
-      "event_type": "spelning",
-      "genres": [
-        "coldwave",
-        "darkwave",
-        "post-punk"
-      ],
-      "venue": "MeetFactory",
-      "address": "MeetFactory, Prague, Czech Republic",
-      "city": "Prague",
-      "country": "Czech Republic",
-      "official_url": "https://allevents.in/prague/darkwave",
-      "ticket_url": null
-    },
-    {
       "id": "9c4e69cf0c22c010",
       "added_at": "2026-12-17T13:49:01.067101+00:00",
       "date": "2027-03-04",
@@ -13365,25 +13064,6 @@
       "ticket_url": "https://www.ticketmaster.com.au/live-at-the-gardens-the-avalanches-south-yarra-05-03-2027/event/130065379E4D5C99"
     },
     {
-      "id": "9a0830a4a199037a",
-      "added_at": "2026-12-23T14:49:32.214377+00:00",
-      "date": "2027-03-05",
-      "end_date": null,
-      "name": "ADULT. + Kontravoid",
-      "event_type": "spelning",
-      "genres": [
-        "coldwave",
-        "darkwave",
-        "synth"
-      ],
-      "venue": "MeetFactory",
-      "address": "MeetFactory, Prague, Czech Republic",
-      "city": "Prague",
-      "country": "Czech Republic",
-      "official_url": "https://allevents.in/prague/adult-kontravoid/200031358845624",
-      "ticket_url": null
-    },
-    {
       "id": "d422cac88ab3ba8b",
       "added_at": "2026-12-13T09:43:37.416056+00:00",
       "date": "2027-03-05",
@@ -13469,7 +13149,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-05",
       "end_date": "2027-03-06",
-      "name": "BLAZE FESTIVAL: THE KVB, WINONA RYDERS, MAQUINA., CLUSTERSUN, GOLDEN HOURS",
+      "name": "Blaze Festival: The Kvb, Winona Ryders, Maquina., Clustersun, Golden Hours",
       "event_type": "festival",
       "genres": [
         "coldwave",
@@ -13479,7 +13159,7 @@
         "synth"
       ],
       "venue": "Musik Loppen",
-      "address": "Sydområdet 4B, 1. sal 1440 København K., København, Denmark",
+      "address": "Sydområdet 4B, 1. sal 1440 København K.",
       "city": "København",
       "country": "Denmark",
       "official_url": "https://loppen.dk/kalender/blaze-festival",
@@ -13567,7 +13247,8 @@
       "event_type": "spelning",
       "genres": [
         "ebm",
-        "industrial"
+        "industrial",
+        "synth"
       ],
       "venue": "Musiktheater Rex",
       "address": "Musiktheater Rex, Bensheim, Germany",
@@ -13958,6 +13639,28 @@
       "ticket_url": "https://www.ticketmaster.com/songs-in-the-key-of-life-red-bank-new-jersey-03-05-2027/event/1D006497A1CE78B3"
     },
     {
+      "id": "ff2571b2df761cac",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "L'Âme Immortelle",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "MS Connexion",
+      "address": "MS Connexion, Mannheim, Germany",
+      "city": "Mannheim",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
       "id": "2744b3b1f10856ba",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-03-06",
@@ -13974,28 +13677,6 @@
       "country": "Germany",
       "official_url": "http://www.universal-music.co.jp/u-pop/artist/laroux/",
       "ticket_url": "https://www.ticketmaster.de/event/la-roux-old-flames-tour-2027-tickets/1424021747?language=en-us"
-    },
-    {
-      "id": "ff2571b2df761cac",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-06",
-      "end_date": null,
-      "name": "L’Âme Immortelle",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "MS Connexion",
-      "address": "MS Connexion, Mannheim, Germany",
-      "city": "Mannheim",
-      "country": "Germany",
-      "official_url": "https://dark-festivals.de/kalender/",
-      "ticket_url": null
     },
     {
       "id": "71160c194f40d0d2",
@@ -14043,8 +13724,8 @@
       "added_at": "2026-12-20T01:46:46.215402+00:00",
       "date": "2027-03-06",
       "end_date": null,
-      "name": "Sabato 14 marzo Tuxedo Obscura Darkwave Fest - DEPECHE MODE PARTY",
-      "event_type": "klubb",
+      "name": "Sabato 14 marzo Tuxedo Obscura Darkwave Fest - DEPECHE MODE PARTY con ULTRA VISION live",
+      "event_type": "spelning",
       "genres": [
         "darkwave",
         "new-wave",
@@ -17033,7 +16714,7 @@
         "synth"
       ],
       "venue": "Stora Klubben",
-      "address": "Stora Klubben, Göteborg, Sweden",
+      "address": "Järntorgsgatan 12–14, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://pustervik.se/kalender/",
@@ -17454,11 +17135,11 @@
         "ebm"
       ],
       "venue": "Magasin 4",
-      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, 1020 Brussels, Belgium",
       "city": "Brussels",
       "country": "Belgium",
       "official_url": "https://magasin4.be/concerts/54039/2027-03-20/",
-      "ticket_url": null
+      "ticket_url": "https://magasin4.stager.co/shop/default"
     },
     {
       "id": "cad4ba7acd0c8147",
@@ -17583,7 +17264,7 @@
       "date": "2027-03-20",
       "end_date": null,
       "name": "Synthsläggan 2027",
-      "event_type": "festival",
+      "event_type": "spelning",
       "genres": [
         "ebm",
         "electronic",
@@ -18044,24 +17725,6 @@
       "country": "USA",
       "official_url": "http://interpolnyc.com/",
       "ticket_url": "https://www.ticketmaster.com/interpol-north-america-tour-2027-asheville-north-carolina-03-23-2027/event/2D00655440543977"
-    },
-    {
-      "id": "ea3a2cba75c5382e",
-      "added_at": "2026-12-23T14:49:32.214377+00:00",
-      "date": "2027-03-24",
-      "end_date": null,
-      "name": "Tempers",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "synthpop"
-      ],
-      "venue": "MeetFactory",
-      "address": "MeetFactory, Prague, Czech Republic",
-      "city": "Prague",
-      "country": "Czech Republic",
-      "official_url": "https://allevents.in/prague/tempers/200031358848258",
-      "ticket_url": null
     },
     {
       "id": "5a68dde1e4b61b91",
@@ -18824,6 +18487,78 @@
       "ticket_url": null
     },
     {
+      "id": "16d5e61e66e6f73f",
+      "added_at": "2026-12-28T09:42:28.301981+00:00",
+      "date": "2027-03-27",
+      "end_date": "2027-03-28",
+      "name": "Abono Ascendente 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Parque Fundidora",
+      "address": "Av. Fundidora s/n Col. Obrera, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "http://www.postmalone.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-27-03-2027/event/14006566C436F8DE"
+    },
+    {
+      "id": "b615c3b5f2917ed4",
+      "added_at": "2026-12-28T09:42:28.301981+00:00",
+      "date": "2027-03-27",
+      "end_date": "2027-03-28",
+      "name": "Abono General 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Parque Fundidora",
+      "address": "Av. Fundidora s/n Col. Obrera, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "http://www.postmalone.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/abono-general-2-dias-sabado-y-monterrey-27-03-2027/event/14006566CDB01FC4"
+    },
+    {
+      "id": "17f75103728abeb5",
+      "added_at": "2026-12-28T09:42:28.301981+00:00",
+      "date": "2027-03-27",
+      "end_date": "2027-03-28",
+      "name": "Abono General Plus 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Parque Fundidora",
+      "address": "Av. Fundidora s/n Col. Obrera, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "http://www.postmalone.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/abono-general-plus-2-dias-sabado-monterrey-27-03-2027/event/14006566D3D1360F"
+    },
+    {
+      "id": "0aa3615b556d8040",
+      "added_at": "2026-12-28T09:42:28.301981+00:00",
+      "date": "2027-03-27",
+      "end_date": "2027-03-28",
+      "name": "Abono VIP 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Parque Fundidora",
+      "address": "Av. Fundidora s/n Col. Obrera, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "http://www.postmalone.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/abono-vip-2-dias-sabado-y-monterrey-27-03-2027/event/14006566DCC151BE"
+    },
+    {
       "id": "79dd1faf096585ac",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-03-27",
@@ -18994,6 +18729,7 @@
       "name": "Dark East Festival",
       "event_type": "festival",
       "genres": [
+        "darkwave",
         "ebm",
         "goth",
         "industrial"
@@ -19004,6 +18740,78 @@
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
+    },
+    {
+      "id": "4ecc11e88b614b39",
+      "added_at": "2026-12-28T09:42:28.301981+00:00",
+      "date": "2027-03-28",
+      "end_date": null,
+      "name": "Tecate Pal Norte 2027 Ascendente domingo",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Parque Fundidora",
+      "address": "Av. Fundidora s/n Col. Obrera, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "https://empireofthesun.co/",
+      "ticket_url": "https://www.ticketmaster.com.mx/tecate-pal-norte-2027-ascendente-domingo-monterrey-28-03-2027/event/1400655CA99A7622"
+    },
+    {
+      "id": "f3a6d241222754c5",
+      "added_at": "2026-12-28T09:42:28.301981+00:00",
+      "date": "2027-03-28",
+      "end_date": null,
+      "name": "Tecate Pal Norte 2027 General Plus domingo",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Parque Fundidora",
+      "address": "Av. Fundidora s/n Col. Obrera, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "https://empireofthesun.co/",
+      "ticket_url": "https://www.ticketmaster.com.mx/tecate-pal-norte-2027-general-plus-monterrey-28-03-2027/event/1400655CBD40B070"
+    },
+    {
+      "id": "e3d1bfdffd32e591",
+      "added_at": "2026-12-28T09:42:28.301981+00:00",
+      "date": "2027-03-28",
+      "end_date": null,
+      "name": "Tecate Pal Norte 2027 General domingo",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Parque Fundidora",
+      "address": "Av. Fundidora s/n Col. Obrera, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "https://empireofthesun.co/",
+      "ticket_url": "https://www.ticketmaster.com.mx/tecate-pal-norte-2027-general-domingo-monterrey-28-03-2027/event/1400655CACDD84EE"
+    },
+    {
+      "id": "22d16801efc6a996",
+      "added_at": "2026-12-28T09:42:28.301981+00:00",
+      "date": "2027-03-28",
+      "end_date": null,
+      "name": "Tecate Pal Norte 2027 Vip domingo",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Parque Fundidora",
+      "address": "Av. Fundidora s/n Col. Obrera, Monterrey, Mexico",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "official_url": "https://empireofthesun.co/",
+      "ticket_url": "https://www.ticketmaster.com.mx/tecate-pal-norte-2027-vip-domingo-monterrey-28-03-2027/event/1400655CAEA08C57"
     },
     {
       "id": "5fc9317bd78e1bb6",
@@ -20907,28 +20715,6 @@
       "ticket_url": "https://www.ticketmaster.ca/a-perfect-circle-with-special-guest-calgary-alberta-04-15-2027/event/1100653A8B2F50C9"
     },
     {
-      "id": "4b65d16000698438",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-15",
-      "end_date": null,
-      "name": "Black Marble",
-      "event_type": "spelning",
-      "genres": [
-        "coldwave",
-        "darkwave",
-        "minimal wave",
-        "post-punk",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Klub MECHanik",
-      "address": "Klub MECHanik, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null
-    },
-    {
       "id": "bfe28a43f4c71834",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-15",
@@ -21400,26 +21186,6 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
-      "id": "04be4cc9ef2f38f5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-17",
-      "end_date": null,
-      "name": "Depeche Mode B-Sides special 20.",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Futurum Music Bar",
-      "address": "Futurum Music Bar, Prague, Czech Republic",
-      "city": "Prague",
-      "country": "Czech Republic",
-      "official_url": "https://allevents.in/prague/darkwave",
-      "ticket_url": null
-    },
-    {
       "id": "9b1f6c627b80f4fe",
       "added_at": "2026-12-15T03:31:50.243510+00:00",
       "date": "2027-04-17",
@@ -21478,6 +21244,25 @@
       "date": "2027-04-17",
       "end_date": null,
       "name": "Sabato 17 TUXEDO e NIGHT 4 HEROES",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "CAP 10100",
+      "address": "CAP 10100, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/77a868ff-37c5-4970-a6cb-f1311e839bd4",
+      "ticket_url": null
+    },
+    {
+      "id": "2ad0e750d87ef6d9",
+      "added_at": "2026-12-28T09:42:28.301981+00:00",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "Sabato 17 TUXEDO e NIGHT 4 HEROES - special guest: MIXO",
       "event_type": "klubb",
       "genres": [
         "darkwave",
@@ -21835,6 +21620,7 @@
       "name": "Gothminister",
       "event_type": "spelning",
       "genres": [
+        "darkwave",
         "goth",
         "industrial",
         "metal"
@@ -25532,6 +25318,24 @@
       "ticket_url": "https://on.fgtix.com/trk/cAUoc"
     },
     {
+      "id": "b2d7f738fd36325e",
+      "added_at": "2026-12-28T09:42:28.301981+00:00",
+      "date": "2027-05-16",
+      "end_date": null,
+      "name": "Hilary Duff: the lucky me tour | be•at Premium Bistronomy Experience",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Forest National - Legacy Lounge",
+      "address": "Avenue Victor Rousseau 208, Forest (Brussels), Belgium",
+      "city": "Forest (Brussels)",
+      "country": "Belgium",
+      "official_url": "https://www.hilaryduff.com/",
+      "ticket_url": "https://www.ticketmaster.be/event/hilary-duff-the-lucky-me-tour-%7C-beat-premium-bistronomy-experience-tickets/491872565"
+    },
+    {
       "id": "714ec74dc732a3ba",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-05-16",
@@ -28783,7 +28587,7 @@
       "address": "Folkets Park, Trollhättan, Sweden",
       "city": "Trollhättan",
       "country": "Sweden",
-      "official_url": "https://subkultfestivalen.se",
+      "official_url": "https://subkultfestivalen.se/",
       "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
@@ -29384,11 +29188,11 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Tanzbrunnen Köln",
-      "address": "Tanzbrunnen Köln, Cologne, Germany",
+      "venue": "Tanzbrunnen",
+      "address": "Tanzbrunnen, Cologne, Germany",
       "city": "Cologne",
       "country": "Germany",
-      "official_url": "https://www.amphi-festival.de",
+      "official_url": "https://amphi-festival.de/en/",
       "ticket_url": "https://www.amphi-shop.de/de/"
     },
     {
@@ -29748,24 +29552,6 @@
       "ticket_url": "https://app.bundl.travel/event/1795191802773x899464700669722600?utm_source=ticketmaster&utm_medium=affiliate&utm_campaign=twodoorcinema&utm_content=piecehall"
     },
     {
-      "id": "2eb0d5a0761fda73",
-      "date": "2027-08-11",
-      "end_date": null,
-      "name": "THE CULT",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "post-punk"
-      ],
-      "venue": "Progresja",
-      "address": "Progresja, Warsaw, Poland",
-      "city": "Warsaw",
-      "country": "Poland",
-      "official_url": "https://allevents.in/warsaw/post-punk",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
-    },
-    {
       "id": "2073dd5d85bdfb8f",
       "added_at": "2026-12-19T13:20:33.555777+00:00",
       "date": "2027-08-14",
@@ -30002,9 +29788,9 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, UK",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, Manchester, UK",
       "city": "Manchester",
-      "country": "UK",
+      "country": "United Kingdom",
       "official_url": "https://infestuk.com/",
       "ticket_url": "http://infestuk.com/tickets"
     },
