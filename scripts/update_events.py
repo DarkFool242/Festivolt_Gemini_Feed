@@ -41,6 +41,9 @@ SKIP_DOMAINS = (
     "tiktok.com", "spotify.com", "twitter.com", "x.com", "reddit.com",
     "wikipedia.org", "google.com/maps", "maps.app.goo.gl",
     "songkick.com", "bandsintown.com", "residentadvisor.net", "ra.co",
+    "allevents.in", "shazam.com", "evensi.com", "stayhappening.com",
+    "happeningnext.com", "seatgeek.com", "stubhub.com", "viagogo.com",
+    "jambase.com", "allgigs.co.uk",
 )
 
 SCENE_PREFILTER_KEYWORDS = (
@@ -170,7 +173,9 @@ TM_EXCLUDED_SUBGENRES = {
     "blues", "reggae", "folk", "latin", "bluegrass", "gospel",
     "pop", "comedy", "theatre", "theater", "sports", "metalcore",
     "death metal", "thrash metal", "hard rock", "classic rock", "indie pop",
-    "christian", "world", "children's music",
+    "indie rock", "alt rock", "alternative rock", "math rock", "emo",
+    "pop punk", "post-hardcore", "nu metal", "progressive metal",
+    "americana", "singer-songwriter", "christian", "world", "children's music",
 }
 
 TM_GENRE_KEYWORDS = {"darkwave", "ebm", "synthpop", "coldwave", "post-punk", "goth", "industrial"}
@@ -187,6 +192,9 @@ NON_CALENDAR_OFFICIAL_DOMAINS = (
     "ticketmaster.", "ticketweb.", "universe.com", "eventim.", "seetickets.",
     "bandsintown.com", "songkick.com", "side-line.com", "youtube.com", "youtu.be",
     "tiktok.com", "spotify.com", "discogs.com", "wikipedia.org",
+    "allevents.in", "shazam.com", "evensi.com", "stayhappening.com",
+    "happeningnext.com", "seatgeek.com", "stubhub.com", "viagogo.com",
+    "jambase.com", "allgigs.co.uk",
 )
 
 
@@ -490,9 +498,9 @@ def fetch_mission_paid(client: genai.Client, mission: dict, today_str: str, hori
         "Rules:\n"
         "1. Only include real, confirmed upcoming events found via web search.\n"
         "2. Strictly match synth, synthpop, goth, darkwave, coldwave, minimal wave, "
-        "post-punk, EBM, industrial, or aggrotech. Exclude mainstream pop, classic rock, tribute bands, and parking/VIP add-ons.\n"
+        "post-punk, EBM, industrial, or aggrotech. Exclude mainstream pop, indie pop/rock, alt-rock, math rock, classic rock, tribute bands, and parking/VIP add-ons.\n"
         "3. Use 'klubb' for DJ/club nights (even without live bands!), 'spelning' for gigs, 'festival' for festivals.\n"
-        "4. Include the exact street address if available (or 'Venue, City, Country'), and prefer the club's, venue's, festival's, or band's own website as official_url (NEVER Facebook, Instagram, Ticketmaster, Ticketweb, Bandsintown, Songkick, or news articles).\n"
+        "4. Include the exact street address if available (or 'Venue, City, Country'), and prefer the club's, venue's, festival's, or band's own website as official_url (NEVER Facebook, Instagram, Ticketmaster, Ticketweb, Bandsintown, Songkick, AllEvents.in, Shazam, Evensi, or news articles).\n"
         "5. Return up to 20 high-confidence upcoming events."
     )
 
@@ -915,9 +923,9 @@ def extract_events_with_gemini_free(
         f"from '{label}' using ONLY the data below.\n"
         "Rules:\n"
         "1. STRICT genre filter: ONLY keep synth, synthpop, goth, darkwave, coldwave, minimal wave, "
-        "post-punk, EBM, industrial, or aggrotech. Skip unrelated rock/metal/pop/jazz/comedy shows.\n"
+        "post-punk, EBM, industrial, or aggrotech. Skip unrelated indie pop/rock, alt-rock, math rock, metal, pop, jazz, or comedy shows.\n"
         "2. Club nights with ONLY DJs (no live bands) ARE welcome as long as they play the genres above!\n"
-        "3. NEVER invent or guess a URL. Set official_url to the organizer/event page URL from the data "
+        "3. NEVER invent or guess a URL and NEVER use aggregators (allevents.in, shazam.com, songkick, bandsintown, evensi). Set official_url to the venue/organizer/festival/band page URL from the data "
         "(or SOURCE_URL). Only set ticket_url if there is a separate ticket-buying link; "
         "if both would be identical, set ticket_url to null.\n"
         "4. Use 'klubb' for DJ/club nights, 'spelning' for concerts/gigs, and 'festival' for festivals.\n"
@@ -971,8 +979,8 @@ def process_and_store(
             continue
 
         official_url = item.official_url.strip()
-        if not check_url_alive(official_url, url_cache):
-            if fallback_url and check_url_alive(fallback_url, url_cache):
+        if not is_readable_official_url(official_url) or not check_url_alive(official_url, url_cache):
+            if fallback_url and is_readable_official_url(fallback_url) and check_url_alive(fallback_url, url_cache):
                 official_url = fallback_url
             else:
                 continue
