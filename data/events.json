@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T09:42:28.301981+00:00",
+  "updated_at": "2026-12-28T17:41:07.726544+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -68,7 +68,9 @@
         "ebm",
         "goth",
         "industrial",
-        "synth"
+        "post-punk",
+        "synth",
+        "synthpop"
       ],
       "venue": "Dunckerclub",
       "address": "Dunckerclub, Berlin, Germany",
@@ -168,6 +170,24 @@
       "country": "USA",
       "official_url": "https://billygibbons.com/",
       "ticket_url": "https://www.ticketmaster.com/the-jungle-show-w-gibbons-vaughan-austin-texas-12-28-2026/event/3A00654C1BEE8A08"
+    },
+    {
+      "id": "baaa14d61ceaf430",
+      "added_at": "2026-12-28T17:41:07.726544+00:00",
+      "date": "2026-12-29",
+      "end_date": null,
+      "name": "Art meets Music",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "ebm"
+      ],
+      "venue": "Galerie-Zeitzone",
+      "address": "Galerie-Zeitzone, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-29-art-meets-music/",
+      "ticket_url": null
     },
     {
       "id": "1a1743b49b11bb91",
@@ -1284,12 +1304,12 @@
         "gothic",
         "industrial"
       ],
-      "venue": "Matrix",
-      "address": "Matrix, Bochum, Germany",
+      "venue": "Gesamte Matrix",
+      "address": "Gesamte Matrix, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2027-01-09",
-      "ticket_url": "https://matrix.ticket.io/"
+      "ticket_url": "https://matrix.ticket.io"
     },
     {
       "id": "2de7b88c963e78cd",
@@ -1726,8 +1746,8 @@
         "alternative",
         "gothic"
       ],
-      "venue": "Matrix",
-      "address": "Matrix, Bochum, Germany",
+      "venue": "Rockpalast",
+      "address": "Rockpalast, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/pyogenesis-adolescence-release-show-matrix-bochum-2027-01-15",
@@ -5364,9 +5384,10 @@
         "coldwave",
         "darkwave",
         "ebm",
+        "goth",
         "gothic"
       ],
-      "venue": "Baroeg",
+      "venue": "Poppodium Baroeg",
       "address": "Spinozaweg 300, 3076 ET Rotterdam, Netherlands",
       "city": "Rotterdam",
       "country": "Netherlands",
@@ -13084,28 +13105,6 @@
       "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
     },
     {
-      "id": "7acc1e86e1940987",
-      "added_at": "2026-12-13T01:46:22.786845+00:00",
-      "date": "2027-03-05",
-      "end_date": null,
-      "name": "BLAZE FESTIVAL",
-      "event_type": "festival",
-      "genres": [
-        "coldwave",
-        "darkwave",
-        "goth",
-        "industrial",
-        "post-punk",
-        "synth"
-      ],
-      "venue": "Musik Loppen",
-      "address": "Sydområdet 4B, 1. sal 1440 København K.",
-      "city": "Copenhagen",
-      "country": "Denmark",
-      "official_url": "https://loppen.dk/",
-      "ticket_url": "https://loppen.dk/kalender/blaze-festival"
-    },
-    {
       "id": "35ffac02305e2b04",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-05",
@@ -13143,6 +13142,28 @@
       "country": "Denmark",
       "official_url": "https://loppen.dk/kalender/blaze-festival",
       "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
+    },
+    {
+      "id": "7acc1e86e1940987",
+      "added_at": "2026-12-13T01:46:22.786845+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Blaze Festival",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth",
+        "industrial",
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Musik Loppen",
+      "address": "Sydområdet 4B, 1. sal 1440 København K., Copenhagen, Denmark",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "official_url": "https://loppen.dk/",
+      "ticket_url": "https://loppen.dk/kalender/blaze-festival"
     },
     {
       "id": "663c40d9c6645ae2",
@@ -23059,6 +23080,27 @@
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-silver-spring-maryland-04-30-2027/event/1500657BE9C2C49E"
     },
     {
+      "id": "537499fb2a127fb5",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest",
+      "event_type": "festival",
+      "genres": [
+        "dark alternative",
+        "darkwave",
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd, Parsippany, NJ, USA",
+      "city": "Parsippany",
+      "country": "USA",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
+    },
+    {
       "id": "79e862c8af1fa89b",
       "added_at": "2026-12-10T10:34:23.983798+00:00",
       "date": "2027-04-30",
@@ -23149,27 +23191,6 @@
       "country": "United Kingdom",
       "official_url": "https://www.erasureinfo.com/concerts/",
       "ticket_url": "http://myticket.co.uk/artists/erasure"
-    },
-    {
-      "id": "537499fb2a127fb5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-30",
-      "end_date": "2027-05-02",
-      "name": "Dark Force Fest",
-      "event_type": "festival",
-      "genres": [
-        "dark alternative",
-        "darkwave",
-        "goth",
-        "industrial",
-        "metal"
-      ],
-      "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, United States",
-      "city": "Parsippany",
-      "country": "United States",
-      "official_url": "https://darkforcefest.com/",
-      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
     },
     {
       "id": "ec98121797178842",
@@ -29788,9 +29809,9 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, Manchester, UK",
+      "address": "The University of Manchester Students' Union, Oxford Road, Manchester, UK",
       "city": "Manchester",
-      "country": "United Kingdom",
+      "country": "UK",
       "official_url": "https://infestuk.com/",
       "ticket_url": "http://infestuk.com/tickets"
     },
