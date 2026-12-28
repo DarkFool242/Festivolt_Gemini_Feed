@@ -350,5 +350,13 @@
   "country": "Tyskland",
   "url": null,
   "asked_at": "2026-12-23T01:43:32.708263+00:00"
+ },
+ {
+  "id": "e0c4790c-c0d2-4217-b7e5-9aae66014ce4",
+  "name": "Tecate Pal Norte Ascendente domingo",
+  "city": "Monterrey",
+  "country": "Mexico",
+  "url": null,
+  "asked_at": "2026-12-28T16:54:01.687540+00:00"
  }
 ]

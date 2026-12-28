@@ -1,5 +1,50 @@
 [
  {
+  "run_id": "gh-20261228-165401",
+  "date": "2026-12-28",
+  "started_at": "2026-12-28T16:54:01.687540+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 228.3,
+  "checked_count": 16,
+  "verified_count": 5,
+  "resolved_free": 2,
+  "resolved_gemini": 3,
+  "still_null": 11,
+  "error_count": 1,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 5,
+    "verified": 2,
+    "free": 0,
+    "gemini": 2
+   },
+   "artists": {
+    "checked": 10,
+    "verified": 3,
+    "free": 2,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 1,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Echostage → https://echostage.com/ (gemini+http)",
+   "Locomotiv Club → https://www.locomotivclub.it/ (gemini+http)",
+   "Bebaloncar → https://www.bebaloncar.com/ (wikidata_free)",
+   "Soldout → https://rj7r6c.n0c.world/soldout/ (wikidata_free)",
+   "Roma Amor → https://www.roma-amor.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261228-024730",
   "date": "2026-12-28",
   "started_at": "2026-12-28T02:47:30.255124+00:00",

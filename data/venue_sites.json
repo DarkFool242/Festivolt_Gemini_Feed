@@ -5288,7 +5288,7 @@
   "city": "Mexico City",
   "country": "Mexico",
   "url": null,
-  "asked_at": "2026-12-21T15:41:38.987558+00:00"
+  "asked_at": "2026-12-28T16:54:01.687540+00:00"
  },
  {
   "id": "4f6606a2-0d8c-48a0-9f01-2a979e683947",
@@ -6249,5 +6249,37 @@
   "country": "Germany",
   "url": "https://slaughterhouse-berlin.de/",
   "asked_at": "2026-12-28T02:47:30.255124+00:00"
+ },
+ {
+  "id": "b2661a5e-8818-463c-a32a-3fc4854622e9",
+  "name": "Freakout Club",
+  "city": "Bologna BO",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2026-12-28T16:54:01.687540+00:00"
+ },
+ {
+  "id": "d95673ae-25fb-43b7-b5e1-ed3f068c2913",
+  "name": "Echostage",
+  "city": "Washington",
+  "country": "United States",
+  "url": "https://echostage.com/",
+  "asked_at": "2026-12-28T16:54:01.687540+00:00"
+ },
+ {
+  "id": "54e6ae28-da38-4705-b7e3-2748cf38a130",
+  "name": "Locomotiv Club",
+  "city": "Bologna BO",
+  "country": "Italy",
+  "url": "https://www.locomotivclub.it/",
+  "asked_at": "2026-12-28T16:54:01.687540+00:00"
+ },
+ {
+  "id": "78a011ed-95a3-4b8d-9dec-6a5c90c2a049",
+  "name": "Civic Park",
+  "city": "Modbury",
+  "country": "Australia",
+  "url": null,
+  "asked_at": "2026-12-28T16:54:01.687540+00:00"
  }
 ]
