@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:41:07.726544+00:00",
+  "updated_at": "2026-12-29T01:46:30.835320+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -16,67 +16,6 @@
       "city": "Bremen",
       "country": "Germany",
       "official_url": "https://oevb-arena.de/",
-      "ticket_url": null
-    },
-    {
-      "id": "a94dfe00df04a59a",
-      "added_at": "2026-12-26T14:06:27.033503+00:00",
-      "date": "2026-12-26",
-      "end_date": "2026-12-28",
-      "name": "Ehrnau.Rave 2026",
-      "event_type": "festival",
-      "genres": [
-        "industrial",
-        "synth"
-      ],
-      "venue": "Mautern",
-      "address": "Mautern, Mautern, Österreich",
-      "city": "Mautern",
-      "country": "Österreich",
-      "official_url": "https://www.festivalhopper.de/",
-      "ticket_url": null
-    },
-    {
-      "id": "3d92232f2c0cdec2",
-      "added_at": "2026-12-22T14:53:58.266836+00:00",
-      "date": "2026-12-28",
-      "end_date": null,
-      "name": "PHILLIP BOA AND THE VOODOOCLUB",
-      "event_type": "spelning",
-      "genres": [
-        "alternative"
-      ],
-      "venue": "Moritzbastei",
-      "address": "Veranstaltungstonne, Leipzig, Germany",
-      "city": "Leipzig",
-      "country": "Germany",
-      "official_url": "https://www.moritzbastei.de/",
-      "ticket_url": "https://www.tixforgigs.com/de-de/Event/77043"
-    },
-    {
-      "id": "f78fb6798ab19a9a",
-      "added_at": "2026-12-27T11:18:25.812812+00:00",
-      "date": "2026-12-28",
-      "end_date": null,
-      "name": "The Dark Mønday",
-      "event_type": "klubb",
-      "genres": [
-        "dark",
-        "dark music",
-        "dark wave",
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "post-punk",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Dunckerclub",
-      "address": "Dunckerclub, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/the-dark-monday-duncker/",
       "ticket_url": null
     },
     {
@@ -99,43 +38,6 @@
       "ticket_url": "http://ticket.westfalenhallen.de/eventim.webshop/"
     },
     {
-      "id": "281514049544dd5c",
-      "added_at": "2026-12-15T03:31:50.243510+00:00",
-      "date": "2026-12-28",
-      "end_date": null,
-      "name": "Unheilig @ Westfalenhalle 1, Dortmund",
-      "event_type": "spelning",
-      "genres": [
-        "gothic",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Westfalenhalle 1",
-      "address": "Westfalenhalle 1, Dortmund, Germany",
-      "city": "Dortmund",
-      "country": "Germany",
-      "official_url": "https://www.unheilig.com/dates/unheilig-dates-28122026-de-dortmund--1--65-.html",
-      "ticket_url": null
-    },
-    {
-      "id": "d5f2a265fb9ae04d",
-      "added_at": "2026-12-15T01:46:30.515264+00:00",
-      "date": "2026-12-28",
-      "end_date": null,
-      "name": "Big Game 18 Double Header: Harlequins V Northampton Saints",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Allianz Stadium, Twickenham",
-      "address": "Twickenham, London, UK",
-      "city": "London",
-      "country": "UK",
-      "official_url": "https://www.lightningrugby.co.uk/",
-      "ticket_url": "https://www.eticketing.co.uk/harlequins/EDP/Event/Index/2377?utm_source=Ticketmaster&utm_medium=Shell-Event&utm_campaign=cl:Harlequins-chl:Shell-Event-v.Big-Game-18"
-    },
-    {
       "id": "87d9b0f3a20349fb",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-28",
@@ -152,24 +54,6 @@
       "country": "USA",
       "official_url": "https://www.enuffznuff.com",
       "ticket_url": "https://www.ticketweb.com/event/enuff-znuff-pretty-boy-floyd-whisky-a-go-go-tickets/14911603"
-    },
-    {
-      "id": "b59995881eea74e7",
-      "added_at": "2026-12-13T01:46:22.786845+00:00",
-      "date": "2026-12-28",
-      "end_date": null,
-      "name": "The Jungle Show w/ Gibbons, Vaughan, Flanigin & Layton",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Antone's Nightclub",
-      "address": "305 E 5th Street, Austin, USA",
-      "city": "Austin",
-      "country": "USA",
-      "official_url": "https://billygibbons.com/",
-      "ticket_url": "https://www.ticketmaster.com/the-jungle-show-w-gibbons-vaughan-austin-texas-12-28-2026/event/3A00654C1BEE8A08"
     },
     {
       "id": "baaa14d61ceaf430",
@@ -1685,7 +1569,7 @@
       "added_at": "2026-12-23T01:47:29.458901+00:00",
       "date": "2027-01-15",
       "end_date": null,
-      "name": "Dance Dance Revolution vs. Flowers of Romance: Januar 2027 - Marko König, Terrorwave & Rebel L",
+      "name": "Dance Dance Revolution vs. Flowers of Romance: Januar 2027",
       "event_type": "klubb",
       "genres": [
         "coldwave",
@@ -2021,7 +1905,7 @@
       "date": "2027-01-16",
       "end_date": null,
       "name": "David Bowie Celebration Night",
-      "event_type": "spelning",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "new-wave",
@@ -2737,7 +2621,7 @@
       "date": "2027-01-21",
       "end_date": null,
       "name": "Transmission The Sound of Joy Division",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "coldwave",
         "goth",
@@ -3498,6 +3382,7 @@
       "name": "UNTERWELT (Exil Edition) - Cyber / EBM / Electro / Industrial / Techno",
       "event_type": "klubb",
       "genres": [
+        "aggrotech",
         "ebm",
         "industrial",
         "synth"
@@ -7197,6 +7082,7 @@
       "genres": [
         "darkwave",
         "synth",
+        "synthpop",
         "synthwave"
       ],
       "venue": "Kreativfabrik",
@@ -11949,6 +11835,7 @@
       "event_type": "spelning",
       "genres": [
         "ebm",
+        "electronic",
         "industrial",
         "post-punk",
         "synth"
@@ -13660,28 +13547,6 @@
       "ticket_url": "https://www.ticketmaster.com/songs-in-the-key-of-life-red-bank-new-jersey-03-05-2027/event/1D006497A1CE78B3"
     },
     {
-      "id": "ff2571b2df761cac",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-06",
-      "end_date": null,
-      "name": "L'Âme Immortelle",
-      "event_type": "spelning",
-      "genres": [
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "MS Connexion",
-      "address": "MS Connexion, Mannheim, Germany",
-      "city": "Mannheim",
-      "country": "Germany",
-      "official_url": "https://dark-festivals.de/kalender/",
-      "ticket_url": null
-    },
-    {
       "id": "2744b3b1f10856ba",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-03-06",
@@ -13698,6 +13563,28 @@
       "country": "Germany",
       "official_url": "http://www.universal-music.co.jp/u-pop/artist/laroux/",
       "ticket_url": "https://www.ticketmaster.de/event/la-roux-old-flames-tour-2027-tickets/1424021747?language=en-us"
+    },
+    {
+      "id": "ff2571b2df761cac",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "L’Âme Immortelle",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "goth",
+        "industrial",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "MS Connexion",
+      "address": "MS Connexion, Mannheim, Germany",
+      "city": "Mannheim",
+      "country": "Germany",
+      "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
     },
     {
       "id": "71160c194f40d0d2",
@@ -15453,6 +15340,25 @@
       "venue": "Monument",
       "address": "Ringön, Göteborg, Sweden",
       "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "https://www.monument031.com/event/no-tears-fat-brain-12-3/",
+      "ticket_url": null
+    },
+    {
+      "id": "cdf86718b79fc4f4",
+      "added_at": "2026-12-29T01:46:30.835320+00:00",
+      "date": "2027-03-12",
+      "end_date": "2027-03-13",
+      "name": "No Tears & Fat Brain 12/3",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Monument",
+      "address": "Ringön, Gothenburg, Sweden",
+      "city": "Gothenburg",
       "country": "Sweden",
       "official_url": "https://www.monument031.com/event/no-tears-fat-brain-12-3/",
       "ticket_url": null
@@ -17515,6 +17421,7 @@
         "ebm",
         "electro",
         "goth",
+        "industrial",
         "post-punk",
         "synth",
         "synthpop"
@@ -18194,7 +18101,7 @@
         "synthpop"
       ],
       "venue": "Monument",
-      "address": "Monument, Gothenburg, Sweden",
+      "address": "Ringön, Gothenburg, Sweden",
       "city": "Gothenburg",
       "country": "Sweden",
       "official_url": "https://www.monument031.com/event/my-secret-garden-synthfest-26-3/",
