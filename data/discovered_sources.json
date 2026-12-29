@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T13:05:32.930216+00:00",
+  "updated_at": "2026-12-29T09:04:58.692265+00:00",
   "sources": [
+    {
+      "id": "093c248d10582d93",
+      "added_at": "2026-12-29T09:04:58.692265+00:00",
+      "source_type": "klubb",
+      "name": "KitKatClub",
+      "genres": [
+        "electro",
+        "techno"
+      ],
+      "city": "Berlin",
+      "country": "Germany",
+      "url": "https://kitkatclub.org",
+      "tour_url": null,
+      "discovered_from": "Spindlad från www.twenty-four-hours.info",
+      "notes": "DJ-klubb (Electro/Techno)"
+    },
     {
       "id": "6bfe6b052cc1fda7",
       "added_at": "2026-12-21T11:09:58.913587+00:00",
