@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:46:30.835320+00:00",
+  "updated_at": "2026-12-29T04:17:12.023457+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -1923,7 +1923,7 @@
       "added_at": "2026-12-26T02:28:26.387958+00:00",
       "date": "2027-01-16",
       "end_date": null,
-      "name": "David Bowie Celebration Night - Tuxedo Darkwave fest",
+      "name": "David Bowie Celebration Night - Tuxedo Darkwave fest + Andy Bluvertigo e Eugene live",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -6161,7 +6161,7 @@
       "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
       "city": "Brussels",
       "country": "Belgium",
-      "official_url": "https://www.magasin4.be/concerts/54087/2027-02-06/",
+      "official_url": "https://magasin4.be/concerts/54087/2027-02-06/",
       "ticket_url": null
     },
     {
@@ -10313,7 +10313,7 @@
       "date": "2027-02-20",
       "end_date": null,
       "name": "Tuxedo darkwave fest - THE SMITHS Celebration Night",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "darkwave",
         "new-wave",
@@ -15178,7 +15178,8 @@
       "event_type": "spelning",
       "genres": [
         "ebm",
-        "industrial"
+        "industrial",
+        "industrial-techno"
       ],
       "venue": "Kulturhaus B.O.",
       "address": "Kulturhaus B.O., Asendorf, Germany",
@@ -17062,7 +17063,7 @@
         "ebm"
       ],
       "venue": "Magasin 4",
-      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, 1020 Brussels, Belgium",
+      "address": "Rue de l'entrepôt 7 Stapelhuisstraat, Brussels, Belgium",
       "city": "Brussels",
       "country": "Belgium",
       "official_url": "https://magasin4.be/concerts/54039/2027-03-20/",
@@ -24931,11 +24932,11 @@
         "synth",
         "synthpop"
       ],
-      "venue": "diverse",
-      "address": "diverse, Leipzig, Germany",
+      "venue": "Wave Gotik Treffen Ground",
+      "address": "Wave Gotik Treffen Ground, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
-      "official_url": "https://dark-festivals.de/kalender/",
+      "official_url": "https://www.festivalhopper.de/",
       "ticket_url": null
     },
     {
