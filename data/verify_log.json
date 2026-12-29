@@ -1,5 +1,48 @@
 [
  {
+  "run_id": "gh-20261229-024726",
+  "date": "2026-12-29",
+  "started_at": "2026-12-29T02:47:26.779378+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 22.3,
+  "checked_count": 5,
+  "verified_count": 3,
+  "resolved_free": 1,
+  "resolved_gemini": 2,
+  "still_null": 2,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 2,
+    "verified": 2,
+    "free": 1,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 3,
+    "verified": 1,
+    "free": 0,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Pianos → https://pianosnyc.com (wikidata_free)",
+   "Nectar Lounge → https://nectarlounge.com/ (gemini+http)",
+   "The Black Dhalia Murder → https://www.tbdmofficial.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261228-165401",
   "date": "2026-12-28",
   "started_at": "2026-12-28T16:54:01.687540+00:00",
