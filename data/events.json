@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:17:12.023457+00:00",
+  "updated_at": "2026-12-29T15:44:02.091554+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -3413,6 +3413,25 @@
       "ticket_url": "https://www.ticketmaster.ie/two-door-cinema-club-dublin-23-01-2027/event/180064CBB58BEA4E"
     },
     {
+      "id": "72c88305cb233107",
+      "added_at": "2026-12-29T15:44:02.091554+00:00",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "All Cats were grey. X.N.X. live + Punk Is Dad dj set",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth"
+      ],
+      "venue": "Quaalude Rock Club",
+      "address": "Quaalude Rock Club, Genova, Italy",
+      "city": "Genova",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/903eae3e-2110-443c-99fa-809dc9de59ea",
+      "ticket_url": null
+    },
+    {
       "id": "2c6dea999e1211db",
       "added_at": "2026-12-18T13:47:41.973410+00:00",
       "date": "2027-01-23",
@@ -5251,8 +5270,8 @@
         "industrial",
         "synth"
       ],
-      "venue": "Alicia",
-      "address": "Alicia, Mexico City, Mexico",
+      "venue": "CC Kantaro",
+      "address": "Mexico City, Mexico",
       "city": "Mexico City",
       "country": "Mexico",
       "official_url": "https://personagrataagency.com/events/",
@@ -6212,10 +6231,11 @@
       "name": "Lila Ehjä",
       "event_type": "festival",
       "genres": [
+        "coldwave",
         "post-punk"
       ],
-      "venue": "Disorder Festival",
-      "address": "Disorder Festival, Montreuil, France",
+      "venue": "Bal Chavaux",
+      "address": "Bal Chavaux, Montreuil, France",
       "city": "Montreuil",
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
@@ -6646,6 +6666,24 @@
       "ticket_url": null
     },
     {
+      "id": "8b97037fd4b347e8",
+      "added_at": "2026-12-29T15:44:02.091554+00:00",
+      "date": "2027-02-07",
+      "end_date": null,
+      "name": "Servo",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "post-punk"
+      ],
+      "venue": "Bal Chavaux",
+      "address": "Bal Chavaux, Montreuil, France",
+      "city": "Montreuil",
+      "country": "France",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "3aa3975305d272b6",
       "added_at": "2026-12-17T01:46:25.214920+00:00",
       "date": "2027-02-07",
@@ -7025,6 +7063,7 @@
         "coldwave",
         "darkwave",
         "goth",
+        "post-punk",
         "synth"
       ],
       "venue": "El Teatrito",
@@ -7611,6 +7650,27 @@
       "ticket_url": null
     },
     {
+      "id": "ec28ba87c9114c6a",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "Martin Dupont",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "minimal wave",
+        "post-punk",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Grauzone Festival",
+      "address": "Grauzone Festival, Den Haag, Holland",
+      "city": "Den Haag",
+      "country": "Holland",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "cc7b12a8d4849a80",
       "date": "2027-02-12",
       "end_date": null,
@@ -7649,27 +7709,6 @@
       "country": "Netherlands",
       "official_url": "https://grauzonefestival.com/",
       "ticket_url": "https://grauzone.stager.co/shop/default"
-    },
-    {
-      "id": "ec28ba87c9114c6a",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-12",
-      "end_date": null,
-      "name": "Martin Dupont",
-      "event_type": "festival",
-      "genres": [
-        "coldwave",
-        "minimal wave",
-        "post-punk",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Grauzone Festival",
-      "address": "Grauzone Festival, Den Haag, Holland",
-      "city": "Den Haag",
-      "country": "Netherlands",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": null
     },
     {
       "id": "7b32f5f4ab1ff6f8",
@@ -8253,6 +8292,26 @@
       "ticket_url": null
     },
     {
+      "id": "a5d4990d469c4c0d",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "She Past Away",
+      "event_type": "festival",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Grauzone Festival",
+      "address": "Grauzone Festival, Den Haag, Holland",
+      "city": "Den Haag",
+      "country": "Holland",
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": null
+    },
+    {
       "id": "1632f3378d574696",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-02-13",
@@ -8286,26 +8345,6 @@
       "country": "Italy",
       "official_url": "https://www.eihwar.com",
       "ticket_url": "https://www.eihwar.com/torino"
-    },
-    {
-      "id": "a5d4990d469c4c0d",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-02-13",
-      "end_date": null,
-      "name": "She Past Away",
-      "event_type": "festival",
-      "genres": [
-        "coldwave",
-        "darkwave",
-        "goth",
-        "post-punk"
-      ],
-      "venue": "Grauzone Festival",
-      "address": "Grauzone Festival, Den Haag, Holland",
-      "city": "Den Haag",
-      "country": "Netherlands",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": null
     },
     {
       "id": "50001a9991c7bb40",
@@ -10312,7 +10351,7 @@
       "added_at": "2026-12-20T13:13:29.071998+00:00",
       "date": "2027-02-20",
       "end_date": null,
-      "name": "Tuxedo darkwave fest - THE SMITHS Celebration Night",
+      "name": "Tuxedo darkwave fest - THE SMITHS Celebration Night con MORE live",
       "event_type": "spelning",
       "genres": [
         "darkwave",
@@ -11071,7 +11110,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-24",
       "end_date": null,
-      "name": "Maquina.",
+      "name": "Maquina",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -11343,7 +11382,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-25",
       "end_date": null,
-      "name": "Maquina.",
+      "name": "Maquina",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -11356,7 +11395,7 @@
       "city": "Chalon-sur-Saône",
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://billetterie.lapeniche.org/agenda/182-MAQUINA?fbclid"
+      "ticket_url": "https://billetterie.lapeniche.org/agenda/182-MAQUINA?fbclid=IwY2xjawUiM2BleHRuA2FlbQIxMABwZG9mBWJyaWQRMWxWMFlCRVdORzdadXg2UWFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeQOSVeLRzG2b_Z0ivQaBnBwZu8KSn3ff3zSSpvQqRy6iBcEW6swUt9_czJTI_aem_sayrVE2i9bAPvP8ORIwNvg"
     },
     {
       "id": "b6dc1a932b770d39",
@@ -11693,7 +11732,7 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-27",
       "end_date": null,
-      "name": "Maquina.",
+      "name": "Maquina",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -12291,7 +12330,7 @@
       "city": "Budapest",
       "country": "Hungary",
       "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://www.tixa.hu/lebanonhanover-budapest"
+      "ticket_url": "https://www.tixa.hu/lebanonhanover-budapest?fbclid=IwY2xjawT-vBZwZG9mBWV4dG4DYWVtAjEwAGJyaWQRMTNGRDNMYXBYWlhBcXdrNXlzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEewy7nIFXRigTmrGgM6Pttqfh8ciP8qdEvEAjzgtQ5g4KxQpuS0JmjYd7V1B0_aem_rpSSWlh24VJaI1HoPfF3KA"
     },
     {
       "id": "eb4200d5ee69d52c",
@@ -13651,8 +13690,8 @@
       "added_at": "2026-12-20T13:13:29.071998+00:00",
       "date": "2027-03-06",
       "end_date": null,
-      "name": "Tuxedo Obscura Darkwave Fest - DEPECHE MODE PARTY",
-      "event_type": "klubb",
+      "name": "Tuxedo Obscura Darkwave Fest - DEPECHE MODE PARTY con ULTRA VISION live",
+      "event_type": "spelning",
       "genres": [
         "darkwave",
         "new-wave",
@@ -16479,11 +16518,11 @@
         "post-punk"
       ],
       "venue": "Brudenell Social Club",
-      "address": "33 Queens Road, Leeds, UK",
+      "address": "Brudenell Social Club, Leeds, UK",
       "city": "Leeds",
       "country": "UK",
-      "official_url": "https://www.lebanonhanover.com/",
-      "ticket_url": "https://www.universe.com/events/lebanon-hanover-tickets-HQW9XM?ref=ticketmaster"
+      "official_url": "https://personagrataagency.com/events/",
+      "ticket_url": "https://brudenellsocialclub.seetickets.com/event/lebanon-hanover/brudenell-social-club/3664061"
     },
     {
       "id": "b2a99ae368781e46",
@@ -16676,7 +16715,8 @@
       "genres": [
         "coldwave",
         "darkwave",
-        "goth"
+        "goth",
+        "post-punk"
       ],
       "venue": "Rough Trade",
       "address": "Rough Trade, Liverpool, UK",
@@ -16788,7 +16828,8 @@
       "genres": [
         "coldwave",
         "darkwave",
-        "goth"
+        "goth",
+        "post-punk"
       ],
       "venue": "Button Factory",
       "address": "Button Factory, Dublin, Ireland",
@@ -17585,7 +17626,7 @@
       "date": "2027-03-23",
       "end_date": null,
       "name": "MY SECRET GARDEN: COVENANT, S.P.O.C.K, HENRIC DE LA COUR & THE MOBILE HOMES",
-      "event_type": "festival",
+      "event_type": "spelning",
       "genres": [
         "ebm",
         "goth",
@@ -21211,6 +21252,25 @@
       "date": "2027-04-17",
       "end_date": null,
       "name": "TUXEDO e NIGHT 4 HEROES",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "new-wave",
+        "post-punk"
+      ],
+      "venue": "CAP 10100",
+      "address": "CAP 10100, Torino, Italy",
+      "city": "Torino",
+      "country": "Italy",
+      "official_url": "https://nocturna.events/event/77a868ff-37c5-4970-a6cb-f1311e839bd4",
+      "ticket_url": null
+    },
+    {
+      "id": "ff212fbb6a91eb72",
+      "added_at": "2026-12-29T15:44:02.091554+00:00",
+      "date": "2027-04-17",
+      "end_date": null,
+      "name": "TUXEDO e NIGHT 4 HEROES - special guest: MIXO",
       "event_type": "klubb",
       "genres": [
         "darkwave",
@@ -24932,8 +24992,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Wave Gotik Treffen Ground",
-      "address": "Wave Gotik Treffen Ground, Leipzig, Germany",
+      "venue": "Wave Gotik Treffen",
+      "address": "Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://www.festivalhopper.de/",
@@ -25753,6 +25813,26 @@
       "ticket_url": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-pittsburgh-pennsylvania-05-21-2027/event/16006555BBB184E5"
     },
     {
+      "id": "3ab50d402fc48be2",
+      "added_at": "2026-12-29T15:44:02.091554+00:00",
+      "date": "2027-05-21",
+      "end_date": "2027-05-23",
+      "name": "Verboden Music Festival",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "Independent Venues",
+      "address": "Los Angeles / San Francisco, USA",
+      "city": "Los Angeles / San Francisco",
+      "country": "USA",
+      "official_url": "https://verbodenfestival.com/",
+      "ticket_url": "https://verbodentickets.com"
+    },
+    {
       "id": "406d3a814ed906bd",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-05-21",
@@ -26222,6 +26302,26 @@
       "country": "Australia",
       "official_url": "https://www.safetydance.com/",
       "ticket_url": "https://www.moshtix.com.au/v2/event/men-without-hats-you-can-dance-if-you-want-tour/200249"
+    },
+    {
+      "id": "99b18ad5e519e7c9",
+      "added_at": "2026-12-29T15:44:02.091554+00:00",
+      "date": "2027-05-27",
+      "end_date": "2027-05-30",
+      "name": "Verboden Music Festival",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "industrial",
+        "post-punk"
+      ],
+      "venue": "Independent Venues",
+      "address": "Vancouver / Spokane / Seattle, Canada / USA",
+      "city": "Vancouver / Spokane / Seattle",
+      "country": "Canada / USA",
+      "official_url": "https://verbodenfestival.com/",
+      "ticket_url": "https://verbodentickets.com"
     },
     {
       "id": "c4cccd29714e25ff",
@@ -28903,7 +29003,7 @@
       "city": "Bolków",
       "country": "Poland",
       "official_url": "https://castleparty.com/",
-      "ticket_url": "https://biletomat.pl/embedded/rezerwacja/355945?salesChannelId=01992883-b022-7b66-a893-8eeb842e3e96&language=en"
+      "ticket_url": "https://castleparty.com/bilety.html"
     },
     {
       "id": "b513b52c86dcd8ba",
