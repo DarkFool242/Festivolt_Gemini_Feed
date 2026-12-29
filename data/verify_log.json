@@ -1,5 +1,47 @@
 [
  {
+  "run_id": "gh-20261229-151127",
+  "date": "2026-12-29",
+  "started_at": "2026-12-29T15:11:27.838109+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 33.9,
+  "checked_count": 7,
+  "verified_count": 2,
+  "resolved_free": 1,
+  "resolved_gemini": 1,
+  "still_null": 5,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 1,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "artists": {
+    "checked": 6,
+    "verified": 2,
+    "free": 1,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "ICD-10 → https://icd.who.int/browse10/2019/en (wikidata_free)",
+   "L'Avenir → https://www.lavenir.net:443/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261229-035829",
   "date": "2026-12-29",
   "started_at": "2026-12-29T03:58:29.889800+00:00",
