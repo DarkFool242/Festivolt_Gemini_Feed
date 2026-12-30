@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:01:29.784902+00:00",
+  "updated_at": "2026-12-30T18:51:26.701008+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -1411,7 +1411,8 @@
       "genres": [
         "darkwave",
         "goth",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Bürgergasse 4",
       "address": "Bürgergasse 4, Feldbach, Austria",
@@ -1852,8 +1853,8 @@
       "added_at": "2026-12-20T01:13:37.031153+00:00",
       "date": "2027-01-16",
       "end_date": null,
-      "name": "Sabato 16 gennaio: David Bowie Celebration Night - Tuxedo Darkwave fest + Andy Bluvertigo e Eugene live",
-      "event_type": "spelning",
+      "name": "Sabato 16 gennaio: David Bowie Celebration Night",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "new-wave",
@@ -3365,7 +3366,7 @@
       "added_at": "2026-12-29T15:44:02.091554+00:00",
       "date": "2027-01-23",
       "end_date": null,
-      "name": "All Cats were grey. X.N.X. live + Punk Is Dad dj set",
+      "name": "\"All Cats were grey\". X.N.X. live + Punk Is Dad dj set",
       "event_type": "spelning",
       "genres": [
         "coldwave",
@@ -9532,7 +9533,7 @@
         "industrial"
       ],
       "venue": "Arena Wien",
-      "address": "Arena Wien, Vienna, Austria",
+      "address": "Arena Wien - Große Halle, Vienna, Austria",
       "city": "Vienna",
       "country": "Austria",
       "official_url": "https://www.gothic.at/",
@@ -9922,7 +9923,7 @@
       "date": "2027-02-19",
       "end_date": null,
       "name": "ASHES TO ASHES",
-      "event_type": "spelning",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "goth",
@@ -10564,8 +10565,8 @@
       "added_at": "2026-12-20T13:13:29.071998+00:00",
       "date": "2027-02-20",
       "end_date": null,
-      "name": "Tuxedo darkwave fest - THE SMITHS Celebration Night con MORE live",
-      "event_type": "spelning",
+      "name": "Tuxedo darkwave fest - THE SMITHS Celebration Night",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "new-wave",
@@ -12175,11 +12176,11 @@
         "post-punk"
       ],
       "venue": "The Abbey",
-      "address": "The Abbey, Manchester, UK",
+      "address": "Guildhall Cl, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
-      "official_url": "http://www.hmltd.org/",
-      "ticket_url": "https://nowwave.seetickets.com/event/hmltd/the-abbey/3731815"
+      "official_url": "https://www.hmltd.org/",
+      "ticket_url": "https://www.universe.com/events/hmltd-tickets-BWQD79?ref=ticketmaster"
     },
     {
       "id": "e808cced05881f10",
@@ -13212,11 +13213,11 @@
         "post-punk"
       ],
       "venue": "Village Underground",
-      "address": "Village Underground, London, UK",
+      "address": "54 Holywell Lane, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "http://www.hmltd.org/",
-      "ticket_url": "http://www.eatyourownears.com/hmltd"
+      "official_url": "https://www.hmltd.org/",
+      "ticket_url": "https://www.universe.com/events/hmltd-tickets-TLYN19?ref=ticketmaster"
     },
     {
       "id": "a965f46f208dec48",
@@ -14003,8 +14004,8 @@
       "added_at": "2026-12-20T01:46:46.215402+00:00",
       "date": "2027-03-06",
       "end_date": null,
-      "name": "Sabato 14 marzo Tuxedo Obscura Darkwave Fest - DEPECHE MODE PARTY con ULTRA VISION live",
-      "event_type": "spelning",
+      "name": "Sabato 14 marzo Tuxedo Obscura Darkwave Fest - DEPECHE MODE PARTY",
+      "event_type": "klubb",
       "genres": [
         "darkwave",
         "new-wave",
