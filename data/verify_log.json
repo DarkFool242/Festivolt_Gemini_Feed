@@ -1,5 +1,44 @@
 [
  {
+  "run_id": "gh-20261230-024729",
+  "date": "2026-12-30",
+  "started_at": "2026-12-30T02:47:29.323545+00:00",
+  "job": "gemini_tasks",
+  "trigger": "workflow_dispatch",
+  "duration_sec": 67.7,
+  "checked_count": 15,
+  "verified_count": 0,
+  "resolved_free": 0,
+  "resolved_gemini": 0,
+  "still_null": 11,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 7,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "artists": {
+    "checked": 4,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": []
+ },
+ {
   "run_id": "gh-20261230-021245",
   "date": "2026-12-30",
   "started_at": "2026-12-30T02:12:45.663586+00:00",
