@@ -1,5 +1,53 @@
 [
  {
+  "run_id": "gh-20261230-142955",
+  "date": "2026-12-30",
+  "started_at": "2026-12-30T14:29:55.485990+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 68.3,
+  "checked_count": 18,
+  "verified_count": 8,
+  "resolved_free": 3,
+  "resolved_gemini": 5,
+  "still_null": 10,
+  "error_count": 1,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 9,
+    "verified": 6,
+    "free": 1,
+    "gemini": 5
+   },
+   "artists": {
+    "checked": 9,
+    "verified": 2,
+    "free": 2,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "MGM Music Hall at Fenway → https://crossroadspresents.com/pages/mgm-fenway-music-hall (wikidata_free)",
+   "Harvard and Stone → https://harvardandstone.com/ (gemini+http)",
+   "The Factory → https://thefactorystl.com/ (gemini+http)",
+   "El Lunario del Auditorio Nacional → http://www.lunario.com.mx/ (gemini+http)",
+   "The Tower Bar → https://www.thetowerbar.com/ (gemini+http)",
+   "The Funhouse at Mr. Smalls → https://mrsmalls.com/ (gemini+http)",
+   "Alan Walker → http://alanwalker.com/en (wikidata_free)",
+   "Bratislava → https://www.visitbratislava.com/ (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261230-024729",
   "date": "2026-12-30",
   "started_at": "2026-12-30T02:47:29.323545+00:00",

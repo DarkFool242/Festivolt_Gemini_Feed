@@ -4520,7 +4520,7 @@
   "city": "Philadelphia",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-19T02:47:24.958268+00:00"
+  "asked_at": "2026-12-30T14:29:55.485990+00:00"
  },
  {
   "id": "648c6f56-6780-4994-bdd3-1258d4676c9a",
@@ -4536,7 +4536,7 @@
   "city": "Irving",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-20T02:47:26.297775+00:00"
+  "asked_at": "2026-12-30T14:29:55.485990+00:00"
  },
  {
   "id": "833e2dfe-22f0-447e-9a1f-e491d40ecfc9",
@@ -6361,5 +6361,61 @@
   "country": "United States",
   "url": "https://soundwellslc.com/",
   "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "id": "51bba9df-2dc5-48ac-8c3c-df486f340b40",
+  "name": "MGM Music Hall at Fenway",
+  "city": "Boston",
+  "country": "United States",
+  "url": "https://crossroadspresents.com/pages/mgm-fenway-music-hall",
+  "asked_at": "2026-12-30T14:29:55.485990+00:00"
+ },
+ {
+  "id": "afcef3d5-763c-4f3d-bce7-88e368103a5b",
+  "name": "Harvard and Stone",
+  "city": "Los Angeles",
+  "country": "United States",
+  "url": "https://harvardandstone.com/",
+  "asked_at": "2026-12-30T14:29:55.485990+00:00"
+ },
+ {
+  "id": "d61b3a0e-b91f-4e14-96f8-f779ee470c97",
+  "name": "The Factory",
+  "city": "Saint Louis",
+  "country": "United States",
+  "url": "https://thefactorystl.com/",
+  "asked_at": "2026-12-30T14:29:55.485990+00:00"
+ },
+ {
+  "id": "99f7e250-60c9-4834-b7c2-ff751e0f05d9",
+  "name": "El Lunario del Auditorio Nacional",
+  "city": "Ciudad de México",
+  "country": "Mexico",
+  "url": "http://www.lunario.com.mx/",
+  "asked_at": "2026-12-30T14:29:55.485990+00:00"
+ },
+ {
+  "id": "c93df548-c926-4b27-94bb-679e7980d6df",
+  "name": "Terminal 5",
+  "city": "New York",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-30T14:29:55.485990+00:00"
+ },
+ {
+  "id": "147a1611-01f2-43fd-bc0d-e5b3b193b4e1",
+  "name": "The Tower Bar",
+  "city": "San Diego",
+  "country": "United States",
+  "url": "https://www.thetowerbar.com/",
+  "asked_at": "2026-12-30T14:29:55.485990+00:00"
+ },
+ {
+  "id": "931144f6-fcc3-489a-9120-f897b2c4519a",
+  "name": "The Funhouse at Mr. Smalls",
+  "city": "Millvale",
+  "country": "United States",
+  "url": "https://mrsmalls.com/",
+  "asked_at": "2026-12-30T14:29:55.485990+00:00"
  }
 ]
