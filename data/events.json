@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:46:30.944281+00:00",
+  "updated_at": "2026-12-30T02:51:32.433258+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -8802,6 +8802,24 @@
       "country": "Belgium",
       "official_url": "https://www.electriccallboy.com/",
       "ticket_url": "https://www.ticketmaster.be/event/electric-callboy-%7C-vip-upgrades-tickets/791740960"
+    },
+    {
+      "id": "a2f5e33a5970a047",
+      "added_at": "2026-12-30T02:51:32.433258+00:00",
+      "date": "2027-02-16",
+      "end_date": null,
+      "name": "Dagny",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Pumpehuset",
+      "address": "Studiestræde 52, København V, Denmark",
+      "city": "København V",
+      "country": "Denmark",
+      "official_url": "https://dagnymusic.com/",
+      "ticket_url": "https://www.ticketmaster.dk/event/dagny-tickets/1662439769?language=en-us"
     },
     {
       "id": "68e6f6282abc0e39",
@@ -28130,6 +28148,24 @@
       "country": "Norway",
       "official_url": "https://www.tonsofrock.no",
       "ticket_url": "https://www.ticketmaster.no/event/day-pass-friday-tons-of-rock-2027-tickets/635842794?language=en-us"
+    },
+    {
+      "id": "23c5fd0237bc2b3a",
+      "added_at": "2026-12-30T02:51:32.433258+00:00",
+      "date": "2027-06-25",
+      "end_date": null,
+      "name": "Polaria Music Fest | Friday Pass",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Tromsdalen",
+      "address": "Tromsøysundvegen 67, Tromsdalen, Norway",
+      "city": "Tromsdalen",
+      "country": "Norway",
+      "official_url": "https://dagnymusic.com/",
+      "ticket_url": "https://www.ticketmaster.no/event/polaria-music-fest-%7C-friday-pass-tickets/256541300?language=en-us"
     },
     {
       "id": "ae0593465652967a",
