@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:44:02.091554+00:00",
+  "updated_at": "2026-12-30T01:46:30.944281+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -16,133 +16,6 @@
       "city": "Bremen",
       "country": "Germany",
       "official_url": "https://oevb-arena.de/",
-      "ticket_url": null
-    },
-    {
-      "id": "7842919bddba7cc2",
-      "added_at": "2026-12-17T14:16:00.479411+00:00",
-      "date": "2026-12-28",
-      "end_date": "2026-12-29",
-      "name": "UNHEILIG & Special Guests GLAUBE, LIEBE, MONSTER TOUR 2026 / 27",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "industrial",
-        "synthpop"
-      ],
-      "venue": "Westfalenhalle 1",
-      "address": "Rheinlanddamm 200, Dortmund, Germany",
-      "city": "Dortmund",
-      "country": "Germany",
-      "official_url": "https://www.westfalenhalle.de/",
-      "ticket_url": "http://ticket.westfalenhallen.de/eventim.webshop/"
-    },
-    {
-      "id": "87d9b0f3a20349fb",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-28",
-      "end_date": "2026-12-29",
-      "name": "Enuff Z'Nuff, Pretty Boy Floyd, The Throbs, Red the Rose, The Finz, Dead Center",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Whisky A Go Go",
-      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
-      "city": "West Hollywood",
-      "country": "USA",
-      "official_url": "https://www.enuffznuff.com",
-      "ticket_url": "https://www.ticketweb.com/event/enuff-znuff-pretty-boy-floyd-whisky-a-go-go-tickets/14911603"
-    },
-    {
-      "id": "baaa14d61ceaf430",
-      "added_at": "2026-12-28T17:41:07.726544+00:00",
-      "date": "2026-12-29",
-      "end_date": null,
-      "name": "Art meets Music",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "ebm"
-      ],
-      "venue": "Galerie-Zeitzone",
-      "address": "Galerie-Zeitzone, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-29-art-meets-music/",
-      "ticket_url": null
-    },
-    {
-      "id": "1a1743b49b11bb91",
-      "added_at": "2026-12-21T16:48:30.649271+00:00",
-      "date": "2026-12-29",
-      "end_date": null,
-      "name": "Mini Movie Night",
-      "event_type": "klubb",
-      "genres": [
-        "synth"
-      ],
-      "venue": "Studentenclub Bärenzwinger",
-      "address": "Studentenclub Bärenzwinger, Dresden, Germany",
-      "city": "Dresden",
-      "country": "Germany",
-      "official_url": "https://baerenzwinger.de/Veranstaltungen/mini-movie-night/",
-      "ticket_url": null
-    },
-    {
-      "id": "76f3cf63ed649cd0",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-29",
-      "end_date": null,
-      "name": "Waiting For The Night - Depeche Mode Afterworkparty (Vinyl Only)",
-      "event_type": "klubb",
-      "genres": [
-        "synth",
-        "synthpop"
-      ],
-      "venue": "PALAIS Club & Bar",
-      "address": "PALAIS Club & Bar, München, Germany",
-      "city": "München",
-      "country": "Germany",
-      "official_url": "https://schwarzes-muenchen.de/events/details/2143-waiting-for-the-night-depeche-mode-afterworkparty-vinyl-only",
-      "ticket_url": null
-    },
-    {
-      "id": "987cf40db2878077",
-      "added_at": "2026-12-26T14:06:27.033503+00:00",
-      "date": "2026-12-29",
-      "end_date": null,
-      "name": "LIGHTS ALL NIGHT PRE-PARTY FT. GRYFFIN - Ages 18+",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "SILO",
-      "address": "1340 Manufacturing St, Dallas, USA",
-      "city": "Dallas",
-      "country": "USA",
-      "official_url": "https://www.gryffinofficial.com/",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv83e"
-    },
-    {
-      "id": "11828c7149e57e8b",
-      "added_at": "2026-12-19T13:09:42.047343+00:00",
-      "date": "2026-12-29",
-      "end_date": null,
-      "name": "4th Annual End of Year Showcase w/ Concealer, xcalderax, Covenant, Faith, False Alarm, fingerswoventogether, Helvetica, and Lifechord",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "industrial",
-        "synth"
-      ],
-      "venue": "Conduit",
-      "address": "Conduit, Winter Park, United States",
-      "city": "Winter Park",
-      "country": "United States",
-      "official_url": "https://www.conduitfl.com/",
       "ticket_url": null
     },
     {
@@ -589,7 +462,7 @@
         "synthwave"
       ],
       "venue": "Darkflower",
-      "address": "Hainstraße 12, 04109 Leipzig, Germany",
+      "address": "Darkflower, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://darkflower.de/",
@@ -1018,7 +891,7 @@
         "industrial"
       ],
       "venue": "Catch One",
-      "address": "4067 W Pico Blvd, Los Angeles, CA, USA",
+      "address": "4067 W Pico Blvd, Los Angeles, USA",
       "city": "Los Angeles",
       "country": "USA",
       "official_url": "https://dasbunker.org/",
@@ -1482,10 +1355,11 @@
       "event_type": "spelning",
       "genres": [
         "goth",
-        "post-punk"
+        "post-punk",
+        "synth"
       ],
       "venue": "Glam Feldbach",
-      "address": "Bürgergasse 4, 8330 Feldbach, Steiermark",
+      "address": "Bürgergasse 4, 8330 Feldbach, Steiermark, Feldbach, Austria",
       "city": "Feldbach",
       "country": "Austria",
       "official_url": "https://www.gothic.at/",
@@ -2588,10 +2462,11 @@
         "goth",
         "spoken word",
         "synth",
-        "synthpop"
+        "synthpop",
+        "wave"
       ],
       "venue": "Markthalle",
-      "address": "Klosterwall 11 D – 20095 Hamburg, Hamburg, Germany",
+      "address": "Klosterwall 11, Hamburg, Germany",
       "city": "Hamburg",
       "country": "Germany",
       "official_url": "https://markthalle-hamburg.de/",
@@ -2925,10 +2800,11 @@
         "darkwave",
         "electronic",
         "spoken word",
-        "synth"
+        "synth",
+        "wave"
       ],
       "venue": "Markthalle",
-      "address": "Klosterwall 11 D – 20095 Hamburg, Hamburg, Germany",
+      "address": "Klosterwall 11, Hamburg, Germany",
       "city": "Hamburg",
       "country": "Germany",
       "official_url": "https://markthalle-hamburg.de/",
@@ -4560,6 +4436,24 @@
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "ea1c9c903c4776ea",
+      "added_at": "2026-12-30T01:46:30.944281+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "Festival for the masses",
+      "event_type": "festival",
+      "genres": [
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Markthalle",
+      "address": "Klosterwall 11, Hamburg, Germany",
+      "city": "Hamburg",
+      "country": "Germany",
+      "official_url": "https://markthalle-hamburg.de/",
       "ticket_url": null
     },
     {
@@ -9357,8 +9251,8 @@
         "experimental",
         "industrial"
       ],
-      "venue": "Arena Wien - Große Halle",
-      "address": "Arena Wien - Große Halle, Vienna, Austria",
+      "venue": "Arena Wien",
+      "address": "Arena Wien, Vienna, Austria",
       "city": "Vienna",
       "country": "Austria",
       "official_url": "https://www.gothic.at/",
@@ -9746,7 +9640,7 @@
       "date": "2027-02-19",
       "end_date": null,
       "name": "ASHES TO ASHES",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "darkwave",
         "goth",
@@ -10223,7 +10117,7 @@
         "industrial"
       ],
       "venue": "BodyBeats",
-      "address": "Heilig Geesthoek 87A, Zwijndrecht, Belgium",
+      "address": "BodyBeats, Zwijndrecht, Belgium",
       "city": "Zwijndrecht",
       "country": "Belgium",
       "official_url": "http://www.bodybeats.be/en/international-ebm-day/2027/",
@@ -16518,11 +16412,11 @@
         "post-punk"
       ],
       "venue": "Brudenell Social Club",
-      "address": "Brudenell Social Club, Leeds, UK",
+      "address": "33 Queens Road, Leeds, UK",
       "city": "Leeds",
       "country": "UK",
-      "official_url": "https://personagrataagency.com/events/",
-      "ticket_url": "https://brudenellsocialclub.seetickets.com/event/lebanon-hanover/brudenell-social-club/3664061"
+      "official_url": "https://www.lebanonhanover.com/",
+      "ticket_url": "https://www.universe.com/events/lebanon-hanover-tickets-HQW9XM?ref=ticketmaster"
     },
     {
       "id": "b2a99ae368781e46",
@@ -19212,6 +19106,7 @@
       "name": "Das Bunker Star Wars",
       "event_type": "klubb",
       "genres": [
+        "goth",
         "industrial"
       ],
       "venue": "Catch One",
@@ -20978,7 +20873,7 @@
         "synthpop"
       ],
       "venue": "Gianpula Main Room",
-      "address": "L/O Zebbug, Malta",
+      "address": "Gianpula Main Room, Zebbug, Malta",
       "city": "Zebbug",
       "country": "Malta",
       "official_url": "https://darkmaltafestival.com/",
@@ -29218,11 +29113,11 @@
         "synthpop"
       ],
       "venue": "Tanzbrunnen",
-      "address": "Tanzbrunnen, Cologne, Germany",
+      "address": "Tanzbrunnen Cologne, Cologne, Germany",
       "city": "Cologne",
       "country": "Germany",
       "official_url": "https://amphi-festival.de/en/",
-      "ticket_url": "https://www.amphi-shop.de/de/"
+      "ticket_url": "https://www.amphi-shop.de/en"
     },
     {
       "id": "fd5a95b585178b6c",
