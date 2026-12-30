@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:51:32.433258+00:00",
+  "updated_at": "2026-12-30T15:01:29.784902+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -227,6 +227,24 @@
       "country": "Germany",
       "official_url": "https://darkflower.de/",
       "ticket_url": "https://darkflower.de/veranstaltung/31-12-2026"
+    },
+    {
+      "id": "7c821f91be8f099d",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2026-12-31",
+      "end_date": null,
+      "name": "The 69 Eyes",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synthpop"
+      ],
+      "venue": "Backstage",
+      "address": "Backstage, Munich, Germany",
+      "city": "Munich",
+      "country": "Germany",
+      "official_url": "http://69eyes.com/",
+      "ticket_url": null
     },
     {
       "id": "a355cbae0e7c2d89",
@@ -580,6 +598,24 @@
       "country": "Canada",
       "official_url": "http://thieverycorporation.com/",
       "ticket_url": "https://www.ticketmaster.ca/thievery-corporation-vancouver-british-columbia-01-02-2027/event/11006566A5786991"
+    },
+    {
+      "id": "9a5825919529bcce",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-01-02",
+      "end_date": null,
+      "name": "Hands Label Night 2027",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "industrial"
+      ],
+      "venue": "Urban Spree",
+      "address": "Urban Spree, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://www.urbanspree.com/program/concerts/hands-label-night-berlin-2027.html"
     },
     {
       "id": "8c862a5d119a0ce1",
@@ -2096,6 +2132,25 @@
       "ticket_url": null
     },
     {
+      "id": "bb0a592ea0b087f1",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-01-17",
+      "end_date": null,
+      "name": "Descent January",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "venue": "Descent",
+      "address": "Descent, Vancouver, Canada",
+      "city": "Vancouver",
+      "country": "Canada",
+      "official_url": "https://loveofgothic.com/events/descent-january/",
+      "ticket_url": null
+    },
+    {
       "id": "820b9ad1ce3c075d",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-17",
@@ -2595,6 +2650,23 @@
       "venue": "Auditorio Nacional",
       "address": "Auditorio Nacional, CDMX, Mexico",
       "city": "CDMX",
+      "country": "Mexico",
+      "official_url": "https://www.fangoriaoficial.com/",
+      "ticket_url": "https://www.ticketmaster.com.mx/fangoria-ciudad-de-mexico-21-01-2027/event/3D0064A78CC4404A"
+    },
+    {
+      "id": "5664a87cd9ebcb92",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-01-21",
+      "end_date": null,
+      "name": "Fangoria Auditorio Nacional",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Auditorio Nacional",
+      "address": "Auditorio Nacional, Ciudad de Mexico, Mexico",
+      "city": "Ciudad de Mexico",
       "country": "Mexico",
       "official_url": "https://www.fangoriaoficial.com/",
       "ticket_url": "https://www.ticketmaster.com.mx/fangoria-ciudad-de-mexico-21-01-2027/event/3D0064A78CC4404A"
@@ -5097,6 +5169,23 @@
       "ticket_url": "https://premier.ticketek.com.au/shows/show.aspx?sh=THLEAGUE27"
     },
     {
+      "id": "e5bc489208908cb2",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-01-31",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Danforth Music Hall",
+      "address": "Toronto, Canada",
+      "city": "Toronto",
+      "country": "Canada",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
+    },
+    {
       "id": "c440ebf7c709fc0b",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-01-31",
@@ -5523,6 +5612,23 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7faZ"
     },
     {
+      "id": "dd29786e96039207",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-02-02",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Paradise Rock Club",
+      "address": "Boston, United States",
+      "city": "Boston",
+      "country": "United States",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
+    },
+    {
       "id": "6654b7df7096e45b",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-02-03",
@@ -5682,6 +5788,23 @@
       "country": "USA",
       "official_url": "http://www.universal-music.co.jp/u-pop/artist/laroux/",
       "ticket_url": "https://www.ticketmaster.com/la-roux-the-old-flames-tour-washington-district-of-columbia-02-03-2027/event/1500652390B858D8"
+    },
+    {
+      "id": "167a84fe78749809",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-02-03",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "9:30 Club",
+      "address": "Washington, United States",
+      "city": "Washington",
+      "country": "United States",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "58e362415e6517dd",
@@ -5859,6 +5982,23 @@
       "country": "Australia",
       "official_url": "http://www.thehumanleague.co.uk/",
       "ticket_url": "https://www.ticketmaster.com.au/event/13006433AB604D65"
+    },
+    {
+      "id": "44fd534fe72c7019",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-02-05",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Brooklyn Steel",
+      "address": "Brooklyn Steel, Brooklyn, GB",
+      "city": "Brooklyn",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "277893d00ee5058e",
@@ -6560,6 +6700,24 @@
       "ticket_url": null
     },
     {
+      "id": "a1658f2a220bb45e",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-02-07",
+      "end_date": null,
+      "name": "Disorder Festival",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Disorder Festival",
+      "address": "Montreuil, France",
+      "city": "Montreuil",
+      "country": "France",
+      "official_url": "https://www.andalsothetrees.co.uk/",
+      "ticket_url": null
+    },
+    {
       "id": "8b97037fd4b347e8",
       "added_at": "2026-12-29T15:44:02.091554+00:00",
       "date": "2027-02-07",
@@ -6836,6 +6994,23 @@
       "ticket_url": "https://www.ticketmaster.com.au/the-human-league-generations-greatest-hits-brisbane-09-02-2027/event/13006433DDC97825"
     },
     {
+      "id": "843a2c0b709c31d6",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-02-09",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Thalia Hall",
+      "address": "Thalia Hall, Chicago, GB",
+      "city": "Chicago",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
+    },
+    {
       "id": "7f7fbe4268220c78",
       "added_at": "2026-12-15T03:31:50.243510+00:00",
       "date": "2027-02-09",
@@ -7002,7 +7177,24 @@
       "address": "L'Autre Canal Club, Nancy, France",
       "city": "Nancy",
       "country": "France",
-      "official_url": "https://www.andalsothetrees.co.uk/shows/lautre-canal-club-nancy-fr",
+      "official_url": "https://www.andalsothetrees.co.uk/",
+      "ticket_url": null
+    },
+    {
+      "id": "14fe43b23c28d74b",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-02-10",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Fine Line",
+      "address": "Fine Line, Minneapolis, GB",
+      "city": "Minneapolis",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
       "ticket_url": null
     },
     {
@@ -7051,13 +7243,15 @@
       "name": "Eihwar",
       "event_type": "spelning",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "Nazca",
       "address": "Nazca, Madrid, Spain",
       "city": "Madrid",
       "country": "Spain",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": "https://www.eihwar.com/madrid"
     },
     {
@@ -7129,7 +7323,7 @@
       "address": "La Rodia, Besancon, France",
       "city": "Besancon",
       "country": "France",
-      "official_url": "https://www.andalsothetrees.co.uk/shows/lautre-canal-club-nancy-fr-lw9ph",
+      "official_url": "https://www.andalsothetrees.co.uk/",
       "ticket_url": null
     },
     {
@@ -7196,13 +7390,15 @@
       "name": "Eihwar",
       "event_type": "spelning",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "Razzmatazz 2",
       "address": "Razzmatazz 2, Barcelona, Spain",
       "city": "Barcelona",
       "country": "Spain",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": "https://www.eihwar.com/barcelona"
     },
     {
@@ -7480,7 +7676,7 @@
       "address": "Marché Gare, Lyon, France",
       "city": "Lyon",
       "country": "France",
-      "official_url": "https://www.andalsothetrees.co.uk/shows/lautre-canal-club-nancy-fr-lw9ph-jxgt3",
+      "official_url": "https://www.andalsothetrees.co.uk/",
       "ticket_url": null
     },
     {
@@ -7491,13 +7687,15 @@
       "name": "Eihwar",
       "event_type": "spelning",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "Le Live",
       "address": "Le Live, Toulon, France",
       "city": "Toulon",
       "country": "France",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": "https://www.eihwar.com/toulon"
     },
     {
@@ -7517,6 +7715,23 @@
       "country": "France",
       "official_url": "https://www.eihwar.com",
       "ticket_url": "https://www.eihwar.com/toulon"
+    },
+    {
+      "id": "bbbd749b646ef262",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-02-12",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Gothic Theatre",
+      "address": "Gothic Theatre, Englewood, GB",
+      "city": "Englewood",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "eb62f538366e3c8a",
@@ -8129,6 +8344,25 @@
       "ticket_url": "https://101tickets.com.br/events/details/Lebanon-Hanover-em-Sao-Paulo-13"
     },
     {
+      "id": "109eba90f6ae5556",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "Glitch",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "ebm",
+        "synth"
+      ],
+      "venue": "Glitch",
+      "address": "Glitch, Vancouver, Canada",
+      "city": "Vancouver",
+      "country": "Canada",
+      "official_url": "https://loveofgothic.com/events/glitch/",
+      "ticket_url": null
+    },
+    {
       "id": "f4f6427d7f5a1f34",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-02-13",
@@ -8143,7 +8377,24 @@
       "address": "Les Abattoirs, Cognac, France",
       "city": "Cognac",
       "country": "France",
-      "official_url": "https://www.andalsothetrees.co.uk/shows/lautre-canal-club-nancy-fr-lw9ph-jxgt3-6ey3b",
+      "official_url": "https://www.andalsothetrees.co.uk/",
+      "ticket_url": null
+    },
+    {
+      "id": "1cdbad0f4f08673b",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "The Urban Lounge",
+      "address": "The Urban Lounge, Salt Lake City, GB",
+      "city": "Salt Lake City",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
       "ticket_url": null
     },
     {
@@ -8171,19 +8422,20 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-02-13",
       "end_date": null,
-      "name": "Absolute Body Control 31 Jahre Bunker Strasse E",
+      "name": "Absolute Body Control - 31 Jahre Bunker Strasse E",
       "event_type": "spelning",
       "genres": [
         "ebm",
         "electronic",
+        "minimal synth",
         "synthpop"
       ],
-      "venue": "Reithalle Strasse E",
-      "address": "Strasse E, Dresden, Germany",
+      "venue": "Reithalle Straße E",
+      "address": "Reithalle Straße E, Dresden, Germany",
       "city": "Dresden",
       "country": "Germany",
-      "official_url": "https://city-ticket.de/events/31-jahre-bunker-strasse-e-dresden-reithalle-strae-e-2027-02-13/",
-      "ticket_url": null
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://city-ticket.de/events/31-jahre-bunker-strasse-e-dresden-reithalle-strae-e-2027-02-13/"
     },
     {
       "id": "a5d4990d469c4c0d",
@@ -8213,13 +8465,15 @@
       "name": "Eihwar",
       "event_type": "spelning",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "Audiodrome",
       "address": "Audiodrome, Moncalieri, Italy",
       "city": "Moncalieri",
       "country": "Italy",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": "https://www.eihwar.com/torino"
     },
     {
@@ -8554,13 +8808,15 @@
       "name": "Eihwar",
       "event_type": "spelning",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "La Rayonne",
       "address": "La Rayonne, Lyon, France",
       "city": "Lyon",
       "country": "France",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": "https://www.eihwar.com/lyon"
     },
     {
@@ -8719,13 +8975,14 @@
       "event_type": "spelning",
       "genres": [
         "goth",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "The Showbox",
-      "address": "1426 1st Ave., Seattle, USA",
+      "address": "The Showbox, Seattle, GB",
       "city": "Seattle",
-      "country": "USA",
-      "official_url": "http://www.universal-music.co.jp/u-pop/artist/laroux/",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe8uI"
     },
     {
@@ -8846,13 +9103,15 @@
       "name": "Eihwar",
       "event_type": "spelning",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "La Laiterie",
       "address": "La Laiterie, Strasbourg, France",
       "city": "Strasbourg",
       "country": "France",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": "https://www.eihwar.com/strasbourg"
     },
     {
@@ -8872,6 +9131,25 @@
       "country": "France",
       "official_url": "https://www.eihwar.com",
       "ticket_url": "https://www.eihwar.com/strasbourg"
+    },
+    {
+      "id": "47dbdceaba1cf320",
+      "added_at": "2026-12-11T00:01:00.533398+00:00",
+      "date": "2027-02-16",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "McMenamins Crystal Ballroom",
+      "address": "McMenamins Crystal Ballroom, Portland, GB",
+      "city": "Portland",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea40"
     },
     {
       "id": "9556963076dba69e",
@@ -8979,24 +9257,6 @@
       "country": "USA",
       "official_url": "http://breakingbenjamin.com/",
       "ticket_url": "https://www.ticketmaster.com/breaking-benjamin-cedar-rapids-iowa-02-16-2027/event/06006557CA84127C"
-    },
-    {
-      "id": "47dbdceaba1cf320",
-      "added_at": "2026-12-11T00:01:00.533398+00:00",
-      "date": "2027-02-16",
-      "end_date": null,
-      "name": "La Roux",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "McMenamins Crystal Ballroom",
-      "address": "1332  West Burnside St, Portland, USA",
-      "city": "Portland",
-      "country": "USA",
-      "official_url": "http://www.universal-music.co.jp/u-pop/artist/laroux/",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea40"
     },
     {
       "id": "5dd17de004d7ac1e",
@@ -9121,13 +9381,15 @@
       "name": "Eihwar",
       "event_type": "spelning",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "Les Docks",
       "address": "Les Docks, Lausanne, Switzerland",
       "city": "Lausanne",
       "country": "Switzerland",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": "https://www.eihwar.com/lausanne"
     },
     {
@@ -9302,13 +9564,15 @@
       "name": "Eihwar",
       "event_type": "spelning",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "Backstage Werk",
       "address": "Backstage Werk, Munich, Germany",
       "city": "Munich",
       "country": "Germany",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": null
     },
     {
@@ -9696,15 +9960,15 @@
       "date": "2027-02-19",
       "end_date": null,
       "name": "Sonar",
-      "event_type": "klubb",
+      "event_type": "spelning",
       "genres": [
         "ebm",
         "industrial"
       ],
       "venue": "Complexo DJ Club",
-      "address": "Complexo DJ Club, Sao Paulo, Brasil",
+      "address": "Complexo DJ Club, Sao Paulo, Brazil",
       "city": "Sao Paulo",
-      "country": "Brasil",
+      "country": "Brazil",
       "official_url": "https://www.dirkivens.com/",
       "ticket_url": "https://lista.djclubbar.com.br/"
     },
@@ -9716,13 +9980,15 @@
       "name": "Heathen Strike over Brno",
       "event_type": "festival",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "Prvni Patro",
       "address": "Prvni Patro, Brno, Czech Republic",
       "city": "Brno",
       "country": "Czech Republic",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": "https://www.smsticket.cz/vstupenky/68824-heathen-strike-over-brno-viii-prvni-patro-brno"
     },
     {
@@ -9742,6 +10008,23 @@
       "country": "Czech Republic",
       "official_url": "https://www.eihwar.com",
       "ticket_url": "https://www.smsticket.cz/vstupenky/68824-heathen-strike-over-brno-viii-prvni-patro-brno"
+    },
+    {
+      "id": "16069b849ca8228b",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "The Belasco Theater",
+      "address": "The Belasco Theater, Los Angeles, GB",
+      "city": "Los Angeles",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "baaef15b8744b6d4",
@@ -10150,14 +10433,15 @@
       "event_type": "spelning",
       "genres": [
         "ebm",
+        "minimal synth",
         "minimal synthpop",
         "synth",
         "synthpop"
       ],
       "venue": "Madame",
-      "address": "Madame, Sao Paulo, Brasil",
+      "address": "Madame, Sao Paulo, Brazil",
       "city": "Sao Paulo",
-      "country": "Brasil",
+      "country": "Brazil",
       "official_url": "https://www.dirkivens.com/",
       "ticket_url": null
     },
@@ -10201,6 +10485,23 @@
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://link.dice.fm/oc5b13800ead?fbclid=IwRlRTSAV1mqxleHRuA2FlbQIxMABwZG9mAWZkaWQWUS8r8uAlxltNAyZZ7j6DJRCo5i7dp3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9EdMNfsun43-LxySf7aEZrBWWd-iGDYJkKqR7lwZ7zDm3W7i0aUn0l3DEiqA_aem_m4VhdV19VhWPZNwjOIWN5A"
+    },
+    {
+      "id": "966b096c68842da2",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "The Castro Theatre",
+      "address": "The Castro Theatre, San Francisco, GB",
+      "city": "San Francisco",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "62ab0da94c4f6d57",
@@ -10559,13 +10860,15 @@
       "name": "Eihwar",
       "event_type": "spelning",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "Christuskirche Bochum",
       "address": "Christuskirche Bochum, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": "https://www.eihwar.com/bochum"
     },
     {
@@ -10775,13 +11078,15 @@
       "name": "Eihwar",
       "event_type": "spelning",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "Melkweg",
       "address": "Melkweg, Amsterdam, Netherlands",
       "city": "Amsterdam",
       "country": "Netherlands",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": "https://www.eihwar.com/amsterdam"
     },
     {
@@ -10990,13 +11295,15 @@
       "name": "Eihwar",
       "event_type": "spelning",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "Le 106",
       "address": "Le 106, Rouen, France",
       "city": "Rouen",
       "country": "France",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": "https://www.eihwar.com/rouen"
     },
     {
@@ -11262,13 +11569,15 @@
       "name": "Eihwar",
       "event_type": "spelning",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "Rocher de Palmer",
       "address": "Rocher de Palmer, Bordeaux, France",
       "city": "Bordeaux",
       "country": "France",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": "https://www.eihwar.com/bordeaux"
     },
     {
@@ -11308,6 +11617,23 @@
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://billetterie.lapeniche.org/agenda/182-MAQUINA?fbclid=IwY2xjawUiM2BleHRuA2FlbQIxMABwZG9mBWJyaWQRMWxWMFlCRVdORzdadXg2UWFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeQOSVeLRzG2b_Z0ivQaBnBwZu8KSn3ff3zSSpvQqRy6iBcEW6swUt9_czJTI_aem_sayrVE2i9bAPvP8ORIwNvg"
+    },
+    {
+      "id": "ad64217121ea0ba5",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-02-25",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Pabellón Cuervo",
+      "address": "Pabellón Cuervo, Ciudad De México, GB",
+      "city": "Ciudad De México",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "b6dc1a932b770d39",
@@ -11484,13 +11810,15 @@
       "name": "Eihwar",
       "event_type": "spelning",
       "genres": [
-        "electro folk"
+        "electro folk",
+        "industrial",
+        "synth"
       ],
       "venue": "Le Bikini",
       "address": "Le Bikini, Toulouse, France",
       "city": "Toulouse",
       "country": "France",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": "https://www.eihwar.com/toulouse"
     },
     {
@@ -11842,14 +12170,16 @@
       "name": "HMLTD",
       "event_type": "spelning",
       "genres": [
-        "industrial"
+        "goth",
+        "industrial",
+        "post-punk"
       ],
       "venue": "The Abbey",
-      "address": "Guildhall Cl, Manchester, UK",
+      "address": "The Abbey, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
-      "official_url": "https://www.hmltd.org/",
-      "ticket_url": "https://www.universe.com/events/hmltd-tickets-BWQD79?ref=ticketmaster"
+      "official_url": "http://www.hmltd.org/",
+      "ticket_url": "https://nowwave.seetickets.com/event/hmltd/the-abbey/3731815"
     },
     {
       "id": "e808cced05881f10",
@@ -12055,6 +12385,24 @@
       "country": "Ireland",
       "official_url": "http://www.editorsofficial.com/",
       "ticket_url": "https://www.ticketmaster.ie/editors-dublin-28-02-2027/event/18006498E162167F"
+    },
+    {
+      "id": "52f53d49bcfeead1",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-02-28",
+      "end_date": null,
+      "name": "HMLTD",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Hare & Hounds 2",
+      "address": "Hare & Hounds 2, Birmingham, UK",
+      "city": "Birmingham",
+      "country": "UK",
+      "official_url": "http://www.hmltd.org/",
+      "ticket_url": "https://www.skiddle.com/e/42804454"
     },
     {
       "id": "9b6a87c1210e1592",
@@ -12279,6 +12627,24 @@
       "country": "UK",
       "official_url": "http://www.editorsofficial.com/",
       "ticket_url": "https://www.ticketmaster.ie/editors-belfast-01-03-2027/event/3800649BE5782D8F"
+    },
+    {
+      "id": "273c32a96f3b9007",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-03-01",
+      "end_date": null,
+      "name": "HMLTD",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "The Bodega",
+      "address": "The Bodega, Nottingham, UK",
+      "city": "Nottingham",
+      "country": "UK",
+      "official_url": "http://www.hmltd.org/",
+      "ticket_url": "http://www.alttickets.com/hmltd-tickets"
     },
     {
       "id": "091af154f9bf77b2",
@@ -12841,14 +13207,16 @@
       "name": "HMLTD",
       "event_type": "spelning",
       "genres": [
-        "industrial"
+        "goth",
+        "industrial",
+        "post-punk"
       ],
       "venue": "Village Underground",
-      "address": "54 Holywell Lane, London, UK",
+      "address": "Village Underground, London, UK",
       "city": "London",
       "country": "UK",
-      "official_url": "https://www.hmltd.org/",
-      "ticket_url": "https://www.universe.com/events/hmltd-tickets-TLYN19?ref=ticketmaster"
+      "official_url": "http://www.hmltd.org/",
+      "ticket_url": "http://www.eatyourownears.com/hmltd"
     },
     {
       "id": "a965f46f208dec48",
@@ -13023,6 +13391,23 @@
       "country": "Denmark",
       "official_url": "https://loppen.dk/kalender/blaze-festival",
       "ticket_url": "https://www.eventim-light.com/dk/a/62a9b86d97f9043b34af80a7/e/6a86f05e3985f75f20d7545b"
+    },
+    {
+      "id": "a3c339e20caa0f02",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Huxleys Neue Welt",
+      "address": "Huxleys Neue Welt, Berlin, GB",
+      "city": "Berlin",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "b757ea3941ac1127",
@@ -13208,6 +13593,24 @@
       "country": "UK",
       "official_url": "http://www.editorsofficial.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/editors-manchester-05-03-2027/event/3600649BBEDE4D7B"
+    },
+    {
+      "id": "b897e9c278aedbf9",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "HMLTD",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Thekla",
+      "address": "Thekla, Bristol, UK",
+      "city": "Bristol",
+      "country": "UK",
+      "official_url": "http://www.hmltd.org/",
+      "ticket_url": "http://www.alttickets.com/hmltd-tickets"
     },
     {
       "id": "183bdf71faa64c83",
@@ -13496,6 +13899,23 @@
       "country": "USA",
       "official_url": "https://www.rememberjones.com/",
       "ticket_url": "https://www.ticketmaster.com/songs-in-the-key-of-life-red-bank-new-jersey-03-05-2027/event/1D006497A1CE78B3"
+    },
+    {
+      "id": "bb1e0b761e353e1c",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Live Music Hall Köln",
+      "address": "Live Music Hall Köln, Köln, GB",
+      "city": "Köln",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "2744b3b1f10856ba",
@@ -13997,6 +14417,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/editors-leeds-07-03-2027/event/3E00649BB2D6250A"
     },
     {
+      "id": "87a7394715cec86a",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-03-07",
+      "end_date": null,
+      "name": "HMLTD",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Wharf Chambers",
+      "address": "Wharf Chambers, Leeds, UK",
+      "city": "Leeds",
+      "country": "UK",
+      "official_url": "http://www.hmltd.org/",
+      "ticket_url": "https://www.seetickets.com/event/hmltd-supports/wharf-chambers/3731625"
+    },
+    {
       "id": "8129163102140b13",
       "added_at": "2026-12-13T22:47:37.626931+00:00",
       "date": "2027-03-07",
@@ -14149,13 +14587,14 @@
       "event_type": "spelning",
       "genres": [
         "goth",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Melkweg",
-      "address": "Lijnbaansgracht 234 A, Amsterdam, Netherlands",
+      "address": "Melkweg, Amsterdam, GB",
       "city": "Amsterdam",
-      "country": "Netherlands",
-      "official_url": "http://www.universal-music.co.jp/u-pop/artist/laroux/",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
       "ticket_url": "https://www.ticketmaster.nl/event/la-roux-tickets/836888120?language=en-us"
     },
     {
@@ -14175,6 +14614,24 @@
       "country": "UK",
       "official_url": "http://www.editorsofficial.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/editors-nottingham-08-03-2027/event/1F0064994ED4ADFE"
+    },
+    {
+      "id": "bc5ee65b096c2d68",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-03-08",
+      "end_date": null,
+      "name": "HMLTD",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Nice N Sleazy",
+      "address": "Nice N Sleazy, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "http://www.hmltd.org/",
+      "ticket_url": "https://www.seetickets.com/event/hmltd/nice-n-sleazy/3731713"
     },
     {
       "id": "5ad5a31d767bca2b",
@@ -14229,6 +14686,23 @@
       "country": "USA",
       "official_url": "https://www.pilofficial.com/",
       "ticket_url": "https://www.ticketmaster.com/public-image-ltd-this-is-not-st-petersburg-florida-03-08-2027/event/0D00646B1120C669"
+    },
+    {
+      "id": "a0dec24560e879a8",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-03-09",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Le Trianon",
+      "address": "Le Trianon, Paris, GB",
+      "city": "Paris",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "b9effaa6c10f1da3",
@@ -14811,7 +15285,7 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-03-11",
       "end_date": null,
-      "name": "Dirk Ivens best-of set",
+      "name": "Dirk Ivens Best-Of Set",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -15182,7 +15656,7 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-03-12",
       "end_date": null,
-      "name": "Dirk Ivens best-of set",
+      "name": "Dirk Ivens Best-Of Set",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -15762,7 +16236,7 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-03-13",
       "end_date": null,
-      "name": "Dirk Ivens best-of set",
+      "name": "Dirk Ivens Best-Of Set",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -16731,6 +17205,25 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7qp8U"
     },
     {
+      "id": "cc46abc7d2ed8182",
+      "added_at": "2026-12-11T00:01:00.533398+00:00",
+      "date": "2027-03-19",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "SWG3",
+      "address": "SWG3, Glasgow, GB",
+      "city": "Glasgow",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": "https://www.universe.com/events/la-roux-tickets-14XS0N?ref=ticketmaster"
+    },
+    {
       "id": "c1e3b3b16dfbabd6",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-19",
@@ -16803,24 +17296,6 @@
       "country": "UK",
       "official_url": "http://www.kimwilde.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/kim-wilde-the-singles-tour-manchester-19-03-2027/event/1F0064659F8A3531"
-    },
-    {
-      "id": "cc46abc7d2ed8182",
-      "added_at": "2026-12-11T00:01:00.533398+00:00",
-      "date": "2027-03-19",
-      "end_date": null,
-      "name": "La Roux",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "TV Studio SWG3",
-      "address": "100 Eastvale Place, Glasgow, UK",
-      "city": "Glasgow",
-      "country": "UK",
-      "official_url": "http://www.universal-music.co.jp/u-pop/artist/laroux/",
-      "ticket_url": "https://www.universe.com/events/la-roux-tickets-14XS0N?ref=ticketmaster"
     },
     {
       "id": "b559a428d6571545",
@@ -17021,6 +17496,23 @@
       "country": "Belgium",
       "official_url": "https://magasin4.be/concerts/54039/2027-03-20/",
       "ticket_url": "https://magasin4.stager.co/shop/default"
+    },
+    {
+      "id": "ade26f28f139f234",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-03-20",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Manchester Academy 2",
+      "address": "Manchester Academy 2, Manchester, GB",
+      "city": "Manchester",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "cad4ba7acd0c8147",
@@ -17533,6 +18025,23 @@
       "ticket_url": "https://www.ticketmaster.ca/dayseeker-the-creature-in-the-black-toronto-ontario-03-23-2027/event/10006579E4BBD67B"
     },
     {
+      "id": "a79e9447eeb4293d",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-03-23",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Trinity Centre",
+      "address": "Trinity Centre, Bristol, GB",
+      "city": "Bristol",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": null
+    },
+    {
       "id": "e453ccbccdbafaad",
       "added_at": "2026-12-26T14:06:27.033503+00:00",
       "date": "2027-03-23",
@@ -17609,6 +18118,25 @@
       "ticket_url": "https://www.ticketmaster.com/interpol-north-america-tour-2027-asheville-north-carolina-03-23-2027/event/2D00655440543977"
     },
     {
+      "id": "f9cab9e696ca4e1d",
+      "added_at": "2026-12-11T00:01:00.533398+00:00",
+      "date": "2027-03-24",
+      "end_date": null,
+      "name": "La Roux",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Electric Brixton",
+      "address": "Electric Brixton, London, GB",
+      "city": "London",
+      "country": "GB",
+      "official_url": "https://laroux.co.uk/",
+      "ticket_url": "https://www.universe.com/events/la-roux-tickets-4M2FYS?ref=ticketmaster"
+    },
+    {
       "id": "5a68dde1e4b61b91",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-03-24",
@@ -17625,24 +18153,6 @@
       "country": "UK",
       "official_url": "http://www.kimwilde.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/kim-wilde-the-singles-tour-bournemouth-24-03-2027/event/1F006466EFC69456"
-    },
-    {
-      "id": "f9cab9e696ca4e1d",
-      "added_at": "2026-12-11T00:01:00.533398+00:00",
-      "date": "2027-03-24",
-      "end_date": null,
-      "name": "La Roux",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Electric Brixton",
-      "address": "1 Town Hall Parade, London, UK",
-      "city": "London",
-      "country": "UK",
-      "official_url": "http://www.universal-music.co.jp/u-pop/artist/laroux/",
-      "ticket_url": "https://www.universe.com/events/la-roux-tickets-4M2FYS?ref=ticketmaster"
     },
     {
       "id": "4c4ebe4cae8d6765",
@@ -18215,6 +18725,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/kim-wilde-the-singles-tour-nottingham-26-03-2027/event/1F006465EE0F7434"
     },
     {
+      "id": "cd723c9f0f725300",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-03-26",
+      "end_date": null,
+      "name": "So Long, Good Friday",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Baltic Triangle",
+      "address": "Baltic Triangle, Liverpool, UK",
+      "city": "Liverpool",
+      "country": "UK",
+      "official_url": "http://www.hmltd.org/",
+      "ticket_url": "https://solonggoodfriday.seetickets.com/event/so-long-good-friday/baltic-triangle/3624118"
+    },
+    {
       "id": "3507ebcd7a03ddf9",
       "added_at": "2026-12-10T01:46:30.352154+00:00",
       "date": "2027-03-26",
@@ -18332,7 +18860,7 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-03-27",
       "end_date": null,
-      "name": "Dirk Ivens best-of set",
+      "name": "Dirk Ivens Best-Of Set",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -18343,8 +18871,8 @@
       "address": "Club Volta, Köln, Germany",
       "city": "Köln",
       "country": "Germany",
-      "official_url": "https://club-volta.com/event/2027-04-27-a-split-second-best-of-dirk-ivens-the-invincible-spirit",
-      "ticket_url": null
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://club-volta.com/event/2027-04-27-a-split-second-best-of-dirk-ivens-the-invincible-spirit"
     },
     {
       "id": "4e3d459d0f65351e",
@@ -18602,6 +19130,24 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jv8M"
+    },
+    {
+      "id": "6f37e53118fd305d",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-03-28",
+      "end_date": null,
+      "name": "Trolls & Légendes",
+      "event_type": "festival",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "Trolls & Légendes",
+      "address": "Trolls & Légendes, Mons, Belgium",
+      "city": "Mons",
+      "country": "Belgium",
+      "official_url": "https://www.eihwar.com/",
+      "ticket_url": null
     },
     {
       "id": "10cfbfe5e0e962de",
@@ -19110,7 +19656,7 @@
         "industrial"
       ],
       "venue": "Catch One",
-      "address": "4067 W Pico Blvd, Los Angeles, CA, USA",
+      "address": "4067 W Pico Blvd, Los Angeles, USA",
       "city": "Los Angeles",
       "country": "USA",
       "official_url": "https://dasbunker.org/",
@@ -19881,6 +20427,7 @@
       "event_type": "spelning",
       "genres": [
         "electronic",
+        "industrial",
         "krautrock",
         "synth"
       ],
@@ -21933,14 +22480,14 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-04-23",
       "end_date": null,
-      "name": "Sonar Forms Of Hands",
-      "event_type": "spelning",
+      "name": "Sonar - Forms Of Hands",
+      "event_type": "festival",
       "genres": [
         "ebm",
         "industrial"
       ],
-      "venue": "Bönen",
-      "address": "Bönen, Bönen, Germany",
+      "venue": "Forms Of Hands",
+      "address": "Forms Of Hands, Bönen, Germany",
       "city": "Bönen",
       "country": "Germany",
       "official_url": "https://www.dirkivens.com/",
@@ -23399,6 +23946,24 @@
       "ticket_url": "https://www.ticketweb.ca/event/unto-others-pallbearer-wayfarer-lees-palace-tickets/15118543"
     },
     {
+      "id": "37d689578b2bbcae",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-05-02",
+      "end_date": null,
+      "name": "Indie By The Sea",
+      "event_type": "festival",
+      "genres": [
+        "post-punk",
+        "synthpop"
+      ],
+      "venue": "Blackpool",
+      "address": "Blackpool, Blackpool, UK",
+      "city": "Blackpool",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://www.ticketmaster.co.uk/blackpool-indie-by-the-sea-tickets/artist/5746239#concerts"
+    },
+    {
       "id": "f14ec6bc30ed3765",
       "added_at": "2026-12-17T14:03:39.740383+00:00",
       "date": "2027-05-02",
@@ -24000,19 +24565,20 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-05-07",
       "end_date": null,
-      "name": "Absolute Body Control Out Of Line Weekender",
+      "name": "Absolute Body Control - Out Of Line Weekender",
       "event_type": "festival",
       "genres": [
         "ebm",
         "industrial",
+        "minimal synth",
         "synthpop"
       ],
-      "venue": "Berlin",
-      "address": "Berlin, Berlin, Germany",
+      "venue": "Out Of Line Weekender",
+      "address": "Out Of Line Weekender, Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
-      "official_url": "https://www.outoflineshop.de/out-of-line-weekender-2027-06-05-08-05-2027-berlin-weekend-ticket.html",
-      "ticket_url": null
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://www.outoflineshop.de/out-of-line-weekender-2027-06-05-08-05-2027-berlin-weekend-ticket.html"
     },
     {
       "id": "873b79835bd1f19f",
@@ -24850,6 +25416,25 @@
       "ticket_url": "https://sonictemple.frontgatetickets.com/"
     },
     {
+      "id": "f678172559883439",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-05-14",
+      "end_date": "2027-05-17",
+      "name": "Dive - Wave-Gotik-Treffen",
+      "event_type": "festival",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial"
+      ],
+      "venue": "Wave-Gotik-Treffen",
+      "address": "Wave-Gotik-Treffen, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": null
+    },
+    {
       "id": "b4ff691201868b90",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-05-14",
@@ -24873,7 +25458,7 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-05-14",
       "end_date": "2027-05-17",
-      "name": "Sonar Wave-Gotik Treffen",
+      "name": "Sonar - Wave-Gotik-Treffen",
       "event_type": "festival",
       "genres": [
         "darkwave",
@@ -24881,8 +25466,8 @@
         "goth",
         "industrial"
       ],
-      "venue": "Leipzig",
-      "address": "Leipzig, Leipzig, Germany",
+      "venue": "Wave-Gotik-Treffen",
+      "address": "Wave-Gotik-Treffen, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://www.dirkivens.com/",
@@ -25249,11 +25834,11 @@
         "industrial",
         "synth"
       ],
-      "venue": "Vind'Hell Fest Ground",
-      "address": "Vind'Hell Fest Ground, Vindelle, France",
+      "venue": "Vind'Hell Fest",
+      "address": "Vind'Hell Fest, Vindelle, France",
       "city": "Vindelle",
       "country": "France",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": null
     },
     {
@@ -25672,6 +26257,23 @@
       "ticket_url": "https://www.universe.com/events/london-calling-play-the-clash-tickets-LG2TZH?ref=ticketmaster"
     },
     {
+      "id": "087a33d54bdcb4b7",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-05-21",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "The Fire Station",
+      "address": "The Fire Station, Sunderland, UK",
+      "city": "Sunderland",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": null
+    },
+    {
       "id": "e8a017180b2755bb",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-05-21",
@@ -25857,6 +26459,23 @@
       "country": "UK",
       "official_url": "https://www.bunnymen.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/echo-the-bunnymen-happy-mondays-edinburgh-05-22-2027/event/3600657AA63B7C4A"
+    },
+    {
+      "id": "e9dc67af6dbe6934",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-05-22",
+      "end_date": null,
+      "name": "Interzone",
+      "event_type": "festival",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Corn Exchange",
+      "address": "Corn Exchange, Edinburgh, UK",
+      "city": "Edinburgh",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://www.seetickets.com/event/interzone-with-peter-hook-the-light-more/edinburgh-corn-exchange/3712722"
     },
     {
       "id": "2346f7d8e5e7541c",
@@ -27439,19 +28058,20 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-06-12",
       "end_date": null,
-      "name": "Absolute Body Control Dark City Fest",
+      "name": "Absolute Body Control - Dark City Fest",
       "event_type": "festival",
       "genres": [
         "ebm",
         "goth",
+        "minimal synth",
         "synthpop"
       ],
-      "venue": "Benidorm",
-      "address": "Benidorm, Benidorm, Spain",
+      "venue": "Dark City Fest",
+      "address": "Dark City Fest, Benidorm, Spain",
       "city": "Benidorm",
       "country": "Spain",
-      "official_url": "https://mutick.com/e/entradas-dark-city-fest-benidorm-2026",
-      "ticket_url": null
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://mutick.com/e/entradas-dark-city-fest-benidorm-2026"
     },
     {
       "id": "1530e2cf19fb8366",
@@ -28562,11 +29182,11 @@
         "industrial",
         "synth"
       ],
-      "venue": "Ar'Vran Fest Ground",
-      "address": "Ar'Vran Fest Ground, Janzé, France",
+      "venue": "Ar'Vran Fest",
+      "address": "Ar'Vran Fest, Janzé, France",
       "city": "Janzé",
       "country": "France",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": null
     },
     {
@@ -28713,6 +29333,24 @@
       "ticket_url": "https://www.ticketmaster.co.uk/slipknot-sicest-stadium-tour-london-03-07-2027/event/23006535DBD80E3B"
     },
     {
+      "id": "a85df35636185c54",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-07-04",
+      "end_date": null,
+      "name": "Kave Fest",
+      "event_type": "festival",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "Château de Gisors",
+      "address": "Château de Gisors, Gisors, France",
+      "city": "Gisors",
+      "country": "France",
+      "official_url": "https://www.eihwar.com/",
+      "ticket_url": null
+    },
+    {
       "id": "ea30bd474ab69604",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-07-04",
@@ -28729,6 +29367,23 @@
       "country": "UK",
       "official_url": "http://www.bananarama.co.uk/",
       "ticket_url": "https://www.ticketmaster.co.uk/bananarama-too-hot-to-handle-greatest-llangollen-04-07-2027/event/1F00652E81FA0FC7"
+    },
+    {
+      "id": "311a5c8ceb625e12",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-07-04",
+      "end_date": null,
+      "name": "Guilfest",
+      "event_type": "festival",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Guilfest",
+      "address": "Guilfest, Guildford, UK",
+      "city": "Guildford",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://www.guilfest.co.uk"
     },
     {
       "id": "1c2c9ec90f4e3650",
@@ -28910,6 +29565,24 @@
       "country": "USA",
       "official_url": "https://www.minnesotacountryclubfest.com/",
       "ticket_url": "https://on.fgtix.com/trk/iLnhc"
+    },
+    {
+      "id": "46526e0ad34db163",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-07-15",
+      "end_date": "2027-07-18",
+      "name": "Castle Party",
+      "event_type": "festival",
+      "genres": [
+        "industrial",
+        "synth"
+      ],
+      "venue": "Castle Party",
+      "address": "Castle Party, Bolków, Poland",
+      "city": "Bolków",
+      "country": "Poland",
+      "official_url": "https://www.eihwar.com/",
+      "ticket_url": null
     },
     {
       "id": "96203eaec8abd957",
@@ -29148,7 +29821,7 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Tanzbrunnen",
+      "venue": "Tanzbrunnen Cologne",
       "address": "Tanzbrunnen Cologne, Cologne, Germany",
       "city": "Cologne",
       "country": "Germany",
@@ -29228,6 +29901,23 @@
       "ticket_url": "https://www.ticketmaster.com/creed-the-one-tour-saratoga-springs-new-york-07-25-2027/event/00006584A786A337"
     },
     {
+      "id": "5a3da644f4df1262",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-07-30",
+      "end_date": null,
+      "name": "Belladrum Festival",
+      "event_type": "festival",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Belladrum Festival",
+      "address": "Belladrum Festival, Inverness, UK",
+      "city": "Inverness",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://tartanheartfestival.com"
+    },
+    {
       "id": "8fa471ce7261a653",
       "added_at": "2026-12-13T22:47:37.626931+00:00",
       "date": "2027-07-30",
@@ -29292,6 +29982,23 @@
       "venue": "Bodega TIO PEPE Las Copas",
       "address": "Bodega TIO PEPE Las Copas, Jerez (Cádiz), Spain",
       "city": "Jerez (Cádiz)",
+      "country": "Spain",
+      "official_url": "https://www.fangoriaoficial.com/",
+      "ticket_url": "https://www.veraneaenlabodega.com/espectaculo/2027/tio-pepe-festival/fangoria"
+    },
+    {
+      "id": "0b1154298e82cda4",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-07-31",
+      "end_date": null,
+      "name": "Fangoria Tío Pepe Festival",
+      "event_type": "festival",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Bodega TIO PEPE",
+      "address": "Bodega TIO PEPE, Jerez, Spain",
+      "city": "Jerez",
       "country": "Spain",
       "official_url": "https://www.fangoriaoficial.com/",
       "ticket_url": "https://www.veraneaenlabodega.com/espectaculo/2027/tio-pepe-festival/fangoria"
@@ -29610,11 +30317,11 @@
         "industrial",
         "synth"
       ],
-      "venue": "Summer Breeze Festival Ground",
-      "address": "Summer Breeze Festival Ground, Dinkelsbühl, Germany",
+      "venue": "Summer Breeze",
+      "address": "Summer Breeze, Dinkelsbühl, Germany",
       "city": "Dinkelsbühl",
       "country": "Germany",
-      "official_url": "https://www.eihwar.com",
+      "official_url": "https://www.eihwar.com/",
       "ticket_url": null
     },
     {
@@ -30622,6 +31329,7 @@
       "event_type": "spelning",
       "genres": [
         "ebm",
+        "minimal synth",
         "minimal synthpop",
         "synth",
         "synthpop"
@@ -30905,6 +31613,40 @@
       "ticket_url": "https://www.ticketmaster.co.uk/wasp-1984-to-headless-bristol-07-11-2027/event/3500657B00FEF996"
     },
     {
+      "id": "dd5e2ec68e02e544",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-11-10",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Savoy",
+      "address": "Savoy, Cork, Ireland",
+      "city": "Cork",
+      "country": "Ireland",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": null
+    },
+    {
+      "id": "361ebaf0cf8be994",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-11-11",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "3Olympia Theatre",
+      "address": "3Olympia Theatre, Dublin, Ireland",
+      "city": "Dublin",
+      "country": "Ireland",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://www.ticketmaster.ie/artist/1783912?venueId=198239"
+    },
+    {
       "id": "4cb52bea4fc6e039",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-11-11",
@@ -30939,6 +31681,23 @@
       "country": "UK",
       "official_url": "http://www.lightningseeds.net/",
       "ticket_url": "https://www.ticketmaster.co.uk/lightning-seeds-greatest-hits-tour-liverpool-12-11-2027/event/1F006557BDC169B7"
+    },
+    {
+      "id": "806591c49e5372e6",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-11-12",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Limelight",
+      "address": "Limelight, Belfast, UK",
+      "city": "Belfast",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://www.ticketmaster.ie/artist/1783912?venueId=459772"
     },
     {
       "id": "8cf25ca1acaff400",
@@ -31048,6 +31807,23 @@
       "ticket_url": "https://www.ticketmaster.co.uk/public-image-ltd-bath-17-11-2027/event/37006573B3428215"
     },
     {
+      "id": "969d127994915c8e",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-11-18",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Tramshed",
+      "address": "Tramshed, Cardiff, UK",
+      "city": "Cardiff",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://pinkdot.seetickets.com/event/peter-hook-the-light/tramshed/3714115"
+    },
+    {
       "id": "d7eea5f16761f55b",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-11-18",
@@ -31096,11 +31872,11 @@
         "synthpop"
       ],
       "venue": "KK's Steel Mill",
-      "address": "Frederick Street, Wolverhampton, UK",
+      "address": "KK's Steel Mill, Wolverhampton, UK",
       "city": "Wolverhampton",
       "country": "UK",
-      "official_url": "https://peterhookandthelight.live",
-      "ticket_url": "https://www.universe.com/events/peter-hook-the-light-tickets-SV9TXL?ref=ticketmaster"
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://pinkdot.seetickets.com/event/peter-hook-the-light/kks-steel-mill/3722017"
     },
     {
       "id": "af97525699ea4e06",
@@ -31154,6 +31930,23 @@
       "country": "Ireland",
       "official_url": "https://www.thehumanleague.co.uk/",
       "ticket_url": "https://www.ticketmaster.ie/the-human-league-dusk-til-dawn-dublin-20-11-2027/event/18006569F0ABDC2B"
+    },
+    {
+      "id": "fc3c56d736eedd2a",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-11-20",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Chalk",
+      "address": "Chalk, Brighton, UK",
+      "city": "Brighton",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://dice.fm/partner/tickets/event/8e7dor-peter-hook-and-the-light-20th-nov-chalk-brighton-tickets"
     },
     {
       "id": "71125e71ebeef87f",
@@ -31405,6 +32198,23 @@
       "ticket_url": "https://www.universe.com/events/js-promotions-peter-hook-the-light-tickets-ZPV2L0?ref=ticketmaster"
     },
     {
+      "id": "369ee2ce9785fa90",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-11-25",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Northumbria University",
+      "address": "Northumbria University, Newcastle, UK",
+      "city": "Newcastle",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://www.seetickets.com/event/peter-hook-the-light/newcastle-northumbria-university-su/3730168"
+    },
+    {
       "id": "03922f04c3d10850",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-11-25",
@@ -31477,6 +32287,23 @@
       "ticket_url": "https://www.ticketmaster.co.uk/lightning-seeds-sheffield-26-11-2027/event/3E00655AE85F6A4F"
     },
     {
+      "id": "6add476e13fce116",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-11-26",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Testbed",
+      "address": "Testbed, Leeds, UK",
+      "city": "Leeds",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://pinkdot.seetickets.com/event/peter-hook-the-light/testbed/3724519"
+    },
+    {
       "id": "2064cd14c63523b3",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-11-26",
@@ -31528,6 +32355,23 @@
       "country": "UK",
       "official_url": "http://www.lightningseeds.net/",
       "ticket_url": "https://www.ticketmaster.co.uk/lightning-seeds-greatest-hits-tour-newcastle-27-11-2027/event/1F006557BE566A36"
+    },
+    {
+      "id": "60e745696c44ad7e",
+      "added_at": "2026-12-30T15:01:29.784902+00:00",
+      "date": "2027-11-27",
+      "end_date": null,
+      "name": "Peter Hook & The Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Roadmender",
+      "address": "Roadmender, Northampton, UK",
+      "city": "Northampton",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://www.seetickets.com/event/peter-hook-the-light/roadmender/3730171"
     },
     {
       "id": "ef9c3730b70f7fd0",
@@ -31675,16 +32519,16 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-12-02",
       "end_date": null,
-      "name": "Peter Hook & the Light",
+      "name": "Peter Hook & The Light",
       "event_type": "spelning",
       "genres": [
         "post-punk"
       ],
       "venue": "Rock City",
-      "address": "8 Talbot St., Nottingham, UK",
+      "address": "Rock City, Nottingham, UK",
       "city": "Nottingham",
       "country": "UK",
-      "official_url": "https://peterhookandthelight.live",
+      "official_url": "https://peterhookandthelight.live/",
       "ticket_url": "https://www.ticketmaster.co.uk/peter-hook-the-light-nottingham-02-12-2027/event/1F00652A2ACD965B"
     },
     {
