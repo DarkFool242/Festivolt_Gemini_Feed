@@ -564,5 +564,17 @@
   "url": "https://www.dsmacku.com",
   "asked_at": "2026-12-27T02:47:27.304813+00:00",
   "_asked_for": "org::Czechia"
+ },
+ {
+  "_asked_for": "org::United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "_asked_for": "org::Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
  }
 ]

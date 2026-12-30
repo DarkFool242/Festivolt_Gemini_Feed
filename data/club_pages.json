@@ -1396,5 +1396,49 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-29T03:58:29.889800+00:00"
+ },
+ {
+  "_asked_for": "club:London:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "_asked_for": "club:Berlin:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "_asked_for": "club:Manchester:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "_asked_for": "club:Glasgow:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "_asked_for": "club:Paris:France",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "_asked_for": "club:Hamburg:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "name": "Schwarzlicht at Knust",
+  "city": "Hamburg",
+  "country": "Germany",
+  "url": "https://www.knusthamburg.de",
+  "asked_at": "2026-12-30T02:12:45.663586+00:00",
+  "_asked_for": "club:Hamburg:Germany"
  }
 ]

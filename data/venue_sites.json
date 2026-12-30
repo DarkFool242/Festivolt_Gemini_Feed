@@ -1566,9 +1566,9 @@
   "id": "620598c5-487e-469b-b0a9-e32d22fa1144",
   "name": "Upper Darby Post 214 American Legion",
   "city": "Darby",
-  "country": "Panama",
+  "country": "United States",
   "url": null,
-  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
  },
  {
   "id": "565b2393-f11c-4eaa-83e1-b0de9da48700",
@@ -1895,7 +1895,7 @@
   "city": "Orlando",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
  },
  {
   "id": "ae076dc6-02c3-4767-83f9-83555575e2e6",
@@ -1918,7 +1918,7 @@
   "city": "Peckham",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
  },
  {
   "id": "1a140adc-1b4a-43f0-95ff-f8bd7d48f74f",
@@ -2056,7 +2056,7 @@
   "city": "Hildesheim",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
  },
  {
   "id": "890f8fa9-90e5-4bdc-88b4-51e86c373c26",
@@ -2152,7 +2152,7 @@
   "city": "Berlin",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
  },
  {
   "id": "b5ab9588-280a-4f45-9fc4-f75e85695aa5",
@@ -5392,7 +5392,7 @@
   "city": "Teramo",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
  },
  {
   "id": "bad1687a-14db-43bd-ae46-faa9e42c1238",
@@ -5400,7 +5400,7 @@
   "city": "Prato",
   "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
  },
  {
   "id": "13f124d2-12ca-458f-9fa6-b85970d4bba7",
@@ -5408,7 +5408,7 @@
   "city": "Nürnberg",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-23T01:43:32.708263+00:00"
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
  },
  {
   "id": "cb287b91-1d92-40af-b135-1ef4910ddb24",
@@ -6297,5 +6297,69 @@
   "country": "United States",
   "url": "https://nectarlounge.com/",
   "asked_at": "2026-12-29T02:47:26.779378+00:00"
+ },
+ {
+  "id": "ca3ba5c3-c8a9-44e0-ae61-4629db508f1b",
+  "name": "Sidney Myer Music Bowl",
+  "city": "Melbourne",
+  "country": "Australia",
+  "url": "https://www.artscentremelbourne.com.au/Visit/Theatres-and-Spaces/Sidney-Myer-Music-Bowl",
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "id": "87d4efb2-06d9-4e06-a13f-ed75cf8a6dce",
+  "name": "UBU",
+  "city": "Rennes",
+  "country": "France",
+  "url": "https://ubuntu.com/",
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "id": "4a70d8de-cce5-4c41-ae7b-f1ca3330b8e5",
+  "name": "Moonline",
+  "city": "Austin",
+  "country": "United States",
+  "url": "https://www.moonliner.ch/",
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "id": "9b8490bb-c4b1-4697-9ac2-eac2e4f43319",
+  "name": "Tumult München",
+  "city": "München",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "id": "c7b4a11c-c4ae-4b1a-a697-66ea95ed1ae7",
+  "name": "Realm",
+  "city": "Portland",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "id": "83e2310a-a119-4673-a36e-6c1152a7fc63",
+  "name": "Harbour Theatre",
+  "city": "Vancouver",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "id": "7c6dacda-f711-495c-a9f6-91cb5b6341e6",
+  "name": "Cargo Concert Hall",
+  "city": "Reno",
+  "country": "United States",
+  "url": "https://www.cargoreno.com/",
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
+ },
+ {
+  "id": "be16cdb1-44e4-4f6e-8231-f263ad90f713",
+  "name": "Soundwell",
+  "city": "Salt Lake City",
+  "country": "United States",
+  "url": "https://soundwellslc.com/",
+  "asked_at": "2026-12-30T02:12:45.663586+00:00"
  }
 ]

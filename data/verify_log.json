@@ -1,5 +1,52 @@
 [
  {
+  "run_id": "gh-20261230-021245",
+  "date": "2026-12-30",
+  "started_at": "2026-12-30T02:12:45.663586+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 741.2,
+  "checked_count": 96,
+  "verified_count": 8,
+  "resolved_free": 4,
+  "resolved_gemini": 3,
+  "still_null": 56,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 16,
+    "verified": 5,
+    "free": 3,
+    "gemini": 2
+   },
+   "artists": {
+    "checked": 17,
+    "verified": 2,
+    "free": 1,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 30,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Sidney Myer Music Bowl → https://www.artscentremelbourne.com.au/Visit/Theatres-and-Spaces/Sidney-Myer-Music-Bowl (wikidata_free)",
+   "UBU → https://ubuntu.com/ (wikidata_free)",
+   "Moonline → https://www.moonliner.ch/ (wikidata_free)",
+   "Cargo Concert Hall → https://www.cargoreno.com/ (gemini+http)",
+   "Soundwell → https://soundwellslc.com/ (gemini+http)",
+   "Justice → https://justice-church.myshopify.com/?shpxid=2cbd793b-c4c5-482f-b385-30e2475c844a (wikidata_free)",
+   "Sally Dige → https://sallydige.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261229-151127",
   "date": "2026-12-29",
   "started_at": "2026-12-29T15:11:27.838109+00:00",
