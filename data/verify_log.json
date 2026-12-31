@@ -1,5 +1,50 @@
 [
  {
+  "run_id": "gh-20261231-144221",
+  "date": "2026-12-31",
+  "started_at": "2026-12-31T14:42:21.519223+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 388.4,
+  "checked_count": 131,
+  "verified_count": 8,
+  "resolved_free": 2,
+  "resolved_gemini": 3,
+  "still_null": 92,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 30,
+    "verified": 2,
+    "free": 0,
+    "gemini": 2
+   },
+   "artists": {
+    "checked": 67,
+    "verified": 3,
+    "free": 2,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Auditorium San Fedele → https://www.sanfedele.net/ (gemini+http)",
+   "Klub Zaścianek → https://www.klubzascianek.pl/ (gemini+http)",
+   "Kaitlyn Aurelia Smith → https://kaitlynaureliasmith.com/ (wikidata_free)",
+   "Germany → https://www.deutschland.de/en (wikidata_free)",
+   "Factory Floor → https://www.factoryfloor.co.uk/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20261231-024727",
   "date": "2026-12-31",
   "started_at": "2026-12-31T02:47:27.915740+00:00",
