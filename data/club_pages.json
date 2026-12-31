@@ -1452,5 +1452,79 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-30T14:29:55.485990+00:00"
+ },
+ {
+  "_asked_for": "club:Dublin:Ireland",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-31T01:55:29.704063+00:00"
+ },
+ {
+  "_asked_for": "club:Leipzig:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-31T01:55:29.704063+00:00"
+ },
+ {
+  "_asked_for": "club:Bristol:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-31T01:55:29.704063+00:00"
+ },
+ {
+  "_asked_for": "club:Köln:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-31T01:55:29.704063+00:00"
+ },
+ {
+  "_asked_for": "club:Stockholm:Sweden",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-31T01:55:29.704063+00:00"
+ },
+ {
+  "_asked_for": "club:München:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-31T01:55:29.704063+00:00"
+ },
+ {
+  "_asked_for": "club:Dresden:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-31T01:55:29.704063+00:00"
+ },
+ {
+  "_asked_for": "club:Birmingham:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-31T01:55:29.704063+00:00"
+ },
+ {
+  "_asked_for": "club:Oberhausen:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-31T01:55:29.704063+00:00"
+ },
+ {
+  "_asked_for": "club:Hannover:Germany",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-31T01:55:29.704063+00:00"
+ },
+ {
+  "name": "Gothic Party at Musikzentrum",
+  "city": "Hannover",
+  "country": "Germany",
+  "url": "https://musikzentrum-hannover.de",
+  "asked_at": "2026-12-31T01:55:29.704063+00:00",
+  "_asked_for": "club:Hannover:Germany"
+ },
+ {
+  "_asked_for": "club:Leeds:United Kingdom",
+  "name": null,
+  "url": null,
+  "asked_at": "2026-12-31T01:55:29.704063+00:00"
  }
 ]

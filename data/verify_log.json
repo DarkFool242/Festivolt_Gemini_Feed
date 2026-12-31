@@ -1,5 +1,49 @@
 [
  {
+  "run_id": "gh-20261231-015529",
+  "date": "2026-12-31",
+  "started_at": "2026-12-31T01:55:29.704063+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 282.6,
+  "checked_count": 122,
+  "verified_count": 5,
+  "resolved_free": 2,
+  "resolved_gemini": 2,
+  "still_null": 70,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 31,
+    "verified": 3,
+    "free": 1,
+    "gemini": 2
+   },
+   "artists": {
+    "checked": 43,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Fuchsbau Chemnitz → https://www.c3-chemnitz.de/unsere-haeuser/messe-chemnitz (musicbrainz_free)",
+   "Niebo → https://klubniebo.pl/ (gemini+http)",
+   "Belly Up → https://bellyup.com/ (gemini+http)",
+   "Look Mum No Computer → https://www.lookmumnocomputer.com/ (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261230-142955",
   "date": "2026-12-30",
   "started_at": "2026-12-30T14:29:55.485990+00:00",
