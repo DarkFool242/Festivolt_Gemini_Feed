@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:46:27.650964+00:00",
+  "updated_at": "2026-12-31T02:52:08.244281+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -85,6 +85,7 @@
       "name": "Ball Pink Noir",
       "event_type": "klubb",
       "genres": [
+        "80s",
         "cold wave"
       ],
       "venue": "Slaughterhouse Moabit",
@@ -2020,6 +2021,24 @@
       "country": "USA",
       "official_url": "https://pig-wing.com/",
       "ticket_url": "https://www.ticketmaster.com/pigs-on-the-wing-beyond-pompeii-seattle-washington-01-16-2027/event/0F006550C18A9E80"
+    },
+    {
+      "id": "f15f04f54194bfcb",
+      "added_at": "2026-12-31T02:52:08.244281+00:00",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Two Friends",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "LIV Nightclub Miami",
+      "address": "4441 Collins Ave, Miami Beach, USA",
+      "city": "Miami Beach",
+      "country": "USA",
+      "official_url": "http://www.twofriendsmusic.com/",
+      "ticket_url": "https://www.ticketweb.com/event/two-friends-liv-nightclub-miami-tickets/15060113"
     },
     {
       "id": "28b2a18c8e7aad1a",
@@ -9808,6 +9827,24 @@
       "country": "USA",
       "official_url": "https://lennonstella.com/",
       "ticket_url": "https://www.ticketweb.com/event/lennon-stella-kate-stephenson-pappy-harriets-tickets/15088223"
+    },
+    {
+      "id": "0a8ac1057b9e200b",
+      "added_at": "2026-12-31T02:52:08.244281+00:00",
+      "date": "2027-02-18",
+      "end_date": null,
+      "name": "Metallica: Life Burns Faster",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Sphere",
+      "address": "255 Sands Avenue, Las Vegas, USA",
+      "city": "Las Vegas",
+      "country": "USA",
+      "official_url": "http://www.metallica.com/",
+      "ticket_url": "https://www.ticketmaster.com/metallica-life-burns-faster-las-vegas-nevada-02-18-2027/event/17006461A4E7DFEA"
     },
     {
       "id": "5e95d7963b7f02a4",
@@ -20033,11 +20070,11 @@
         "synth"
       ],
       "venue": "The Independent",
-      "address": "628 Divisadero St., San Francisco, USA",
+      "address": "628 Divisadero St, San Francisco, USA",
       "city": "San Francisco",
       "country": "USA",
       "official_url": "http://iceagecopenhagen.eu/",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZPbd"
+      "ticket_url": "https://www.ticketweb.com/event/iceage-the-independent-tickets/15021433"
     },
     {
       "id": "c6881d70023653b3",
@@ -20526,11 +20563,11 @@
         "synth"
       ],
       "venue": "Lee's Palace",
-      "address": "529 Bloor St W, Toronto, Canada",
+      "address": "529 Bloor Street West, Toronto, Canada",
       "city": "Toronto",
       "country": "Canada",
       "official_url": "http://iceagecopenhagen.eu/",
-      "ticket_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAZPbZ"
+      "ticket_url": "https://www.ticketweb.ca/event/iceage-lees-palace-tickets/15019353"
     },
     {
       "id": "94f363f87c76f073",
