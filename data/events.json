@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:52:08.244281+00:00",
+  "updated_at": "2026-12-31T15:14:17.531901+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -89,7 +89,7 @@
         "cold wave"
       ],
       "venue": "Slaughterhouse Moabit",
-      "address": "Slaughterhouse Moabit, Berlin, Germany",
+      "address": "Slaughterhouse Moabit, Moabit, Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-31-ball-pink-noir-2026/",
@@ -204,7 +204,7 @@
         "dark music"
       ],
       "venue": "Pferdesportpark Karlshorst",
-      "address": "Pferdesportpark Karlshorst, Berlin, Germany",
+      "address": "Pferdesportpark Karlshorst, Lichtenberg, Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-31-the-dark-end/",
@@ -410,6 +410,24 @@
       "country": "Canada",
       "official_url": "http://thieverycorporation.com/",
       "ticket_url": "https://www.ticketmaster.ca/thievery-corporation-vancouver-british-columbia-01-01-2027/event/1100655CC8369AFE"
+    },
+    {
+      "id": "17214a6fd253ddfc",
+      "added_at": "2026-12-31T15:14:17.531901+00:00",
+      "date": "2027-01-01",
+      "end_date": null,
+      "name": "Master & Servant",
+      "event_type": "klubb",
+      "genres": [
+        "darkwave",
+        "synthpop"
+      ],
+      "venue": "Insomnia",
+      "address": "Insomnia, Tempelhof, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/master-servant/",
+      "ticket_url": null
     },
     {
       "id": "070da04ed11fd2f1",
@@ -1044,12 +1062,12 @@
         "gothic",
         "industrial"
       ],
-      "venue": "Gesamte Matrix",
+      "venue": "Matrix",
       "address": "Gesamte Matrix, Bochum, Germany",
       "city": "Bochum",
       "country": "Germany",
       "official_url": "https://matrix-bochum.de/event/eod-empire-of-darkness-2027-01-09",
-      "ticket_url": "https://matrix.ticket.io"
+      "ticket_url": "https://matrix.ticket.io/YbAEfEK1/"
     },
     {
       "id": "2de7b88c963e78cd",
@@ -1831,10 +1849,10 @@
         "synth"
       ],
       "venue": "Musikens Hus",
-      "address": "Karl Johansgatan 16, Göteborg, Sweden",
+      "address": "Carlandersplatsen 4, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
-      "official_url": "https://www.musikenshus.se/winterwaves-2027/",
+      "official_url": "https://www.musikenshus.se/",
       "ticket_url": "https://secure.tickster.com/sv/k564vhrw69zawxu/products"
     },
     {
@@ -3100,6 +3118,24 @@
       "country": "United Kingdom",
       "official_url": "https://www.theunderworldcamden.co.uk/",
       "ticket_url": "https://www.theunderworldcamden.co.uk/event/blackout-club-11th-dec-the-underworld-london-tickets/"
+    },
+    {
+      "id": "8ce976cc5c42053e",
+      "added_at": "2026-12-31T15:14:17.531901+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "CHVRCHES: Album Release Show",
+      "event_type": "spelning",
+      "genres": [
+        "synth",
+        "synthpop"
+      ],
+      "venue": "TRINITY CENTER",
+      "address": "Trinity Centre, Bristol, United Kingdom",
+      "city": "Bristol",
+      "country": "United Kingdom",
+      "official_url": "https://www.trinitybristol.org.uk/whats-on/2027/chvrches-album-release-show",
+      "ticket_url": null
     },
     {
       "id": "392745c3c740d199",
@@ -5240,7 +5276,7 @@
         "goth",
         "gothic"
       ],
-      "venue": "Poppodium Baroeg",
+      "venue": "Baroeg",
       "address": "Spinozaweg 300, 3076 ET Rotterdam, Netherlands",
       "city": "Rotterdam",
       "country": "Netherlands",
@@ -22824,6 +22860,24 @@
       "ticket_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-indianapolis-indiana-04-24-2027/event/0500658317A42D6D"
     },
     {
+      "id": "f4b12c8fe1bba841",
+      "added_at": "2026-12-31T15:14:17.531901+00:00",
+      "date": "2027-04-24",
+      "end_date": null,
+      "name": "Buzzfest w/ Chevelle",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "synth"
+      ],
+      "venue": "Ascend Amphitheater",
+      "address": "First Street and Demonbreun, Nashville, USA",
+      "city": "Nashville",
+      "country": "USA",
+      "official_url": "https://www.buzzfest2021.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkKpF"
+    },
+    {
       "id": "a9bd34216ea91a75",
       "added_at": "2026-12-22T01:46:32.208691+00:00",
       "date": "2027-04-24",
@@ -29151,7 +29205,7 @@
       "address": "Folkets Park, Trollhättan, Sweden",
       "city": "Trollhättan",
       "country": "Sweden",
-      "official_url": "https://subkultfestivalen.se/",
+      "official_url": "https://subkultfestivalen.se",
       "ticket_url": "https://www.tickster.com/se/sv/events/djwhfbxarnkbg9e/2027-07-01/subkultfestivalen-2027"
     },
     {
@@ -30439,7 +30493,7 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "The University of Manchester Students' Union, Oxford Road, Manchester, UK",
+      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
