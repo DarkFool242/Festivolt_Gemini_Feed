@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:51:26.701008+00:00",
+  "updated_at": "2026-12-31T01:46:27.650964+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -19,58 +19,6 @@
       "ticket_url": null
     },
     {
-      "id": "fcc076d2a4f9b96e",
-      "added_at": "2026-12-22T14:53:58.266836+00:00",
-      "date": "2026-12-30",
-      "end_date": null,
-      "name": "Party Take Me Out – Pre-Silvester",
-      "event_type": "klubb",
-      "genres": [
-        "indie"
-      ],
-      "venue": "Werk 2",
-      "address": "Kochstr. 132, 04277 Leipzig",
-      "city": "Leipzig",
-      "country": "Germany",
-      "official_url": "https://www.spontis.de/veranstaltungen/dunkeltanz/",
-      "ticket_url": null
-    },
-    {
-      "id": "b7f804521fac64f7",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-30",
-      "end_date": null,
-      "name": "Take Me Out – Pre-Silvester",
-      "event_type": "klubb",
-      "genres": [
-        "indie"
-      ],
-      "venue": "Werk 2",
-      "address": "Kochstr. 132, 04277 Leipzig",
-      "city": "Leipzig",
-      "country": "Germany",
-      "official_url": "https://www.spontis.de/veranstaltungen/dunkeltanz/",
-      "ticket_url": null
-    },
-    {
-      "id": "8404259913e108b2",
-      "date": "2026-12-30",
-      "end_date": null,
-      "name": "Unheilig",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synthpop"
-      ],
-      "venue": "Festhalle",
-      "address": "Festhalle, Frankfurt, Germany",
-      "city": "Frankfurt",
-      "country": "Germany",
-      "official_url": "https://festhalle.messefrankfurt.com",
-      "ticket_url": null,
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
-    },
-    {
       "id": "f583130e600e9de7",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2026-12-30",
@@ -87,42 +35,6 @@
       "country": "USA",
       "official_url": "https://www.fasterpussycat.com/",
       "ticket_url": "https://www.ticketweb.com/event/faster-pussycat-nasty-passion-alexis-whisky-a-go-go-tickets/14912023"
-    },
-    {
-      "id": "9d686b5e453f1a25",
-      "added_at": "2026-12-26T14:06:27.033503+00:00",
-      "date": "2026-12-30",
-      "end_date": null,
-      "name": "Lights All Night Festival - Ages 18+",
-      "event_type": "festival",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Fair Park",
-      "address": "909 1st Ave, Dallas, USA",
-      "city": "Dallas",
-      "country": "USA",
-      "official_url": "https://lightsallnight.com/",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pg_Z"
-    },
-    {
-      "id": "86085f0c63c03717",
-      "added_at": "2026-12-17T01:46:25.214920+00:00",
-      "date": "2026-12-30",
-      "end_date": null,
-      "name": "They Might Be Giants - All The Best!",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "The Wellmont Theater",
-      "address": "5 Seymour Street, Montclair, USA",
-      "city": "Montclair",
-      "country": "USA",
-      "official_url": "https://www.theymightbegiants.com/",
-      "ticket_url": "https://www.ticketmaster.com/they-might-be-giants-all-the-montclair-new-jersey-12-30-2026/event/0200651BAA76E50B"
     },
     {
       "id": "bd4dcbce1d99c188",
@@ -163,6 +75,23 @@
       "city": "Vienna",
       "country": "Austria",
       "official_url": "https://www.gothic.at/",
+      "ticket_url": null
+    },
+    {
+      "id": "bc424d721d18ebcf",
+      "added_at": "2026-12-31T01:46:27.650964+00:00",
+      "date": "2026-12-31",
+      "end_date": null,
+      "name": "Ball Pink Noir",
+      "event_type": "klubb",
+      "genres": [
+        "cold wave"
+      ],
+      "venue": "Slaughterhouse Moabit",
+      "address": "Slaughterhouse Moabit, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-31-ball-pink-noir-2026/",
       "ticket_url": null
     },
     {
@@ -262,6 +191,23 @@
       "official_url": "https://schwarzes-muenchen.de/events/details/2128-the-69-eyes-silvester-show",
       "ticket_url": null,
       "added_at": "2026-12-08T14:22:16.491220+00:00"
+    },
+    {
+      "id": "eb7e5d858bda17e3",
+      "added_at": "2026-12-31T01:46:27.650964+00:00",
+      "date": "2026-12-31",
+      "end_date": null,
+      "name": "The Dark End",
+      "event_type": "klubb",
+      "genres": [
+        "dark music"
+      ],
+      "venue": "Pferdesportpark Karlshorst",
+      "address": "Pferdesportpark Karlshorst, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2026-12-31-the-dark-end/",
+      "ticket_url": null
     },
     {
       "id": "6e700d1eae162d10",
@@ -14592,10 +14538,10 @@
         "synthpop"
       ],
       "venue": "Melkweg",
-      "address": "Melkweg, Amsterdam, GB",
+      "address": "Lijnbaansgracht 234 A, Amsterdam, Netherlands",
       "city": "Amsterdam",
-      "country": "GB",
-      "official_url": "https://laroux.co.uk/",
+      "country": "Netherlands",
+      "official_url": "http://www.universal-music.co.jp/u-pop/artist/laroux/",
       "ticket_url": "https://www.ticketmaster.nl/event/la-roux-tickets/836888120?language=en-us"
     },
     {
@@ -20087,11 +20033,11 @@
         "synth"
       ],
       "venue": "The Independent",
-      "address": "628 Divisadero St, San Francisco, USA",
+      "address": "628 Divisadero St., San Francisco, USA",
       "city": "San Francisco",
       "country": "USA",
       "official_url": "http://iceagecopenhagen.eu/",
-      "ticket_url": "https://www.ticketweb.com/event/iceage-the-independent-tickets/15021433"
+      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZPbd"
     },
     {
       "id": "c6881d70023653b3",
@@ -20580,11 +20526,11 @@
         "synth"
       ],
       "venue": "Lee's Palace",
-      "address": "529 Bloor Street West, Toronto, Canada",
+      "address": "529 Bloor St W, Toronto, Canada",
       "city": "Toronto",
       "country": "Canada",
       "official_url": "http://iceagecopenhagen.eu/",
-      "ticket_url": "https://www.ticketweb.ca/event/iceage-lees-palace-tickets/15019353"
+      "ticket_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAZPbZ"
     },
     {
       "id": "94f363f87c76f073",
