@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:57:48.029657+00:00",
+  "updated_at": "2027-01-01T15:46:00.355683+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -94,6 +94,24 @@
       "ticket_url": "https://www.ticketmaster.ca/thievery-corporation-vancouver-british-columbia-01-01-2027/event/1100655CC8369AFE"
     },
     {
+      "id": "58cf9045d2029f42",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-01-01",
+      "end_date": null,
+      "name": "BATFEST 2027",
+      "event_type": "festival",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Lepakkomies",
+      "address": "Lepakkomies, Helsinki, Finland",
+      "city": "Helsinki",
+      "country": "Finland",
+      "official_url": "https://loveofgothic.com/events/batfest-2027/",
+      "ticket_url": null
+    },
+    {
       "id": "17214a6fd253ddfc",
       "added_at": "2026-12-31T15:14:17.531901+00:00",
       "date": "2027-01-01",
@@ -126,7 +144,7 @@
         "industrial",
         "synthwave"
       ],
-      "venue": "Darkflower",
+      "venue": "Darkflower Leipzig",
       "address": "Darkflower, Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
@@ -178,13 +196,15 @@
       "event_type": "klubb",
       "genres": [
         "alternative",
+        "darkwave",
         "ebm",
         "goth",
         "industrial",
-        "synth"
+        "synth",
+        "synthpop"
       ],
       "venue": "Electrowerkz",
-      "address": "7 Torrens Street Angel, Islington",
+      "address": "7 Torrens Street Angel, Islington, London, UK",
       "city": "London",
       "country": "UK",
       "official_url": "https://www.electrowerkz.co.uk/",
@@ -296,11 +316,11 @@
         "industrial"
       ],
       "venue": "Urban Spree",
-      "address": "Revaler Str. 99, 10245 Berlin, Germany",
+      "address": "Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
-      "official_url": "https://www.urbanspree.com/program/concerts/hands-label-night-berlin-2027.html",
-      "ticket_url": null
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://www.urbanspree.com/program/concerts/hands-label-night-berlin-2027.html"
     },
     {
       "id": "a1cb22ed317acbcc",
@@ -563,24 +583,6 @@
       "ticket_url": "https://www.universe.com/events/the-bowie-experience-celebrating-david-bowie-s-80th-birthday-tickets-40LHB2?ref=ticketmaster"
     },
     {
-      "id": "1581e81ef5d65a97",
-      "added_at": "2026-12-24T14:48:26.813858+00:00",
-      "date": "2027-01-08",
-      "end_date": null,
-      "name": "90s Goth Klub",
-      "event_type": "klubb",
-      "genres": [
-        "goth",
-        "industrial"
-      ],
-      "venue": "Catch One",
-      "address": "4067 W Pico Blvd, Los Angeles, USA",
-      "city": "Los Angeles",
-      "country": "USA",
-      "official_url": "https://dasbunker.org/",
-      "ticket_url": "https://wl.eventim.us/event/90s-goth-klub/715531?afflky=dasbunker"
-    },
-    {
       "id": "00da5ec29c31e48e",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-08",
@@ -634,6 +636,24 @@
       "country": "United Kingdom",
       "official_url": "https://www.theunderworldcamden.co.uk/",
       "ticket_url": "https://www.theunderworldcamden.co.uk/event/blackout-club-11th-dec-the-underworld-london-tickets/"
+    },
+    {
+      "id": "1581e81ef5d65a97",
+      "added_at": "2026-12-24T14:48:26.813858+00:00",
+      "date": "2027-01-08",
+      "end_date": null,
+      "name": "90s Goth Klub",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "industrial"
+      ],
+      "venue": "Catch One",
+      "address": "4067 W Pico Blvd, Los Angeles, United States",
+      "city": "Los Angeles",
+      "country": "United States",
+      "official_url": "https://dasbunker.org/",
+      "ticket_url": "https://wl.eventim.us/event/90s-goth-klub/715531?afflky=dasbunker"
     },
     {
       "id": "4f6213bace2a9877",
@@ -1246,8 +1266,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-klubb-dod-compilation-vol-2-releaseparty/",
@@ -1401,27 +1421,6 @@
       "added_at": "2026-12-08T14:22:16.491220+00:00"
     },
     {
-      "id": "44c279e667a0fc6a",
-      "added_at": "2026-12-12T23:02:20.672049+00:00",
-      "date": "2027-01-16",
-      "end_date": null,
-      "name": "Grausame Töchter",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "goth",
-        "industrial",
-        "pop",
-        "techno"
-      ],
-      "venue": "Moritzbastei",
-      "address": "Moritzbastei, Leipzig, DE",
-      "city": "Leipzig",
-      "country": "DE",
-      "official_url": "https://www.grausametoechter.de/",
-      "ticket_url": null
-    },
-    {
       "id": "11a20e6a4c29df1f",
       "added_at": "2026-12-17T01:46:25.214920+00:00",
       "date": "2027-01-16",
@@ -1438,6 +1437,27 @@
       "country": "France",
       "official_url": "https://personagrataagency.com/events/",
       "ticket_url": "https://www.lalune.net/agenda/evenement/miossec-1"
+    },
+    {
+      "id": "44c279e667a0fc6a",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-01-16",
+      "end_date": null,
+      "name": "Grausame Töchter",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial",
+        "pop",
+        "techno"
+      ],
+      "venue": "Moritzbastei",
+      "address": "Moritzbastei, Leipzig, Germany",
+      "city": "Leipzig",
+      "country": "Germany",
+      "official_url": "https://www.grausametoechter.de/",
+      "ticket_url": null
     },
     {
       "id": "848b74b29ad2bbd7",
@@ -1952,8 +1972,8 @@
       "genres": [
         "post-punk"
       ],
-      "venue": "02 Academy",
-      "address": "02 Academy, Leeds, United Kingdom",
+      "venue": "O2 Academy",
+      "address": "O2 Academy, Leeds, United Kingdom",
       "city": "Leeds",
       "country": "United Kingdom",
       "official_url": "https://themarychain.com/",
@@ -1984,6 +2004,24 @@
       "name": "The Psychedelic Furs",
       "event_type": "spelning",
       "genres": [
+        "post-punk"
+      ],
+      "venue": "o2 Academy",
+      "address": "o2 Academy, Leeds, United Kingdom",
+      "city": "Leeds",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
+      "id": "2c8174e3eef772ab",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-01-19",
+      "end_date": null,
+      "name": "The Psychedelic Furs & The Jesus And Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
         "post-punk"
       ],
       "venue": "o2 Academy",
@@ -2171,6 +2209,24 @@
       "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
+      "id": "36cdd69754654204",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-01-20",
+      "end_date": null,
+      "name": "The Psychedelic Furs & The Jesus And Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Usher Hall",
+      "address": "Usher Hall, Edinburgh, United Kingdom",
+      "city": "Edinburgh",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
       "id": "37899e0a0983057d",
       "added_at": "2026-12-19T13:20:33.555777+00:00",
       "date": "2027-01-21",
@@ -2311,6 +2367,7 @@
       "name": "Fangoria",
       "event_type": "spelning",
       "genres": [
+        "synth",
         "synthpop"
       ],
       "venue": "Auditorio Nacional",
@@ -2567,13 +2624,15 @@
       "ticket_url": null
     },
     {
-      "id": "f75358815a85945e",
-      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "id": "3a42e6e48633abe6",
+      "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-01-22",
       "end_date": null,
-      "name": "FANGORIA + NANCYS RUBIAS",
+      "name": "Fangoria",
       "event_type": "spelning",
       "genres": [
+        "goth",
+        "synth",
         "synthpop"
       ],
       "venue": "Escenario GNP Seguros",
@@ -2584,14 +2643,13 @@
       "ticket_url": "https://www.ticketmaster.com.mx/event/140064F0D4F2DC05"
     },
     {
-      "id": "3a42e6e48633abe6",
-      "added_at": "2026-12-11T11:39:10.044656+00:00",
+      "id": "f75358815a85945e",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-01-22",
       "end_date": null,
-      "name": "Fangoria",
+      "name": "Fangoria & Nancys Rubias",
       "event_type": "spelning",
       "genres": [
-        "goth",
         "synth",
         "synthpop"
       ],
@@ -2871,6 +2929,24 @@
       "ticket_url": null
     },
     {
+      "id": "919dacdef13b1fbb",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-01-22",
+      "end_date": null,
+      "name": "The Psychedelic Furs & The Jesus And Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "o2 Academy",
+      "address": "o2 Academy, Glasgow, United Kingdom",
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
       "id": "bc2f795788732f3d",
       "added_at": "2026-12-11T00:01:00.533398+00:00",
       "date": "2027-01-23",
@@ -2924,27 +3000,6 @@
       "country": "Canada",
       "official_url": "https://www.starliteroom.ca/",
       "ticket_url": null
-    },
-    {
-      "id": "96da7e435ab5d277",
-      "added_at": "2026-12-12T23:02:20.672049+00:00",
-      "date": "2027-01-23",
-      "end_date": null,
-      "name": "Grausame Töchter",
-      "event_type": "spelning",
-      "genres": [
-        "ebm",
-        "goth",
-        "industrial",
-        "pop",
-        "techno"
-      ],
-      "venue": "KitKatClub",
-      "address": "KitKatClub, Berlin, DE",
-      "city": "Berlin",
-      "country": "DE",
-      "official_url": "https://www.grausametoechter.de/",
-      "ticket_url": "https://kitkatclub.org/"
     },
     {
       "id": "61d0dacec582f7dd",
@@ -3005,6 +3060,27 @@
       "country": "Germany",
       "official_url": "http://amorphis.net/",
       "ticket_url": "https://www.ticketmaster.de/event/amorphis-borderlands-tour-2027-tickets/356208147?language=en-us"
+    },
+    {
+      "id": "96da7e435ab5d277",
+      "added_at": "2026-12-12T23:02:20.672049+00:00",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "Grausame Töchter",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "goth",
+        "industrial",
+        "pop",
+        "techno"
+      ],
+      "venue": "KitKatClub",
+      "address": "KitKatClub, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.grausametoechter.de/",
+      "ticket_url": "https://kitkatclub.org/"
     },
     {
       "id": "3ed61fd365c57f93",
@@ -3350,6 +3426,24 @@
       "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
+      "id": "f5edb44d131191fa",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-01-23",
+      "end_date": null,
+      "name": "The Psychedelic Furs & The Jesus And Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Academy",
+      "address": "Academy, Manchester, United Kingdom",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
       "id": "d70a7e468b349958",
       "added_at": "2026-12-14T10:04:14.519962+00:00",
       "date": "2027-01-24",
@@ -3528,6 +3622,24 @@
       "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
+      "id": "8c01c7558d75bb6c",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-01-25",
+      "end_date": null,
+      "name": "The Psychedelic Furs & The Jesus And Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Beacon",
+      "address": "Beacon, Bristol, United Kingdom",
+      "city": "Bristol",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
       "id": "753582d203791651",
       "added_at": "2026-12-14T10:04:14.519962+00:00",
       "date": "2027-01-26",
@@ -3695,6 +3807,24 @@
       "name": "The Psychedelic Furs",
       "event_type": "spelning",
       "genres": [
+        "post-punk"
+      ],
+      "venue": "o2 Academy",
+      "address": "o2 Academy, Birmingham, United Kingdom",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
+      "id": "1e78b4a7955c6c51",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-01-26",
+      "end_date": null,
+      "name": "The Psychedelic Furs & The Jesus And Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
         "post-punk"
       ],
       "venue": "o2 Academy",
@@ -3956,24 +4086,6 @@
       "ticket_url": "https://www.squarefestival.pt/tickets"
     },
     {
-      "id": "b428b0aa9f3a4c28",
-      "added_at": "2026-12-17T14:16:00.479411+00:00",
-      "date": "2027-01-28",
-      "end_date": null,
-      "name": "The Psychedelic Furs + The Jesus and Mary Chain",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Brighton Dome",
-      "address": "29 New Road, Brighton, UK",
-      "city": "Brighton",
-      "country": "UK",
-      "official_url": "https://themarychain.com/",
-      "ticket_url": "https://www.ticketmaster.co.uk/the-psychedelic-furs-the-jesus-and-brighton-28-01-2027/event/1F00653EFD0D836D"
-    },
-    {
       "id": "9ca2b576398c31b6",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-01-28",
@@ -4132,6 +4244,25 @@
       "ticket_url": null
     },
     {
+      "id": "b428b0aa9f3a4c28",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-01-28",
+      "end_date": null,
+      "name": "The Psychedelic Furs & The Jesus And Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Brighton Dome",
+      "address": "Brighton Dome, Brighton, United Kingdom",
+      "city": "Brighton",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
       "id": "dbc44592ac2f20c0",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-01-29",
@@ -4205,7 +4336,7 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Markthalle",
+      "venue": "Markthalle Hamburg",
       "address": "Klosterwall 11, Hamburg, Germany",
       "city": "Hamburg",
       "country": "Germany",
@@ -4465,6 +4596,24 @@
       "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
     },
     {
+      "id": "a9e4bbe7a4b1b804",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-01-29",
+      "end_date": null,
+      "name": "The Psychedelic Furs & The Jesus And Mary Chain",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "British Airways ARC",
+      "address": "British Airways ARC, London, United Kingdom",
+      "city": "London",
+      "country": "United Kingdom",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.aegpresents.co.uk/event/the-jesus-and-mary-chain-the-psychedelic-furs/"
+    },
+    {
       "id": "9447d21cd8933ad2",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-01-30",
@@ -4518,6 +4667,24 @@
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "7cfef441c73d714f",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-01-30",
+      "end_date": null,
+      "name": "Festival for the Masses",
+      "event_type": "festival",
+      "genres": [
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Markthalle Hamburg",
+      "address": "Klosterwall 11, Hamburg, Germany",
+      "city": "Hamburg",
+      "country": "Germany",
+      "official_url": "https://markthalle-hamburg.de/",
       "ticket_url": null
     },
     {
@@ -5020,6 +5187,24 @@
       "country": "Poland",
       "official_url": "http://therasmus.com/",
       "ticket_url": "https://www.ticketmaster.pl/event/the-rasmus-weirdo-tour-tickets/487994806?language=en-us"
+    },
+    {
+      "id": "470aacb337588822",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-01-31",
+      "end_date": null,
+      "name": "Fangoria",
+      "event_type": "festival",
+      "genres": [
+        "synth",
+        "synthpop"
+      ],
+      "venue": "Bodega TIO PEPE Las Copas",
+      "address": "Bodega TIO PEPE Las Copas, Jerez, Spain",
+      "city": "Jerez",
+      "country": "Spain",
+      "official_url": "https://www.fangoriaoficial.com/",
+      "ticket_url": "https://www.veraneaenlabodega.com/espectaculo/2027/tio-pepe-festival/fangoria"
     },
     {
       "id": "68846ed40ed20ba1",
@@ -6070,8 +6255,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-demonen-sekret-teknik-maskinpop-dj-the-fixx-bday-bash/",
@@ -7555,8 +7740,8 @@
         "post-punk",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-giftorm-decibel-blonde-deposit/",
@@ -7674,8 +7859,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-then-comes-silence-canis-lupus/",
@@ -8108,7 +8293,7 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-02-13",
       "end_date": null,
-      "name": "Absolute Body Control - 31 Jahre Bunker Strasse E",
+      "name": "Absolute Body Control 31 Jahre Bunker Strasse E",
       "event_type": "spelning",
       "genres": [
         "ebm",
@@ -8117,7 +8302,7 @@
         "synthpop"
       ],
       "venue": "Reithalle Straße E",
-      "address": "Reithalle Straße E, Dresden, Germany",
+      "address": "Dresden, Germany",
       "city": "Dresden",
       "country": "Germany",
       "official_url": "https://www.dirkivens.com/",
@@ -9677,6 +9862,24 @@
       "ticket_url": "https://lista.djclubbar.com.br/"
     },
     {
+      "id": "d7fa66f8c2f950cd",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Sonar Complexo DJ Club",
+      "event_type": "klubb",
+      "genres": [
+        "electronic",
+        "industrial"
+      ],
+      "venue": "Complexo DJ Club",
+      "address": "Sao Paulo, Brazil",
+      "city": "Sao Paulo",
+      "country": "Brazil",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://lista.djclubbar.com.br/"
+    },
+    {
       "id": "75692158d6c03d3c",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-02-19",
@@ -10150,6 +10353,24 @@
       "ticket_url": null
     },
     {
+      "id": "6f4eded039e641f5",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "Absolute Body Control Madame",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "minimal synth"
+      ],
+      "venue": "Madame",
+      "address": "Sao Paulo, Brazil",
+      "city": "Sao Paulo",
+      "country": "Brazil",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": null
+    },
+    {
       "id": "87c2be060c06300b",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-20",
@@ -10315,8 +10536,8 @@
         "minimal wave",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-white-birches-sally-dige/",
@@ -11574,8 +11795,8 @@
         "industrial",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-clock-dva-the-cassandra-complex-rhys-fulber/",
@@ -12782,8 +13003,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-inat-bakat-klubb-dod-linear-movement-var-kinder-aus-asbest/",
@@ -14635,8 +14856,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-stockholm/",
@@ -15004,6 +15225,24 @@
       "ticket_url": null
     },
     {
+      "id": "70295ef956e9aa3c",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-03-11",
+      "end_date": null,
+      "name": "Dirk Ivens best-of set Plan B",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "electronic"
+      ],
+      "venue": "Plan B",
+      "address": "Malmö, Sweden",
+      "city": "Malmö",
+      "country": "Sweden",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": null
+    },
+    {
       "id": "ad1978a4e6dc103f",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-11",
@@ -15014,8 +15253,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Göteborg, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-goteborg/",
@@ -15375,6 +15614,24 @@
       "ticket_url": null
     },
     {
+      "id": "1376e08a7fa72112",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-03-12",
+      "end_date": null,
+      "name": "Dirk Ivens best-of set Slaktkyrkan",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "electronic"
+      ],
+      "venue": "Slaktkyrkan",
+      "address": "Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": null
+    },
+    {
       "id": "8306ac98c443c6b0",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-12",
@@ -15504,8 +15761,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Malmö, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Malmö, Sweden",
       "city": "Malmö",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-the-chameleons-malmo/",
@@ -15949,6 +16206,24 @@
       ],
       "venue": "Filmstudios",
       "address": "Filmstudios, Göteborg, Sweden",
+      "city": "Göteborg",
+      "country": "Sweden",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": null
+    },
+    {
+      "id": "798a34515ea6e00c",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-03-13",
+      "end_date": null,
+      "name": "Dirk Ivens best-of set Filmstudios",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "electronic"
+      ],
+      "venue": "Filmstudios",
+      "address": "Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
       "official_url": "https://www.dirkivens.com/",
@@ -17147,24 +17422,6 @@
       "ticket_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-mankato-minnesota-03-19-2027/event/06006582C328BAEC"
     },
     {
-      "id": "a873c2fb06e723ff",
-      "added_at": "2026-12-17T14:16:00.479411+00:00",
-      "date": "2027-03-19",
-      "end_date": null,
-      "name": "The Psychedelic Furs",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "The Show at Agua Caliente Casino Rancho Mirage",
-      "address": "32250 Bob Hope Dr, Rancho Mirage, USA",
-      "city": "Rancho Mirage",
-      "country": "USA",
-      "official_url": "http://www.thepsychedelicfurs.com/",
-      "ticket_url": "https://www.ticketmaster.com/the-psychedelic-furs-rancho-mirage-california-03-19-2027/event/0900656DEECA6F28"
-    },
-    {
       "id": "cb51a16f6b4feedb",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-03-19",
@@ -17182,6 +17439,25 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-san-diego-california-03-19-2027/event/0A00634AB6C469D2"
+    },
+    {
+      "id": "a873c2fb06e723ff",
+      "added_at": "2026-12-17T14:16:00.479411+00:00",
+      "date": "2027-03-19",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk",
+        "synth"
+      ],
+      "venue": "The Show at Agua Caliente",
+      "address": "The Show at Agua Caliente, Rancho Mirage, United States",
+      "city": "Rancho Mirage",
+      "country": "United States",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/0900656DEECA6F28"
     },
     {
       "id": "4c77b826e84401ea",
@@ -17290,8 +17566,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-synthslaggan-2027-live-karin-park-menticide-comfort-module-nox-moderna/",
@@ -17540,6 +17816,24 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-los-angeles-california-03-20-2027/event/0900634AE6286D6D"
+    },
+    {
+      "id": "95b9738e17e56362",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-03-20",
+      "end_date": null,
+      "name": "The Psychedelic Furs",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Bridges Auditorium",
+      "address": "Bridges Auditorium, Claremont, United States",
+      "city": "Claremont",
+      "country": "United States",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.axs.com/events/1621571/the-psychedelic-furs-tickets"
     },
     {
       "id": "ecb71f32977e98c9",
@@ -17949,6 +18243,24 @@
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-seattle-washington-03-24-2027/event/0F00634AD284799A"
     },
     {
+      "id": "eb11c4f41ff95b75",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-03-24",
+      "end_date": null,
+      "name": "The Psychedelic Furs & Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "Aztec Theatre",
+      "address": "Aztec Theatre, San Antonio, United States",
+      "city": "San Antonio",
+      "country": "United States",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.ticketmaster.com/event/3A006451E6C4A746"
+    },
+    {
       "id": "cd246bc5e4c98933",
       "added_at": "2026-12-17T14:16:00.479411+00:00",
       "date": "2027-03-25",
@@ -17965,6 +18277,24 @@
       "country": "USA",
       "official_url": "http://www.thepsychedelicfurs.com/",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvso0"
+    },
+    {
+      "id": "1c442c92e330b50b",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-03-25",
+      "end_date": null,
+      "name": "The Psychedelic Furs & Living Colour",
+      "event_type": "spelning",
+      "genres": [
+        "goth",
+        "post-punk"
+      ],
+      "venue": "ACL Live at the Moody Theater",
+      "address": "ACL Live at the Moody Theater, Austin, United States",
+      "city": "Austin",
+      "country": "United States",
+      "official_url": "https://thepsychedelicfurs.com/",
+      "ticket_url": "https://www.axs.com/events/1608388/the-psychedelic-furs-tickets?skin=acllive"
     },
     {
       "id": "e9f16b562d62cb8c",
@@ -18385,8 +18715,8 @@
         "post-punk",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-paskmorker-3/",
@@ -18573,6 +18903,24 @@
       ],
       "venue": "Club Volta",
       "address": "Club Volta, Köln, Germany",
+      "city": "Köln",
+      "country": "Germany",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://club-volta.com/event/2027-04-27-a-split-second-best-of-dirk-ivens-the-invincible-spirit"
+    },
+    {
+      "id": "72e8fd7e063fff24",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-03-27",
+      "end_date": null,
+      "name": "Dirk Ivens best-of set Club Volta",
+      "event_type": "klubb",
+      "genres": [
+        "ebm",
+        "electronic"
+      ],
+      "venue": "Club Volta",
+      "address": "Köln, Germany",
       "city": "Köln",
       "country": "Germany",
       "official_url": "https://www.dirkivens.com/",
@@ -19349,24 +19697,6 @@
       "ticket_url": "https://blutengel.tix.to/tour2027"
     },
     {
-      "id": "adbd5718ba348ac4",
-      "added_at": "2026-12-27T16:32:18.490964+00:00",
-      "date": "2027-04-02",
-      "end_date": null,
-      "name": "90s Goth Klub",
-      "event_type": "klubb",
-      "genres": [
-        "goth",
-        "industrial"
-      ],
-      "venue": "Catch One",
-      "address": "4067 W Pico Blvd, Los Angeles, USA",
-      "city": "Los Angeles",
-      "country": "USA",
-      "official_url": "https://dasbunker.org/",
-      "ticket_url": "https://wl.seetickets.us/event/star-wars-night/647451?afflky=dasbunker"
-    },
-    {
       "id": "0a0e82a64886af0f",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-02",
@@ -19493,6 +19823,24 @@
       "country": "USA",
       "official_url": "http://www.vnvnation.com/",
       "ticket_url": "https://www.ticketmaster.com/vnv-nation-an-evening-with-detroit-michigan-04-02-2027/event/08006349A26A1BA2"
+    },
+    {
+      "id": "adbd5718ba348ac4",
+      "added_at": "2026-12-27T16:32:18.490964+00:00",
+      "date": "2027-04-02",
+      "end_date": null,
+      "name": "90s Goth Klub",
+      "event_type": "klubb",
+      "genres": [
+        "goth",
+        "industrial"
+      ],
+      "venue": "Catch One",
+      "address": "Catch One, Los Angeles, United States",
+      "city": "Los Angeles",
+      "country": "United States",
+      "official_url": "https://dasbunker.org/",
+      "ticket_url": "https://wl.seetickets.us/event/star-wars-night/647451?afflky=dasbunker"
     },
     {
       "id": "6062cb057b11cbe5",
@@ -20137,6 +20485,24 @@
       ],
       "venue": "De Casino",
       "address": "De Casino, Sint-Niklaas, Belgium",
+      "city": "Sint-Niklaas",
+      "country": "Belgium",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": "https://decasino.be/concert/motork-parkaparaplu-boi/"
+    },
+    {
+      "id": "767aa6cb9bfd041e",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-04-09",
+      "end_date": null,
+      "name": "Motor!k De Casino",
+      "event_type": "spelning",
+      "genres": [
+        "electronic",
+        "krautrock"
+      ],
+      "venue": "De Casino",
+      "address": "Sint-Niklaas, Belgium",
       "city": "Sint-Niklaas",
       "country": "Belgium",
       "official_url": "https://www.dirkivens.com/",
@@ -22184,14 +22550,14 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-04-23",
       "end_date": null,
-      "name": "Sonar - Forms Of Hands",
+      "name": "Sonar Forms Of Hands",
       "event_type": "festival",
       "genres": [
         "ebm",
         "industrial"
       ],
       "venue": "Forms Of Hands",
-      "address": "Forms Of Hands, Bönen, Germany",
+      "address": "Bönen, Germany",
       "city": "Bönen",
       "country": "Germany",
       "official_url": "https://www.dirkivens.com/",
@@ -22227,8 +22593,8 @@
         "goth",
         "post-punk"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-black-doldrums-aethereals/",
@@ -23678,8 +24044,8 @@
         "post-punk",
         "synthpop"
       ],
-      "venue": "Blackpool",
-      "address": "Blackpool, Blackpool, UK",
+      "venue": "Indie By The Sea",
+      "address": "Indie By The Sea, Blackpool, UK",
       "city": "Blackpool",
       "country": "UK",
       "official_url": "https://peterhookandthelight.live/",
@@ -24287,7 +24653,7 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-05-07",
       "end_date": null,
-      "name": "Absolute Body Control - Out Of Line Weekender",
+      "name": "Absolute Body Control Out Of Line Weekender",
       "event_type": "festival",
       "genres": [
         "ebm",
@@ -24296,7 +24662,7 @@
         "synthpop"
       ],
       "venue": "Out Of Line Weekender",
-      "address": "Out Of Line Weekender, Berlin, Germany",
+      "address": "Berlin, Germany",
       "city": "Berlin",
       "country": "Germany",
       "official_url": "https://www.dirkivens.com/",
@@ -25142,15 +25508,15 @@
       "added_at": "2026-12-30T15:01:29.784902+00:00",
       "date": "2027-05-14",
       "end_date": "2027-05-17",
-      "name": "Dive - Wave-Gotik-Treffen",
+      "name": "Dive Wave-Gotik Treffen",
       "event_type": "festival",
       "genres": [
         "ebm",
         "goth",
         "industrial"
       ],
-      "venue": "Wave-Gotik-Treffen",
-      "address": "Wave-Gotik-Treffen, Leipzig, Germany",
+      "venue": "Wave-Gotik Treffen",
+      "address": "Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://www.dirkivens.com/",
@@ -25180,7 +25546,7 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-05-14",
       "end_date": "2027-05-17",
-      "name": "Sonar - Wave-Gotik-Treffen",
+      "name": "Sonar Wave-Gotik Treffen",
       "event_type": "festival",
       "genres": [
         "darkwave",
@@ -25188,8 +25554,8 @@
         "goth",
         "industrial"
       ],
-      "venue": "Wave-Gotik-Treffen",
-      "address": "Wave-Gotik-Treffen, Leipzig, Germany",
+      "venue": "Wave-Gotik Treffen",
+      "address": "Leipzig, Germany",
       "city": "Leipzig",
       "country": "Germany",
       "official_url": "https://www.dirkivens.com/",
@@ -25996,6 +26362,24 @@
       "ticket_url": null
     },
     {
+      "id": "406d3a814ed906bd",
+      "added_at": "2026-12-15T01:46:30.515264+00:00",
+      "date": "2027-05-21",
+      "end_date": null,
+      "name": "Peter Hook and the Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synth"
+      ],
+      "venue": "The Fire Station",
+      "address": "The Fire Station, Sunderland, UK",
+      "city": "Sunderland",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": null
+    },
+    {
       "id": "e8a017180b2755bb",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-05-21",
@@ -26068,24 +26452,6 @@
       "country": "USA",
       "official_url": "https://verbodenfestival.com/",
       "ticket_url": "https://verbodentickets.com"
-    },
-    {
-      "id": "406d3a814ed906bd",
-      "added_at": "2026-12-15T01:46:30.515264+00:00",
-      "date": "2027-05-21",
-      "end_date": null,
-      "name": "Peter Hook and the Light",
-      "event_type": "spelning",
-      "genres": [
-        "post-punk",
-        "synth"
-      ],
-      "venue": "The Fire Station",
-      "address": "Sunderland, United Kingdom",
-      "city": "Sunderland",
-      "country": "United Kingdom",
-      "official_url": "https://peterhookandthelight.live/",
-      "ticket_url": null
     },
     {
       "id": "32ec58b90950b251",
@@ -26188,6 +26554,23 @@
       "date": "2027-05-22",
       "end_date": null,
       "name": "Interzone",
+      "event_type": "festival",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Corn Exchange",
+      "address": "Corn Exchange, Edinburgh, UK",
+      "city": "Edinburgh",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://www.seetickets.com/event/interzone-with-peter-hook-the-light-more/edinburgh-corn-exchange/3712722"
+    },
+    {
+      "id": "6752e53493bf21bc",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-05-22",
+      "end_date": null,
+      "name": "Interzone with Peter Hook & The Light",
       "event_type": "festival",
       "genres": [
         "post-punk"
@@ -26694,11 +27077,12 @@
       "event_type": "spelning",
       "genres": [
         "coldwave",
+        "darkwave",
         "minimal wave",
         "synth"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-modele-ond-cirkel/",
@@ -26887,6 +27271,26 @@
       "ticket_url": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-houston-texas-05-28-2027/event/3A006553FDA83DDF"
     },
     {
+      "id": "e056bf7893efc0e7",
+      "added_at": "2026-12-18T01:46:51.640654+00:00",
+      "date": "2027-05-29",
+      "end_date": null,
+      "name": "Modèle + Siluett",
+      "event_type": "spelning",
+      "genres": [
+        "coldwave",
+        "darkwave",
+        "minimal wave",
+        "synth"
+      ],
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "official_url": "https://klubbdod.se/event/2027-modele-siluett/",
+      "ticket_url": null
+    },
+    {
       "id": "ba2a32e322d33edb",
       "added_at": "2026-12-27T01:44:26.934600+00:00",
       "date": "2027-05-29",
@@ -26955,25 +27359,6 @@
       ],
       "venue": "Klubb Död",
       "address": "Klubb Död, Stockholm, Sweden",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "official_url": "https://klubbdod.se/event/2027-modele-siluett/",
-      "ticket_url": null
-    },
-    {
-      "id": "e056bf7893efc0e7",
-      "added_at": "2026-12-18T01:46:51.640654+00:00",
-      "date": "2027-05-29",
-      "end_date": null,
-      "name": "Modèle Siluett",
-      "event_type": "spelning",
-      "genres": [
-        "coldwave",
-        "minimal wave",
-        "synth"
-      ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-modele-siluett/",
@@ -27780,7 +28165,7 @@
       "added_at": "2026-12-12T23:02:20.672049+00:00",
       "date": "2027-06-12",
       "end_date": null,
-      "name": "Absolute Body Control - Dark City Fest",
+      "name": "Absolute Body Control Dark City Fest",
       "event_type": "festival",
       "genres": [
         "ebm",
@@ -27789,7 +28174,7 @@
         "synthpop"
       ],
       "venue": "Dark City Fest",
-      "address": "Dark City Fest, Benidorm, Spain",
+      "address": "Benidorm, Spain",
       "city": "Benidorm",
       "country": "Spain",
       "official_url": "https://www.dirkivens.com/",
@@ -29500,6 +29885,23 @@
       "ticket_url": "https://www.ticketmaster.com/matchbox-twenty-30-saratoga-springs-new-york-07-20-2027/event/000065469B7D4AF3"
     },
     {
+      "id": "1e6f3f43e2898a57",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-07-22",
+      "end_date": null,
+      "name": "Peter Hook and the Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Priory Park",
+      "address": "Priory Park, Southend, UK",
+      "city": "Southend",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://www.madnesspriorypark.com"
+    },
+    {
       "id": "3fd2f8937c2e535f",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-07-24",
@@ -30451,8 +30853,8 @@
         "synth",
         "synthpop"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-b-movie/",
@@ -31064,6 +31466,24 @@
       "ticket_url": null
     },
     {
+      "id": "6bc506f39ad3b1f2",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-10-16",
+      "end_date": null,
+      "name": "Absolute Body Control Essigfabrik",
+      "event_type": "spelning",
+      "genres": [
+        "ebm",
+        "minimal synth"
+      ],
+      "venue": "Essigfabrik",
+      "address": "Köln, Germany",
+      "city": "Köln",
+      "country": "Germany",
+      "official_url": "https://www.dirkivens.com/",
+      "ticket_url": null
+    },
+    {
       "id": "dda4e15b45ed608d",
       "added_at": "2026-12-17T14:16:00.479411+00:00",
       "date": "2027-10-16",
@@ -31129,8 +31549,8 @@
         "ebm",
         "industrial"
       ],
-      "venue": "Klubb Död",
-      "address": "Stockholm, Sweden",
+      "venue": "Klubb DÖD",
+      "address": "Klubb DÖD, Stockholm, Sweden",
       "city": "Stockholm",
       "country": "Sweden",
       "official_url": "https://klubbdod.se/event/2027-suicide-commando-miseria-ultima-breach-unit/",
@@ -31352,6 +31772,23 @@
       "ticket_url": null
     },
     {
+      "id": "974a2241757dd1fe",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-11-10",
+      "end_date": null,
+      "name": "Peter Hook and the Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk"
+      ],
+      "venue": "Savoy",
+      "address": "Savoy, Cork, Ireland",
+      "city": "Cork",
+      "country": "Ireland",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": null
+    },
+    {
       "id": "361ebaf0cf8be994",
       "added_at": "2026-12-30T15:01:29.784902+00:00",
       "date": "2027-11-11",
@@ -31380,11 +31817,11 @@
         "synth"
       ],
       "venue": "3Olympia Theatre",
-      "address": "73 Dame Street, Dublin, Ireland",
+      "address": "3Olympia Theatre, Dublin, Ireland",
       "city": "Dublin",
       "country": "Ireland",
-      "official_url": "https://peterhookandthelight.live",
-      "ticket_url": "https://www.ticketmaster.ie/peter-hook-and-the-light-dublin-11-11-2027/event/1800652EE1E25671"
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://www.ticketmaster.ie/artist/1783912?venueId=198239"
     },
     {
       "id": "416f0fe67467ede5",
@@ -31422,6 +31859,24 @@
       "ticket_url": "https://www.ticketmaster.ie/artist/1783912?venueId=459772"
     },
     {
+      "id": "ebe9f0d61166736f",
+      "added_at": "2026-12-15T01:46:30.515264+00:00",
+      "date": "2027-11-12",
+      "end_date": null,
+      "name": "Peter Hook and the Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Limelight",
+      "address": "Limelight, Belfast, UK",
+      "city": "Belfast",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://www.ticketmaster.ie/artist/1783912?venueId=459772"
+    },
+    {
       "id": "8cf25ca1acaff400",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-11-12",
@@ -31437,24 +31892,6 @@
       "country": "UK",
       "official_url": "https://peterhookandthelight.live",
       "ticket_url": "https://www.ticketmaster.ie/peter-hook-and-the-light-unknown-belfast-12-11-2027/event/3800652AEAF2273E"
-    },
-    {
-      "id": "ebe9f0d61166736f",
-      "added_at": "2026-12-15T01:46:30.515264+00:00",
-      "date": "2027-11-12",
-      "end_date": null,
-      "name": "Peter Hook and the Light",
-      "event_type": "spelning",
-      "genres": [
-        "post-punk",
-        "synth"
-      ],
-      "venue": "Limelight",
-      "address": "Belfast, United Kingdom",
-      "city": "Belfast",
-      "country": "United Kingdom",
-      "official_url": "https://peterhookandthelight.live/",
-      "ticket_url": "https://www.ticketmaster.ie/artist/1783912?venueId=459772"
     },
     {
       "id": "f107fb2d2a005732",
@@ -31557,9 +31994,9 @@
         "synth"
       ],
       "venue": "Tramshed",
-      "address": "Cardiff, United Kingdom",
+      "address": "Tramshed, Cardiff, UK",
       "city": "Cardiff",
-      "country": "United Kingdom",
+      "country": "UK",
       "official_url": "https://peterhookandthelight.live/",
       "ticket_url": "https://pinkdot.seetickets.com/event/peter-hook-the-light/tramshed/3714115"
     },
@@ -31612,11 +32049,28 @@
         "synth"
       ],
       "venue": "KK's Steel Mill",
-      "address": "Wolverhampton, United Kingdom",
+      "address": "KK's Steel Mill, Wolverhampton, UK",
       "city": "Wolverhampton",
-      "country": "United Kingdom",
+      "country": "UK",
       "official_url": "https://peterhookandthelight.live/",
       "ticket_url": "https://pinkdot.seetickets.com/event/peter-hook-the-light/kks-steel-mill/3722017"
+    },
+    {
+      "id": "4f0a9cd952f9e589",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-11-20",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "3 Arena",
+      "address": "3 Arena, Dublin, Ireland",
+      "city": "Dublin",
+      "country": "Ireland",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "eab4856b22982040",
@@ -31671,6 +32125,24 @@
       "ticket_url": "https://dice.fm/partner/tickets/event/8e7dor-peter-hook-and-the-light-20th-nov-chalk-brighton-tickets"
     },
     {
+      "id": "a77349914587cec5",
+      "added_at": "2026-12-15T01:46:30.515264+00:00",
+      "date": "2027-11-20",
+      "end_date": null,
+      "name": "Peter Hook and the Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Chalk",
+      "address": "Chalk, Brighton, UK",
+      "city": "Brighton",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://dice.fm/partner/tickets/event/8e7dor-peter-hook-and-the-light-20th-nov-chalk-brighton-tickets"
+    },
+    {
       "id": "71125e71ebeef87f",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-11-20",
@@ -31705,24 +32177,6 @@
       "country": "USA",
       "official_url": "https://www.hilaryduff.com/",
       "ticket_url": "https://www.ticketmaster.com/hilary-duff-the-lucky-me-tour-anaheim-california-11-20-2027/event/0900653698966358"
-    },
-    {
-      "id": "a77349914587cec5",
-      "added_at": "2026-12-15T01:46:30.515264+00:00",
-      "date": "2027-11-20",
-      "end_date": null,
-      "name": "Peter Hook and the Light",
-      "event_type": "spelning",
-      "genres": [
-        "post-punk",
-        "synth"
-      ],
-      "venue": "Chalk",
-      "address": "Brighton, United Kingdom",
-      "city": "Brighton",
-      "country": "United Kingdom",
-      "official_url": "https://peterhookandthelight.live/",
-      "ticket_url": "https://dice.fm/partner/tickets/event/8e7dor-peter-hook-and-the-light-20th-nov-chalk-brighton-tickets"
     },
     {
       "id": "c10d813383f38bc0",
@@ -31777,6 +32231,23 @@
       "country": "UK",
       "official_url": "https://www.thehumanleague.co.uk/",
       "ticket_url": "https://www.ticketmaster.ie/share-a-suite-the-human-league-belfast-21-11-2027/event/3800656C7CB81411"
+    },
+    {
+      "id": "8e26b441b2fd9b81",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-11-21",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "SSE Arena Belfast",
+      "address": "SSE Arena Belfast, Belfast, UK",
+      "city": "Belfast",
+      "country": "UK",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "57618a71800d266f",
@@ -31868,6 +32339,23 @@
       "ticket_url": "https://www.ticketmaster.co.uk/public-image-ltd-southampton-24-11-2027/event/360065718B872760"
     },
     {
+      "id": "0f5e6e3f28f66386",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-11-25",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Lotto Arena",
+      "address": "Lotto Arena, Antwerp, Belgium",
+      "city": "Antwerp",
+      "country": "Belgium",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": "https://www.lotto-arena.be/en/event/the-human-league-951b5894"
+    },
+    {
       "id": "88a92250c153c1b7",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-11-25",
@@ -31937,6 +32425,24 @@
       "ticket_url": "https://www.seetickets.com/event/peter-hook-the-light/newcastle-northumbria-university-su/3730168"
     },
     {
+      "id": "f5a4019b57a4fafb",
+      "added_at": "2026-12-15T01:46:30.515264+00:00",
+      "date": "2027-11-25",
+      "end_date": null,
+      "name": "Peter Hook and the Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Northumbria University",
+      "address": "Northumbria University, Newcastle, UK",
+      "city": "Newcastle",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://www.seetickets.com/event/peter-hook-the-light/newcastle-northumbria-university-su/3730168"
+    },
+    {
       "id": "03922f04c3d10850",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-11-25",
@@ -31971,24 +32477,6 @@
       "country": "UK",
       "official_url": "http://www.lightningseeds.net/",
       "ticket_url": "https://www.ticketmaster.co.uk/the-lightning-seeds-greatest-hits-tour-nottingham-25-11-2027/event/1F006557BE2C6A13"
-    },
-    {
-      "id": "f5a4019b57a4fafb",
-      "added_at": "2026-12-15T01:46:30.515264+00:00",
-      "date": "2027-11-25",
-      "end_date": null,
-      "name": "Peter Hook and the Light",
-      "event_type": "spelning",
-      "genres": [
-        "post-punk",
-        "synth"
-      ],
-      "venue": "Northumbria University",
-      "address": "Newcastle, United Kingdom",
-      "city": "Newcastle",
-      "country": "United Kingdom",
-      "official_url": "https://peterhookandthelight.live/",
-      "ticket_url": "https://www.seetickets.com/event/peter-hook-the-light/newcastle-northumbria-university-su/3730168"
     },
     {
       "id": "e125751b9445c787",
@@ -32037,11 +32525,28 @@
         "synth"
       ],
       "venue": "Testbed",
-      "address": "Leeds, United Kingdom",
+      "address": "Testbed, Leeds, UK",
       "city": "Leeds",
-      "country": "United Kingdom",
+      "country": "UK",
       "official_url": "https://peterhookandthelight.live/",
       "ticket_url": "https://pinkdot.seetickets.com/event/peter-hook-the-light/testbed/3724519"
+    },
+    {
+      "id": "8662fd95892c3320",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-11-27",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "KB Hallen",
+      "address": "KB Hallen, Copenhagen, Denmark",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "3fdba58a728d4474",
@@ -32096,6 +32601,24 @@
       "ticket_url": "https://www.seetickets.com/event/peter-hook-the-light/roadmender/3730171"
     },
     {
+      "id": "31865f1d0bf9f55d",
+      "added_at": "2026-12-15T01:46:30.515264+00:00",
+      "date": "2027-11-27",
+      "end_date": null,
+      "name": "Peter Hook and the Light",
+      "event_type": "spelning",
+      "genres": [
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Roadmender",
+      "address": "Roadmender, Northampton, UK",
+      "city": "Northampton",
+      "country": "UK",
+      "official_url": "https://peterhookandthelight.live/",
+      "ticket_url": "https://www.seetickets.com/event/peter-hook-the-light/roadmender/3730171"
+    },
+    {
       "id": "ef9c3730b70f7fd0",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-11-27",
@@ -32114,22 +32637,21 @@
       "ticket_url": "https://www.universe.com/events/sjm-concerts-present-lightning-seeds-tickets-XGS809?ref=ticketmaster"
     },
     {
-      "id": "31865f1d0bf9f55d",
-      "added_at": "2026-12-15T01:46:30.515264+00:00",
-      "date": "2027-11-27",
+      "id": "18abf8e349f3541c",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-11-28",
       "end_date": null,
-      "name": "Peter Hook and the Light",
+      "name": "The Human League",
       "event_type": "spelning",
       "genres": [
-        "post-punk",
-        "synth"
+        "synthpop"
       ],
-      "venue": "Roadmender",
-      "address": "Northampton, United Kingdom",
-      "city": "Northampton",
-      "country": "United Kingdom",
-      "official_url": "https://peterhookandthelight.live/",
-      "ticket_url": "https://www.seetickets.com/event/peter-hook-the-light/roadmender/3730171"
+      "venue": "Uber Eats Music Hall",
+      "address": "Uber Eats Music Hall, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "2f83e6ba0e46c146",
@@ -32149,6 +32671,23 @@
       "ticket_url": null
     },
     {
+      "id": "d86b06693fb88a70",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-11-30",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Palladium",
+      "address": "Palladium, Cologne, Germany",
+      "city": "Cologne",
+      "country": "Germany",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
+    },
+    {
       "id": "9db683bb11da2b88",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-11-30",
@@ -32162,6 +32701,23 @@
       "address": "Palladium, Cologne, Germany",
       "city": "Cologne",
       "country": "Germany",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
+    },
+    {
+      "id": "4dc7577da57f4704",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-12-02",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "AFAS Live",
+      "address": "AFAS Live, Amsterdam, Netherlands",
+      "city": "Amsterdam",
+      "country": "Netherlands",
       "official_url": "http://www.thehumanleague.co.uk/",
       "ticket_url": null
     },
@@ -32265,9 +32821,9 @@
         "synth"
       ],
       "venue": "Rock City",
-      "address": "Nottingham, United Kingdom",
+      "address": "Rock City, Nottingham, UK",
       "city": "Nottingham",
-      "country": "United Kingdom",
+      "country": "UK",
       "official_url": "https://peterhookandthelight.live/",
       "ticket_url": "https://www.alttickets.com/peter-hook-the-light-tickets"
     },
@@ -32343,6 +32899,23 @@
       "ticket_url": "https://www.ticketmaster.co.uk/the-human-league-dusk-til-dawn-nottingham-04-12-2027/event/350065899FC4E949"
     },
     {
+      "id": "f2bfdf8b3696ad9d",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-12-04",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Nottingham Motorpoint Arena",
+      "address": "Nottingham Motorpoint Arena, Nottingham, UK",
+      "city": "Nottingham",
+      "country": "UK",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
+    },
+    {
       "id": "6c0077e87bd5bdd7",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-12-04",
@@ -32394,6 +32967,23 @@
       "country": "UK",
       "official_url": "http://www.lightningseeds.net/",
       "ticket_url": "https://www.ticketmaster.co.uk/lightning-seeds-glasgow-05-12-2027/event/36006557DF1A9522"
+    },
+    {
+      "id": "73be2958d14b2778",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-12-05",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Utilita Arena",
+      "address": "Utilita Arena, Newcastle, UK",
+      "city": "Newcastle",
+      "country": "UK",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "edc26c1fe85c487b",
@@ -32485,6 +33075,23 @@
       "ticket_url": "https://www.ticketmaster.co.uk/the-human-league-dusk-till-dawn-cardiff-07-12-2027/event/36006566BF477B68"
     },
     {
+      "id": "d6aabf44ade163cb",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-12-07",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Utilita Arena Cardiff",
+      "address": "Utilita Arena Cardiff, Cardiff, UK",
+      "city": "Cardiff",
+      "country": "UK",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
+    },
+    {
       "id": "b1a39f2852128c64",
       "added_at": "2026-12-15T01:46:30.515264+00:00",
       "date": "2027-12-07",
@@ -32498,6 +33105,23 @@
       "address": "Utilita Arena Cardiff, Cardiff, United Kingdom",
       "city": "Cardiff",
       "country": "United Kingdom",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
+    },
+    {
+      "id": "c4512268e815bb4f",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-12-08",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "M&S Bank Arena",
+      "address": "M&S Bank Arena, Liverpool, UK",
+      "city": "Liverpool",
+      "country": "UK",
       "official_url": "http://www.thehumanleague.co.uk/",
       "ticket_url": null
     },
@@ -32644,6 +33268,23 @@
       "ticket_url": "https://www.universe.com/events/lightning-seeds-tickets-J31QCN?ref=ticketmaster"
     },
     {
+      "id": "349cd6f65017e22f",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-12-10",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "OVO Hydro Arena",
+      "address": "OVO Hydro Arena, Glasgow, UK",
+      "city": "Glasgow",
+      "country": "UK",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
+    },
+    {
       "id": "f3cbcaf6a9b68bb3",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-12-10",
@@ -32711,6 +33352,23 @@
       "address": "OVO Hydro Arena, Glasgow, United Kingdom",
       "city": "Glasgow",
       "country": "United Kingdom",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
+    },
+    {
+      "id": "7f44103f093ef491",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-12-11",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Manchester AO Arena",
+      "address": "Manchester AO Arena, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
       "official_url": "http://www.thehumanleague.co.uk/",
       "ticket_url": null
     },
@@ -32794,13 +33452,14 @@
       "event_type": "spelning",
       "genres": [
         "goth",
-        "synth"
+        "synth",
+        "synthpop"
       ],
-      "venue": "The Brighton Centre",
-      "address": "Kings Road, Brighton, UK",
+      "venue": "Brighton Centre",
+      "address": "Brighton Centre, Brighton, UK",
       "city": "Brighton",
       "country": "UK",
-      "official_url": "https://www.thehumanleague.co.uk/",
+      "official_url": "http://www.thehumanleague.co.uk/",
       "ticket_url": "https://www.ticketmaster.co.uk/the-human-league-brighton-13-12-2027/event/3E00656CE1BC8D9E"
     },
     {
@@ -32817,6 +33476,23 @@
       "address": "Brighton Centre, Brighton, United Kingdom",
       "city": "Brighton",
       "country": "United Kingdom",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
+    },
+    {
+      "id": "d15f1ce94f82df8c",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-12-14",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "BIC Windsor Hall",
+      "address": "BIC Windsor Hall, Bournemouth, UK",
+      "city": "Bournemouth",
+      "country": "UK",
       "official_url": "http://www.thehumanleague.co.uk/",
       "ticket_url": null
     },
@@ -32874,6 +33550,23 @@
       "ticket_url": "https://www.ticketmaster.co.uk/the-human-league-dusk-till-dawn-sheffield-16-12-2027/event/3500656CA74039D4"
     },
     {
+      "id": "60ccb656582ea8ca",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-12-16",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "Utilita Arena Sheffield",
+      "address": "Utilita Arena Sheffield, Sheffield, UK",
+      "city": "Sheffield",
+      "country": "UK",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
+    },
+    {
       "id": "900836f1ba5db8ca",
       "added_at": "2026-12-16T01:46:27.395793+00:00",
       "date": "2027-12-16",
@@ -32890,6 +33583,23 @@
       "country": "UK",
       "official_url": "https://www.thehumanleague.co.uk/",
       "ticket_url": "https://www.ticketmaster.co.uk/the-human-league-venue-premium-tickets-sheffield-16-12-2027/event/3500656CD025668C"
+    },
+    {
+      "id": "1c589383e8ee211f",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-12-17",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "BP Pulse Live",
+      "address": "BP Pulse Live, Birmingham, UK",
+      "city": "Birmingham",
+      "country": "UK",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "5a18850dfb2bbfdb",
@@ -32928,6 +33638,23 @@
       "country": "USA",
       "official_url": "https://dasbunker.org/",
       "ticket_url": "https://wl.eventim.us/event/das-bunker-history-of-industrial/708092?afflky=dasbunker"
+    },
+    {
+      "id": "1fc1ebd4a3b108fe",
+      "added_at": "2027-01-01T15:46:00.355683+00:00",
+      "date": "2027-12-19",
+      "end_date": null,
+      "name": "The Human League",
+      "event_type": "spelning",
+      "genres": [
+        "synthpop"
+      ],
+      "venue": "The O2 Arena",
+      "address": "The O2 Arena, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "http://www.thehumanleague.co.uk/",
+      "ticket_url": null
     },
     {
       "id": "d2d2192abc98878f",
