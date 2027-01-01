@@ -2335,7 +2335,7 @@
   "name": "Gvllow",
   "country": "US",
   "url": null,
-  "asked_at": "2026-12-25T02:47:45.133875+00:00"
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
  },
  {
   "slug": "schandmaul",
@@ -2370,7 +2370,7 @@
   "name": "Dayseeker",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-25T13:59:16.028483+00:00"
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
  },
  {
   "slug": "desire",
@@ -3516,30 +3516,30 @@
  {
   "slug": "feuer-frei",
   "name": "Feuer Frei",
-  "country": null,
+  "country": "Hungary",
   "url": null,
-  "asked_at": "2026-12-25T13:59:16.028483+00:00"
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
  },
  {
   "slug": "two-of-us",
   "name": "Two of Us",
-  "country": "DE",
+  "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-25T13:59:16.028483+00:00"
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
  },
  {
   "slug": "anything-box",
   "name": "Anything Box",
-  "country": "US",
+  "country": "United States",
   "url": null,
-  "asked_at": "2026-12-25T13:59:16.028483+00:00"
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
  },
  {
   "slug": "moody-joody",
   "name": "Moody Joody",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-25T13:59:16.028483+00:00"
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
  },
  {
   "slug": "sturm-cafe",
@@ -4121,5 +4121,33 @@
   "country": "United States",
   "url": null,
   "asked_at": "2027-01-01T02:06:25.929017+00:00"
+ },
+ {
+  "slug": "fielded",
+  "name": "Fielded",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
+ },
+ {
+  "slug": "dame-area",
+  "name": "dame area",
+  "country": "Spain",
+  "url": null,
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
+ },
+ {
+  "slug": "cold-venus-revisited",
+  "name": "Cold Venus Revisited",
+  "country": null,
+  "url": null,
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
+ },
+ {
+  "slug": "eat-my-teeth",
+  "name": "Eat My Teeth",
+  "country": "Poland",
+  "url": null,
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
  }
 ]

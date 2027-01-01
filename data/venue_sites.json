@@ -4184,7 +4184,7 @@
   "city": "Munich",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-25T02:47:45.133875+00:00"
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
  },
  {
   "id": "1bd0d476-1b61-4c13-925a-8f405dbbab22",
@@ -4200,7 +4200,7 @@
   "city": "Detroit",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-25T02:47:45.133875+00:00"
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
  },
  {
   "id": "7b3387ec-6cdd-40ae-9575-bd01dcc88320",
@@ -4208,7 +4208,7 @@
   "city": "Prague",
   "country": "Czechia",
   "url": null,
-  "asked_at": "2026-12-25T02:47:45.133875+00:00"
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
  },
  {
   "id": "8082698a-c039-4504-8c9d-adbe3053685e",
@@ -6094,9 +6094,9 @@
   "id": "bc2a3d2b-497c-48a6-8882-a6ad70e7ff37",
   "name": "The Venue at Thunder Valley Casino Resort",
   "city": "Lincoln",
-  "country": "Canada",
+  "country": "United States",
   "url": null,
-  "asked_at": "2026-12-25T13:59:16.028483+00:00"
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
  },
  {
   "id": "1e2409af-b2b6-467e-923f-cb0221d37aaa",
@@ -6104,7 +6104,7 @@
   "city": "Omaha",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-25T13:59:16.028483+00:00"
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
  },
  {
   "id": "ef7b84f0-6ec3-4607-a847-6edba99fbfcf",
@@ -6505,5 +6505,29 @@
   "country": "United States",
   "url": "https://www.lasanta.com/",
   "asked_at": "2027-01-01T02:06:25.929017+00:00"
+ },
+ {
+  "id": "da2140bc-a234-45be-9767-908b2338e7e6",
+  "name": "Gold Sounds",
+  "city": "Brooklyn",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
+ },
+ {
+  "id": "719c571e-7cd1-4f1a-b086-0643f77ddb58",
+  "name": "Room 2",
+  "city": "Glasgow",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
+ },
+ {
+  "id": "138f0171-2f28-4ff2-bab7-a1477380bca8",
+  "name": "PUNCTUM",
+  "city": "Praha",
+  "country": "Czechia",
+  "url": null,
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
  }
 ]

@@ -1592,5 +1592,19 @@
   "name": null,
   "url": null,
   "asked_at": "2027-01-01T02:06:25.929017+00:00"
+ },
+ {
+  "_asked_for": "club:Boston:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2027-01-01T15:06:26.275028+00:00"
+ },
+ {
+  "name": "Machine",
+  "city": "Boston",
+  "country": "United States",
+  "url": "https://www.machine-boston.com/",
+  "asked_at": "2027-01-01T15:06:26.275028+00:00",
+  "_asked_for": "club:Boston:United States"
  }
 ]
