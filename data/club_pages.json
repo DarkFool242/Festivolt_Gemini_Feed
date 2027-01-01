@@ -1574,5 +1574,23 @@
   "name": null,
   "url": null,
   "asked_at": "2026-12-31T14:42:21.519223+00:00"
+ },
+ {
+  "_asked_for": "club:San Francisco:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2027-01-01T02:06:25.929017+00:00"
+ },
+ {
+  "_asked_for": "club:Madrid:Spain",
+  "name": null,
+  "url": null,
+  "asked_at": "2027-01-01T02:06:25.929017+00:00"
+ },
+ {
+  "_asked_for": "club:Houston:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2027-01-01T02:06:25.929017+00:00"
  }
 ]

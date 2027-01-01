@@ -2181,7 +2181,7 @@
   "name": "Whispers in the Shadow",
   "country": "AT",
   "url": null,
-  "asked_at": "2026-12-24T14:02:03.449204+00:00"
+  "asked_at": "2027-01-01T02:06:25.929017+00:00"
  },
  {
   "slug": "frozen-autumn-teatrino",
@@ -2195,21 +2195,21 @@
   "name": "PROLETARIAN POETRY",
   "country": "Sweden",
   "url": null,
-  "asked_at": "2026-12-24T14:02:03.449204+00:00"
+  "asked_at": "2027-01-01T02:06:25.929017+00:00"
  },
  {
   "slug": "samantha",
   "name": "Samantha",
-  "country": "IT",
+  "country": "Italy",
   "url": null,
-  "asked_at": "2026-12-24T14:02:03.449204+00:00"
+  "asked_at": "2027-01-01T02:06:25.929017+00:00"
  },
  {
   "slug": "white-birches",
   "name": "White Birches",
   "country": null,
   "url": null,
-  "asked_at": "2026-12-24T14:02:03.449204+00:00"
+  "asked_at": "2027-01-01T02:06:25.929017+00:00"
  },
  {
   "slug": "eurovision",
@@ -2293,7 +2293,7 @@
   "name": "Alien Chicks",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-25T01:45:56.329095+00:00"
+  "asked_at": "2027-01-01T02:06:25.929017+00:00"
  },
  {
   "slug": "alizee",
@@ -3119,7 +3119,7 @@
   "name": "Die Tödin",
   "country": "DE",
   "url": null,
-  "asked_at": "2026-12-25T01:45:56.329095+00:00"
+  "asked_at": "2027-01-01T02:06:25.929017+00:00"
  },
  {
   "slug": "plague-vendor",
@@ -4100,5 +4100,26 @@
   "country": "Canada",
   "url": null,
   "asked_at": "2026-12-31T14:42:21.519223+00:00"
+ },
+ {
+  "slug": "turmion-katilot",
+  "name": "Turmion Kätilöt",
+  "country": "FI",
+  "url": "https://turmionkatilot.com/",
+  "asked_at": "2027-01-01T02:06:25.929017+00:00"
+ },
+ {
+  "slug": "dead-disco",
+  "name": "Dead Disco",
+  "country": "United Kingdom",
+  "url": null,
+  "asked_at": "2027-01-01T02:06:25.929017+00:00"
+ },
+ {
+  "slug": "forever-grey",
+  "name": "Forever Grey",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2027-01-01T02:06:25.929017+00:00"
  }
 ]

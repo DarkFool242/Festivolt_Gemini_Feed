@@ -1,5 +1,48 @@
 [
  {
+  "run_id": "gh-20270101-020625",
+  "date": "2027-01-01",
+  "started_at": "2027-01-01T02:06:25.929017+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 100.1,
+  "checked_count": 40,
+  "verified_count": 3,
+  "resolved_free": 1,
+  "resolved_gemini": 2,
+  "still_null": 28,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 22,
+    "verified": 2,
+    "free": 0,
+    "gemini": 2
+   },
+   "artists": {
+    "checked": 9,
+    "verified": 1,
+    "free": 1,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Fulton 55 → https://fulton55.com/ (gemini+http)",
+   "La Santa → https://www.lasanta.com/ (gemini+http)",
+   "Turmion Kätilöt → https://turmionkatilot.com/ (wikidata_free)"
+  ]
+ },
+ {
   "run_id": "gh-20261231-144221",
   "date": "2026-12-31",
   "started_at": "2026-12-31T14:42:21.519223+00:00",
