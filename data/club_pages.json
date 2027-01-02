@@ -1632,5 +1632,39 @@
   "url": "https://www.clubsoda.ca",
   "asked_at": "2027-01-02T02:11:29.435517+00:00",
   "_asked_for": "club:Montreal:United States"
+ },
+ {
+  "_asked_for": "club:Atlanta:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
+ },
+ {
+  "name": "The Heretic (various events like 'The Chamber')",
+  "city": "Atlanta",
+  "country": "United States",
+  "url": "https://hereticatlanta.com",
+  "asked_at": "2027-01-02T13:52:37.781673+00:00",
+  "_asked_for": "club:Atlanta:United States"
+ },
+ {
+  "name": "Catacombs at The Masquerade",
+  "city": "Atlanta",
+  "country": "United States",
+  "url": "https://masq.com",
+  "asked_at": "2027-01-02T13:52:37.781673+00:00",
+  "_asked_for": "club:Atlanta:United States"
+ },
+ {
+  "_asked_for": "club:Göteborg:Sweden",
+  "name": null,
+  "url": null,
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
+ },
+ {
+  "_asked_for": "club:Seattle:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
  }
 ]

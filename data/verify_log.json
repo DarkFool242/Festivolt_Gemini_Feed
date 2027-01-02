@@ -1,5 +1,50 @@
 [
  {
+  "run_id": "gh-20270102-135237",
+  "date": "2027-01-02",
+  "started_at": "2027-01-02T13:52:37.781673+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 80.6,
+  "checked_count": 24,
+  "verified_count": 7,
+  "resolved_free": 0,
+  "resolved_gemini": 5,
+  "still_null": 11,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 13,
+    "verified": 5,
+    "free": 0,
+    "gemini": 5
+   },
+   "artists": {
+    "checked": 3,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "MTC Cologne → https://www.mtcclub.de/ (gemini+http)",
+   "Al Vapore Bar & Music → https://www.alvapore.it/ (gemini+http)",
+   "Finn&#8217;s Mainz → https://www.finns-mainz.de/ (gemini+http)",
+   "Hangar 48 → https://hangar48.es/ (gemini+http)",
+   "Qudos Bank Arena → https://afterpayarena.com.au/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20270102-025219",
   "date": "2027-01-02",
   "started_at": "2027-01-02T02:52:19.645186+00:00",

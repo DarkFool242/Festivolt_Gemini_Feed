@@ -4711,8 +4711,8 @@
   "name": "Hangar 48",
   "city": "Madrid",
   "country": "Spain",
-  "url": null,
-  "asked_at": "2026-12-26T13:23:14.843258+00:00"
+  "url": "https://hangar48.es/",
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
  },
  {
   "id": "610706df-a1e3-415f-91a9-7fded2263ab8",
@@ -4808,7 +4808,7 @@
   "city": "Todmorden",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-26T13:23:14.843258+00:00"
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
  },
  {
   "id": "46cfb1f8-f83b-4288-9f4c-ae9cbe49a379",
@@ -4824,7 +4824,7 @@
   "city": "Hull",
   "country": "United Kingdom",
   "url": null,
-  "asked_at": "2026-12-26T13:23:14.843258+00:00"
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
  },
  {
   "id": "ac8600bc-7bb7-4a68-a18a-1b19478074e7",
@@ -4832,7 +4832,7 @@
   "city": "The Early Days",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-26T13:23:14.843258+00:00"
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
  },
  {
   "id": "182fa386-78de-42fc-ad7f-ada7b639e377",
@@ -5816,7 +5816,7 @@
   "city": "Groningen",
   "country": "Netherlands",
   "url": null,
-  "asked_at": "2026-12-26T13:23:14.843258+00:00"
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
  },
  {
   "id": "01657857-bf70-4a9c-a4c5-f20ec9fa9223",
@@ -6127,16 +6127,16 @@
   "name": "MTC Cologne",
   "city": "Köln",
   "country": "Germany",
-  "url": null,
-  "asked_at": "2026-12-26T13:23:14.843258+00:00"
+  "url": "https://www.mtcclub.de/",
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
  },
  {
   "id": "4764ade8-ffa9-4679-90e0-9e82bdbb5f19",
   "name": "Qudos Bank Arena",
   "city": "Sydney",
   "country": "Australia",
-  "url": null,
-  "asked_at": "2026-12-26T13:23:14.843258+00:00"
+  "url": "https://afterpayarena.com.au/",
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
  },
  {
   "id": "30edacb4-90a8-4f27-8dcc-97d8efc7edb2",
@@ -6569,5 +6569,53 @@
   "country": "United States",
   "url": null,
   "asked_at": "2027-01-02T02:11:29.435517+00:00"
+ },
+ {
+  "id": "dbe90a1c-cee3-4df4-9f9f-56f899f6ab7c",
+  "name": "Al Vapore Bar & Music",
+  "city": "Venezia",
+  "country": "Italy",
+  "url": "https://www.alvapore.it/",
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
+ },
+ {
+  "id": "4c429c9e-33bb-4707-8708-ef4135a415eb",
+  "name": "Finn&#8217;s Mainz",
+  "city": "Mainz",
+  "country": "Germany",
+  "url": "https://www.finns-mainz.de/",
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
+ },
+ {
+  "id": "59cac275-4ceb-4af2-8f24-3477a4307a9d",
+  "name": "Klub27",
+  "city": "Gorizia",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
+ },
+ {
+  "id": "d2381d8c-e0ea-4823-bdde-bcd4ea58b101",
+  "name": "Four Runners Club Ludwigsburg",
+  "city": "Asperg",
+  "country": "Germany",
+  "url": null,
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
+ },
+ {
+  "id": "8d66fd6d-c94d-4121-8aaf-339f5f13cb94",
+  "name": "Revolver Club",
+  "city": "San Donà di Piave",
+  "country": "Italy",
+  "url": null,
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
+ },
+ {
+  "id": "a3a911b0-823f-4473-9eb1-a8a0c256ffdc",
+  "name": "Ground Control",
+  "city": "Toronto",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2027-01-02T13:52:37.781673+00:00"
  }
 ]
