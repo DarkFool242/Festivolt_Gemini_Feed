@@ -1606,5 +1606,31 @@
   "url": "https://www.machine-boston.com/",
   "asked_at": "2027-01-01T15:06:26.275028+00:00",
   "_asked_for": "club:Boston:United States"
+ },
+ {
+  "_asked_for": "club:Toronto:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
+ },
+ {
+  "_asked_for": "club:Portland:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
+ },
+ {
+  "_asked_for": "club:Montreal:United States",
+  "name": null,
+  "url": null,
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
+ },
+ {
+  "name": "Club Soda (frequent host of industrial/goth concerts and events)",
+  "city": "Montreal",
+  "country": "Canada",
+  "url": "https://www.clubsoda.ca",
+  "asked_at": "2027-01-02T02:11:29.435517+00:00",
+  "_asked_for": "club:Montreal:United States"
  }
 ]

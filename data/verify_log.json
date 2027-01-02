@@ -1,5 +1,47 @@
 [
  {
+  "run_id": "gh-20270102-021129",
+  "date": "2027-01-02",
+  "started_at": "2027-01-02T02:11:29.435517+00:00",
+  "job": "gemini_tasks",
+  "trigger": "schedule",
+  "duration_sec": 71.5,
+  "checked_count": 35,
+  "verified_count": 3,
+  "resolved_free": 0,
+  "resolved_gemini": 2,
+  "still_null": 24,
+  "error_count": 0,
+  "breakdown": {
+   "google_news": {
+    "checked": 0,
+    "verified": 0
+   },
+   "venues": {
+    "checked": 16,
+    "verified": 1,
+    "free": 0,
+    "gemini": 1
+   },
+   "artists": {
+    "checked": 10,
+    "verified": 1,
+    "free": 0,
+    "gemini": 1
+   },
+   "festivals": {
+    "checked": 0,
+    "verified": 0,
+    "free": 0,
+    "gemini": 0
+   }
+  },
+  "highlights": [
+   "Williams Center - Black Box - Rutherford → https://williamscenter.lafayette.edu/?utm_source=mocaicon&utm_medium=print&utm_campaign=2020 (gemini+http)",
+   "Northlane → https://au.northlaneband.com/ (gemini+http)"
+  ]
+ },
+ {
   "run_id": "gh-20270101-150626",
   "date": "2027-01-01",
   "started_at": "2027-01-01T15:06:26.275028+00:00",

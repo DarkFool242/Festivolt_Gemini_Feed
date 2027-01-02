@@ -4496,7 +4496,7 @@
   "city": "Charlotte",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
  },
  {
   "id": "048632ad-e978-43e0-8a9d-f279a3540dd1",
@@ -4616,7 +4616,7 @@
   "city": "Los Angeles (LA)",
   "country": "Canada",
   "url": null,
-  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
  },
  {
   "id": "0523e343-9638-4307-972a-87eea1a74862",
@@ -4624,7 +4624,7 @@
   "city": "Arcata",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
  },
  {
   "id": "079842cc-ee99-4201-a01f-13aeb5f4b753",
@@ -4632,7 +4632,7 @@
   "city": "Sacramento",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
  },
  {
   "id": "21d46b09-fb11-47cc-8c91-0abbbfad63dc",
@@ -4656,7 +4656,7 @@
   "city": "Atascadero",
   "country": "Canada",
   "url": null,
-  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
  },
  {
   "id": "c0a7e727-cd28-45d2-989b-69ca61f374ee",
@@ -4672,7 +4672,7 @@
   "city": "Cologne",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
  },
  {
   "id": "16959db3-1471-4776-b7c3-dbf3ba609114",
@@ -5752,7 +5752,7 @@
   "city": "Tourcoing",
   "country": "France",
   "url": null,
-  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
  },
  {
   "id": "d0ad0813-84da-4eeb-aca5-17533cda263a",
@@ -5760,7 +5760,7 @@
   "city": "Kokubu",
   "country": "Japan",
   "url": null,
-  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
  },
  {
   "id": "f3cc38be-8fad-484f-9c06-16cfff1e2ab3",
@@ -5768,15 +5768,15 @@
   "city": "Frozen Soul",
   "country": "Germany",
   "url": null,
-  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
  },
  {
   "id": "fe3ab46e-6cd0-4a19-9941-73cfb1b10ccf",
   "name": "Williams Center - Black Box - Rutherford",
   "city": "Rutherford",
   "country": "United States",
-  "url": null,
-  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+  "url": "https://williamscenter.lafayette.edu/?utm_source=mocaicon&utm_medium=print&utm_campaign=2020",
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
  },
  {
   "id": "6fd09fcd-7cf5-4aa3-a4e2-08e7069220b9",
@@ -5784,7 +5784,7 @@
   "city": "San Antonio",
   "country": "United States",
   "url": null,
-  "asked_at": "2026-12-26T01:43:41.790570+00:00"
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
  },
  {
   "id": "71966ed8-d5f1-4b26-b8cf-b886d29e91e9",
@@ -6529,5 +6529,45 @@
   "country": "Czechia",
   "url": null,
   "asked_at": "2027-01-01T15:06:26.275028+00:00"
+ },
+ {
+  "id": "ae6b4e9e-81f5-487e-b2ab-8d8eed5db025",
+  "name": "Ace of Spades",
+  "city": "Sacramento",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
+ },
+ {
+  "id": "3071e379-4e87-4bc8-a3c7-7f1e2248e2d2",
+  "name": "House of Blues - Old Location",
+  "city": "Anaheim",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
+ },
+ {
+  "id": "65a5383d-cda0-4205-9aac-467bfed7bf0e",
+  "name": "South Side Music Hall",
+  "city": "Dallas",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
+ },
+ {
+  "id": "3a5f5914-53ec-452e-9839-55961a944a81",
+  "name": "House of Blues Orlando",
+  "city": "Orlando",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
+ },
+ {
+  "id": "e33d4076-bafa-4138-9809-7ddfbb559826",
+  "name": "Brooklyn Bowl Philadelphia",
+  "city": "Philadelphia",
+  "country": "United States",
+  "url": null,
+  "asked_at": "2027-01-02T02:11:29.435517+00:00"
  }
 ]
