@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:46:39.580212+00:00",
+  "updated_at": "2027-01-02T14:24:44.828541+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -348,6 +348,23 @@
       "country": "Germany",
       "official_url": "https://schwarzes-muenchen.de/events/details/2161-berlin-bowie-fest-the-80th-birthday-bash",
       "ticket_url": null
+    },
+    {
+      "id": "713a5ced63499411",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-01-08",
+      "end_date": null,
+      "name": "Bowie Hommage und LEVEL TOUR 2027",
+      "event_type": "spelning",
+      "genres": [
+        "synth"
+      ],
+      "venue": "Metropol",
+      "address": "Metropol, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.tangerinedreammusic.com/",
+      "ticket_url": "https://krasserstoff.com/events/berlin-bowie-fest-2027-the-80th-birthday-bash"
     },
     {
       "id": "7e0a5761e7d5081b",
@@ -1394,10 +1411,10 @@
         "synth"
       ],
       "venue": "Musikens Hus",
-      "address": "Carlandersplatsen 4, Göteborg, Sweden",
+      "address": "Carlandersvägen 11, Göteborg, Sweden",
       "city": "Göteborg",
       "country": "Sweden",
-      "official_url": "https://www.musikenshus.se/",
+      "official_url": "https://www.musikenshus.se/winterwaves-2027/",
       "ticket_url": "https://secure.tickster.com/sv/k564vhrw69zawxu/products"
     },
     {
@@ -4988,8 +5005,8 @@
         "ebm",
         "gothic rock"
       ],
-      "venue": "Poppodium Baroeg",
-      "address": "Spinozaweg 300, 3076 ET Rotterdam, Netherlands",
+      "venue": "Baroeg",
+      "address": "Spinozaweg 300, Rotterdam, Netherlands",
       "city": "Rotterdam",
       "country": "Netherlands",
       "official_url": "https://baroeg.nl/",
@@ -5252,6 +5269,23 @@
       "ticket_url": "https://www.ticketmaster.co.uk/amorphis-borderland-tour-2027-manchester-02-02-2027/event/3E0064A6DC254067"
     },
     {
+      "id": "6116f7514a9ab0f7",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-02-02",
+      "end_date": null,
+      "name": "LEVEL Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "synth"
+      ],
+      "venue": "Epic Studios",
+      "address": "Epic Studios, Norwich, UK",
+      "city": "Norwich",
+      "country": "UK",
+      "official_url": "https://www.tangerinedreammusic.com/",
+      "ticket_url": "https://epic-tv.com/events/event/tangerine-dream-level-tour-2027"
+    },
+    {
       "id": "dc987878aced5b14",
       "added_at": "2026-12-13T01:46:22.786845+00:00",
       "date": "2027-02-02",
@@ -5446,6 +5480,23 @@
       "country": "UK",
       "official_url": "https://bonobomusic.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/bonobo-distance-in-static-live-newcastle-upon-tyne-03-02-2027/event/3E00651D7CC50EB6"
+    },
+    {
+      "id": "400ea66568ddb21a",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-02-03",
+      "end_date": null,
+      "name": "LEVEL Tour 2027",
+      "event_type": "spelning",
+      "genres": [
+        "synth"
+      ],
+      "venue": "Albert Hall",
+      "address": "Albert Hall, Manchester, UK",
+      "city": "Manchester",
+      "country": "UK",
+      "official_url": "https://www.tangerinedreammusic.com/",
+      "ticket_url": null
     },
     {
       "id": "e7dc21a0bf53d2f2",
@@ -8054,6 +8105,24 @@
       "ticket_url": "https://www.ticketmaster.com.au/lookout-2027-the-fray-more-speers-point-13-02-2027/event/25006523A9FEB014"
     },
     {
+      "id": "b58d187ce506e6ef",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-02-13",
+      "end_date": null,
+      "name": "Claudio Simonetti's Goblin x Suspiria",
+      "event_type": "spelning",
+      "genres": [
+        "italo disco",
+        "progressive rock"
+      ],
+      "venue": "De Vooruit (Theaterzaal)",
+      "address": "De Vooruit (Theaterzaal), Gent, Belgium",
+      "city": "Gent",
+      "country": "Belgium",
+      "official_url": "https://www.goblinsimonetti.com/",
+      "ticket_url": "https://www.viernulvier.gent/en/agenda/claudio-simonetti-s-goblin-x-suspiria-fl48"
+    },
+    {
       "id": "9126e3d2a81cd8a9",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-02-13",
@@ -9399,6 +9468,24 @@
       "ticket_url": "https://www.ticketmaster.ie/we-will-choir-you-an-epic-galway-18-02-2027/event/18006550EDD08F35"
     },
     {
+      "id": "55865420b6cfadfd",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-02-18",
+      "end_date": null,
+      "name": "Suspiria 50th Anniversary",
+      "event_type": "spelning",
+      "genres": [
+        "italo disco",
+        "progressive rock"
+      ],
+      "venue": "Teatro Dehon",
+      "address": "Teatro Dehon, Bologna, Italy",
+      "city": "Bologna",
+      "country": "Italy",
+      "official_url": "https://www.goblinsimonetti.com/",
+      "ticket_url": "https://link.dice.fm/ae12084cd926"
+    },
+    {
       "id": "34baef2490f1daa2",
       "added_at": "2026-12-11T11:39:10.044656+00:00",
       "date": "2027-02-18",
@@ -9942,6 +10029,24 @@
       "ticket_url": "https://www.ticketmaster.ie/iceage-dublin-19-02-2027/event/180064BD9C1BCC44"
     },
     {
+      "id": "215e05b251f15554",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-02-19",
+      "end_date": null,
+      "name": "Suspiria 50th Anniversary",
+      "event_type": "spelning",
+      "genres": [
+        "italo disco",
+        "progressive rock"
+      ],
+      "venue": "Teatro Astra",
+      "address": "Teatro Astra, San Giovanni Lupatoto, Italy",
+      "city": "San Giovanni Lupatoto",
+      "country": "Italy",
+      "official_url": "https://www.goblinsimonetti.com/",
+      "ticket_url": "https://link.dice.fm/va119a066a94"
+    },
+    {
       "id": "1db79c1b6e62a51b",
       "added_at": "2026-12-12T00:25:31.833190+00:00",
       "date": "2027-02-19",
@@ -10344,6 +10449,24 @@
       "country": "Italy",
       "official_url": "https://nocturna.events/event/9ddd3810-9e06-495a-b47e-ab410e5c60a7",
       "ticket_url": null
+    },
+    {
+      "id": "fe6f0620e58c13f7",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-02-20",
+      "end_date": null,
+      "name": "Suspiria 50th Anniversary",
+      "event_type": "spelning",
+      "genres": [
+        "italo disco",
+        "progressive rock"
+      ],
+      "venue": "Teatro Sperimentale",
+      "address": "Teatro Sperimentale, Pesaro, Italy",
+      "city": "Pesaro",
+      "country": "Italy",
+      "official_url": "https://www.goblinsimonetti.com/",
+      "ticket_url": "https://www.vivaticket.com/it/ticket/claudio-simonetti-s-goblin-suspiria/328579"
     },
     {
       "id": "3cbe3defa160abec",
@@ -12603,14 +12726,15 @@
       "name": "Tim Hecker",
       "event_type": "spelning",
       "genres": [
+        "electronic",
         "goth",
         "synth"
       ],
       "venue": "Hindley St Music Hall",
-      "address": "149 Hindley Street, Adelaide, Australia",
+      "address": "Hindley St Music Hall, Adelaide, Australia",
       "city": "Adelaide",
       "country": "Australia",
-      "official_url": "http://www.sunblind.net/",
+      "official_url": "https://www.sunblind.net/",
       "ticket_url": "https://www.moshtix.com.au/v2/event/tim-hecker/200785"
     },
     {
@@ -12759,6 +12883,23 @@
       "country": "USA",
       "official_url": "https://theorientaltheater.holdmyticket.com/tickets/467826",
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe_Za"
+    },
+    {
+      "id": "5051c747bd145043",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-03-04",
+      "end_date": null,
+      "name": "Tim Hecker",
+      "event_type": "spelning",
+      "genres": [
+        "electronic"
+      ],
+      "venue": "Hyde Park Barracks",
+      "address": "Hyde Park Barracks, Sydney, Australia",
+      "city": "Sydney",
+      "country": "Australia",
+      "official_url": "https://www.sunblind.net/",
+      "ticket_url": null
     },
     {
       "id": "9a00bb3276a466d5",
@@ -13096,6 +13237,23 @@
       "ticket_url": "https://www.ticketmaster.com.au/live-at-the-gardens-the-avalanches-south-yarra-05-03-2027/event/130065379E4D5C99"
     },
     {
+      "id": "886e8122135a9f9e",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Tim Hecker",
+      "event_type": "spelning",
+      "genres": [
+        "electronic"
+      ],
+      "venue": "The Substation",
+      "address": "The Substation, Melbourne, Australia",
+      "city": "Melbourne",
+      "country": "Australia",
+      "official_url": "https://www.sunblind.net/",
+      "ticket_url": null
+    },
+    {
       "id": "d422cac88ab3ba8b",
       "added_at": "2026-12-13T09:43:37.416056+00:00",
       "date": "2027-03-05",
@@ -13105,26 +13263,6 @@
       "genres": [
         "darkwave",
         "goth",
-        "post-punk",
-        "synth"
-      ],
-      "venue": "Musik Loppen",
-      "address": "Sydområdet 4B, 1. sal 1440 København K.",
-      "city": "København K",
-      "country": "Denmark",
-      "official_url": "https://loppen.dk/kalender/blaze-festival",
-      "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
-    },
-    {
-      "id": "35ffac02305e2b04",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-03-05",
-      "end_date": null,
-      "name": "BLAZE FESTIVAL: THE KVB, WINONA RYDERS, MAQUINA, CLUSTERSUN, GOLDEN HOURS",
-      "event_type": "festival",
-      "genres": [
-        "darkwave",
-        "industrial",
         "post-punk",
         "synth"
       ],
@@ -13172,6 +13310,26 @@
       "venue": "Musik Loppen",
       "address": "Sydområdet 4B, 1. sal 1440 København K., Copenhagen, Denmark",
       "city": "Copenhagen",
+      "country": "Denmark",
+      "official_url": "https://loppen.dk/kalender/blaze-festival",
+      "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
+    },
+    {
+      "id": "35ffac02305e2b04",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Blaze Festival: The Kvb, Winona Ryders, Maquina., Clustersun, Golden Hours",
+      "event_type": "festival",
+      "genres": [
+        "darkwave",
+        "industrial",
+        "post-punk",
+        "synth"
+      ],
+      "venue": "Musik Loppen",
+      "address": "Sydområdet 4B, 1. sal 1440 København K.",
+      "city": "København K",
       "country": "Denmark",
       "official_url": "https://loppen.dk/kalender/blaze-festival",
       "ticket_url": "https://shop.paylogic.com/3c3d1d01992043f0b779b0acbb9e7935"
@@ -13230,6 +13388,25 @@
       "city": "Karlsruhe",
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
+      "ticket_url": null
+    },
+    {
+      "id": "4ace1091ed4e988e",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-03-05",
+      "end_date": null,
+      "name": "Ambassador21",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "industrial",
+        "post-industrial"
+      ],
+      "venue": "Rockfabrick",
+      "address": "Rockfabrick, Übach-Palenberg, Germany",
+      "city": "Übach-Palenberg",
+      "country": "Germany",
+      "official_url": "https://ambassador21.com/",
       "ticket_url": null
     },
     {
@@ -13704,6 +13881,23 @@
       "country": "USA",
       "official_url": "https://www.rememberjones.com/",
       "ticket_url": "https://www.ticketmaster.com/songs-in-the-key-of-life-red-bank-new-jersey-03-05-2027/event/1D006497A1CE78B3"
+    },
+    {
+      "id": "3c66becf5916a3a6",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-03-06",
+      "end_date": null,
+      "name": "Tim Hecker",
+      "event_type": "spelning",
+      "genres": [
+        "electronic"
+      ],
+      "venue": "The Substation",
+      "address": "The Substation, Melbourne, Australia",
+      "city": "Melbourne",
+      "country": "Australia",
+      "official_url": "https://www.sunblind.net/",
+      "ticket_url": null
     },
     {
       "id": "bb1e0b761e353e1c",
@@ -14184,6 +14378,23 @@
       "country": "USA",
       "official_url": "http://www.zztop.com/",
       "ticket_url": "https://www.ticketmaster.com/zz-top-with-sons-of-legion-lincoln-california-03-06-2027/event/1C00657A8B1E3BFB"
+    },
+    {
+      "id": "0d0998c9c9f250fb",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-03-07",
+      "end_date": null,
+      "name": "Tim Hecker",
+      "event_type": "spelning",
+      "genres": [
+        "electronic"
+      ],
+      "venue": "Institute of Modern Art",
+      "address": "Institute of Modern Art, Brisbane, Australia",
+      "city": "Brisbane",
+      "country": "Australia",
+      "official_url": "https://www.sunblind.net/",
+      "ticket_url": null
     },
     {
       "id": "f60822e96ea42353",
@@ -19412,6 +19623,23 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZvU"
     },
     {
+      "id": "74573ad164f68854",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-03-31",
+      "end_date": null,
+      "name": "Tim Hecker",
+      "event_type": "spelning",
+      "genres": [
+        "electronic"
+      ],
+      "venue": "Barbican Hall",
+      "address": "Barbican Hall, London, UK",
+      "city": "London",
+      "country": "UK",
+      "official_url": "https://www.sunblind.net/",
+      "ticket_url": "https://birdonthewire.gigantic.com/tim-hecker-tickets/london-barbican-hall/2027-03-31-19-30"
+    },
+    {
       "id": "9a759341c837d334",
       "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-04-01",
@@ -19777,6 +20005,25 @@
       "country": "Canada",
       "official_url": "http://www.officialdamned.com/",
       "ticket_url": "https://www.ticketmaster.ca/the-damned-final-damnation-50-with-vancouver-british-columbia-04-03-2027/event/1100654E7FDB69DB"
+    },
+    {
+      "id": "425da4ef2315e66c",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-04-03",
+      "end_date": null,
+      "name": "Ambassador21",
+      "event_type": "spelning",
+      "genres": [
+        "darkwave",
+        "industrial",
+        "post-industrial"
+      ],
+      "venue": "Baracke 5",
+      "address": "Baracke 5, Ilmenau, Germany",
+      "city": "Ilmenau",
+      "country": "Germany",
+      "official_url": "https://ambassador21.com/",
+      "ticket_url": null
     },
     {
       "id": "2b98cbb548c801cb",
@@ -20278,6 +20525,23 @@
       "country": "Germany",
       "official_url": "https://www.blutengel.de",
       "ticket_url": "https://blutengel.tix.to/tour2027"
+    },
+    {
+      "id": "b5081af48e62adba",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-04-08",
+      "end_date": "2027-04-11",
+      "name": "Rewire Festival",
+      "event_type": "festival",
+      "genres": [
+        "electronic"
+      ],
+      "venue": "Rewire Festival",
+      "address": "Rewire Festival, The Hague, Netherlands",
+      "city": "The Hague",
+      "country": "Netherlands",
+      "official_url": "https://www.sunblind.net/",
+      "ticket_url": null
     },
     {
       "id": "4b7a46d843c1158d",
@@ -23458,27 +23722,6 @@
       "ticket_url": "https://www.ticketmaster.co.uk/suicide-silence-manchester-30-04-2027/event/3E00655BE5B881BD"
     },
     {
-      "id": "537499fb2a127fb5",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-04-30",
-      "end_date": "2027-05-02",
-      "name": "Dark Force Fest",
-      "event_type": "festival",
-      "genres": [
-        "dark alternative",
-        "darkwave",
-        "goth",
-        "industrial",
-        "metal"
-      ],
-      "venue": "Dolce by Wyndham Parsippany",
-      "address": "199 Smith Rd, Parsippany, US",
-      "city": "Parsippany",
-      "country": "US",
-      "official_url": "https://darkforcefest.com/",
-      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
-    },
-    {
       "id": "05b30869486526b3",
       "added_at": "2026-12-09T09:14:47.205129+00:00",
       "date": "2027-04-30",
@@ -23495,6 +23738,27 @@
       "country": "USA",
       "official_url": "http://carpenterbrut.com",
       "ticket_url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-silver-spring-maryland-04-30-2027/event/1500657BE9C2C49E"
+    },
+    {
+      "id": "537499fb2a127fb5",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
+      "date": "2027-04-30",
+      "end_date": "2027-05-02",
+      "name": "Dark Force Fest",
+      "event_type": "festival",
+      "genres": [
+        "dark alternative",
+        "darkwave",
+        "goth",
+        "industrial",
+        "metal"
+      ],
+      "venue": "Dolce by Wyndham Parsippany",
+      "address": "199 Smith Rd, Parsippany, USA",
+      "city": "Parsippany",
+      "country": "USA",
+      "official_url": "https://darkforcefest.com/",
+      "ticket_url": "https://www.eventbrite.com/e/dark-force-fest-2027-tickets-2000661981844?aff=website"
     },
     {
       "id": "79e862c8af1fa89b",
@@ -24567,6 +24831,24 @@
       "country": "Germany",
       "official_url": "https://dark-festivals.de/kalender/",
       "ticket_url": null
+    },
+    {
+      "id": "7d39f55209634fdd",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-05-07",
+      "end_date": null,
+      "name": "Suspiria 50th Anniversary",
+      "event_type": "spelning",
+      "genres": [
+        "italo disco",
+        "progressive rock"
+      ],
+      "venue": "Teatro Diego Fabbri",
+      "address": "Teatro Diego Fabbri, Forlì, Italy",
+      "city": "Forlì",
+      "country": "Italy",
+      "official_url": "https://www.goblinsimonetti.com/",
+      "ticket_url": "https://link.dice.fm/X5f903db9559"
     },
     {
       "id": "11f6052cc95dec79",
@@ -30402,6 +30684,7 @@
     },
     {
       "id": "dcd5301ca3b9d1e6",
+      "added_at": "2026-12-08T14:22:16.491220+00:00",
       "date": "2027-08-27",
       "end_date": "2027-08-29",
       "name": "Infest 2027",
@@ -30414,12 +30697,11 @@
         "synthpop"
       ],
       "venue": "Manchester Academy",
-      "address": "Manchester Academy, The University of Manchester Students' Union, Oxford Road, M13 9PR, UK",
+      "address": "The University of Manchester Students' Union, Oxford Road, Manchester, UK",
       "city": "Manchester",
       "country": "UK",
       "official_url": "https://infestuk.com/",
-      "ticket_url": "http://infestuk.com/tickets",
-      "added_at": "2026-12-08T14:22:16.491220+00:00"
+      "ticket_url": "http://infestuk.com/tickets"
     },
     {
       "id": "c4d95b9681c8a68a",
@@ -31525,6 +31807,23 @@
       "country": "UK",
       "official_url": "http://www.waspnation.com/",
       "ticket_url": "https://www.ticketmaster.co.uk/wasp-1984-to-headless-manchester-04-11-2027/event/3600657999234D97"
+    },
+    {
+      "id": "31d40a79b5bae285",
+      "added_at": "2027-01-02T14:24:44.828541+00:00",
+      "date": "2027-11-05",
+      "end_date": "2027-11-06",
+      "name": "Sever Synth Fest",
+      "event_type": "festival",
+      "genres": [
+        "synth"
+      ],
+      "venue": "Sever Synth Fest",
+      "address": "Liberec, Czech Republic",
+      "city": "Liberec",
+      "country": "Czech Republic",
+      "official_url": "https://ambassador21.com/",
+      "ticket_url": null
     },
     {
       "id": "97ff845d0193c440",
