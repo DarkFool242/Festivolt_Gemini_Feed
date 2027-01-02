@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:46:00.355683+00:00",
+  "updated_at": "2027-01-02T01:46:25.808539+00:00",
   "events": [
     {
       "id": "4d4542fc3acaa55f",
@@ -17,236 +17,6 @@
       "country": "Germany",
       "official_url": "https://oevb-arena.de/",
       "ticket_url": null
-    },
-    {
-      "id": "bd4dcbce1d99c188",
-      "added_at": "2026-12-12T00:25:31.833190+00:00",
-      "date": "2026-12-31",
-      "end_date": "2027-01-01",
-      "name": "NYE BUT GAY 2026",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Manning Bar",
-      "address": "Manning Rd, Camperdown, Australia",
-      "city": "Camperdown",
-      "country": "Australia",
-      "official_url": "https://makaylakeasler.com/xkylar",
-      "ticket_url": "https://www.moshtix.com.au/v2/event/nye-but-gay-2026/200034"
-    },
-    {
-      "id": "3d35983445783f65",
-      "added_at": "2026-12-15T01:46:30.515264+00:00",
-      "date": "2026-12-31",
-      "end_date": "2027-01-01",
-      "name": "ROAST NYE",
-      "event_type": "klubb",
-      "genres": [
-        "alternative",
-        "ebm",
-        "goth",
-        "industrial",
-        "synth"
-      ],
-      "venue": "Electrowerkz",
-      "address": "7 Torrens Street Angel, Islington",
-      "city": "London",
-      "country": "UK",
-      "official_url": "https://www.electrowerkz.co.uk/",
-      "ticket_url": "https://ra.co/events/2578476"
-    },
-    {
-      "id": "2faa91ab640df89e",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2026-12-31",
-      "end_date": "2027-01-01",
-      "name": "L.A. Guns, Urick, Taz Taylor Band, Nasty Passion, Philthy Rych, Evil Blade, Fire 'N Ice",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Whisky A Go Go",
-      "address": "8901 W Sunset Boulevard, West Hollywood, USA",
-      "city": "West Hollywood",
-      "country": "USA",
-      "official_url": "https://www.lagunsmusic.com/",
-      "ticket_url": "https://www.ticketweb.com/event/la-guns-urick-taz-taylor-whisky-a-go-go-tickets/14912043"
-    },
-    {
-      "id": "8d70315018c0f469",
-      "added_at": "2026-12-13T22:47:37.626931+00:00",
-      "date": "2027-01-01",
-      "end_date": null,
-      "name": "Thievery Corporation",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "synth"
-      ],
-      "venue": "Commodore Ballroom",
-      "address": "868 Granville St., Vancouver, Canada",
-      "city": "Vancouver",
-      "country": "Canada",
-      "official_url": "http://thieverycorporation.com/",
-      "ticket_url": "https://www.ticketmaster.ca/thievery-corporation-vancouver-british-columbia-01-01-2027/event/1100655CC8369AFE"
-    },
-    {
-      "id": "58cf9045d2029f42",
-      "added_at": "2027-01-01T15:46:00.355683+00:00",
-      "date": "2027-01-01",
-      "end_date": null,
-      "name": "BATFEST 2027",
-      "event_type": "festival",
-      "genres": [
-        "goth",
-        "post-punk"
-      ],
-      "venue": "Lepakkomies",
-      "address": "Lepakkomies, Helsinki, Finland",
-      "city": "Helsinki",
-      "country": "Finland",
-      "official_url": "https://loveofgothic.com/events/batfest-2027/",
-      "ticket_url": null
-    },
-    {
-      "id": "17214a6fd253ddfc",
-      "added_at": "2026-12-31T15:14:17.531901+00:00",
-      "date": "2027-01-01",
-      "end_date": null,
-      "name": "Master & Servant",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "synthpop"
-      ],
-      "venue": "Insomnia",
-      "address": "Insomnia, Tempelhof, Berlin, Germany",
-      "city": "Berlin",
-      "country": "Germany",
-      "official_url": "https://www.twenty-four-hours.info/berlin/master-servant/",
-      "ticket_url": null
-    },
-    {
-      "id": "070da04ed11fd2f1",
-      "added_at": "2026-12-27T01:44:26.934600+00:00",
-      "date": "2027-01-01",
-      "end_date": null,
-      "name": "OBSCURUM – NEW YEAR PARTY 2027",
-      "event_type": "klubb",
-      "genres": [
-        "dark electro",
-        "ebm",
-        "electro",
-        "future pop",
-        "industrial",
-        "synthwave"
-      ],
-      "venue": "Darkflower Leipzig",
-      "address": "Darkflower, Leipzig, Germany",
-      "city": "Leipzig",
-      "country": "Germany",
-      "official_url": "https://darkflower.de/",
-      "ticket_url": "https://darkflower.de/veranstaltung/01-01-2027?floor=main"
-    },
-    {
-      "id": "51f93fbde139decc",
-      "added_at": "2026-12-27T14:28:19.538512+00:00",
-      "date": "2027-01-01",
-      "end_date": null,
-      "name": "Sprechstunde",
-      "event_type": "klubb",
-      "genres": [
-        "darkwave",
-        "electro",
-        "goth"
-      ],
-      "venue": "Darkflower",
-      "address": "Darkflower, Leipzig, Germany",
-      "city": "Leipzig",
-      "country": "Germany",
-      "official_url": "https://darkflower.de/",
-      "ticket_url": "https://darkflower.de/veranstaltung/01-01-2027?floor=second"
-    },
-    {
-      "id": "ab0308893f0a112d",
-      "added_at": "2026-12-21T16:48:30.649271+00:00",
-      "date": "2027-01-01",
-      "end_date": null,
-      "name": "🎉 Silvester im Bärenzwinger – Der perfekte Start ins Jahr 2026! 🎉",
-      "event_type": "klubb",
-      "genres": [
-        "techno"
-      ],
-      "venue": "Studentenclub Bärenzwinger",
-      "address": "Studentenclub Bärenzwinger, Dresden, Germany",
-      "city": "Dresden",
-      "country": "Germany",
-      "official_url": "https://baerenzwinger.de/Veranstaltungen/silvester-im-baerenzwinger-2026/",
-      "ticket_url": null
-    },
-    {
-      "id": "0fe7ee3bd5aa91da",
-      "added_at": "2026-12-15T03:31:50.243510+00:00",
-      "date": "2027-01-01",
-      "end_date": null,
-      "name": "honey honey",
-      "event_type": "klubb",
-      "genres": [
-        "alternative",
-        "darkwave",
-        "ebm",
-        "goth",
-        "industrial",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "Electrowerkz",
-      "address": "7 Torrens Street Angel, Islington, London, UK",
-      "city": "London",
-      "country": "UK",
-      "official_url": "https://www.electrowerkz.co.uk/",
-      "ticket_url": "https://dice.fm/promoters/roast-p9ky?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadGlXXrMmC7yWdcl57A4WtozX9KlHZHAXdXKmRKSEK2WPGadDhz9lMHbkOZHA_aem_TmiFXtbAc8DVDvM3btNbWg&utm_content=link_in_bio&utm_medium=social&utm_source=ig&_branch_match_id=1366693410703982930&_branch_referrer=H4sIAAAAAAAAAx3OzW6CMAAA4LfxqERnlCVk6UBgI0XDyOh6aegP0NEfU4pmHPbsy7x%2Bp2%2Fw%2Fjo9bzZKmnHNJRPrTm%2BcbSf%2F0lGmJI8uAKMhoH054CaIYX0CLKtuuH9fmKm%2BX3V6Z2l4xeC4h8vXFtbjrkzgcq7fgrIeAWh5phByUMeHn4YztT%2BAp8bbBYWFynEOEEeFroqPU7FtLlnLk2EJFczpeMY5IK3QpNYyRZ4Cdkw%2BkxvcUV%2FSpl%2FNXhNmjRfGR%2F97Ig2h0j5cCy5nHU2WyVY9ZLKzYyKS%2FerXiU44J01PqLP3SbgoHpzV4g%2Bbfg3wCwEAAA%3D%3D"
-    },
-    {
-      "id": "56c1056d53b9f68d",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-01-01",
-      "end_date": null,
-      "name": "Pretty Lights (16 and Over)",
-      "event_type": "spelning",
-      "genres": [
-        "goth",
-        "post-punk"
-      ],
-      "venue": "Mission Ballroom",
-      "address": "4242 Wynkoop St, Denver, USA",
-      "city": "Denver",
-      "country": "USA",
-      "official_url": "http://prettylightsmusic.com/",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7YAb"
-    },
-    {
-      "id": "3432a0d6a6261040",
-      "added_at": "2026-12-08T14:22:16.491220+00:00",
-      "date": "2027-01-01",
-      "end_date": null,
-      "name": "Totally Tubular Festival",
-      "event_type": "festival",
-      "genres": [
-        "goth",
-        "new wave",
-        "synth",
-        "synthpop"
-      ],
-      "venue": "The Show at Agua Caliente Casino Rancho Mirage",
-      "address": "32250 Bob Hope Dr, Rancho Mirage, USA",
-      "city": "Rancho Mirage",
-      "country": "USA",
-      "official_url": "https://www.aflockofseagulls.org",
-      "ticket_url": "https://www.ticketmaster.com/totally-tubular-festival-rancho-mirage-california-01-01-2027/event/0900652A153D27DB"
     },
     {
       "id": "342664f99312422c",
@@ -267,6 +37,42 @@
       "ticket_url": "https://www.ticketmaster.ca/thievery-corporation-vancouver-british-columbia-01-02-2027/event/11006566A5786991"
     },
     {
+      "id": "f40d395e9339e7a5",
+      "added_at": "2027-01-02T01:46:25.808539+00:00",
+      "date": "2027-01-02",
+      "end_date": null,
+      "name": "DANSE MACABRE NIGHT",
+      "event_type": "klubb",
+      "genres": [
+        "cold wave",
+        "darkwave"
+      ],
+      "venue": "Zitadelle Spandau",
+      "address": "Zitadelle Spandau, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2027-01-02-danse-macabre-night-zitadelle/",
+      "ticket_url": null
+    },
+    {
+      "id": "5aa53605d4b74309",
+      "added_at": "2027-01-02T01:46:25.808539+00:00",
+      "date": "2027-01-02",
+      "end_date": null,
+      "name": "HANDS LABEL NIGHT BERLIN",
+      "event_type": "festival",
+      "genres": [
+        "industrial",
+        "techno"
+      ],
+      "venue": "Urban Spree",
+      "address": "Urban Spree, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2027-01-02-hands-label-night-berlin/",
+      "ticket_url": null
+    },
+    {
       "id": "9a5825919529bcce",
       "added_at": "2026-12-30T15:01:29.784902+00:00",
       "date": "2027-01-02",
@@ -283,6 +89,24 @@
       "country": "Germany",
       "official_url": "https://www.dirkivens.com/",
       "ticket_url": "https://www.urbanspree.com/program/concerts/hands-label-night-berlin-2027.html"
+    },
+    {
+      "id": "5adc9e4b9971f5fd",
+      "added_at": "2027-01-02T01:46:25.808539+00:00",
+      "date": "2027-01-02",
+      "end_date": null,
+      "name": "Independent Tanzmusik",
+      "event_type": "klubb",
+      "genres": [
+        "80s",
+        "post-punk"
+      ],
+      "venue": "Dunckerclub",
+      "address": "Dunckerclub, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/independent-tanzmusik/",
+      "ticket_url": null
     },
     {
       "id": "8c862a5d119a0ce1",
@@ -321,6 +145,24 @@
       "country": "Germany",
       "official_url": "https://www.dirkivens.com/",
       "ticket_url": "https://www.urbanspree.com/program/concerts/hands-label-night-berlin-2027.html"
+    },
+    {
+      "id": "f0a9515b33d870d3",
+      "added_at": "2027-01-02T01:46:25.808539+00:00",
+      "date": "2027-01-02",
+      "end_date": null,
+      "name": "TANZ, TANZ, TANZ!",
+      "event_type": "klubb",
+      "genres": [
+        "80s",
+        "post-punk"
+      ],
+      "venue": "MOKUM",
+      "address": "MOKUM, Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "official_url": "https://www.twenty-four-hours.info/berlin/2027-01-02-tanz-tanz-tanz-7/",
+      "ticket_url": null
     },
     {
       "id": "a1cb22ed317acbcc",
